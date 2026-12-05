@@ -1,0 +1,116 @@
+{
+  "id": "RL02",
+  "title": "Real Recordings Test 2",
+  "sections": [
+    {
+      "voa": "What Is the healthiest way",
+      "speaker": "Anna Matteo", "gender": "f",
+      "context": "A report on the healthiest ways to cook vegetables.",
+      "questionSets": [
+        {
+          "id": "RL02-1a", "type": "mcq_single", "instructions": "Choose the correct letter, A, B or C.",
+          "questions": [
+            { "n": 1, "prompt": "According to Carlene Thomas, the best vegetables are the ones that", "options": [{ "key": "A", "text": "are popular on social media." }, { "key": "B", "text": "you actually want to eat." }, { "key": "C", "text": "are eaten raw." }], "answer": ["B"], "evidence": "The best vegetables are the ones you actually want to eat." },
+            { "n": 2, "prompt": "Why does cooking make vegetables easier to digest?", "options": [{ "key": "A", "text": "It softens the cell walls." }, { "key": "B", "text": "It removes the water." }, { "key": "C", "text": "It adds natural sugars." }], "answer": ["A"], "evidence": "cooking softens the cell walls in vegetables, making them easier for the body to digest" },
+            { "n": 3, "prompt": "Cooked tomatoes are mentioned because they", "options": [{ "key": "A", "text": "lose most of their vitamins." }, { "key": "B", "text": "release more lycopene." }, { "key": "C", "text": "contain more beta-carotene." }], "answer": ["B"], "evidence": "cooked tomatoes release more of the antioxidant lycopene than raw tomatoes" }
+          ]
+        },
+        {
+          "id": "RL02-1b", "type": "note_completion", "instructions": "Complete the notes below.", "wordLimit": "ONE WORD ONLY",
+          "summary": { "title": "Cooking methods", "text": "- The {4} the cooking time, the more nutrients are kept.\n- Steaming and using a {5} are the most nutritious methods: quick and with no fat.\n- Blanching means boiling vegetables for only a minute or two.\n- Boiling for too long loses nutrients such as vitamin C and {6}.\n- The water from boiled vegetables can be used in {7}.\n- A little oil helps the body absorb vitamins and improves the {8}.\n- Mushrooms are a source of vitamin {9}.\n- Roasting needs more oil but heats the natural {10}, giving more flavour." },
+          "questions": [
+            { "n": 4, "prompt": "", "answer": ["shorter"], "evidence": "the shorter the cooking time, the more nutrients are kept in the food" },
+            { "n": 5, "prompt": "", "answer": ["microwave"], "evidence": "Cooking over boiling water, or steaming, and in a microwave are considered the most nutritious methods." },
+            { "n": 6, "prompt": "", "answer": ["folate", "B1"], "evidence": "including vitamin C, B1 and folate" },
+            { "n": 7, "prompt": "", "answer": ["soups", "soup"], "evidence": "use it for other purposes, such as soups" },
+            { "n": 8, "prompt": "", "answer": ["taste", "flavour", "flavor"], "evidence": "Besides making vegetables taste better" },
+            { "n": 9, "prompt": "", "answer": ["D"], "evidence": "more vitamin D from mushrooms" },
+            { "n": 10, "prompt": "", "answer": ["sugars", "sugar"], "evidence": "increase the flavor with the heating of natural sugars" }
+          ]
+        }
+      ]
+    },
+    {
+      "voa": "Yellowstone",
+      "speaker": "Andrew Smith",
+      "context": "A short programme about Yellowstone National Park.",
+      "questionSets": [
+        {
+          "id": "RL02-2a", "type": "table_completion", "instructions": "Complete the table below.", "wordLimit": "ONE WORD AND/OR A NUMBER",
+          "table": { "title": "Yellowstone in numbers", "columns": ["Fact", "Figure"], "rows": [["Year established", "{11}"], ["Area", "almost {12} square kilometres"], ["Depth of the hot liquid rock", "about {13} kilometres"], ["Number of geysers", "more than {14}"], ["Old Faithful erupts", "about every {15} minutes"], ["Average height of the plateau", "{16} metres"], ["Bison population (2024)", "about {17}"]] },
+          "questions": [
+            { "n": 11, "prompt": "", "answer": ["1872"], "evidence": "Established in 1872" },
+            { "n": 12, "prompt": "", "answer": ["9,000", "9000"], "evidence": "It takes up almost 9,000 square kilometers." },
+            { "n": 13, "prompt": "", "answer": ["6", "six"], "evidence": "A lake of hot liquid rock is about six kilometers under the park." },
+            { "n": 14, "prompt": "", "answer": ["300"], "evidence": "The park is home to more than 300 geysers." },
+            { "n": 15, "prompt": "", "answer": ["90", "ninety"], "evidence": "it erupts about every 90 minutes" },
+            { "n": 16, "prompt": "", "answer": ["2,400", "2400"], "evidence": "an average height of 2,400 meters above sea level" },
+            { "n": 17, "prompt": "", "answer": ["4,500", "4500"], "evidence": "the bison population to be about 4,500 animals" }
+          ]
+        },
+        {
+          "id": "RL02-2b", "type": "mcq_single", "instructions": "Choose the correct letter, A, B or C.",
+          "questions": [
+            { "n": 18, "prompt": "Most of Yellowstone is in the state of", "options": [{ "key": "A", "text": "Montana." }, { "key": "B", "text": "Wyoming." }, { "key": "C", "text": "Idaho." }], "answer": ["B"], "evidence": "Most of the park lies within the western state of Wyoming." },
+            { "n": 19, "prompt": "What is said about the park in winter?", "options": [{ "key": "A", "text": "The whole park closes." }, { "key": "B", "text": "Some areas stay open." }, { "key": "C", "text": "The geysers stop erupting." }], "answer": ["B"], "evidence": "some areas of the park remain open to visitors throughout the year" },
+            { "n": 20, "prompt": "What happened to the areas burned in 1988?", "options": [{ "key": "A", "text": "They are mostly covered with plants again." }, { "key": "B", "text": "They are closed to visitors." }, { "key": "C", "text": "They were turned into farmland." }], "answer": ["A"], "evidence": "Most of those areas are now covered with plants and young trees." }
+          ]
+        }
+      ]
+    },
+    {
+      "voa": "Make a Memory Palace",
+      "speaker": "John Russell and Alice Bryant", "gender": "m",
+      "context": "An education programme explains a memory technique for learning English.",
+      "questionSets": [
+        {
+          "id": "RL02-3a", "type": "mcq_single", "instructions": "Choose the correct letter, A, B or C.",
+          "questions": [
+            { "n": 21, "prompt": "What does the speaker say about the memory palace method?", "options": [{ "key": "A", "text": "It was invented for a BBC series." }, { "key": "B", "text": "It has existed for thousands of years." }, { "key": "C", "text": "It only works for vocabulary." }], "answer": ["B"], "evidence": "The method for remembering has existed for thousands of years." },
+            { "n": 22, "prompt": "A memory palace should be based on", "options": [{ "key": "A", "text": "a place you know well." }, { "key": "B", "text": "a building with many rooms." }, { "key": "C", "text": "an imaginary castle." }], "answer": ["A"], "evidence": "choose a physical space that you know well" }
+          ]
+        },
+        {
+          "id": "RL02-3b", "type": "matching", "instructions": "In the pizza example, where was each ingredient? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 23–27.",
+          "options": [{ "key": "A", "text": "by the front door" }, { "key": "B", "text": "on the bed" }, { "key": "C", "text": "on the sofa" }, { "key": "D", "text": "on the wall" }, { "key": "E", "text": "in the kitchen" }, { "key": "F", "text": "outside the back door" }, { "key": "G", "text": "in the bathroom" }],
+          "questions": [
+            { "n": 23, "prompt": "flour", "answer": ["A"], "evidence": "you open the front door and see a bag of flour on the floor" },
+            { "n": 24, "prompt": "water", "answer": ["B"], "evidence": "On top of your bed sits a cup of water." },
+            { "n": 25, "prompt": "yeast", "answer": ["C"], "evidence": "you see a very large spoon of dry yeast sitting on the sofa" },
+            { "n": 26, "prompt": "cheese", "answer": ["D"], "evidence": "a block of cheese hanging on the wall" },
+            { "n": 27, "prompt": "basil", "answer": ["F"], "evidence": "you open the back door and go outside. There, you see a group of very tall green basil plants." }
+          ]
+        },
+        {
+          "id": "RL02-3c", "type": "mcq_multi", "instructions": "Choose THREE letters, A–F.",
+          "questions": [
+            { "n": 28, "prompt": "Which THREE things does teacher James say make a memory palace strong?", "options": [{ "key": "A", "text": "emotion" }, { "key": "B", "text": "colour" }, { "key": "C", "text": "movement" }, { "key": "D", "text": "repetition" }, { "key": "E", "text": "connections to something permanent" }, { "key": "F", "text": "a large building" }], "answer": ["A", "C", "E"], "evidence": "emotion, movement, and connections between the object and something permanent" }
+          ]
+        }
+      ]
+    },
+    {
+      "voa": "Methods for Protecting Earth",
+      "speaker": "Jill Robbins", "gender": "f",
+      "context": "A science report on ways to protect Earth from an asteroid.",
+      "questionSets": [
+        {
+          "id": "RL02-4a", "type": "note_completion", "instructions": "Complete the notes below.", "wordLimit": "ONE WORD AND/OR A NUMBER",
+          "summary": { "title": "Defending Earth against asteroids", "text": "# Asteroid 2024 YR4\n- NASA estimated a {31} per cent chance of hitting Earth in 2032.\n- It is about {32} the size of Dimorphos.\n# Contact by spacecraft\n- In 2022, the DART mission changed the {33} of the Dimorphos asteroid.\n- Risk: smaller {34} of rock could still head towards Earth.\n# Non-contact methods\n- A large spacecraft could use its {35} to pull the asteroid away.\n- A spacecraft could push it with a continuous flow of {36}.\n- Painting one side white would make it reflect more {37}.\n# Other methods\n- Nuclear weapons: tests showed {38} from a blast could move a rock.\n- A safer idea is to use {39} beams.\n# If all else fails\n- There is still about a {40} per cent chance it will miss Earth." },
+          "questions": [
+            { "n": 31, "prompt": "", "answer": ["3.1"], "evidence": "there was a 3.1 percent chance that asteroid 2024 YR4 would hit Earth" },
+            { "n": 32, "prompt": "", "answer": ["half"], "evidence": "about half the size of Dimorphos" },
+            { "n": 33, "prompt": "", "answer": ["orbit"], "evidence": "The effort successfully changed the asteroid's orbit around a larger space rock." },
+            { "n": 34, "prompt": "", "answer": ["pieces"], "evidence": "it could send smaller pieces of the space rock heading toward Earth" },
+            { "n": 35, "prompt": "", "answer": ["gravity", "gravitational"], "evidence": "would use its gravitational force to pull it away from Earth" },
+            { "n": 36, "prompt": "", "answer": ["atoms"], "evidence": "to eject a continuous flow of atoms to push the asteroid off course" },
+            { "n": 37, "prompt": "", "answer": ["light"], "evidence": "this could increase the light the object reflects" },
+            { "n": 38, "prompt": "", "answer": ["X-rays", "x-rays"], "evidence": "researchers found that X-rays from a nuclear blast could move a rock" },
+            { "n": 39, "prompt": "", "answer": ["laser"], "evidence": "would involve shooting laser beams from a spacecraft" },
+            { "n": 40, "prompt": "", "answer": ["97"], "evidence": "there is still about a 97 percent chance the asteroid will miss Earth" }
+          ]
+        }
+      ]
+    }
+  ]
+}

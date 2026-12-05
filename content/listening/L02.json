@@ -1,0 +1,290 @@
+{
+  "id": "L02",
+  "title": "Listening Test 2",
+  "parts": [
+    {
+      "n": 1,
+      "title": "Booking a holiday cottage",
+      "context": "A woman phones a holiday letting agency to book a cottage.",
+      "speakers": [
+        { "id": "A", "name": "Agent", "gender": "m", "accent": "GB" },
+        { "id": "W", "name": "Caller", "gender": "f", "accent": "CA" }
+      ],
+      "script": [
+        { "pause": 20, "say": "You will hear a woman phoning a holiday letting agency. First, you have some time to look at questions 1 to 5." },
+        { "s": "A", "t": "Good afternoon, Coastal Cottages. This is Ben. How can I help you?" },
+        { "s": "W", "t": "Hello. I saw one of your cottages online and I'd like to check if it's free for a week in August." },
+        { "s": "A", "t": "Certainly. Which cottage was it?" },
+        { "s": "W", "t": "It's called Seagull Cottage. I think it's in a village called Porthleven." },
+        { "s": "A", "t": "Ah, no, Seagull Cottage is actually in Mullion, a few miles further south. Porthleven is where our office is. It's a lovely spot, right by the harbour." },
+        { "s": "W", "t": "Oh, I see. And how many people does it sleep? There are five of us." },
+        { "s": "A", "t": "It sleeps six, so that's fine. There are three bedrooms." },
+        { "s": "W", "t": "Great. We were hoping for the week starting Saturday the ninth of August." },
+        { "s": "A", "t": "Let me check. I'm afraid the ninth is taken, but the following Saturday, the sixteenth, is free." },
+        { "s": "W", "t": "The sixteenth would be fine. How much is it for that week?" },
+        { "s": "A", "t": "In August it's eight hundred and forty pounds for the week. There's also a cleaning charge of forty-five pounds at the end of your stay." },
+        { "s": "W", "t": "OK. And is there somewhere to park? We'll have two cars." },
+        { "s": "A", "t": "There's space for one car outside the cottage. The second car would need to go in the public car park, which is about two hundred metres away and costs five pounds a day." },
+        { "pause": 20, "say": "Before you hear the rest of the conversation, you have some time to look at questions 6 to 10." },
+        { "s": "A", "t": "Shall I take some details to reserve it for you?" },
+        { "s": "W", "t": "Yes, please. My name is Rachel Ashworth." },
+        { "s": "A", "t": "Is that A-S-H-W-O-R-T-H?" },
+        { "s": "W", "t": "That's right." },
+        { "s": "A", "t": "And an email address?" },
+        { "s": "W", "t": "It's r dot ashworth at quickmail dot com. That's quickmail, all one word." },
+        { "s": "A", "t": "Thank you. We ask for a deposit of twenty-five per cent to secure the booking, and the rest is due six weeks before you arrive." },
+        { "s": "W", "t": "That's fine. Can I ask about the facilities? Is there a dishwasher?" },
+        { "s": "A", "t": "Yes, there's a dishwasher and a washing machine, but no dryer, I'm afraid. There's a washing line in the garden, though." },
+        { "s": "W", "t": "And are pets allowed? We might bring our dog." },
+        { "s": "A", "t": "One dog is welcome, but we do charge an extra twenty pounds for the week." },
+        { "s": "W", "t": "That's reasonable. Is there anything else I should know?" },
+        { "s": "A", "t": "Just that check-in is from four o'clock, and the key will be in a key safe by the front door. I'll send you the code by text the day before." },
+        { "s": "W", "t": "Perfect. Thank you so much." }
+      ],
+      "questionSets": [
+        {
+          "id": "L02-1a",
+          "type": "note_completion",
+          "instructions": "Complete the notes below.",
+          "wordLimit": "ONE WORD AND/OR A NUMBER",
+          "summary": {
+            "title": "Seagull Cottage",
+            "text": "Location: in the village of {1}\nSleeps: six people (three bedrooms)\nAvailable week starts: Saturday {2} August\nPrice: £840 per week plus £{3} for cleaning\nParking: one car only; public car park costs £{4} per day"
+          },
+          "questions": [
+            { "n": 1, "prompt": "", "answer": ["Mullion"], "evidence": "Seagull Cottage is actually in Mullion", "explanation": "Porthleven is where the office is: a distractor." },
+            { "n": 2, "prompt": "", "answer": ["16", "16th", "sixteenth"], "evidence": "the following Saturday, the sixteenth, is free" },
+            { "n": 3, "prompt": "", "answer": ["45", "forty-five"], "evidence": "There's also a cleaning charge of forty-five pounds" },
+            { "n": 4, "prompt": "", "answer": ["5", "five"], "evidence": "costs five pounds a day" }
+          ]
+        },
+        {
+          "id": "L02-1b",
+          "type": "form_completion",
+          "instructions": "Complete the form below.",
+          "wordLimit": "ONE WORD AND/OR A NUMBER",
+          "summary": {
+            "title": "Booking form",
+            "text": "Name: Rachel {5}\nEmail: r.ashworth@{6}.com\nDeposit: {7} %\nNo {8} in the cottage\nExtra charge for a {9}: £20\nCheck-in time: from {10} o'clock"
+          },
+          "questions": [
+            { "n": 5, "prompt": "", "answer": ["Ashworth"], "evidence": "Is that A-S-H-W-O-R-T-H?" },
+            { "n": 6, "prompt": "", "answer": ["quickmail"], "evidence": "That's quickmail, all one word." },
+            { "n": 7, "prompt": "", "answer": ["25", "twenty-five"], "evidence": "We ask for a deposit of twenty-five per cent" },
+            { "n": 8, "prompt": "", "answer": ["dryer"], "evidence": "but no dryer, I'm afraid" },
+            { "n": 9, "prompt": "", "answer": ["dog"], "evidence": "One dog is welcome, but we do charge an extra twenty pounds" },
+            { "n": 10, "prompt": "", "answer": ["4", "four"], "evidence": "check-in is from four o'clock" }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Volunteering at a city library",
+      "context": "A volunteer coordinator talks to new volunteers at a public library.",
+      "speakers": [{ "id": "C", "name": "Coordinator", "gender": "f", "accent": "AU" }],
+      "script": [
+        { "pause": 30, "say": "You will hear a woman talking to new volunteers at a library. First, you have some time to look at questions 11 to 16." },
+        { "s": "C", "t": "Hello everyone, and thank you all for coming. I'm Kerry, the volunteer coordinator here at Eastgate Library. We currently have about forty volunteers, and they really make a difference to what we can offer." },
+        { "s": "C", "t": "When we started the volunteer scheme five years ago, the main idea was to help with shelving books. But these days that's a very small part of it, because our staff do most of the shelving. Most volunteers now work directly with the public." },
+        { "s": "C", "t": "So let me run through the main roles, and you can tell me at the end which ones interest you." },
+        { "s": "C", "t": "First, there's the Homework Club for primary school children, which runs after school. For this role, the most important thing isn't subject knowledge. It's patience. The children often just need someone to sit with them and keep them focused." },
+        { "s": "C", "t": "Then there's Digital Help. That's where volunteers show older people how to use email, video calls and online banking. Many of our visitors are nervous about technology, so you'll need to explain things clearly and slowly." },
+        { "s": "C", "t": "The Reading Friends role involves visiting people at home who can't get to the library because of illness or disability. You take them books and have a chat. For this role you will need a background check, which we arrange and pay for. It takes about three weeks." },
+        { "s": "C", "t": "Conversation Café is for people who are learning English. Volunteers lead small group discussions. You don't need to be a teacher, and we provide a list of topics each week." },
+        { "s": "C", "t": "Finally, the Local History Project. We're scanning old photographs of the town to put them online. It's quiet work and it suits people who prefer not to deal with the public." },
+        { "s": "C", "t": "In terms of time, we ask for a minimum of two hours a week. Some people do more, but please don't commit to more than you can manage. It's better to do two hours reliably." },
+        { "pause": 30, "say": "Now look at questions 17 to 20." },
+        { "s": "C", "t": "Now, a few things about the building itself, since you'll be working here." },
+        { "s": "C", "t": "When you arrive, you must always sign in at the staff entrance, not at the main desk. That's at the back of the building, by the bike racks." },
+        { "s": "C", "t": "You'll be given a volunteer badge. Please wear it at all times, because it allows you into the staff areas." },
+        { "s": "C", "t": "There's a kitchen on the first floor that you're welcome to use. Tea and coffee are free. We just ask that you wash your own cup." },
+        { "s": "C", "t": "Lockers are available in the basement for your bags. You'll need to bring your own padlock, though, because we don't supply them." },
+        { "s": "C", "t": "And lastly, if you can't come for your shift, please phone your supervisor rather than sending an email, because emails are sometimes not read until the next day." }
+      ],
+      "questionSets": [
+        {
+          "id": "L02-2a",
+          "type": "mcq_single",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "questions": [
+            { "n": 11, "prompt": "What do most volunteers at the library do now?", "options": [{ "key": "A", "text": "shelve books" }, { "key": "B", "text": "work with the public" }, { "key": "C", "text": "train new staff" }], "answer": ["B"], "evidence": "Most volunteers now work directly with the public." },
+            { "n": 12, "prompt": "For the Homework Club, the most important quality is", "options": [{ "key": "A", "text": "knowledge of school subjects." }, { "key": "B", "text": "experience with children." }, { "key": "C", "text": "patience." }], "answer": ["C"], "evidence": "It's patience." }
+          ]
+        },
+        {
+          "id": "L02-2b",
+          "type": "matching",
+          "instructions": "What does Kerry say about each volunteer role? Choose FOUR answers from the box and write the correct letter, A–F, next to Questions 13–16.",
+          "options": [
+            { "key": "A", "text": "requires a check that takes several weeks" },
+            { "key": "B", "text": "is suitable for people who want to avoid the public" },
+            { "key": "C", "text": "requires a teaching qualification" },
+            { "key": "D", "text": "involves explaining things to nervous people" },
+            { "key": "E", "text": "comes with weekly discussion topics" },
+            { "key": "F", "text": "takes place at weekends only" }
+          ],
+          "questions": [
+            { "n": 13, "prompt": "Digital Help", "answer": ["D"], "evidence": "Many of our visitors are nervous about technology" },
+            { "n": 14, "prompt": "Reading Friends", "answer": ["A"], "evidence": "For this role you will need a background check" },
+            { "n": 15, "prompt": "Conversation Café", "answer": ["E"], "evidence": "we provide a list of topics each week" },
+            { "n": 16, "prompt": "Local History Project", "answer": ["B"], "evidence": "it suits people who prefer not to deal with the public" }
+          ]
+        },
+        {
+          "id": "L02-2c",
+          "type": "sentence_completion",
+          "instructions": "Complete the sentences below.",
+          "wordLimit": "NO MORE THAN TWO WORDS",
+          "questions": [
+            { "n": 17, "prompt": "Volunteers must sign in at the ________.", "answer": ["staff entrance"], "evidence": "you must always sign in at the staff entrance" },
+            { "n": 18, "prompt": "The volunteer badge gives access to ________.", "answer": ["(the) staff areas"], "evidence": "it allows you into the staff areas" },
+            { "n": 19, "prompt": "Volunteers who use a locker must provide their own ________.", "answer": ["padlock"], "evidence": "You'll need to bring your own padlock" },
+            { "n": 20, "prompt": "If you cannot attend a shift, you should ________ your supervisor.", "answer": ["phone", "call", "ring"], "evidence": "please phone your supervisor rather than sending an email" }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Feedback on a research project about food waste",
+      "context": "A student, Jack, discusses his research project with his tutor, Dr Hassan.",
+      "speakers": [
+        { "id": "T", "name": "Dr Hassan", "gender": "f", "accent": "GB" },
+        { "id": "J", "name": "Jack", "gender": "m", "accent": "US" }
+      ],
+      "script": [
+        { "pause": 30, "say": "You will hear a student talking to his tutor about a research project. First, you have some time to look at questions 21 to 26." },
+        { "s": "T", "t": "Come in, Jack. So, I've read the draft of your project on household food waste. Overall, it's a good start. How did you find the research?" },
+        { "s": "J", "t": "Harder than I expected, to be honest. I thought the questionnaire would be the easy part, but getting people to respond was really difficult." },
+        { "s": "T", "t": "How many responses did you get in the end?" },
+        { "s": "J", "t": "I sent it to two hundred households and got sixty-three back. I'd hoped for at least a hundred." },
+        { "s": "T", "t": "That's actually not a bad response rate for a postal survey. But you should explain in the methods section why the rate might affect your results." },
+        { "s": "J", "t": "You mean because the people who replied might care more about food waste than the people who didn't?" },
+        { "s": "T", "t": "Exactly. That's a kind of bias, and examiners like to see that you're aware of it." },
+        { "s": "J", "t": "OK. I also kept food diaries with ten of the households for two weeks. That was the part I enjoyed most." },
+        { "s": "T", "t": "Yes, the diary data was the strongest part of the project, in my opinion. The detail is excellent. What was the most surprising finding for you?" },
+        { "s": "J", "t": "That bread was the most wasted item. I'd assumed it would be fruit and vegetables, and they were second, but bread was clearly first." },
+        { "s": "T", "t": "And the reasons people gave?" },
+        { "s": "J", "t": "Most people said they bought too much because of special offers in supermarkets, like buy one get one free. Confusion about dates on labels came next." },
+        { "pause": 30, "say": "Now look at questions 27 to 30." },
+        { "s": "T", "t": "Now, let's go through some changes I'd like you to make. First, your literature review." },
+        { "s": "J", "t": "Is it too short?" },
+        { "s": "T", "t": "The length is fine, but it's mostly a list of studies. You need to compare them more, and show where they agree and disagree." },
+        { "s": "J", "t": "Right, I'll do that. What about the graphs?" },
+        { "s": "T", "t": "The graphs are clear, but some of them don't have units on the axes. Please add those. It's a small thing, but it matters." },
+        { "s": "J", "t": "And the discussion section?" },
+        { "s": "T", "t": "That's where I'd like the biggest change. At the moment you just repeat your results. The discussion should explain what the results mean, and link them back to the studies in your literature review." },
+        { "s": "J", "t": "OK. That makes sense. And the conclusion?" },
+        { "s": "T", "t": "Your conclusion makes some recommendations for supermarkets, which is good, but you should also mention the limitations of your study, such as the small sample." },
+        { "s": "J", "t": "Thanks. When do you need the final version?" },
+        { "s": "T", "t": "The deadline is the twelfth of May, but if you send me the new discussion by the end of April, I can give you comments on it first." }
+      ],
+      "questionSets": [
+        {
+          "id": "L02-3a",
+          "type": "mcq_single",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "questions": [
+            { "n": 21, "prompt": "What did Jack find difficult?", "options": [{ "key": "A", "text": "designing the questionnaire" }, { "key": "B", "text": "getting people to reply" }, { "key": "C", "text": "keeping the food diaries" }], "answer": ["B"], "evidence": "getting people to respond was really difficult" },
+            { "n": 22, "prompt": "How many questionnaires were returned?", "options": [{ "key": "A", "text": "63" }, { "key": "B", "text": "100" }, { "key": "C", "text": "200" }], "answer": ["A"], "evidence": "got sixty-three back" },
+            { "n": 23, "prompt": "Dr Hassan wants Jack to explain", "options": [{ "key": "A", "text": "why he chose a postal survey." }, { "key": "B", "text": "how the response rate could cause bias." }, { "key": "C", "text": "how he selected the households." }], "answer": ["B"], "evidence": "That's a kind of bias, and examiners like to see that you're aware of it." },
+            { "n": 24, "prompt": "What does Dr Hassan think was the best part of the project?", "options": [{ "key": "A", "text": "the questionnaire" }, { "key": "B", "text": "the literature review" }, { "key": "C", "text": "the diary data" }], "answer": ["C"], "evidence": "the diary data was the strongest part of the project" },
+            { "n": 25, "prompt": "Which food was wasted most?", "options": [{ "key": "A", "text": "bread" }, { "key": "B", "text": "fruit" }, { "key": "C", "text": "vegetables" }], "answer": ["A"], "evidence": "but bread was clearly first" },
+            { "n": 26, "prompt": "The main reason households gave for food waste was", "options": [{ "key": "A", "text": "confusion about labels." }, { "key": "B", "text": "supermarket offers." }, { "key": "C", "text": "poor storage." }], "answer": ["B"], "evidence": "they bought too much because of special offers in supermarkets" }
+          ]
+        },
+        {
+          "id": "L02-3b",
+          "type": "matching",
+          "instructions": "What change does Dr Hassan ask for in each section? Choose FOUR answers from the box and write the correct letter, A–F, next to Questions 27–30.",
+          "options": [
+            { "key": "A", "text": "make it shorter" },
+            { "key": "B", "text": "compare sources more" },
+            { "key": "C", "text": "add missing information" },
+            { "key": "D", "text": "interpret rather than repeat" },
+            { "key": "E", "text": "include weaknesses of the study" },
+            { "key": "F", "text": "add more recommendations" }
+          ],
+          "questions": [
+            { "n": 27, "prompt": "literature review", "answer": ["B"], "evidence": "You need to compare them more" },
+            { "n": 28, "prompt": "graphs", "answer": ["C"], "evidence": "some of them don't have units on the axes" },
+            { "n": 29, "prompt": "discussion", "answer": ["D"], "evidence": "At the moment you just repeat your results." },
+            { "n": 30, "prompt": "conclusion", "answer": ["E"], "evidence": "you should also mention the limitations of your study" }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Lecture: The history of glass-making",
+      "context": "A lecturer gives a talk about the history and production of glass.",
+      "speakers": [{ "id": "L", "name": "Lecturer", "gender": "m", "accent": "CA" }],
+      "script": [
+        { "pause": 45, "say": "You will hear a lecture about the history of glass. First, you have some time to look at questions 31 to 40." },
+        { "s": "L", "t": "Good morning. In today's lecture, I'm going to talk about a material we hardly ever think about, even though we look through it all day: glass." },
+        { "s": "L", "t": "Natural glass has existed for millions of years. It forms when lightning strikes sand, or when volcanoes erupt. A volcanic glass called obsidian was used by early humans to make sharp tools and knives." },
+        { "s": "L", "t": "Manufactured glass probably first appeared in Mesopotamia, in what is now Iraq, around four and a half thousand years ago. The earliest glass objects were not windows or bottles but beads, which were used as jewellery and were as valuable as precious stones." },
+        { "s": "L", "t": "For centuries, glass was difficult to shape. The big breakthrough came in the first century BC, when craftsmen in the eastern Mediterranean discovered glassblowing. By blowing air through a long metal tube into hot glass, they could produce thin containers quickly and cheaply." },
+        { "s": "L", "t": "The Romans spread this technique across their empire, and glass became an everyday material. They were also the first to use glass in windows, although it was thick and not very transparent." },
+        { "s": "L", "t": "Now let me explain the basic production process, which hasn't changed much in principle. The main ingredient is sand, which is mostly silica. Silica on its own melts at a very high temperature, so a substance called soda is added to lower the melting point." },
+        { "s": "L", "t": "However, glass made only from sand and soda dissolves in water, so the third ingredient is lime, which makes the glass stable and strong." },
+        { "s": "L", "t": "These ingredients are mixed and heated in a furnace to about one thousand five hundred degrees Celsius. Recycled glass, known as cullet, is often added at this stage, because it melts more easily and so saves energy." },
+        { "s": "L", "t": "The liquid glass is then shaped, by blowing, pressing or pouring. Finally, it has to be cooled very slowly in a special oven. This process is called annealing, and without it, the glass would crack." },
+        { "s": "L", "t": "One of the most important modern developments was float glass, invented in Britain in the 1950s. Molten glass is poured onto a bath of liquid tin, where it spreads out to form a perfectly flat surface. Today, almost all window glass is made this way." },
+        { "s": "L", "t": "Finally, glass is a very sustainable material in one respect: it can be recycled endlessly without losing quality. The main problem is that different colours of glass have to be separated before recycling, which is expensive." }
+      ],
+      "questionSets": [
+        {
+          "id": "L02-4a",
+          "type": "note_completion",
+          "instructions": "Complete the notes below.",
+          "wordLimit": "ONE WORD ONLY",
+          "summary": {
+            "title": "The history of glass",
+            "text": "# Early history\n- Natural glass forms when lightning hits sand or when volcanoes erupt.\n- Obsidian was used to make {31} and knives.\n- The earliest manufactured glass objects were {32}, used as jewellery.\n- Glassblowing used a metal {33} to make thin containers cheaply.\n- The Romans were the first to put glass in {34}."
+          },
+          "questions": [
+            { "n": 31, "prompt": "", "answer": ["tools"], "evidence": "used by early humans to make sharp tools and knives" },
+            { "n": 32, "prompt": "", "answer": ["beads"], "evidence": "The earliest glass objects were not windows or bottles but beads" },
+            { "n": 33, "prompt": "", "answer": ["tube"], "evidence": "By blowing air through a long metal tube into hot glass" },
+            { "n": 34, "prompt": "", "answer": ["windows"], "evidence": "They were also the first to use glass in windows" }
+          ]
+        },
+        {
+          "id": "L02-4b",
+          "type": "flow_chart",
+          "instructions": "Complete the flow-chart below.",
+          "wordLimit": "ONE WORD ONLY",
+          "flow": {
+            "title": "How glass is made",
+            "steps": [
+              "Sand (silica) is the main ingredient",
+              "{35} is added to reduce the melting point",
+              "{36} is added so that the glass does not dissolve in water",
+              "Mixture is heated in a furnace; {37} glass may be added to save energy",
+              "Glass is shaped by blowing, pressing or pouring",
+              "Glass is cooled slowly ({38}) so that it does not crack"
+            ]
+          },
+          "questions": [
+            { "n": 35, "prompt": "", "answer": ["soda"], "evidence": "a substance called soda is added to lower the melting point" },
+            { "n": 36, "prompt": "", "answer": ["lime"], "evidence": "the third ingredient is lime" },
+            { "n": 37, "prompt": "", "answer": ["recycled"], "evidence": "Recycled glass, known as cullet, is often added at this stage" },
+            { "n": 38, "prompt": "", "answer": ["annealing"], "evidence": "This process is called annealing" }
+          ]
+        },
+        {
+          "id": "L02-4c",
+          "type": "short_answer",
+          "instructions": "Answer the questions below.",
+          "wordLimit": "NO MORE THAN TWO WORDS",
+          "questions": [
+            { "n": 39, "prompt": "In float glass production, what liquid metal is the glass poured onto?", "answer": ["tin", "liquid tin"], "evidence": "Molten glass is poured onto a bath of liquid tin" },
+            { "n": 40, "prompt": "What must be separated before glass is recycled?", "answer": ["(different) colours", "colors"], "evidence": "different colours of glass have to be separated before recycling" }
+          ]
+        }
+      ]
+    }
+  ]
+}

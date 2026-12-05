@@ -1,0 +1,133 @@
+{
+  "id": "RL03",
+  "title": "Real Recordings Test 3",
+  "sections": [
+    {
+      "voa": "Saying",
+      "speaker": "Anna Matteo and Andrew Smith", "gender": "f",
+      "context": "A health report on setting limits at work.",
+      "questionSets": [
+        {
+          "id": "RL03-1a", "type": "note_completion", "instructions": "Complete the notes below.", "wordLimit": "ONE WORD AND/OR A NUMBER",
+          "summary": { "title": "Justin Stewart's story", "text": "- Age: {1}\n- Job: production assistant on a news show\n- Extra jobs: renting cars at the {2} and sales in a store\n- Sometimes slept in his {3} between jobs\n- Went to hospital with extreme tiredness and an {4}\n- Now tells colleagues he is not available after work and suggests other people" },
+          "questions": [
+            { "n": 1, "prompt": "", "answer": ["36", "thirty-six"], "evidence": "Justin Stewart is a 36-year-old" },
+            { "n": 2, "prompt": "", "answer": ["airport"], "evidence": "he also rented cars at the airport" },
+            { "n": 3, "prompt": "", "answer": ["car"], "evidence": "he would sometimes sleep in his car between jobs" },
+            { "n": 4, "prompt": "", "answer": ["infection"], "evidence": "he had to be hospitalized for extreme tiredness and an infection" }
+          ]
+        },
+        {
+          "id": "RL03-1b", "type": "matching", "instructions": "Which piece of advice is linked to each person? Choose SIX answers from the box and write the correct letter, A–H, next to Questions 5–10.",
+          "options": [
+            { "key": "A", "text": "schedules the task most likely to be delayed" },
+            { "key": "B", "text": "says \"not yet\" instead of \"no\"" },
+            { "key": "C", "text": "says you don't always need to give reasons" },
+            { "key": "D", "text": "keeps a list of draining activities" },
+            { "key": "E", "text": "made her email harder to reach at weekends" },
+            { "key": "F", "text": "uses an email signature to show working hours" },
+            { "key": "G", "text": "stopped doing extra jobs for money" },
+            { "key": "H", "text": "works only four days a week" }
+          ],
+          "questions": [
+            { "n": 5, "prompt": "Justin Stewart", "answer": ["G"], "evidence": "He gave up his side jobs after deciding he could live without the extra money." },
+            { "n": 6, "prompt": "Bobby Dutton", "answer": ["A"], "evidence": "he plans the task he is most likely to delay finishing" },
+            { "n": 7, "prompt": "Cara Houser", "answer": ["C"], "evidence": "workers do not always have to explain themselves when turning down a request" },
+            { "n": 8, "prompt": "Amber Krasinski", "answer": ["B"], "evidence": "she often says \"not yet\" when one more project is too much" },
+            { "n": 9, "prompt": "Israa Nasir (a list)", "answer": ["D"], "evidence": "Those kinds of events can be put on a \"No List\" to be dealt with later." },
+            { "n": 10, "prompt": "Israa Nasir (her phone)", "answer": ["E"], "evidence": "she moved the Gmail app from her iPhone's homepage to the second page" }
+          ]
+        }
+      ]
+    },
+    {
+      "voa": "Australian Navy",
+      "speaker": "Jill Robbins", "gender": "f",
+      "context": "A news report about a rower rescued in the Pacific Ocean.",
+      "questionSets": [
+        {
+          "id": "RL03-2a", "type": "form_completion", "instructions": "Complete the notes below.", "wordLimit": "ONE WORD AND/OR A NUMBER",
+          "summary": { "title": "Rescue report", "text": "Rower: Aurimas Mockus, from {11}\nAge: 44\nStarted from: San Diego in {12}\nDistance from the Australian mainland when the storm hit: {13} km\nDays stranded: {14}\nWind speed: {15} km per hour\nDestination of the warship: {16}" },
+          "questions": [
+            { "n": 11, "prompt": "", "answer": ["Lithuania"], "evidence": "A Lithuanian rower attempting to cross the Pacific Ocean", "explanation": "You hear the adjective \"Lithuanian\"; the country is Lithuania." },
+            { "n": 12, "prompt": "", "answer": ["October"], "evidence": "began his trip alone in October from San Diego" },
+            { "n": 13, "prompt": "", "answer": ["740"], "evidence": "He made it to within 740 kilometers of Australia's mainland" },
+            { "n": 14, "prompt": "", "answer": ["3", "three"], "evidence": "Mockus was stranded for three days in the Coral Sea" },
+            { "n": 15, "prompt": "", "answer": ["80", "eighty"], "evidence": "80-kilometer-per-hour winds" },
+            { "n": 16, "prompt": "", "answer": ["Sydney"], "evidence": "the warship was taking Mockus to Sydney" }
+          ]
+        },
+        {
+          "id": "RL03-2b", "type": "matching", "instructions": "What is said about each rower? Choose FOUR answers from the box and write the correct letter, A–F, next to Questions 17–20.",
+          "options": [
+            { "key": "A", "text": "was the first woman to cross" },
+            { "key": "B", "text": "was pulled by another boat at the end" },
+            { "key": "C", "text": "tried to be the youngest to cross" },
+            { "key": "D", "text": "is seen by some as the first to truly succeed" },
+            { "key": "E", "text": "started from Mexico City" },
+            { "key": "F", "text": "crossed in under 100 days" }
+          ],
+          "questions": [
+            { "n": 17, "prompt": "Peter Bird", "answer": ["B"], "evidence": "was pulled behind another boat for the last 48 kilometers" },
+            { "n": 18, "prompt": "John Beeden", "answer": ["D"], "evidence": "He is considered by some to have made the first successful crossing." },
+            { "n": 19, "prompt": "Michelle Lee", "answer": ["A"], "evidence": "became the first woman to successfully make the crossing in 2023" },
+            { "n": 20, "prompt": "Tom Robinson", "answer": ["C"], "evidence": "attempted to become the youngest to row across the Pacific" }
+          ]
+        }
+      ]
+    },
+    {
+      "voa": "Senegal Starts",
+      "speaker": "Andrew Smith",
+      "context": "A report on a new English programme in Senegal's schools.",
+      "questionSets": [
+        {
+          "id": "RL03-3a", "type": "mcq_single", "instructions": "Choose the correct letter, A, B or C.",
+          "questions": [
+            { "n": 21, "prompt": "How many classes are testing the English programme?", "options": [{ "key": "A", "text": "about 60" }, { "key": "B", "text": "more than 600" }, { "key": "C", "text": "more than 6,000" }], "answer": ["B"], "evidence": "teaches English in more than 600 nursery and primary school classes" },
+            { "n": 22, "prompt": "Before the programme, English was taught in", "options": [{ "key": "A", "text": "all primary schools." }, { "key": "B", "text": "public high schools and universities." }, { "key": "C", "text": "government offices." }], "answer": ["B"], "evidence": "English was only taught in public high schools and universities" },
+            { "n": 23, "prompt": "What problem does Aissatou Sarr Cisse mention?", "options": [{ "key": "A", "text": "Students who studied English for years still communicate poorly." }, { "key": "B", "text": "Parents do not want children to learn English." }, { "key": "C", "text": "English is replacing French." }], "answer": ["A"], "evidence": "they \"can barely communicate properly in English.\"" },
+            { "n": 24, "prompt": "Nursery school lessons last", "options": [{ "key": "A", "text": "25 minutes." }, { "key": "B", "text": "30 minutes." }, { "key": "C", "text": "45 minutes." }], "answer": ["A"], "evidence": "two 25-minute lessons are taught in nursery schools" },
+            { "n": 25, "prompt": "Teacher Mamadou Kama says some students", "options": [{ "key": "A", "text": "find the lessons too difficult." }, { "key": "B", "text": "want English lessons every day." }, { "key": "C", "text": "prefer to learn Arabic." }], "answer": ["B"], "evidence": "Some of them are asking for English lessons to be (taught) every day" },
+            { "n": 26, "prompt": "While waiting for computers, students have been given", "options": [{ "key": "A", "text": "handbooks." }, { "key": "B", "text": "printed documents with pictures." }, { "key": "C", "text": "audio recordings." }], "answer": ["B"], "evidence": "we have provided students with printed documents with fun pictures" }
+          ]
+        },
+        {
+          "id": "RL03-3b", "type": "mcq_multi", "instructions": "Choose TWO letters, A–E.",
+          "questions": [
+            { "n": 27, "prompt": "Which TWO reasons for learning English are given by supporters of the programme?", "options": [{ "key": "A", "text": "It is used most in diplomacy." }, { "key": "B", "text": "It is easier than French." }, { "key": "C", "text": "Most scientific material is in English." }, { "key": "D", "text": "It is required for university entry." }, { "key": "E", "text": "Tourists expect it." }], "answer": ["A", "C"], "evidence": "it's the most used language in diplomacy and international cooperation" }
+          ]
+        },
+        {
+          "id": "RL03-3c", "type": "mcq_multi", "instructions": "Choose TWO letters, A–E.",
+          "questions": [
+            { "n": 29, "prompt": "Which TWO criticisms of the programme are mentioned?", "options": [{ "key": "A", "text": "There are not enough teachers." }, { "key": "B", "text": "The lessons are too long." }, { "key": "C", "text": "It may delay teaching in national languages." }, { "key": "D", "text": "It is too expensive." }, { "key": "E", "text": "Children are too young to learn languages." }], "answer": ["A", "C"], "evidence": "Some critics of the program point to a lack of teachers." }
+          ]
+        }
+      ]
+    },
+    {
+      "voa": "Scientists Link Gene",
+      "speaker": "Jill Robbins", "gender": "f",
+      "context": "A science report on a gene linked to human speech.",
+      "questionSets": [
+        {
+          "id": "RL03-4a", "type": "note_completion", "instructions": "Complete the notes below.", "wordLimit": "ONE WORD AND/OR A NUMBER",
+          "summary": { "title": "NOVA1 and human speech", "text": "# Why speech mattered\n- It allowed people to share information, organise activities and pass down {31}.\n- The study was published in the journal Nature {32}.\n# The research\n- Dr Darnell works at Rockefeller University in New {33}.\n- Scientists used CRISPR to put the human protein into {34}.\n- Baby animals made a different sound when their {35} came near.\n# Earlier research\n- In {36}, British scientists found the first gene linked to a speech disorder.\n- This gene, FOXP2, was also shared with {37}.\n- NOVA1 is found only in our {38}.\n# Other factors and future uses\n- Speech also depends on the throat and on areas of the {39}.\n- The findings could help identify people who need help with speech {40} in life." },
+          "questions": [
+            { "n": 31, "prompt": "", "answer": ["knowledge"], "evidence": "share information, organize activities and pass down knowledge" },
+            { "n": 32, "prompt": "", "answer": ["Communications"], "evidence": "in the journal Nature Communications" },
+            { "n": 33, "prompt": "", "answer": ["York"], "evidence": "at his laboratory at New York's Rockefeller University" },
+            { "n": 34, "prompt": "", "answer": ["mice"], "evidence": "to replace the NOVA1 protein found in mice with the one found in humans" },
+            { "n": 35, "prompt": "", "answer": ["mother"], "evidence": "when their mother came around" },
+            { "n": 36, "prompt": "", "answer": ["2001"], "evidence": "In 2001, British scientists said they had discovered the first gene tied to a language and speech disorder." },
+            { "n": 37, "prompt": "", "answer": ["Neanderthals"], "evidence": "Later research found it was shared with Neanderthals." },
+            { "n": 38, "prompt": "", "answer": ["species"], "evidence": "is found only in our species" },
+            { "n": 39, "prompt": "", "answer": ["brain"], "evidence": "areas of the brain that work together" },
+            { "n": 40, "prompt": "", "answer": ["early"], "evidence": "who might need help developing speech and language early in life" }
+          ]
+        }
+      ]
+    }
+  ]
+}

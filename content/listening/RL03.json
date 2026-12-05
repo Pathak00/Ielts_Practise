@@ -1,0 +1,996 @@
+{
+ "id": "RL03",
+ "title": "Real Recordings Test 3",
+ "kind": "real",
+ "parts": [
+  {
+   "n": 1,
+   "title": "Saying 'No' at Work Can Be Good for Your Health",
+   "context": "A health report on setting limits at work.",
+   "audio": {
+    "file": "RL03-1.mp3",
+    "remote": "https://voa-audio.voanews.eu/vle/2025/01/27/cd565e91-78b7-48b8-9278-7710eaeadad4.mp3",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/saying-no-at-work-can-be-good-for-your-health/7945653.html",
+    "license": "Public domain (Voice of America)",
+    "speed": 1.15
+   },
+   "speakers": [
+    {
+     "id": "N",
+     "name": "Anna Matteo and Andrew Smith",
+     "gender": "f",
+     "accent": "US"
+    }
+   ],
+   "script": [
+    {
+     "pause": 30
+    },
+    {
+     "s": "N",
+     "t": "From VOA Learning English, this is the Health & Lifestyle report."
+    },
+    {
+     "s": "N",
+     "t": "People might find it hard to set work limits or say \"no\" before taking on too many responsibilities. But experts say it is important for workers to learn to set such limits, or boundaries."
+    },
+    {
+     "s": "N",
+     "t": "These limits can be important in helping workers protect their physical and mental health. And as with any new skill, setting boundaries gets easier with practice."
+    },
+    {
+     "s": "N",
+     "t": "Justin Stewart is a 36-year-old who works as a news show production assistant. He told The Associated Press that in the past, he had problems setting clear limits in his work life."
+    },
+    {
+     "s": "N",
+     "t": "Stewart explained that when starting his career, he held several jobs. In addition to his full-time position, he also rented cars at the airport and did sales at a store. He said his life was so busy that he said he would sometimes sleep in his car between jobs. After a time, he had to be hospitalized for extreme tiredness and an infection."
+    },
+    {
+     "s": "N",
+     "t": "Stewart said that over time, his busy work life finally caught up with him. \"While people around me praised my hustle, I eventually paid the price.\" He added, \"The doctor looked at me and said, 'I don't know what lifestyle you're living, but you're too young to be this stressed. You're going to have to quit something.'\""
+    },
+    {
+     "s": "N",
+     "t": "As a result, Stewart began trying to set boundaries. He gave up his side jobs after deciding he could live without the extra money. If people from the news show contacted him to work after-hours, he told them he was not available and suggested other people who might be able to help."
+    },
+    {
+     "s": "N",
+     "t": "However, experts say making such changes can be difficult. Many people already have a hard time turning down work requests –from both co-workers and managers. For example, it might make some people feel good to be needed or to please others. But as with any new skill, setting boundaries can get easier over time."
+    },
+    {
+     "s": "N",
+     "t": "Here are some suggestions from employment experts and workers for effectively setting meaningful work limits."
+    },
+    {
+     "s": "N",
+     "t": "Take control of your time"
+    },
+    {
+     "s": "N",
+     "t": "If your goal is to do less, adding things to your daily plans may seem like a bad idea. But it can actually provide more control over your time."
+    },
+    {
+     "s": "N",
+     "t": "Bobby Dutton is the founder of event production company GBM6."
+    },
+    {
+     "s": "N",
+     "t": "Every Monday at 2 p.m., he plans the task he is most likely to delay finishing. And to keep from becoming too busy, he even sets his daily activities, like walking his dog and eating lunch."
+    },
+    {
+     "s": "N",
+     "t": "Practice \"no\" responses"
+    },
+    {
+     "s": "N",
+     "t": "If workers have a hard time saying no, they can write down what to say beforehand. And it can also help to say it out loud."
+    },
+    {
+     "s": "N",
+     "t": "Cara Houser is a workplace engagement coach. She says workers do not always have to explain themselves when turning down a request. They can simply explain they are not available, thank the person for asking, and suggest when they might be available."
+    },
+    {
+     "s": "N",
+     "t": "Amber Krasinski grew up in a working-class environment where saying \"no\" to a manager could mean losing pay. As the founder of marketing company IvyHill Strategies, Krasinski worries that she will lose business if she turns down a project."
+    },
+    {
+     "s": "N",
+     "t": "So, she often says \"not yet\" when one more project is too much. \"That phrase has helped me through a lot of situations,\" she said."
+    },
+    {
+     "s": "N",
+     "t": "Know yourself"
+    },
+    {
+     "s": "N",
+     "t": "When asked for help, workers may want to agree immediately. However, when faced with a new work request, it can be better to take time before answering. Use the time to consider such things as workload, energy level, and interest."
+    },
+    {
+     "s": "N",
+     "t": "Israa Nasir is a psychotherapist in New York. She suggests that workers pay attention to the activities and interactions that leave them feeling tired or stressed. Those kinds of events can be put on a \"No List\" to be dealt with later."
+    },
+    {
+     "s": "N",
+     "t": "Technology can help"
+    },
+    {
+     "s": "N",
+     "t": "Experts say that just because mobile devices can keep people connected to work all the time, they do not have to interfere with a person's non-working life."
+    },
+    {
+     "s": "N",
+     "t": "For example, Nasir said she found herself checking email far too often on weekends. So, during weekends, she moved the Gmail app from her iPhone's homepage to the second page. This extra step helped her avoid checking her email."
+    },
+    {
+     "s": "N",
+     "t": "Experts also suggest using an email signature as another tool to manage expectations. This tool can include more than just your name and contact information. You can also use it to let others know your working hours or upcoming vacation plans."
+    },
+    {
+     "s": "N",
+     "t": "And that's the Health & Lifestyle report."
+    }
+   ],
+   "questionSets": [
+    {
+     "id": "RL03-1a",
+     "type": "note_completion",
+     "instructions": "Complete the notes below.",
+     "wordLimit": "ONE WORD AND/OR A NUMBER",
+     "summary": {
+      "title": "Justin Stewart's story",
+      "text": "- Age: {1}\n- Job: production assistant on a news show\n- Extra jobs: renting cars at the {2} and sales in a store\n- Sometimes slept in his {3} between jobs\n- Went to hospital with extreme tiredness and an {4}\n- Now tells colleagues he is not available after work and suggests other people"
+     },
+     "questions": [
+      {
+       "n": 1,
+       "prompt": "",
+       "answer": [
+        "36",
+        "thirty-six"
+       ],
+       "evidence": "Justin Stewart is a 36-year-old"
+      },
+      {
+       "n": 2,
+       "prompt": "",
+       "answer": [
+        "airport"
+       ],
+       "evidence": "he also rented cars at the airport"
+      },
+      {
+       "n": 3,
+       "prompt": "",
+       "answer": [
+        "car"
+       ],
+       "evidence": "he would sometimes sleep in his car between jobs"
+      },
+      {
+       "n": 4,
+       "prompt": "",
+       "answer": [
+        "infection"
+       ],
+       "evidence": "he had to be hospitalized for extreme tiredness and an infection"
+      }
+     ]
+    },
+    {
+     "id": "RL03-1b",
+     "type": "matching",
+     "instructions": "Which piece of advice is linked to each person? Choose SIX answers from the box and write the correct letter, A–H, next to Questions 5–10.",
+     "options": [
+      {
+       "key": "A",
+       "text": "schedules the task most likely to be delayed"
+      },
+      {
+       "key": "B",
+       "text": "says \"not yet\" instead of \"no\""
+      },
+      {
+       "key": "C",
+       "text": "says you don't always need to give reasons"
+      },
+      {
+       "key": "D",
+       "text": "keeps a list of draining activities"
+      },
+      {
+       "key": "E",
+       "text": "made her email harder to reach at weekends"
+      },
+      {
+       "key": "F",
+       "text": "uses an email signature to show working hours"
+      },
+      {
+       "key": "G",
+       "text": "stopped doing extra jobs for money"
+      },
+      {
+       "key": "H",
+       "text": "works only four days a week"
+      }
+     ],
+     "questions": [
+      {
+       "n": 5,
+       "prompt": "Justin Stewart",
+       "answer": [
+        "G"
+       ],
+       "evidence": "He gave up his side jobs after deciding he could live without the extra money."
+      },
+      {
+       "n": 6,
+       "prompt": "Bobby Dutton",
+       "answer": [
+        "A"
+       ],
+       "evidence": "he plans the task he is most likely to delay finishing"
+      },
+      {
+       "n": 7,
+       "prompt": "Cara Houser",
+       "answer": [
+        "C"
+       ],
+       "evidence": "workers do not always have to explain themselves when turning down a request"
+      },
+      {
+       "n": 8,
+       "prompt": "Amber Krasinski",
+       "answer": [
+        "B"
+       ],
+       "evidence": "she often says \"not yet\" when one more project is too much"
+      },
+      {
+       "n": 9,
+       "prompt": "Israa Nasir (a list)",
+       "answer": [
+        "D"
+       ],
+       "evidence": "Those kinds of events can be put on a \"No List\" to be dealt with later."
+      },
+      {
+       "n": 10,
+       "prompt": "Israa Nasir (her phone)",
+       "answer": [
+        "E"
+       ],
+       "evidence": "she moved the Gmail app from her iPhone's homepage to the second page"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Australian Navy Rescues Rower Crossing Pacific from California",
+   "context": "A news report about a rower rescued in the Pacific Ocean.",
+   "audio": {
+    "file": "RL03-2.mp3",
+    "remote": "https://voa-audio.voanews.eu/vle/2025/03/07/bb7a5958-58f5-401d-2e48-08dd5c897904.mp3",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/australian-navy-rescues-rower-crossing-pacific-from-california/8002695.html",
+    "license": "Public domain (Voice of America)",
+    "speed": 1.15
+   },
+   "speakers": [
+    {
+     "id": "N",
+     "name": "Jill Robbins",
+     "gender": "f",
+     "accent": "US"
+    }
+   ],
+   "script": [
+    {
+     "pause": 30
+    },
+    {
+     "s": "N",
+     "t": "A Lithuanian rower attempting to cross the Pacific Ocean has been rescued by an Australian warship after hitting stormy waters off the coast of Queensland state."
+    },
+    {
+     "s": "N",
+     "t": "Royal Australian Navy officer Justin Jones said in a statement that Aurimas Mockus was brought aboard the warship on March 3."
+    },
+    {
+     "s": "N",
+     "t": "The 44-year-old adventurer began his trip alone in October from San Diego, California. He made it to within 740 kilometers of Australia's mainland before running into a tropical cyclone."
+    },
+    {
+     "s": "N",
+     "t": "Australia's Maritime Safety Authority organized the rescue. It said the enclosed boat that Mockus traveled in was mostly destroyed by the powerful waters. He was only able to recover a few personal belongings from the boat."
+    },
+    {
+     "s": "N",
+     "t": "Adventurer stranded for 3 days by storm"
+    },
+    {
+     "s": "N",
+     "t": "Mockus was stranded for three days in the Coral Sea east of Queensland's coastal city of Mackay. His goal was to make it from California to the Australian state's capital, Brisbane. The whole distance is about 12,000 kilometers."
+    },
+    {
+     "s": "N",
+     "t": "The rower turned on an emergency signal while experiencing stormy seas fueled by 80-kilometer-per-hour winds caused by Tropical Cyclone Alfred. That led to rescuers establishing radio contact with Mockus. Mockus reported he was \"fatigued,\" the team said."
+    },
+    {
+     "s": "N",
+     "t": "Navy officials said the warship was taking Mockus to Sydney in New South Wales."
+    },
+    {
+     "s": "N",
+     "t": "Rowers traveling by themselves have crossed the Pacific Ocean nonstop in the past. Mockus was attempting to become one of the few to cross the sea alone and without stopping."
+    },
+    {
+     "s": "N",
+     "t": "Peter Bird of Britain became the first to do so in 1983. He rowed from San Francisco and was pulled behind another boat for the last 48 kilometers to the Australian mainland. Even though he did not complete the whole trip alone, he is considered to have rowed close enough to Australia to have made the crossing."
+    },
+    {
+     "s": "N",
+     "t": "Fellow British citizen John Beeden rowed from San Francisco to the Queensland city of Cairns in 2015. He is considered by some to have made the first successful crossing."
+    },
+    {
+     "s": "N",
+     "t": "Australian Michelle Lee became the first woman to successfully make the crossing in 2023. She rowed from the Mexican coastal city of Ensenada to Port Douglas in Queensland."
+    },
+    {
+     "s": "N",
+     "t": "Another Australian, Tom Robinson, attempted to become the youngest to row across the Pacific in 2022. He was 24 years old at the time. During his trip, Robinson took a rest in the Cook Islands. He set out from Peru and spent 265 days at sea before he was rescued off the southwestern Pacific nation of Vanuatu in 2023."
+    }
+   ],
+   "questionSets": [
+    {
+     "id": "RL03-2a",
+     "type": "form_completion",
+     "instructions": "Complete the notes below.",
+     "wordLimit": "ONE WORD AND/OR A NUMBER",
+     "summary": {
+      "title": "Rescue report",
+      "text": "Rower: Aurimas Mockus, from {11}\nAge: 44\nStarted from: San Diego in {12}\nDistance from the Australian mainland when the storm hit: {13} km\nDays stranded: {14}\nWind speed: {15} km per hour\nDestination of the warship: {16}"
+     },
+     "questions": [
+      {
+       "n": 11,
+       "prompt": "",
+       "answer": [
+        "Lithuania"
+       ],
+       "evidence": "A Lithuanian rower attempting to cross the Pacific Ocean",
+       "explanation": "You hear the adjective \"Lithuanian\"; the country is Lithuania."
+      },
+      {
+       "n": 12,
+       "prompt": "",
+       "answer": [
+        "October"
+       ],
+       "evidence": "began his trip alone in October from San Diego"
+      },
+      {
+       "n": 13,
+       "prompt": "",
+       "answer": [
+        "740"
+       ],
+       "evidence": "He made it to within 740 kilometers of Australia's mainland"
+      },
+      {
+       "n": 14,
+       "prompt": "",
+       "answer": [
+        "3",
+        "three"
+       ],
+       "evidence": "Mockus was stranded for three days in the Coral Sea"
+      },
+      {
+       "n": 15,
+       "prompt": "",
+       "answer": [
+        "80",
+        "eighty"
+       ],
+       "evidence": "80-kilometer-per-hour winds"
+      },
+      {
+       "n": 16,
+       "prompt": "",
+       "answer": [
+        "Sydney"
+       ],
+       "evidence": "the warship was taking Mockus to Sydney"
+      }
+     ]
+    },
+    {
+     "id": "RL03-2b",
+     "type": "matching",
+     "instructions": "What is said about each rower? Choose FOUR answers from the box and write the correct letter, A–F, next to Questions 17–20.",
+     "options": [
+      {
+       "key": "A",
+       "text": "was the first woman to cross"
+      },
+      {
+       "key": "B",
+       "text": "was pulled by another boat at the end"
+      },
+      {
+       "key": "C",
+       "text": "tried to be the youngest to cross"
+      },
+      {
+       "key": "D",
+       "text": "is seen by some as the first to truly succeed"
+      },
+      {
+       "key": "E",
+       "text": "started from Mexico City"
+      },
+      {
+       "key": "F",
+       "text": "crossed in under 100 days"
+      }
+     ],
+     "questions": [
+      {
+       "n": 17,
+       "prompt": "Peter Bird",
+       "answer": [
+        "B"
+       ],
+       "evidence": "was pulled behind another boat for the last 48 kilometers"
+      },
+      {
+       "n": 18,
+       "prompt": "John Beeden",
+       "answer": [
+        "D"
+       ],
+       "evidence": "He is considered by some to have made the first successful crossing."
+      },
+      {
+       "n": 19,
+       "prompt": "Michelle Lee",
+       "answer": [
+        "A"
+       ],
+       "evidence": "became the first woman to successfully make the crossing in 2023"
+      },
+      {
+       "n": 20,
+       "prompt": "Tom Robinson",
+       "answer": [
+        "C"
+       ],
+       "evidence": "attempted to become the youngest to row across the Pacific"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Senegal Starts Introducing English in Preschools",
+   "context": "A report on a new English programme in Senegal's schools.",
+   "audio": {
+    "file": "RL03-3.mp3",
+    "remote": "https://voa-audio.voanews.eu/vle/2025/02/12/eb77ab56-4dfa-438b-8280-08dd4a843460.mp3",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/senegal-starts-introducing-english-in-preschools/7972239.html",
+    "license": "Public domain (Voice of America)",
+    "speed": 1.15
+   },
+   "speakers": [
+    {
+     "id": "N",
+     "name": "Andrew Smith",
+     "gender": "m",
+     "accent": "US"
+    }
+   ],
+   "script": [
+    {
+     "pause": 30
+    },
+    {
+     "s": "N",
+     "t": "In Senegal, educators are starting to teach English to younger children in an effort to better prepare them to succeed in future educational and professional activities."
+    },
+    {
+     "s": "N",
+     "t": "The preschool students also learn French – the country's official language – as well as Arabic and the nation's national languages, the French news agency AFP reports."
+    },
+    {
+     "s": "N",
+     "t": "Senegalese children who attend preschool – also known as nursery school, are generally under five. Since mid-January, the education ministry has been testing a program that teaches English in more than 600 nursery and primary school classes. It is part of a plan to better connect Senegal with the rest of the world."
+    },
+    {
+     "s": "N",
+     "t": "At one nursery school visited by AFP reporters near central Dakar, five-year-old students were heard singing, \"Good morning, teacher!\" The teacher, Absa Ndiaye, said, \"They're interested in the lesson, and they start a conversation with 'How are you?'\""
+    },
+    {
+     "s": "N",
+     "t": "Senegal recently became an oil and gas producer and has seen large population growth. However, many young people have been leaving the country searching for opportunities elsewhere."
+    },
+    {
+     "s": "N",
+     "t": "In Senegal, French is used in public schools and in government administration. Until recently, English was only taught in public high schools and universities, and sometimes in private nursery schools."
+    },
+    {
+     "s": "N",
+     "t": "Aissatou Sarr Cisse is in charge of the education ministry's English program. She told AFP that even after some students had studied English for up to seven years, they \"can barely communicate properly in English.\""
+    },
+    {
+     "s": "N",
+     "t": "\"We're starting from a younger age so that they can improve their language skills. The aim is to shape people who are open to the world,\" Cisse said. She added that improving their English will give them access to more opportunities to cooperate \"with Senegal's partners.\""
+    },
+    {
+     "s": "N",
+     "t": "In March, President Bassirou Diomaye Faye was elected after running a nationalist campaign. After many years of strong ties with the former colonial power, he is trying to reset Senegal's relationship with France, without breaking away completely."
+    },
+    {
+     "s": "N",
+     "t": "A desire to learn"
+    },
+    {
+     "s": "N",
+     "t": "In the schools testing the program, English is taught every Tuesday and Thursday. On both days, two 25-minute lessons are taught in nursery schools and two 30-minute lessons in primary schools. The subjects taught center on family, colors, everyday greetings, the environment and the weather."
+    },
+    {
+     "s": "N",
+     "t": "In Dakar's working-class Medina neighborhood, teacher Mamadou Kama listens to a conversation in English between two 13-year-olds in his primary school class of around 60 students."
+    },
+    {
+     "s": "N",
+     "t": "\"I can see that the students are motivated. Some of them are asking for English lessons to be (taught) every day,\" said Kama, who has a degree in English."
+    },
+    {
+     "s": "N",
+     "t": "The ministry has invested in teachers who have high English levels. However, most of them have not yet received the teaching materials the ministry aims to provide."
+    },
+    {
+     "s": "N",
+     "t": "\"We haven't had the time to create handbooks,\" said the education ministry's Cisse. \"Computers have been ordered, and in the meantime, we have provided students with printed documents with fun pictures.\""
+    },
+    {
+     "s": "N",
+     "t": "Change or be left behind"
+    },
+    {
+     "s": "N",
+     "t": "The project has been praised by Ousmane Sene, director of the Dakar-based West African Research Centre (WARC). WARC handles educational exchanges between the United States and west African universities."
+    },
+    {
+     "s": "N",
+     "t": "\"English is the most common language at an international level. And it's the most used language in diplomacy and international cooperation, so it's an additional asset,\" Sene told AFP."
+    },
+    {
+     "s": "N",
+     "t": "Additionally, most scientific material worldwide is written in English, said Mathiam Thiam. He helped create the English program. Thiam added that if people in Senegal do not adapt and improve their English, they will run into many barriers."
+    },
+    {
+     "s": "N",
+     "t": "But Sene noted that something needs to happen first: The project needs \"… to train and equip the teachers well.\""
+    },
+    {
+     "s": "N",
+     "t": "Criticism of the program"
+    },
+    {
+     "s": "N",
+     "t": "Some critics of the program point to a lack of teachers. Samba Dioulde Thiam is a former member of parliament and retired teacher. In an opinion article, he wrote, \"On these grounds alone, introducing English at nursery and primary school levels is a pipe dream. It's impossible.\""
+    },
+    {
+     "s": "N",
+     "t": "He noted that intellectuals have been demanding the introduction of Senegal's national languages in education for many years. The program involving English could further delay that goal."
+    },
+    {
+     "s": "N",
+     "t": "But one 13-year-old student, Aissatou Barry, seems far removed from such debates. She told AFP that she \"can't wait to study English in sixth grade.\""
+    }
+   ],
+   "questionSets": [
+    {
+     "id": "RL03-3a",
+     "type": "mcq_single",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "questions": [
+      {
+       "n": 21,
+       "prompt": "How many classes are testing the English programme?",
+       "options": [
+        {
+         "key": "A",
+         "text": "about 60"
+        },
+        {
+         "key": "B",
+         "text": "more than 600"
+        },
+        {
+         "key": "C",
+         "text": "more than 6,000"
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "teaches English in more than 600 nursery and primary school classes"
+      },
+      {
+       "n": 22,
+       "prompt": "Before the programme, English was taught in",
+       "options": [
+        {
+         "key": "A",
+         "text": "all primary schools."
+        },
+        {
+         "key": "B",
+         "text": "public high schools and universities."
+        },
+        {
+         "key": "C",
+         "text": "government offices."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "English was only taught in public high schools and universities"
+      },
+      {
+       "n": 23,
+       "prompt": "What problem does Aissatou Sarr Cisse mention?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Students who studied English for years still communicate poorly."
+        },
+        {
+         "key": "B",
+         "text": "Parents do not want children to learn English."
+        },
+        {
+         "key": "C",
+         "text": "English is replacing French."
+        }
+       ],
+       "answer": [
+        "A"
+       ],
+       "evidence": "they \"can barely communicate properly in English.\""
+      },
+      {
+       "n": 24,
+       "prompt": "Nursery school lessons last",
+       "options": [
+        {
+         "key": "A",
+         "text": "25 minutes."
+        },
+        {
+         "key": "B",
+         "text": "30 minutes."
+        },
+        {
+         "key": "C",
+         "text": "45 minutes."
+        }
+       ],
+       "answer": [
+        "A"
+       ],
+       "evidence": "two 25-minute lessons are taught in nursery schools"
+      },
+      {
+       "n": 25,
+       "prompt": "Teacher Mamadou Kama says some students",
+       "options": [
+        {
+         "key": "A",
+         "text": "find the lessons too difficult."
+        },
+        {
+         "key": "B",
+         "text": "want English lessons every day."
+        },
+        {
+         "key": "C",
+         "text": "prefer to learn Arabic."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "Some of them are asking for English lessons to be (taught) every day"
+      },
+      {
+       "n": 26,
+       "prompt": "While waiting for computers, students have been given",
+       "options": [
+        {
+         "key": "A",
+         "text": "handbooks."
+        },
+        {
+         "key": "B",
+         "text": "printed documents with pictures."
+        },
+        {
+         "key": "C",
+         "text": "audio recordings."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "we have provided students with printed documents with fun pictures"
+      }
+     ]
+    },
+    {
+     "id": "RL03-3b",
+     "type": "mcq_multi",
+     "instructions": "Choose TWO letters, A–E.",
+     "questions": [
+      {
+       "n": 27,
+       "prompt": "Which TWO reasons for learning English are given by supporters of the programme?",
+       "options": [
+        {
+         "key": "A",
+         "text": "It is used most in diplomacy."
+        },
+        {
+         "key": "B",
+         "text": "It is easier than French."
+        },
+        {
+         "key": "C",
+         "text": "Most scientific material is in English."
+        },
+        {
+         "key": "D",
+         "text": "It is required for university entry."
+        },
+        {
+         "key": "E",
+         "text": "Tourists expect it."
+        }
+       ],
+       "answer": [
+        "A",
+        "C"
+       ],
+       "evidence": "it's the most used language in diplomacy and international cooperation"
+      }
+     ]
+    },
+    {
+     "id": "RL03-3c",
+     "type": "mcq_multi",
+     "instructions": "Choose TWO letters, A–E.",
+     "questions": [
+      {
+       "n": 29,
+       "prompt": "Which TWO criticisms of the programme are mentioned?",
+       "options": [
+        {
+         "key": "A",
+         "text": "There are not enough teachers."
+        },
+        {
+         "key": "B",
+         "text": "The lessons are too long."
+        },
+        {
+         "key": "C",
+         "text": "It may delay teaching in national languages."
+        },
+        {
+         "key": "D",
+         "text": "It is too expensive."
+        },
+        {
+         "key": "E",
+         "text": "Children are too young to learn languages."
+        }
+       ],
+       "answer": [
+        "A",
+        "C"
+       ],
+       "evidence": "Some critics of the program point to a lack of teachers."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Scientists Link Gene to Human Speech",
+   "context": "A science report on a gene linked to human speech.",
+   "audio": {
+    "file": "RL03-4.mp3",
+    "remote": "https://voa-audio.voanews.eu/vle/2025/02/24/869439c2-f7f0-4efb-8cff-08dd4a843460.mp3",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/scientists-link-gene-to-human-speech/7985890.html",
+    "license": "Public domain (Voice of America)",
+    "speed": 1.15
+   },
+   "speakers": [
+    {
+     "id": "N",
+     "name": "Jill Robbins",
+     "gender": "f",
+     "accent": "US"
+    }
+   ],
+   "script": [
+    {
+     "pause": 30
+    },
+    {
+     "s": "N",
+     "t": "A new study suggests the beginnings of human speech are linked to genetics. The research identifies a protein – found only in people – that may have helped early humans develop spoken communication."
+    },
+    {
+     "s": "N",
+     "t": "Scientists involved in the study say this new speaking ability became important for humans' survival. For example, speech permitted individuals to share information, organize activities and pass down knowledge. These abilities are now seen as an advantage humans had over their relatives, such as the Neanderthals and Denisovans."
+    },
+    {
+     "s": "N",
+     "t": "The researchers recently published their findings in a study in the journal Nature Communications."
+    },
+    {
+     "s": "N",
+     "t": "Liza Finestack teaches about speech and hearing at the University of Minnesota. She told The Associated Press (AP) the new study is \"a good first step to start looking at the specific genes\" that may affect speech and language development. Finestack was not involved in the study."
+    },
+    {
+     "s": "N",
+     "t": "Dr. Robert Darnell has long been studying the protein – called NOVA1 – at his laboratory at New York's Rockefeller University. He helped lead the new research and was a writer of the study. Darnell told the AP the genetic version, or variant, included the protein that helped humans develop into the \"dominant species\" that remains today."
+    },
+    {
+     "s": "N",
+     "t": "The latest research involved scientists using CRISPR gene editing methods to replace the NOVA1 protein found in mice with the one found in humans. The aim was to test the real-life effects of the genetic variant. The researchers were surprised to learn that the variant changed the way the animals called out to each other."
+    },
+    {
+     "s": "N",
+     "t": "Baby mice with the human variant made a different sound than normal mice do when their mother came around. Adult male mice with the variant also made different sounds when they were near a female they wanted to mate with."
+    },
+    {
+     "s": "N",
+     "t": "Darnell said both of these situations gave the mice a reason to speak. Those with the human variant \"spoke differently,\" demonstrating the gene's influence in speech, he added."
+    },
+    {
+     "s": "N",
+     "t": "This is not the first time a gene has been linked to speech. In 2001, British scientists said they had discovered the first gene tied to a language and speech disorder."
+    },
+    {
+     "s": "N",
+     "t": "Researchers called this human language gene FOXP2. But even though FOXP2 was found to be linked to human language, the variant in modern humans was not found in our species alone. Later research found it was shared with Neanderthals. The NOVA1 variant in modern humans, on the other hand, is found only in our species, Darnell said."
+    },
+    {
+     "s": "N",
+     "t": "The presence of a gene variant is not the only thing that permits people to speak. The ability also depends on physical elements in the human throat and areas of the brain that work together to help people produce speech and understand language."
+    },
+    {
+     "s": "N",
+     "t": "Darnell said he hopes the recent work can lead to new ways to treat speech-related problems."
+    },
+    {
+     "s": "N",
+     "t": "The University of Minnesota's Finestack noted the genetic findings could also one day permit scientists to identify people who might need help developing speech and language early in life."
+    },
+    {
+     "s": "N",
+     "t": "\"That's certainly a possibility,\" she said."
+    }
+   ],
+   "questionSets": [
+    {
+     "id": "RL03-4a",
+     "type": "note_completion",
+     "instructions": "Complete the notes below.",
+     "wordLimit": "ONE WORD AND/OR A NUMBER",
+     "summary": {
+      "title": "NOVA1 and human speech",
+      "text": "# Why speech mattered\n- It allowed people to share information, organise activities and pass down {31}.\n- The study was published in the journal Nature {32}.\n# The research\n- Dr Darnell works at Rockefeller University in New {33}.\n- Scientists used CRISPR to put the human protein into {34}.\n- Baby animals made a different sound when their {35} came near.\n# Earlier research\n- In {36}, British scientists found the first gene linked to a speech disorder.\n- This gene, FOXP2, was also shared with {37}.\n- NOVA1 is found only in our {38}.\n# Other factors and future uses\n- Speech also depends on the throat and on areas of the {39}.\n- The findings could help identify people who need help with speech {40} in life."
+     },
+     "questions": [
+      {
+       "n": 31,
+       "prompt": "",
+       "answer": [
+        "knowledge"
+       ],
+       "evidence": "share information, organize activities and pass down knowledge"
+      },
+      {
+       "n": 32,
+       "prompt": "",
+       "answer": [
+        "Communications"
+       ],
+       "evidence": "in the journal Nature Communications"
+      },
+      {
+       "n": 33,
+       "prompt": "",
+       "answer": [
+        "York"
+       ],
+       "evidence": "at his laboratory at New York's Rockefeller University"
+      },
+      {
+       "n": 34,
+       "prompt": "",
+       "answer": [
+        "mice"
+       ],
+       "evidence": "to replace the NOVA1 protein found in mice with the one found in humans"
+      },
+      {
+       "n": 35,
+       "prompt": "",
+       "answer": [
+        "mother"
+       ],
+       "evidence": "when their mother came around"
+      },
+      {
+       "n": 36,
+       "prompt": "",
+       "answer": [
+        "2001"
+       ],
+       "evidence": "In 2001, British scientists said they had discovered the first gene tied to a language and speech disorder."
+      },
+      {
+       "n": 37,
+       "prompt": "",
+       "answer": [
+        "Neanderthals"
+       ],
+       "evidence": "Later research found it was shared with Neanderthals."
+      },
+      {
+       "n": 38,
+       "prompt": "",
+       "answer": [
+        "species"
+       ],
+       "evidence": "is found only in our species"
+      },
+      {
+       "n": 39,
+       "prompt": "",
+       "answer": [
+        "brain"
+       ],
+       "evidence": "areas of the brain that work together"
+      },
+      {
+       "n": 40,
+       "prompt": "",
+       "answer": [
+        "early"
+       ],
+       "evidence": "who might need help developing speech and language early in life"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

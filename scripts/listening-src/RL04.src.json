@@ -1,0 +1,118 @@
+{
+  "id": "RL04",
+  "title": "Real Recordings Test 4",
+  "sections": [
+    {
+      "voa": "How to Reduce Risks of Bad Air",
+      "speaker": "John Russell and Caty Weaver",
+      "context": "A health report on air pollution and how to protect yourself.",
+      "questionSets": [
+        {
+          "id": "RL04-1a", "type": "note_completion", "instructions": "Complete the notes below.", "wordLimit": "ONE WORD AND/OR A NUMBER",
+          "summary": { "title": "Air pollution", "text": "- About {1} per cent of people breathe air that does not meet WHO guidelines.\n- Air pollution kills about {2} million people a year.\n- Clear blue {3} do not guarantee clean air.\n- PM 2.5 particles travel deep into the {4} and come mostly from burning fuels.\n- Larger PM 10 particles are linked to farming, roads, mining and {5}.\n- Pollution is the second-largest risk factor for early death, after high blood {6}." },
+          "questions": [
+            { "n": 1, "prompt": "", "answer": ["99", "ninety-nine"], "evidence": "about 99 percent of the world's population breathes air" },
+            { "n": 2, "prompt": "", "answer": ["7", "seven"], "evidence": "Different forms of air pollution kill about 7 million people each year" },
+            { "n": 3, "prompt": "", "answer": ["skies"], "evidence": "Blue skies can't guarantee you clean air" },
+            { "n": 4, "prompt": "", "answer": ["lungs"], "evidence": "These particles can travel deep inside human lungs" },
+            { "n": 5, "prompt": "", "answer": ["dust"], "evidence": "linked to agriculture, roadways, mining or wind-blown dust" },
+            { "n": 6, "prompt": "", "answer": ["pressure"], "evidence": "behind high blood pressure" }
+          ]
+        },
+        {
+          "id": "RL04-1b", "type": "mcq_single", "instructions": "Choose the correct letter, A, B or C.",
+          "questions": [
+            { "n": 7, "prompt": "According to UNICEF, how many children under five die each day from pollution in East Asia and the Pacific?", "options": [{ "key": "A", "text": "100" }, { "key": "B", "text": "500" }, { "key": "C", "text": "6,000" }], "answer": ["A"], "evidence": "The pollution is linked to the deaths of 100 children under age 5 every day." },
+            { "n": 8, "prompt": "On an air quality index, a larger number means", "options": [{ "key": "A", "text": "better air." }, { "key": "B", "text": "worse air." }, { "key": "C", "text": "more cities are measured." }], "answer": ["B"], "evidence": "Larger numbers on this index mean worse air." },
+            { "n": 9, "prompt": "Which household activity is mentioned as a cause of indoor pollution?", "options": [{ "key": "A", "text": "cleaning" }, { "key": "B", "text": "cooking" }, { "key": "C", "text": "painting" }], "answer": ["B"], "evidence": "common household activities like cooking or burning incense" },
+            { "n": 10, "prompt": "Air purifiers work best", "options": [{ "key": "A", "text": "in small spaces." }, { "key": "B", "text": "when nobody is in the room." }, { "key": "C", "text": "in large rooms." }], "answer": ["A"], "evidence": "Air purifiers work best when used in small spaces and when people are nearby." }
+          ]
+        }
+      ]
+    },
+    {
+      "voa": "Buddhist Women",
+      "speaker": "Jill Robbins", "gender": "f",
+      "context": "A report on Buddhist nuns in Nepal who practise kung fu.",
+      "questionSets": [
+        {
+          "id": "RL04-2a", "type": "note_completion", "instructions": "Complete the notes below.", "wordLimit": "ONE WORD AND/OR A NUMBER",
+          "summary": { "title": "The kung fu nuns", "text": "- Performances restarted after a break of {11} years.\n- The monastery is outside the capital, {12}.\n- The nun community was set up in {13}.\n- It has {14} members, aged six to 54.\n- Nuns come from Bhutan, India and Nepal.\n- Some performers held {15} during the show." },
+          "questions": [
+            { "n": 11, "prompt": "", "answer": ["5", "five"], "evidence": "after a five-year break caused by the COVID-19 pandemic" },
+            { "n": 12, "prompt": "", "answer": ["Kathmandu"], "evidence": "outside the capital Kathmandu" },
+            { "n": 13, "prompt": "", "answer": ["2009"], "evidence": "The nun community was established in 2009" },
+            { "n": 14, "prompt": "", "answer": ["300"], "evidence": "now has 300 members between the ages of six and 54" },
+            { "n": 15, "prompt": "", "answer": ["swords"], "evidence": "with some holding swords" }
+          ]
+        },
+        {
+          "id": "RL04-2b", "type": "mcq_single", "instructions": "Choose the correct letter, A, B or C.",
+          "questions": [
+            { "n": 16, "prompt": "Traditionally, nuns in such organisations were expected to", "options": [{ "key": "A", "text": "teach children." }, { "key": "B", "text": "cook and clean." }, { "key": "C", "text": "travel to raise money." }], "answer": ["B"], "evidence": "Usually, such religious organizations expect nuns to cook and clean" },
+            { "n": 17, "prompt": "Why did Gyalwang Drukpa start training women in kung fu?", "options": [{ "key": "A", "text": "for their health and spiritual well-being" }, { "key": "B", "text": "to attract tourists" }, { "key": "C", "text": "to win competitions" }], "answer": ["A"], "evidence": "to train women in kung fu to improve their health and spiritual well-being" },
+            { "n": 18, "prompt": "Jigme Yangchen Gamo wants to", "options": [{ "key": "A", "text": "become a kung fu teacher in India." }, { "key": "B", "text": "help young girls build strength." }, { "key": "C", "text": "travel across the Himalayas." }], "answer": ["B"], "evidence": "I really want to help the community, young girls to build their own strength." },
+            { "n": 19, "prompt": "In the past, the nuns travelled long distances to", "options": [{ "key": "A", "text": "raise money for disaster relief." }, { "key": "B", "text": "visit other monasteries." }, { "key": "C", "text": "perform for the public." }], "answer": ["A"], "evidence": "to raise money for disaster relief and to promote environment-friendly living" },
+            { "n": 20, "prompt": "For now, Jigme Konchok Lhamo plans to focus on", "options": [{ "key": "A", "text": "reaching enlightenment." }, { "key": "B", "text": "helping others." }, { "key": "C", "text": "training new nuns." }], "answer": ["B"], "evidence": "I think I will be focusing more on helping others." }
+          ]
+        }
+      ]
+    },
+    {
+      "voa": "Images Can Help",
+      "speaker": "Alice Bryant", "gender": "f",
+      "context": "An education programme about using images to remember vocabulary.",
+      "questionSets": [
+        {
+          "id": "RL04-3a", "type": "mcq_single", "instructions": "Choose the correct letter, A, B or C.",
+          "questions": [
+            { "n": 21, "prompt": "Why is translating words a poor way to learn them?", "options": [{ "key": "A", "text": "It does not create strong connections in the brain." }, { "key": "B", "text": "Dictionaries are often wrong." }, { "key": "C", "text": "It takes too much time." }], "answer": ["A"], "evidence": "it does not create strong connections in the brain" },
+            { "n": 22, "prompt": "Danielle Zelin says visual aids work because humans", "options": [{ "key": "A", "text": "think in images." }, { "key": "B", "text": "prefer colours to words." }, { "key": "C", "text": "remember written sentences." }], "answer": ["A"], "evidence": "because humans think in images" },
+            { "n": 23, "prompt": "According to Cristiane Galvão, if your goal is to reinforce what you know, you should put words in", "options": [{ "key": "A", "text": "sentences." }, { "key": "B", "text": "alphabetical order." }, { "key": "C", "text": "your own language." }], "answer": ["B"], "evidence": "put the words in alphabetical order" }
+          ]
+        },
+        {
+          "id": "RL04-3b", "type": "table_completion", "instructions": "Complete the table below.", "wordLimit": "ONE WORD AND/OR A NUMBER",
+          "table": { "title": "Three methods", "columns": ["Method", "Example", "Notes"], "rows": [["visual dictionary", "pictures from the internet", "write the English word next to its {24}"], ["mnemonic keyword", "\"{25}\" helps you remember \"bald\"", "hold the picture in your mind for about {26} seconds"], ["word map", "\"sharp\" linked to knife, paper and {27}", "use only after discussing a subject and showing {28}"]] },
+          "questions": [
+            { "n": 24, "prompt": "", "answer": ["image", "picture"], "evidence": "writing an English word next to its image" },
+            { "n": 25, "prompt": "", "answer": ["ball"], "evidence": "The word \"ball\" sounds like \"bald\"" },
+            { "n": 26, "prompt": "", "answer": ["15", "fifteen"], "evidence": "Keep this image in your mind for maybe 15 seconds." },
+            { "n": 27, "prompt": "", "answer": ["scissors"], "evidence": "such as knife, paper and scissors" },
+            { "n": 28, "prompt": "", "answer": ["pictures"], "evidence": "after she has already discussed a subject and shown pictures" }
+          ]
+        },
+        {
+          "id": "RL04-3c", "type": "short_answer", "instructions": "Answer the questions below.", "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+          "questions": [
+            { "n": 29, "prompt": "In which year was Alex Mullen the USA Memory Champion?", "answer": ["2016"], "evidence": "In 2016, he was the USA Memory Champion." },
+            { "n": 30, "prompt": "What kind of professional did Zelin's French student need English for?", "answer": ["dentist", "a dentist"], "evidence": "one of her French students has an English-speaking dentist" }
+          ]
+        }
+      ]
+    },
+    {
+      "voa": "New Discovery Could Explain",
+      "speaker": "Bryan Lynn",
+      "context": "A science report about why Mars is red.",
+      "questionSets": [
+        {
+          "id": "RL04-4a", "type": "note_completion", "instructions": "Complete the notes below.", "wordLimit": "ONE WORD ONLY",
+          "summary": { "title": "Why is Mars red?", "text": "# The mineral\n- Ferrihydrite is an {31} oxide mineral found in dust and rock.\n- It can form in environments rich in {32}.\n- Earlier studies suggested a mineral called {33} was the cause.\n# The research\n- Led by Brown University and the University of Bern in {34}.\n- Data came from orbiting spacecraft and from {35} on the surface.\n- Researchers also used {36} material similar to Martian dust.\n# What it means\n- Mars may once have been able to support some form of {37}.\n- Ferrihydrite needs both {38} and water to form.\n- Today Mars is dry and {39}.\n- The theory can only be checked with {40} collected by the Perseverance rover." },
+          "questions": [
+            { "n": 31, "prompt": "", "answer": ["iron"], "evidence": "describes ferrihydrite as an \"iron oxide mineral.\"" },
+            { "n": 32, "prompt": "", "answer": ["water"], "evidence": "can form in water-rich environments" },
+            { "n": 33, "prompt": "", "answer": ["hematite"], "evidence": "Past studies had suggested a mineral called hematite might be the cause." },
+            { "n": 34, "prompt": "", "answer": ["Switzerland"], "evidence": "the University of Bern in Switzerland" },
+            { "n": 35, "prompt": "", "answer": ["rovers"], "evidence": "Some data also came from exploring vehicles, called rovers, operating on Mars." },
+            { "n": 36, "prompt": "", "answer": ["synthetic", "manmade"], "evidence": "the researchers also used manmade, or synthetic, material" },
+            { "n": 37, "prompt": "", "answer": ["life"], "evidence": "possible for the planet to support some form of life" },
+            { "n": 38, "prompt": "", "answer": ["oxygen"], "evidence": "required the presence of both oxygen" },
+            { "n": 39, "prompt": "", "answer": ["cold"], "evidence": "These conditions were very different from the dry, cold environment of Mars today." },
+            { "n": 40, "prompt": "", "answer": ["samples"], "evidence": "our results can only be verified by samples from Mars" }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,460 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^R?L\\d{2}$"
+    },
+    "title": {
+      "type": "string"
+    },
+    "kind": {
+      "type": "string",
+      "enum": [
+        "real",
+        "tts"
+      ]
+    },
+    "parts": {
+      "minItems": 4,
+      "maxItems": 4,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "n": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 4
+          },
+          "title": {
+            "type": "string"
+          },
+          "context": {
+            "type": "string"
+          },
+          "audio": {
+            "type": "object",
+            "properties": {
+              "file": {
+                "type": "string",
+                "pattern": "^[\\w-]+\\.mp3$"
+              },
+              "remote": {
+                "type": "string",
+                "format": "uri"
+              },
+              "sourceName": {
+                "type": "string"
+              },
+              "sourceUrl": {
+                "type": "string",
+                "format": "uri"
+              },
+              "license": {
+                "type": "string"
+              },
+              "speed": {
+                "type": "number",
+                "minimum": 0.8,
+                "maximum": 1.5
+              }
+            },
+            "required": [
+              "file",
+              "remote",
+              "sourceName",
+              "sourceUrl",
+              "license"
+            ]
+          },
+          "speakers": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "name": {
+                  "type": "string"
+                },
+                "gender": {
+                  "type": "string",
+                  "enum": [
+                    "f",
+                    "m"
+                  ]
+                },
+                "accent": {
+                  "type": "string",
+                  "enum": [
+                    "GB",
+                    "AU",
+                    "US",
+                    "CA",
+                    "NZ",
+                    "IE",
+                    "IN",
+                    "ZA"
+                  ]
+                }
+              },
+              "required": [
+                "id",
+                "name",
+                "gender",
+                "accent"
+              ]
+            }
+          },
+          "script": {
+            "minItems": 5,
+            "type": "array",
+            "items": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "s": {
+                      "type": "string"
+                    },
+                    "t": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "required": [
+                    "s",
+                    "t"
+                  ]
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "pause": {
+                      "type": "number",
+                      "minimum": 1,
+                      "maximum": 60
+                    },
+                    "say": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "pause"
+                  ]
+                }
+              ]
+            }
+          },
+          "questionSets": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "type": {
+                  "type": "string",
+                  "enum": [
+                    "form_completion",
+                    "note_completion",
+                    "table_completion",
+                    "sentence_completion",
+                    "summary_completion",
+                    "flow_chart",
+                    "mcq_single",
+                    "mcq_multi",
+                    "matching",
+                    "map_plan_labelling",
+                    "short_answer"
+                  ]
+                },
+                "instructions": {
+                  "type": "string"
+                },
+                "wordLimit": {
+                  "type": "string"
+                },
+                "options": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "key": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "text": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    },
+                    "required": [
+                      "key",
+                      "text"
+                    ]
+                  }
+                },
+                "summary": {
+                  "type": "object",
+                  "properties": {
+                    "title": {
+                      "type": "string"
+                    },
+                    "text": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "text"
+                  ]
+                },
+                "table": {
+                  "type": "object",
+                  "properties": {
+                    "title": {
+                      "type": "string"
+                    },
+                    "columns": {
+                      "minItems": 2,
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "rows": {
+                      "minItems": 1,
+                      "type": "array",
+                      "items": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  },
+                  "required": [
+                    "columns",
+                    "rows"
+                  ]
+                },
+                "flow": {
+                  "type": "object",
+                  "properties": {
+                    "title": {
+                      "type": "string"
+                    },
+                    "steps": {
+                      "minItems": 3,
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "required": [
+                    "steps"
+                  ]
+                },
+                "map": {
+                  "type": "object",
+                  "properties": {
+                    "title": {
+                      "type": "string"
+                    },
+                    "items": {
+                      "minItems": 2,
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "label": {
+                            "type": "string"
+                          },
+                          "x": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 100
+                          },
+                          "y": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 100
+                          },
+                          "w": {
+                            "type": "number",
+                            "minimum": 1,
+                            "maximum": 100
+                          },
+                          "h": {
+                            "type": "number",
+                            "minimum": 1,
+                            "maximum": 100
+                          },
+                          "kind": {
+                            "type": "string",
+                            "enum": [
+                              "building",
+                              "room",
+                              "path",
+                              "water",
+                              "green",
+                              "parking",
+                              "entrance"
+                            ]
+                          }
+                        },
+                        "required": [
+                          "label",
+                          "x",
+                          "y",
+                          "w",
+                          "h",
+                          "kind"
+                        ]
+                      }
+                    },
+                    "spots": {
+                      "minItems": 4,
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "key": {
+                            "type": "string"
+                          },
+                          "x": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 100
+                          },
+                          "y": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 100
+                          }
+                        },
+                        "required": [
+                          "key",
+                          "x",
+                          "y"
+                        ]
+                      }
+                    },
+                    "here": {
+                      "type": "object",
+                      "properties": {
+                        "x": {
+                          "type": "number"
+                        },
+                        "y": {
+                          "type": "number"
+                        },
+                        "label": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "x",
+                        "y",
+                        "label"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "title",
+                    "items",
+                    "spots"
+                  ]
+                },
+                "questions": {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "n": {
+                        "type": "integer",
+                        "minimum": 1,
+                        "maximum": 40
+                      },
+                      "prompt": {
+                        "type": "string"
+                      },
+                      "options": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "key": {
+                              "type": "string",
+                              "minLength": 1
+                            },
+                            "text": {
+                              "type": "string",
+                              "minLength": 1
+                            }
+                          },
+                          "required": [
+                            "key",
+                            "text"
+                          ]
+                        }
+                      },
+                      "answer": {
+                        "minItems": 1,
+                        "type": "array",
+                        "items": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      },
+                      "evidence": {
+                        "type": "string",
+                        "minLength": 6
+                      },
+                      "explanation": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "n",
+                      "prompt",
+                      "answer",
+                      "evidence"
+                    ]
+                  }
+                }
+              },
+              "required": [
+                "id",
+                "type",
+                "instructions",
+                "questions"
+              ]
+            }
+          }
+        },
+        "required": [
+          "n",
+          "title",
+          "context",
+          "speakers",
+          "script",
+          "questionSets"
+        ]
+      }
+    }
+  },
+  "required": [
+    "id",
+    "title",
+    "parts"
+  ]
+}

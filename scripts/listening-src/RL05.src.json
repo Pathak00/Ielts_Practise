@@ -1,0 +1,118 @@
+{
+  "id": "RL05",
+  "title": "Real Recordings Test 5",
+  "sections": [
+    {
+      "voa": "What is the Best Kind of Yoga",
+      "speaker": "John Russell",
+      "context": "A lifestyle report on different styles of yoga for beginners.",
+      "questionSets": [
+        {
+          "id": "RL05-1a", "type": "note_completion", "instructions": "Complete the notes below.", "wordLimit": "ONE WORD AND/OR A NUMBER",
+          "summary": { "title": "Yoga basics", "text": "- The word \"yoga\" means \"{1}\" in Sanskrit.\n- Tim Senesi has taught yoga for {2} years.\n- A sun salutation is a series of {3} poses.\n- Hatha classes focus on {4} exercises called pranayama.\n- In yin yoga, poses are held for {5} minutes or more." },
+          "questions": [
+            { "n": 1, "prompt": "", "answer": ["union"], "evidence": "means \"union.\"" },
+            { "n": 2, "prompt": "", "answer": ["22", "twenty-two"], "evidence": "for 22 years" },
+            { "n": 3, "prompt": "", "answer": ["12", "twelve"], "evidence": "an important series of 12 asanas" },
+            { "n": 4, "prompt": "", "answer": ["breathing"], "evidence": "more centered on breathing exercises, called pranayama" },
+            { "n": 5, "prompt": "", "answer": ["5", "five"], "evidence": "Students hold poses for 5 minutes or more" }
+          ]
+        },
+        {
+          "id": "RL05-1b", "type": "matching", "instructions": "Which yoga style is described? Choose the correct letter, A, B, C or D, next to Questions 6–10.\nYou may use any letter more than once.",
+          "options": [{ "key": "A", "text": "hatha" }, { "key": "B", "text": "vinyasa" }, { "key": "C", "text": "ashtanga" }, { "key": "D", "text": "Iyengar" }],
+          "questions": [
+            { "n": 6, "prompt": "good for beginners who want to relax", "answer": ["A"], "evidence": "Hatha can be good for beginners who are looking to relax" },
+            { "n": 7, "prompt": "sometimes called Flow or Power yoga in the US", "answer": ["B"], "evidence": "these classes are often called Flow or Power yoga" },
+            { "n": 8, "prompt": "students repeat a set series of poses", "answer": ["C"], "evidence": "ashtanga involves a set series of poses that students repeat day after day" },
+            { "n": 9, "prompt": "students often use supportive equipment", "answer": ["D"], "evidence": "students often use supportive equipment during the exercise" },
+            { "n": 10, "prompt": "especially good for people recovering from injuries", "answer": ["D"], "evidence": "Iyengar is especially good for people recovering from injuries." }
+          ]
+        }
+      ]
+    },
+    {
+      "voa": "Monarch Butterfly",
+      "speaker": "Jill Robbins", "gender": "f",
+      "context": "A report on the falling number of monarch butterflies.",
+      "questionSets": [
+        {
+          "id": "RL05-2a", "type": "table_completion", "instructions": "Complete the table below.", "wordLimit": "ONE WORD AND/OR A NUMBER",
+          "table": { "title": "Western monarch counts", "columns": ["Year", "Number of monarchs", "Note"], "rows": [["1997", "1.2 million", "highest ever and first year of the {11}"], ["2020", "{12}", "record low"], ["2023", "233,394", ""], ["2024", "9,119", "a fall of {13} per cent"]] },
+          "questions": [
+            { "n": 11, "prompt": "", "answer": ["survey"], "evidence": "The total was the second lowest since the survey began in 1997." },
+            { "n": 12, "prompt": "", "answer": ["1,901", "1901"], "evidence": "The record-low count was 1,901 monarchs in 2020." },
+            { "n": 13, "prompt": "", "answer": ["96", "ninety-six"], "evidence": "a decrease of 96 percent from 233,394 in 2023" }
+          ]
+        },
+        {
+          "id": "RL05-2b", "type": "mcq_single", "instructions": "Choose the correct letter, A, B or C.",
+          "questions": [
+            { "n": 14, "prompt": "Where do monarchs from the eastern US spend the winter?", "options": [{ "key": "A", "text": "California" }, { "key": "B", "text": "Mexico" }, { "key": "C", "text": "Arizona" }], "answer": ["B"], "evidence": "Monarchs in the eastern United States spend the winter in Mexico." },
+            { "n": 15, "prompt": "Monarch caterpillars feed on", "options": [{ "key": "A", "text": "milkweed." }, { "key": "B", "text": "orange flowers." }, { "key": "C", "text": "crops on farms." }], "answer": ["A"], "evidence": "a plant, milkweed, which they feed on as caterpillars" },
+            { "n": 16, "prompt": "What might have slowed breeding last year, according to Emma Pelton?", "options": [{ "key": "A", "text": "heavy rain" }, { "key": "B", "text": "very high temperatures" }, { "key": "C", "text": "new predators" }], "answer": ["B"], "evidence": "heat above 37.7 degrees Celsius in the western states last year might have slowed breeding" },
+            { "n": 17, "prompt": "Temperatures above which level will kill monarchs?", "options": [{ "key": "A", "text": "37.7°C" }, { "key": "B", "text": "42.2°C" }, { "key": "C", "text": "51.1°C" }], "answer": ["B"], "evidence": "any temperatures above 42.2 degrees Celsius will kill the insects" },
+            { "n": 18, "prompt": "Why is Pelton still hopeful?", "options": [{ "key": "A", "text": "The eastern population is growing." }, { "key": "B", "text": "The population has recovered quickly before." }, { "key": "C", "text": "New laws have already been passed." }], "answer": ["B"], "evidence": "But we have seen incredible recovery." }
+          ]
+        },
+        {
+          "id": "RL05-2c", "type": "mcq_multi", "instructions": "Choose TWO letters, A–E.",
+          "questions": [
+            { "n": 19, "prompt": "Which TWO things would be banned if monarchs were listed as threatened?", "options": [{ "key": "A", "text": "transporting monarchs" }, { "key": "B", "text": "growing milkweed" }, { "key": "C", "text": "removing all milkweed from a property" }, { "key": "D", "text": "photographing monarchs" }, { "key": "E", "text": "selling pesticides" }], "answer": ["A", "C"], "evidence": "removing all milkweed from a property would by banned by law" }
+          ]
+        }
+      ]
+    },
+    {
+      "voa": "Start New Year",
+      "speaker": "John Russell",
+      "context": "An education report in which two teachers talk about accents and pronunciation goals.",
+      "questionSets": [
+        {
+          "id": "RL05-3a", "type": "mcq_single", "instructions": "Choose the correct letter, A, B or C.",
+          "questions": [
+            { "n": 21, "prompt": "What common goal does the speaker say is unreasonable for many learners?", "options": [{ "key": "A", "text": "to learn 1,000 new words" }, { "key": "B", "text": "to sound like a native speaker" }, { "key": "C", "text": "to pass an exam quickly" }], "answer": ["B"], "evidence": "The problem with the goal of sounding like a native speaker is that it is not a reasonable goal for many people." },
+            { "n": 22, "prompt": "According to Eli Hinkel, accents result from", "options": [{ "key": "A", "text": "poor teaching." }, { "key": "B", "text": "the brain's reduced control of mouth muscles after growth stops." }, { "key": "C", "text": "not practising enough." }], "answer": ["B"], "evidence": "the brain loses some of its ability to change the way it controls the muscles of the mouth" },
+            { "n": 23, "prompt": "Hinkel says the connection between accent and language quality is", "options": [{ "key": "A", "text": "very strong." }, { "key": "B", "text": "non-existent." }, { "key": "C", "text": "important for teachers." }], "answer": ["B"], "evidence": "there is really no connection between the quality of one's language and the accent" },
+            { "n": 24, "prompt": "Why does Hinkel think her accent helps her?", "options": [{ "key": "A", "text": "Students believe she really knows her subject." }, { "key": "B", "text": "It makes her easier to understand." }, { "key": "C", "text": "Students find it interesting." }], "answer": ["A"], "evidence": "my students think that I really, really know what I'm talking about" }
+          ]
+        },
+        {
+          "id": "RL05-3b", "type": "summary_completion", "instructions": "Complete the summary below.", "wordLimit": "ONE WORD ONLY",
+          "summary": { "text": "Marla Yoshida says a reasonable goal is being {25} easily, for example when ordering in a coffee shop. She compares improving pronunciation to going on a {26}: it succeeds when the goal is reasonable. Learners could start with two sounds, such as r and {27}. Pronunciation habits are hard to change, so learners should not expect {28}. She warns against {29} for software that promises to remove an accent in five lessons. Progress might be {30}, but learners should not give up." },
+          "questions": [
+            { "n": 25, "prompt": "", "answer": ["understood"], "evidence": "So, that's a reasonable goal: being understood easily." },
+            { "n": 26, "prompt": "", "answer": ["diet"], "evidence": "It's kind of like a diet." },
+            { "n": 27, "prompt": "", "answer": ["l"], "evidence": "I have trouble with the r and l sounds" },
+            { "n": 28, "prompt": "", "answer": ["miracles"], "evidence": "So, don't expect miracles." },
+            { "n": 29, "prompt": "", "answer": ["advertisements", "adverts", "ads"], "evidence": "Sometimes, people see advertisements for software or courses" },
+            { "n": 30, "prompt": "", "answer": ["slow"], "evidence": "Progress might be slow for you, but don't give up!" }
+          ]
+        }
+      ]
+    },
+    {
+      "voa": "France Sets New Record",
+      "speaker": "Andrew Smith",
+      "context": "A science report on a new record in nuclear fusion research.",
+      "questionSets": [
+        {
+          "id": "RL05-4a", "type": "note_completion", "instructions": "Complete the notes below.", "wordLimit": "ONE WORD AND/OR A NUMBER",
+          "summary": { "title": "Nuclear fusion record", "text": "# The record\n- Hydrogen atoms were kept as plasma for {31} minutes (1,337 seconds).\n- This was {32} per cent longer than the previous record, set in {33}.\n# How fusion works\n- It copies the reaction at the centre of the {34}.\n- Two atoms join to form an atom with a heavier {35}.\n- It is hard to control because of the very high {36}.\n# The machine\n- A tokamak is a circular {37} with strong walls.\n- Plasma is held together by powerful {38}.\n# The future\n- Atoms must be heated to more than {39} million °C.\n- The ITER project has been delayed until at least {40}." },
+          "questions": [
+            { "n": 31, "prompt": "", "answer": ["22", "twenty-two"], "evidence": "set a new record of 22 minutes" },
+            { "n": 32, "prompt": "", "answer": ["25", "twenty-five"], "evidence": "the new record was 25 percent longer than the previous one" },
+            { "n": 33, "prompt": "", "answer": ["China"], "evidence": "set in China last month" },
+            { "n": 34, "prompt": "", "answer": ["sun"], "evidence": "the same kind of nuclear reaction that happens in the center of the sun" },
+            { "n": 35, "prompt": "", "answer": ["nucleus", "center", "centre"], "evidence": "to form a new atom with a heavier nucleus" },
+            { "n": 36, "prompt": "", "answer": ["temperatures", "temperature"], "evidence": "because fusion happens at very high temperatures, it is difficult to control" },
+            { "n": 37, "prompt": "", "answer": ["ring"], "evidence": "The machine is a circular ring with strong walls to resist intense heat." },
+            { "n": 38, "prompt": "", "answer": ["magnets"], "evidence": "held together by powerful magnets" },
+            { "n": 39, "prompt": "", "answer": ["100"], "evidence": "heated up to more than 100 million degrees Celsius" },
+            { "n": 40, "prompt": "", "answer": ["2033"], "evidence": "postponed operations at ITER until at least 2033" }
+          ]
+        }
+      ]
+    }
+  ]
+}

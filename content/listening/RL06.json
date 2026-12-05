@@ -1,0 +1,1093 @@
+{
+ "id": "RL06",
+ "title": "Real Recordings Test 6",
+ "kind": "real",
+ "parts": [
+  {
+   "n": 1,
+   "title": "Experts Provide Tips for Avoiding Computer-linked Vision Trouble",
+   "context": "A health report with advice on avoiding eye problems from screens.",
+   "audio": {
+    "file": "RL06-1.mp3",
+    "remote": "https://voa-audio.voanews.eu/vle/2025/01/29/51324d1e-58cd-4d18-922c-cfe0a60d5b72.mp3",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/experts-provide-tips-for-avoiding-computer-linked-vision-trouble/7953508.html",
+    "license": "Public domain (Voice of America)",
+    "speed": 1.15
+   },
+   "speakers": [
+    {
+     "id": "N",
+     "name": "Anna Matteo and John Russell",
+     "gender": "f",
+     "accent": "US"
+    }
+   ],
+   "script": [
+    {
+     "pause": 30
+    },
+    {
+     "s": "N",
+     "t": "Computer, or digital, screens are common at work, homes, schools, and stores. An estimated 104 million Americans of working age spend more than seven hours a day in front of screens, the American Optometric Association says. All that screen time can cause harm."
+    },
+    {
+     "s": "N",
+     "t": "Too much screen viewing can lead to dry or watery eyes, unclear vision and headaches. It can also lead to vision conditions including myopia, or nearsightedness, especially in children. Some technology workers even describe short times of dizziness or vertigo when they look at screens for too long."
+    },
+    {
+     "s": "N",
+     "t": "However, exposure to blue light from digital screens has not been shown to cause permanent eye damage, the American Academy of Ophthalmology says."
+    },
+    {
+     "s": "N",
+     "t": "Overworked eyes"
+    },
+    {
+     "s": "N",
+     "t": "One reason for the screen-linked vision problems lies in the eye muscles. Staring closely at screens for long amounts of time can cause the muscle used for eye focus to become too tense, or tight."
+    },
+    {
+     "s": "N",
+     "t": "\"That muscle's not supposed to stay tight all day long. And if it does, it's like picking up a light weight and trying to hold it over your head for hours,\" American Optometric Association President Steven Reed told the Associated Press (AP). It is not hard to lift, he said, \"But after a while, even though it's not a heavy lift, your body just gets tired,\" he added."
+    },
+    {
+     "s": "N",
+     "t": "The vision problems can affect work, family time and rest. As an optometrist in Mississippi, Reed sees people who are experiencing eye pain, headaches and unclear vision linked with computer use. He suggests that people with such problems get an eye examination and take regular breaks from screen viewing."
+    },
+    {
+     "s": "N",
+     "t": "Here are some more tips from eye health professionals to reduce eye strain caused by devices."
+    },
+    {
+     "s": "N",
+     "t": "Follow the 20-20-20 rule"
+    },
+    {
+     "s": "N",
+     "t": "Take a break every 20 minutes from looking at a computer. During the break, focus your eyes on something that is about 20 feet away (6 meters) for 20 seconds. This will help ease tired, tight eye muscles."
+    },
+    {
+     "s": "N",
+     "t": "\"Luckily, eye strain is temporary,\" said Raj Maturi, an eye doctor, or ophthalmologist, at Midwest Eye Institute in Indianapolis and spokesperson for the American Academy of Ophthalmology. \"The best way to avoid these symptoms is by taking breaks from our screens or near work activities and using lubricating eye drops, if needed,\" he said."
+    },
+    {
+     "s": "N",
+     "t": "People normally close their eyes very briefly about 18 to 22 times per minute. This helps lubricate the eye naturally. But when looking at a screen, people might close their eyes only three to seven times per minute, the Cleveland Clinic says. That is when use of eye drops might be considered."
+    },
+    {
+     "s": "N",
+     "t": "Change your desk setup"
+    },
+    {
+     "s": "N",
+     "t": "Some people find that using a larger computer screen helps reduce eye tiredness, or fatigue. You can also increase the image size on your laptop, monitor or smartphone screen."
+    },
+    {
+     "s": "N",
+     "t": "Sitting an arm's length away from your screen and looking down at it also can help reduce eye strain, the American Academy of Ophthalmology says."
+    },
+    {
+     "s": "N",
+     "t": "Product claims"
+    },
+    {
+     "s": "N",
+     "t": "Some products for computer users, such as blue light glasses, are marketed with claims that they will reduce eye strain, improve sleep and prevent eye disease. But several studies have found the glasses are not very effective, says the American Academy of Ophthalmology. The group says it is how people use digital devices that causes problems, not the blue light coming from screens."
+    },
+    {
+     "s": "N",
+     "t": "Extracurricular optics"
+    },
+    {
+     "s": "N",
+     "t": "Even after stepping away from work on larger computers, many adults find themselves using smaller digital devices for reading or watching shows. And many children use small digital devices such as laptops, tablets, and smartphones in school."
+    },
+    {
+     "s": "N",
+     "t": "Ayesha Malik of the Children's Hospital of Philadelphia said that too much screen time or focusing on nearby objects can speed development of nearsightedness, especially in children. She added that anyone watching shows should do so on a television, instead of a tablet, to help avoid eye strain."
+    },
+    {
+     "s": "N",
+     "t": "Children should follow the 20-20-20-2 rule, she said. The added \"2\" stands for 2 hours of play outside every day, which helps with eye development, Malik said."
+    },
+    {
+     "s": "N",
+     "t": "\"The reality is that most children are engaging with screens throughout the day at school and home. It becomes difficult to track the total number of hours,\" she said. \"Aim for not more than 20 minutes during any one session.\""
+    },
+    {
+     "s": "N",
+     "t": "Sleeping soundly"
+    },
+    {
+     "s": "N",
+     "t": "The blue light that digital screens release can increase a person's alertness, experts say. As a result, their use might make it difficult to fall asleep or sleep well."
+    },
+    {
+     "s": "N",
+     "t": "To give your eyes and brain the rest they need, doctors suggest turning off screens one to two hours before going to sleep. You can also change the setting on digital devices to lower screen brightness. If you are used to watching videos at night, try listening to an audiobook or podcast instead."
+    }
+   ],
+   "questionSets": [
+    {
+     "id": "RL06-1a",
+     "type": "note_completion",
+     "instructions": "Complete the notes below.",
+     "wordLimit": "ONE WORD AND/OR A NUMBER",
+     "summary": {
+      "title": "Screens and your eyes",
+      "text": "- About 104 million working-age Americans spend more than {1} hours a day in front of screens.\n- Blue light has not been shown to cause {2} eye damage.\n- The focusing muscle becomes too tight, like holding a light {3} above your head.\n# The 20-20-20 rule\n- Every 20 minutes, look at something 20 feet (about {4} metres) away for 20 seconds.\n# Blinking\n- Normally: 18 to 22 times per minute\n- At a screen: only three to {5} times per minute\n# Desk set-up\n- Sit an {6} length away and look down at the screen."
+     },
+     "questions": [
+      {
+       "n": 1,
+       "prompt": "",
+       "answer": [
+        "7",
+        "seven"
+       ],
+       "evidence": "spend more than seven hours a day in front of screens"
+      },
+      {
+       "n": 2,
+       "prompt": "",
+       "answer": [
+        "permanent"
+       ],
+       "evidence": "has not been shown to cause permanent eye damage"
+      },
+      {
+       "n": 3,
+       "prompt": "",
+       "answer": [
+        "weight"
+       ],
+       "evidence": "it's like picking up a light weight and trying to hold it over your head for hours"
+      },
+      {
+       "n": 4,
+       "prompt": "",
+       "answer": [
+        "6",
+        "six"
+       ],
+       "evidence": "about 20 feet away (6 meters)"
+      },
+      {
+       "n": 5,
+       "prompt": "",
+       "answer": [
+        "7",
+        "seven"
+       ],
+       "evidence": "people might close their eyes only three to seven times per minute"
+      },
+      {
+       "n": 6,
+       "prompt": "",
+       "answer": [
+        "arm's",
+        "arm"
+       ],
+       "evidence": "Sitting an arm's length away from your screen"
+      }
+     ]
+    },
+    {
+     "id": "RL06-1b",
+     "type": "mcq_single",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "questions": [
+      {
+       "n": 7,
+       "prompt": "What does the American Academy of Ophthalmology say about blue light glasses?",
+       "options": [
+        {
+         "key": "A",
+         "text": "They are not very effective."
+        },
+        {
+         "key": "B",
+         "text": "They prevent eye disease."
+        },
+        {
+         "key": "C",
+         "text": "They improve sleep."
+        }
+       ],
+       "answer": [
+        "A"
+       ],
+       "evidence": "several studies have found the glasses are not very effective"
+      },
+      {
+       "n": 8,
+       "prompt": "What does the extra \"2\" in the 20-20-20-2 rule for children mean?",
+       "options": [
+        {
+         "key": "A",
+         "text": "two hours of play outside every day"
+        },
+        {
+         "key": "B",
+         "text": "two eye tests a year"
+        },
+        {
+         "key": "C",
+         "text": "two hours of screen time at most"
+        }
+       ],
+       "answer": [
+        "A"
+       ],
+       "evidence": "The added \"2\" stands for 2 hours of play outside every day"
+      },
+      {
+       "n": 9,
+       "prompt": "Ayesha Malik suggests watching shows on",
+       "options": [
+        {
+         "key": "A",
+         "text": "a tablet."
+        },
+        {
+         "key": "B",
+         "text": "a television."
+        },
+        {
+         "key": "C",
+         "text": "a laptop."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "anyone watching shows should do so on a television, instead of a tablet"
+      },
+      {
+       "n": 10,
+       "prompt": "For better sleep, doctors suggest turning off screens",
+       "options": [
+        {
+         "key": "A",
+         "text": "30 minutes before bed."
+        },
+        {
+         "key": "B",
+         "text": "one to two hours before bed."
+        },
+        {
+         "key": "C",
+         "text": "after 8 p.m."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "turning off screens one to two hours before going to sleep"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Using Real Trees to Bring Nature Indoors",
+   "context": "A report on architects who bring real trees into buildings.",
+   "audio": {
+    "file": "RL06-2.mp3",
+    "remote": "https://voa-audio.voanews.eu/vle/2025/01/22/b4319ea5-5b59-4611-9cc3-63de83ae779a.mp3",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/using-real-trees-to-bring-nature-indoors/7945659.html",
+    "license": "Public domain (Voice of America)",
+    "speed": 1.15
+   },
+   "speakers": [
+    {
+     "id": "N",
+     "name": "Anna Matteo",
+     "gender": "f",
+     "accent": "US"
+    }
+   ],
+   "script": [
+    {
+     "pause": 30
+    },
+    {
+     "s": "N",
+     "t": "There is a growing movement worldwide to use plants in building design to establish closer connections with nature and soften hard city styles. The movement also seeks to improve designs to help protect the environment and increase personal wellness."
+    },
+    {
+     "s": "N",
+     "t": "Many of the efforts by architects and designers have centered on one natural element: trees."
+    },
+    {
+     "s": "N",
+     "t": "Examples of such design can be found in many places, including New York City. A building in Manhattan that houses the Ford Foundation has a 12-story light-filled entrance area, or atrium. It is also filled with plants and flowers including magnolias, eucalyptus, jacaranda, cryptomeria, iron bark and pear trees."
+    },
+    {
+     "s": "N",
+     "t": "Another example sits within New York City's Brookfield Place shopping center. The center's main atrium includes a collection of 12-meter-tall Washingtonia palm trees."
+    },
+    {
+     "s": "N",
+     "t": "In Singapore, the city-state's Jewel Changi airport offers travelers an inviting environment. It has 2,500 trees native to nations including Madagascar, Australia, Malaysia and Indonesia. The airport includes a 2.4-hectare indoor forest with walking paths."
+    },
+    {
+     "s": "N",
+     "t": "Some apartments and mixed-use buildings are also putting trees and other greenery into their designs. Such buildings are sometimes called \"greenscrapers,\" a term that comes from the word \"skyscraper.\""
+    },
+    {
+     "s": "N",
+     "t": "In Milan, Italy, architect Stefano Boeri designed Bosco Verticale, a 44-story building with 800 trees and other greenery. In the Netherlands, he also built the Trudo Vertical Forest. This is a low-income apartment building with trees growing on all sides."
+    },
+    {
+     "s": "N",
+     "t": "Similar changes are also happening inside private homes. In some, trees are brought right indoors. In others, outdoor trees are carefully placed as important partners in the building plan."
+    },
+    {
+     "s": "N",
+     "t": "Some architects even build homes around existing trees. Others plant one or more trees inside the home. And some architects or designers imagine natural settings indoors by using parts of trees. These designs are meant to create the look and feel of real wood, while bringing feelings of peace and calm."
+    },
+    {
+     "s": "N",
+     "t": "A calm heart of the home"
+    },
+    {
+     "s": "N",
+     "t": "Ryoko Okada is an architect at New York City's Oda Architecture. She told The Associated Press that she and her co-workers aim to bring outdoor elements indoors as often as they can."
+    },
+    {
+     "s": "N",
+     "t": "\"There's nothing more calming than being surrounded by nature…\" Okada said. She added that a living tree indoors can bring peace and happiness as people watch it grow and change."
+    },
+    {
+     "s": "N",
+     "t": "Framing the views with existing trees"
+    },
+    {
+     "s": "N",
+     "t": "Another design example came from KAA Design Group in Los Angeles. A team from the company created a modern home that uses the property's existing trees, such as cork oaks, rare Torrey pines, and magnolias."
+    },
+    {
+     "s": "N",
+     "t": "One very large, old cork oak sits in the center of the property. At first, the owners did not like the look and said they wanted the tree gone. One of the company's partners, Grant Kirkpatrick, had to persuade the homeowners to keep it. Kirkpatrick explained he succeeded by pointing out that the tree was \"a 300-year-old antique that should be featured rather than removed.\""
+    },
+    {
+     "s": "N",
+     "t": "The driveway on that property also offers a calming design. A black pine tree rises up from the driveway like a piece of natural art. In addition, views from almost every window in the house feature the beautiful nature outdoors."
+    },
+    {
+     "s": "N",
+     "t": "Things to consider"
+    },
+    {
+     "s": "N",
+     "t": "Okada says she suggests people do not plant a full-size tree in their home without first seeking expert advice. She notes that a living tree will only do well if certain conditions – such as air, light and soil – are right."
+    },
+    {
+     "s": "N",
+     "t": "Okada added that a living tree \"…needs to be supported by proper infrastructure to stay alive and avoid home damage.\" She also urges people to heavily research a tree's natural environment to avoid drawing in unwanted pests."
+    },
+    {
+     "s": "N",
+     "t": "Kirkpatrick noted that planting a tree indoors can be difficult. He explained that at least 1.2 meters of soil depth is needed, along with lots of natural light and the right temperature."
+    },
+    {
+     "s": "N",
+     "t": "Other ways to use trees besides having a live one"
+    },
+    {
+     "s": "N",
+     "t": "Kirkpatrick said he worked on one property that experienced a serious fire in 2016. His team decided to use parts from one of the burned manzanita trees in the interior design. The piece was painted black and placed inside the property. He said it now represents an eye-catching, natural art piece."
+    }
+   ],
+   "questionSets": [
+    {
+     "id": "RL06-2a",
+     "type": "matching",
+     "instructions": "Which feature does each place have? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 11–15.",
+     "options": [
+      {
+       "key": "A",
+       "text": "a 12-storey atrium with many kinds of trees"
+      },
+      {
+       "key": "B",
+       "text": "12-metre-tall palm trees"
+      },
+      {
+       "key": "C",
+       "text": "an indoor forest with walking paths"
+      },
+      {
+       "key": "D",
+       "text": "a 44-storey building with 800 trees"
+      },
+      {
+       "key": "E",
+       "text": "low-income flats with trees on all sides"
+      },
+      {
+       "key": "F",
+       "text": "a roof garden open to the public"
+      },
+      {
+       "key": "G",
+       "text": "trees grown from seeds by residents"
+      }
+     ],
+     "questions": [
+      {
+       "n": 11,
+       "prompt": "the Ford Foundation building, New York",
+       "answer": [
+        "A"
+       ],
+       "evidence": "has a 12-story light-filled entrance area, or atrium"
+      },
+      {
+       "n": 12,
+       "prompt": "Brookfield Place, New York",
+       "answer": [
+        "B"
+       ],
+       "evidence": "a collection of 12-meter-tall Washingtonia palm trees"
+      },
+      {
+       "n": 13,
+       "prompt": "Jewel Changi airport, Singapore",
+       "answer": [
+        "C"
+       ],
+       "evidence": "The airport includes a 2.4-hectare indoor forest with walking paths."
+      },
+      {
+       "n": 14,
+       "prompt": "Bosco Verticale, Milan",
+       "answer": [
+        "D"
+       ],
+       "evidence": "a 44-story building with 800 trees and other greenery"
+      },
+      {
+       "n": 15,
+       "prompt": "Trudo Vertical Forest, the Netherlands",
+       "answer": [
+        "E"
+       ],
+       "evidence": "This is a low-income apartment building with trees growing on all sides."
+      }
+     ]
+    },
+    {
+     "id": "RL06-2b",
+     "type": "sentence_completion",
+     "instructions": "Complete the sentences below.",
+     "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+     "questions": [
+      {
+       "n": 16,
+       "prompt": "Jewel Changi airport has ________ trees from several countries.",
+       "answer": [
+        "2,500",
+        "2500"
+       ],
+       "evidence": "It has 2,500 trees native to nations including Madagascar, Australia, Malaysia and Indonesia."
+      },
+      {
+       "n": 17,
+       "prompt": "Grant Kirkpatrick persuaded the owners to keep a cork oak that was ________ years old.",
+       "answer": [
+        "300"
+       ],
+       "evidence": "a 300-year-old antique that should be featured rather than removed"
+      },
+      {
+       "n": 18,
+       "prompt": "A black pine tree rises up from the ________.",
+       "answer": [
+        "driveway"
+       ],
+       "evidence": "A black pine tree rises up from the driveway like a piece of natural art."
+      },
+      {
+       "n": 19,
+       "prompt": "Planting a tree indoors needs at least ________ metres of soil.",
+       "answer": [
+        "1.2"
+       ],
+       "evidence": "at least 1.2 meters of soil depth is needed"
+      },
+      {
+       "n": 20,
+       "prompt": "After a fire in 2016, part of a burned manzanita tree was painted ________.",
+       "answer": [
+        "black"
+       ],
+       "evidence": "The piece was painted black and placed inside the property."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Scientists with Disabilities Seek Changes to Improve their Work",
+   "context": "A report on scientists with disabilities and the barriers they face.",
+   "audio": {
+    "file": "RL06-3.mp3",
+    "remote": "https://voa-audio.voanews.eu/vle/2025/01/28/c0683c6a-81c9-495d-96d2-3a62486d04c9.mp3",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/scientists-with-disabilities-seek-changes-to-improve-their-work/7949154.html",
+    "license": "Public domain (Voice of America)",
+    "speed": 1.15
+   },
+   "speakers": [
+    {
+     "id": "N",
+     "name": "Mario Ritter Jr. and Caty Weaver",
+     "gender": "m",
+     "accent": "US"
+    }
+   ],
+   "script": [
+    {
+     "pause": 30
+    },
+    {
+     "s": "N",
+     "t": "Disabled researchers often face barriers while carrying out their work. So some scientists with disabilities are seeking to increase attention about the problem and come up with workable solutions."
+    },
+    {
+     "s": "N",
+     "t": "Anita Marshall is a geologist with the University of Florida. She recently told The Associated Press (AP) that while she faces some limitations, it does not mean she cannot do her job. \"Just because you can't do it like someone else doesn't mean you can't do it,\" she said."
+    },
+    {
+     "s": "N",
+     "t": "Marshall recently led an outing of disabled researchers to a natural lake in Southern California's San Bernadino National Forest."
+    },
+    {
+     "s": "N",
+     "t": "The group included scientists and students with disabilities related to sight, hearing and mobility. They visited Lost Lake, which sits along the area's San Andreas Fault. The fault contains two tectonic plates that can cause earthquakes."
+    },
+    {
+     "s": "N",
+     "t": "The trip was organized by Marshall's group, called the International Association for Geoscience Diversity. It aims to demonstrate the difficulties, or challenges, disabled researchers often face. Other groups also aim to improve access to field and laboratory work so those with disabilities feel welcome and stay."
+    },
+    {
+     "s": "N",
+     "t": "Taormina Lepore is a Western Michigan University paleontologist who went on the trip. She told the AP that one problem is that many scientists seem to value a single, traditional way of doing their work. This makes it more difficult to get changes for disabled researchers."
+    },
+    {
+     "s": "N",
+     "t": "On the trip to Lost Lake, everyone got to see the lake even if they could not get there physically. Some attendees saw the surroundings on video taken by a drone."
+    },
+    {
+     "s": "N",
+     "t": "Lepore, who also researches science education, said an important part of the process is for scientists to think about what might help other scientists they work with. \"It's really about empathy, as much as it is about science.\""
+    },
+    {
+     "s": "N",
+     "t": "The National Science Foundation said in 2021 that disabled people make up about three percent of the science, technology, engineering, and math workforce."
+    },
+    {
+     "s": "N",
+     "t": "Scientists with disabilities say the low percentage is partly because labs, classrooms and field areas are not designed for disabled individuals."
+    },
+    {
+     "s": "N",
+     "t": "Mark Leddy used to oversee disability-related grants for the National Science Foundation. He noted that some students and faculty are still told they cannot work in a lab or do research safely."
+    },
+    {
+     "s": "N",
+     "t": "The Americans with Disabilities Act of 1990 does set rules for new buildings and labs. These include requiring ramps and walkways that can be used by people in wheelchairs. But making changes to older labs can be costly and difficult."
+    },
+    {
+     "s": "N",
+     "t": "Alyssa Paparella is working on her doctorate degree in biology at Baylor College of Medicine in Texas. She founded an online community for disabled scientists. Paparella said a science building at one of her former schools did not have the needed buttons to open the doors. \"That's the front door that they're not even able to get in.\""
+    },
+    {
+     "s": "N",
+     "t": "Leddy said researchers with disabilities are invaluable because of their life experiences. They have to come up with creative ways to get past barriers in their lives — a problem-solving skill that is needed in a lab."
+    },
+    {
+     "s": "N",
+     "t": "Jennifer Piatek is a professor of Earth and Space Sciences at Central Connecticut State University. She uses a wheelchair but was able to see through drone video."
+    },
+    {
+     "s": "N",
+     "t": "Piatek said it was nice to be part of a community that took her needs into account. You can learn a lot from images and maps, \"but really you need to get to the space to be in it.\""
+    },
+    {
+     "s": "N",
+     "t": "Western Michigan's Lepore is a neurodivergent person with low vision. She noted, \"Nature is not inherently accessible.\""
+    },
+    {
+     "s": "N",
+     "t": "Bushra Hussaini works at New York City's American Museum of Natural History. She told the AP that by going on field trips, she learns new ways to support interns and volunteers who visit the museum. She said the supportive community of geologists is what keeps her coming back. \"We learn from each other and we help each other.\""
+    },
+    {
+     "s": "N",
+     "t": "As a doctoral student, Marshall went on field trips with other students. But she often had to wait in the car because the organizers had not thought about her disabilities. Marshall wants things to be different for the next generation of scientists. \"The whole point of these little day trips is to just plant that seed out there…that there's another way forward,\" she said."
+    }
+   ],
+   "questionSets": [
+    {
+     "id": "RL06-3a",
+     "type": "mcq_single",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "questions": [
+      {
+       "n": 21,
+       "prompt": "Anita Marshall's subject is",
+       "options": [
+        {
+         "key": "A",
+         "text": "geology."
+        },
+        {
+         "key": "B",
+         "text": "biology."
+        },
+        {
+         "key": "C",
+         "text": "palaeontology."
+        }
+       ],
+       "answer": [
+        "A"
+       ],
+       "evidence": "Anita Marshall is a geologist with the University of Florida."
+      },
+      {
+       "n": 22,
+       "prompt": "How did some people see Lost Lake if they could not get there?",
+       "options": [
+        {
+         "key": "A",
+         "text": "through drone video"
+        },
+        {
+         "key": "B",
+         "text": "using photographs from a book"
+        },
+        {
+         "key": "C",
+         "text": "with virtual reality headsets"
+        }
+       ],
+       "answer": [
+        "A"
+       ],
+       "evidence": "Some attendees saw the surroundings on video taken by a drone."
+      },
+      {
+       "n": 23,
+       "prompt": "Taormina Lepore says a problem is that many scientists",
+       "options": [
+        {
+         "key": "A",
+         "text": "value one traditional way of working."
+        },
+        {
+         "key": "B",
+         "text": "do not have enough funding."
+        },
+        {
+         "key": "C",
+         "text": "avoid field trips."
+        }
+       ],
+       "answer": [
+        "A"
+       ],
+       "evidence": "many scientists seem to value a single, traditional way of doing their work"
+      },
+      {
+       "n": 24,
+       "prompt": "What percentage of the science and technology workforce is disabled?",
+       "options": [
+        {
+         "key": "A",
+         "text": "about 3%"
+        },
+        {
+         "key": "B",
+         "text": "about 13%"
+        },
+        {
+         "key": "C",
+         "text": "about 30%"
+        }
+       ],
+       "answer": [
+        "A"
+       ],
+       "evidence": "disabled people make up about three percent of the science, technology, engineering, and math workforce"
+      },
+      {
+       "n": 25,
+       "prompt": "Why is it hard to improve older labs?",
+       "options": [
+        {
+         "key": "A",
+         "text": "The law does not cover them."
+        },
+        {
+         "key": "B",
+         "text": "Changes are costly and difficult."
+        },
+        {
+         "key": "C",
+         "text": "Scientists do not want changes."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "But making changes to older labs can be costly and difficult."
+      },
+      {
+       "n": 26,
+       "prompt": "What problem did Alyssa Paparella find at a former school?",
+       "options": [
+        {
+         "key": "A",
+         "text": "There were no ramps."
+        },
+        {
+         "key": "B",
+         "text": "The doors had no buttons to open them."
+        },
+        {
+         "key": "C",
+         "text": "The lifts did not work."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "did not have the needed buttons to open the doors"
+      }
+     ]
+    },
+    {
+     "id": "RL06-3b",
+     "type": "mcq_multi",
+     "instructions": "Choose TWO letters, A–E.",
+     "questions": [
+      {
+       "n": 27,
+       "prompt": "Which TWO reasons does Mark Leddy give for why disabled researchers are valuable?",
+       "options": [
+        {
+         "key": "A",
+         "text": "their life experiences"
+        },
+        {
+         "key": "B",
+         "text": "they cost less to employ"
+        },
+        {
+         "key": "C",
+         "text": "their problem-solving skills"
+        },
+        {
+         "key": "D",
+         "text": "they publish more papers"
+        },
+        {
+         "key": "E",
+         "text": "they attract government money"
+        }
+       ],
+       "answer": [
+        "A",
+        "C"
+       ],
+       "evidence": "researchers with disabilities are invaluable because of their life experiences"
+      }
+     ]
+    },
+    {
+     "id": "RL06-3c",
+     "type": "short_answer",
+     "instructions": "Answer the questions below.",
+     "wordLimit": "ONE WORD ONLY",
+     "questions": [
+      {
+       "n": 29,
+       "prompt": "What does Jennifer Piatek use to move around?",
+       "answer": [
+        "wheelchair"
+       ],
+       "evidence": "She uses a wheelchair but was able to see through drone video."
+      },
+      {
+       "n": 30,
+       "prompt": "Where did Marshall often have to wait on field trips as a student?",
+       "answer": [
+        "car"
+       ],
+       "evidence": "she often had to wait in the car"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "A Short History of Spacecraft Landings on the Moon",
+   "context": "A report on the history of landings on the moon.",
+   "audio": {
+    "file": "RL06-4.mp3",
+    "remote": "https://voa-audio.voanews.eu/vle/2025/03/06/283ea8f7-a260-494e-2d69-08dd5c897904.mp3",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/a-short-history-of-spacecraft-landings-on-the-moon/8001341.html",
+    "license": "Public domain (Voice of America)",
+    "speed": 1.15
+   },
+   "speakers": [
+    {
+     "id": "N",
+     "name": "Bryan Lynn",
+     "gender": "m",
+     "accent": "US"
+    }
+   ],
+   "script": [
+    {
+     "pause": 30
+    },
+    {
+     "s": "N",
+     "t": "Many years have passed since the first spacecraft landed on the moon in 1966. From then until now, there have been many additional attempts with some succeeding and others failing. Here is a short history of some of these attempts."
+    },
+    {
+     "s": "N",
+     "t": "First victories"
+    },
+    {
+     "s": "N",
+     "t": "The Soviet Union's Luna 9 spacecraft was the first to land on the moon. It touched down on the lunar surface in 1966. The landing came after several other Soviet spacecraft either did not reach the moon or crashed on the surface."
+    },
+    {
+     "s": "N",
+     "t": "The American space agency NASA says Luna 9 was the first spacecraft to carry out a soft landing on the moon. It was also the first to send \"photographic data\" from the moon's surface to Earth. Luna 9's landing proved \"the lunar surface could support the weight of a lander and that an object would not sink into a loose layer of dust as some models predicted,\" NASA said."
+    },
+    {
+     "s": "N",
+     "t": "In May 1966, the United States followed with its Surveyor 1 mission. NASA describes this effort as \"the first of a series of seven robotic spacecraft sent to the moon to gather data in preparation for NASA's Apollo missions.\" The successful soft landing of Surveyor 1 \"was one of the great successes of NASA's early lunar and interplanetary program.\""
+    },
+    {
+     "s": "N",
+     "t": "Both the U.S. and Soviet Union had other successful robotic landings. Next, the countries aimed to be the first to land humans on the moon."
+    },
+    {
+     "s": "N",
+     "t": "Apollo program"
+    },
+    {
+     "s": "N",
+     "t": "In 1969, NASA successfully landed Apollo 11 astronauts Neil Armstrong and Buzz Aldrin on the moon. The U.S. Apollo program sent 12 astronauts to explore the moon over six missions. Apollo 17 was the last in 1972. The U.S. is still the only country to land humans on the moon. NASA officials say the agency's Artemis program aims to return astronauts to the lunar surface possibly by the end of 2026."
+    },
+    {
+     "s": "N",
+     "t": "China expands space efforts"
+    },
+    {
+     "s": "N",
+     "t": "In 2013, China became the third country to successfully land a spacecraft on the moon. China landed an exploring vehicle, or rover named Yutu that year. China followed with the Yutu-2 rover in 2019, this time touching down on the moon's unexplored far side."
+    },
+    {
+     "s": "N",
+     "t": "In 2020, China successfully returned samples of rock and dirt collected by the rovers. The mission returned about 1.7 kilograms of lunar material collected from the near side of the moon. Then in 2024, another mission returned rock and soil samples from the less explored far side of the moon. China has said it aims to land its astronauts on the moon by 2030."
+    },
+    {
+     "s": "N",
+     "t": "Russian landing failure"
+    },
+    {
+     "s": "N",
+     "t": "In 2023, Russia tried its first moon landing in nearly 50 years. The Luna 25 spacecraft was attempting to land near the lunar south pole. But it is believed to have crash landed on the moon's surface. The country's last effort before that, Luna 24 in 1976, landed successfully and returned moon rocks to Earth."
+    },
+    {
+     "s": "N",
+     "t": "India succeeds on second attempt"
+    },
+    {
+     "s": "N",
+     "t": "After its first lander crashed into the moon in 2019, India made its second attempt in 2023. The country successfully landed its Chandrayaan-3 spacecraft on the lunar surface. The mission made India the fourth nation to complete a moon landing."
+    },
+    {
+     "s": "N",
+     "t": "Japan lands sideways"
+    },
+    {
+     "s": "N",
+     "t": "In January 2024, Japan became the fifth country to successfully land a spacecraft on the moon. But the SLIM spacecraft landed upside down. This caused some power and communication problems, but the lander was able to operate for a short time."
+    }
+   ],
+   "questionSets": [
+    {
+     "id": "RL06-4a",
+     "type": "table_completion",
+     "instructions": "Complete the table below.",
+     "wordLimit": "ONE WORD AND/OR A NUMBER",
+     "table": {
+      "title": "Moon landings",
+      "columns": [
+       "Country",
+       "Mission",
+       "Year",
+       "Notes"
+      ],
+      "rows": [
+       [
+        "Soviet Union",
+        "Luna 9",
+        "1966",
+        "first soft landing; first to send {31} data"
+       ],
+       [
+        "USA",
+        "Surveyor 1",
+        "1966",
+        "first of a series of {32} robotic spacecraft"
+       ],
+       [
+        "USA",
+        "Apollo 11",
+        "{33}",
+        "first humans on the moon"
+       ],
+       [
+        "China",
+        "Yutu-2",
+        "2019",
+        "landed on the {34} side"
+       ],
+       [
+        "Russia",
+        "Luna 25",
+        "2023",
+        "believed to have {35}"
+       ],
+       [
+        "India",
+        "Chandrayaan-3",
+        "2023",
+        "India's {36} attempt"
+       ],
+       [
+        "Japan",
+        "SLIM",
+        "2024",
+        "landed {37}"
+       ]
+      ]
+     },
+     "questions": [
+      {
+       "n": 31,
+       "prompt": "",
+       "answer": [
+        "photographic"
+       ],
+       "evidence": "It was also the first to send \"photographic data\" from the moon's surface to Earth."
+      },
+      {
+       "n": 32,
+       "prompt": "",
+       "answer": [
+        "7",
+        "seven"
+       ],
+       "evidence": "the first of a series of seven robotic spacecraft sent to the moon"
+      },
+      {
+       "n": 33,
+       "prompt": "",
+       "answer": [
+        "1969"
+       ],
+       "evidence": "In 1969, NASA successfully landed Apollo 11 astronauts"
+      },
+      {
+       "n": 34,
+       "prompt": "",
+       "answer": [
+        "far"
+       ],
+       "evidence": "this time touching down on the moon's unexplored far side"
+      },
+      {
+       "n": 35,
+       "prompt": "",
+       "answer": [
+        "crashed",
+        "crash-landed"
+       ],
+       "evidence": "it is believed to have crash landed on the moon's surface"
+      },
+      {
+       "n": 36,
+       "prompt": "",
+       "answer": [
+        "second",
+        "2nd"
+       ],
+       "evidence": "India made its second attempt in 2023"
+      },
+      {
+       "n": 37,
+       "prompt": "",
+       "answer": [
+        "upside-down",
+        "upside down"
+       ],
+       "evidence": "But the SLIM spacecraft landed upside down."
+      }
+     ]
+    },
+    {
+     "id": "RL06-4b",
+     "type": "short_answer",
+     "instructions": "Answer the questions below.",
+     "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+     "questions": [
+      {
+       "n": 38,
+       "prompt": "How many astronauts did the Apollo programme send to explore the moon?",
+       "answer": [
+        "12",
+        "twelve"
+       ],
+       "evidence": "The U.S. Apollo program sent 12 astronauts to explore the moon over six missions."
+      },
+      {
+       "n": 39,
+       "prompt": "How much lunar material did China's 2020 mission bring back?",
+       "answer": [
+        "1.7 kilograms",
+        "1.7 kg",
+        "1.7"
+       ],
+       "evidence": "The mission returned about 1.7 kilograms of lunar material"
+      },
+      {
+       "n": 40,
+       "prompt": "By what year does China aim to land astronauts on the moon?",
+       "answer": [
+        "2030"
+       ],
+       "evidence": "China has said it aims to land its astronauts on the moon by 2030."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

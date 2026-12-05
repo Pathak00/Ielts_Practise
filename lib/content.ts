@@ -1,7 +1,7 @@
 import "server-only";
 import fs from "fs";
 import path from "path";
-import type { Passage, Task1, Task2, SpeakingP1, CueCard, DictationItem, VocabItem, OfficialSource, ReadingType } from "./content-schemas";
+import type { ReadingTestDef, ListeningTestDef, Passage, Task1, Task2, SpeakingP1, CueCard, DictationItem, VocabItem, OfficialSource, ReadingType } from "./content-schemas";
 
 export const CONTENT_DIR = path.join(process.cwd(), "content");
 
@@ -32,6 +32,9 @@ export const getSpeakingP1 = () => readJson<SpeakingP1[]>("speaking-part1.json",
 export const getCueCards = () => readJson<CueCard[]>("speaking-cuecards.json", []);
 export const getDictation = () => readJson<DictationItem[]>("dictation.json", []);
 export const getVocabBank = () => readDir<VocabItem>("vocab");
+export const getReadingTests = () => readJson<ReadingTestDef[]>("reading-tests.json", []);
+export const getListeningTests = () => readDir<ListeningTestDef>("listening");
+export const findListeningTest = (id: string) => getListeningTests().find((t) => t.id === id);
 export const getOfficialSources = () => readJson<OfficialSource[]>("official-sources.json", []);
 
 export function findPassage(id: string) {

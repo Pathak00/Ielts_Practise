@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { redirect } from "next/navigation";
-import { getPassages, passagesForType } from "@/lib/content";
+import { getPassages, passagesForType, getReadingTests } from "@/lib/content";
 import { accuracyByType, pickFresh, usedContentIds } from "@/lib/data";
 import { READING_TYPES, READING_TYPE_LABELS, type ReadingType } from "@/lib/content-schemas";
 import { PageHeader, ActionCard, More, Notice, SectionTitle } from "@/components/page";
@@ -9,13 +9,16 @@ export const dynamic = "force-dynamic";
 
 export default async function ReadingPage({ searchParams }: { searchParams: Promise<{ type?: string; go?: string }> }) {
   const sp = await searchParams;
+  const tests = getReadingTests();
+  const freshTest = pickFresh(tests);
+  if (sp.go === "test" && freshTest) redirect(`/reading/test/${freshTest.id}`);
   if (sp.type && (READING_TYPES as readonly string[]).includes(sp.type)) {
     const p = pickFresh(passagesForType(sp.type as ReadingType));
     if (p) redirect(`/reading/${p.id}?type=${sp.type}`);
   }
   const passages = getPassages();
   const fresh = pickFresh(passages);
-  if (sp.go && fresh) redirect(`/reading/${fresh.id}`);
+  if (sp.go === "1" && fresh) redirect(`/reading/${fresh.id}`);
   const acc = Object.fromEntries(accuracyByType("reading").map((r) => [r.qType, r]));
   const used = usedContentIds();
   const doneCount = passages.filter((p) => used.has(p.id)).length;
@@ -25,19 +28,38 @@ export default async function ReadingPage({ searchParams }: { searchParams: Prom
       <PageHeader title="Reading" subtitle="Practise on a screen laid out like the computer test: the passage on one side, the questions on the other." />
 
       <div className="grid gap-4 md:grid-cols-2">
-        {fresh && (
-          <ActionCard href={`/reading/${fresh.id}`} icon="⏱️" title="Timed passage" meta="20 min · about 13 questions" highlight cta="Start a passage">
-            One passage with mixed question types. Afterwards you see where each answer is in the text.
+        {freshTest && (
+          <ActionCard href={`/reading/test/${freshTest.id}`} icon="📖" title="Full Reading test" meta="60 min · 3 passages · ≈ 40 questions" highlight cta="Start a test">
+            Exactly like the computer exam: three passages, Part 1–3 tabs, one timer. Gives you a band.
           </ActionCard>
         )}
-        <ActionCard href="/official?section=reading" icon="🏅" title="Mark an official test" meta="60 min · 40 questions" cta="Enter answers">
-          Took a Cambridge or British Council practice test? Enter your answers here to get your real band.
-        </ActionCard>
+        {fresh && (
+          <ActionCard href={`/reading/${fresh.id}`} icon="⏱️" title="One passage" meta="20 min · about 13 questions" cta="Start a passage">
+            A shorter session with mixed question types. Afterwards you see where each answer is in the text.
+          </ActionCard>
+        )}
       </div>
 
       <Notice>
-        Practice passages show your % correct. Only official tests can predict your band, so treat the practice band as a rough guide.
+        All passages and questions are original, written in the official format. Bands use the official conversion table but are estimates.
       </Notice>
+
+      <section className="card">
+        <SectionTitle hint={`${tests.length} full tests · ${tests.filter((t) => used.has(t.id)).length} done`}>All full Reading tests</SectionTitle>
+        <ul className="grid gap-2 sm:grid-cols-2">
+          {tests.map((t) => (
+            <li key={t.id}>
+              <Link href={`/reading/test/${t.id}`} className="flex items-center justify-between gap-2 rounded-xl border border-slate-200 p-3 text-sm hover:border-indigo-300 hover:bg-indigo-50/40">
+                <span className="min-w-0">
+                  <span className="font-medium">{t.title}</span> {used.has(t.id) && <span className="tag-done ml-1">✓ done</span>}
+                  <span className="block truncate text-xs text-slate-500">{t.passages.map((id) => passages.find((p) => p.id === id)?.title).join(" · ")}</span>
+                </span>
+                <span className="shrink-0 font-semibold text-indigo-700">Start →</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </section>
 
       <section id="types" className="card scroll-mt-20">
         <SectionTitle hint="Tap a type to get a passage that tests it. Red means under 70% correct, so practise those first.">Practise one question type</SectionTitle>
@@ -83,6 +105,10 @@ export default async function ReadingPage({ searchParams }: { searchParams: Prom
           ))}
         </ul>
       </More>
+
+      <p className="text-center text-sm text-slate-500">
+        Finished everything here? Do a free official test online, then <Link className="font-semibold text-indigo-700 hover:underline" href="/official?section=reading">record its score</Link>.
+      </p>
     </div>
   );
 }

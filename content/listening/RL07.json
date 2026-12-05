@@ -1,0 +1,959 @@
+{
+ "id": "RL07",
+ "title": "Real Recordings Test 7",
+ "kind": "real",
+ "parts": [
+  {
+   "n": 1,
+   "title": "How Daylight Saving Time Affects Health",
+   "context": "A health report on how changing the clocks affects the body.",
+   "audio": {
+    "file": "RL07-1.mp3",
+    "remote": "https://voa-audio.voanews.eu/vle/2025/03/06/1a6a170d-7de0-4fbb-2d5a-08dd5c897904.mp3",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/how-daylight-savings-time-affects-health/8001173.html",
+    "license": "Public domain (Voice of America)",
+    "speed": 1.15
+   },
+   "speakers": [
+    {
+     "id": "N",
+     "name": "Caty Weaver",
+     "gender": "f",
+     "accent": "US"
+    }
+   ],
+   "script": [
+    {
+     "pause": 30
+    },
+    {
+     "s": "N",
+     "t": "Much of the United States \"springs forward\" on Sunday, March 9th, for daylight saving time. Worldwide, many other countries also observe daylight saving time, starting and ending on different dates."
+    },
+    {
+     "s": "N",
+     "t": "The time change can leave people tired and perhaps unhappy the next day. But it also might even harm health. Some studies have found an increase in heart attacks and strokes right after the March time change."
+    },
+    {
+     "s": "N",
+     "t": "However, there are ways to ease the effects of the time change, including getting more sunshine. The light helps reset your circadian rhythm for healthful sleep."
+    },
+    {
+     "s": "N",
+     "t": "When does daylight saving time start?"
+    },
+    {
+     "s": "N",
+     "t": "In the U.S., daylight saving time begins Sunday at 2:00 in the morning. The time change will reverse on November 2 when clocks \"fall back\" as daylight saving time ends."
+    },
+    {
+     "s": "N",
+     "t": "The state of Hawaii and most of the state of Arizona do not make the spring change. Those areas remain on standard time along with Puerto Rico, American Samoa, Guam and the U.S. Virgin Islands."
+    },
+    {
+     "s": "N",
+     "t": "Some people try to prepare for the change to daylight saving time by going to bed a little earlier two or three nights ahead. But with a third of American adults already not getting the suggested seven hours of nightly sleep, catching up can be difficult."
+    },
+    {
+     "s": "N",
+     "t": "The brain"
+    },
+    {
+     "s": "N",
+     "t": "The brain has a kind of clock that is set by exposure to sunlight and darkness. This clock, known as the circadian rhythm, is on a roughly 24-hour cycle. It governs when we become sleepy and when we are more wakeful. The rhythms change with age. This is one reason that early-to-rise young children turn into hard-to-wake teenagers."
+    },
+    {
+     "s": "N",
+     "t": "Morning light resets the rhythm. By evening, levels of a hormone called melatonin begin to increase, leading to tiredness. Too much light in the evening — that extra hour from daylight saving time — delays the melatonin increase. As a result, the cycle gets delayed."
+    },
+    {
+     "s": "N",
+     "t": "The circadian rhythm affects more than sleep. It also influences heart rate, blood pressure, hormone releases and other systems."
+    },
+    {
+     "s": "N",
+     "t": "Health effects"
+    },
+    {
+     "s": "N",
+     "t": "Sleep deprivation, or lack of sleep, is linked to heart disease, weight conditions, problems with thinking and remembering, and more."
+    },
+    {
+     "s": "N",
+     "t": "Deadly car crash numbers increase the first few days after the spring time change, a study of U.S. traffic deaths says. The risk of crashes is highest in the morning, it found. Researchers suggested sleep deprivation might be responsible."
+    },
+    {
+     "s": "N",
+     "t": "The time change also has a link to the heart. The American Heart Association points to studies that suggest an increase in heart attacks on the Monday after daylight saving time begins, and in strokes for two days afterward."
+    },
+    {
+     "s": "N",
+     "t": "Doctors already know that heart attacks, especially severe ones, are a bit more common on Mondays generally — and in the morning, when blood is more likely to clot."
+    },
+    {
+     "s": "N",
+     "t": "Researchers do not know why the time change would add to that Monday connection. But it is possible the sudden circadian change influences other issues such as high blood pressure in people already at risk."
+    },
+    {
+     "s": "N",
+     "t": "Prepare for daylight saving time"
+    },
+    {
+     "s": "N",
+     "t": "To prepare for daylight saving time, experts offer some advice. Slowly move bedtimes about 15 or 20 minutes earlier for several nights before the time change. Try to rise earlier the next morning, too. Go outside for early morning sunshine the first week of daylight saving time. This is another way to help reset your body's clock. Start daily activities, like dinner or exercise, a little earlier. This may help tell your body to start getting used to the new conditions, sleep experts suggest."
+    },
+    {
+     "s": "N",
+     "t": "Daytime sleeping, the drug caffeine and light from phones and other electronic devices can make an earlier bedtime even harder."
+    },
+    {
+     "s": "N",
+     "t": "End daylight saving time?"
+    },
+    {
+     "s": "N",
+     "t": "Americans have discussed ending daylight saving time. But so far, no official changes have been made."
+    },
+    {
+     "s": "N",
+     "t": "Health groups such as the American Medical Association and American Academy of Sleep Medicine believe it is time to end time changes. The groups suggest that staying with standard time year-round works better for human biology and sleep needs."
+    }
+   ],
+   "questionSets": [
+    {
+     "id": "RL07-1a",
+     "type": "note_completion",
+     "instructions": "Complete the notes below.",
+     "wordLimit": "ONE WORD AND/OR A NUMBER",
+     "summary": {
+      "title": "Daylight saving time",
+      "text": "- In the US it begins on Sunday at {1} in the morning.\n- It ends on November 2, when clocks \"fall back\".\n- Hawaii and most of {2} do not change their clocks.\n- A third of American adults get less than the suggested {3} hours of sleep.\n- The body clock is called the {4} rhythm and is reset by morning light.\n- In the evening, the hormone {5} makes us feel tired."
+     },
+     "questions": [
+      {
+       "n": 1,
+       "prompt": "",
+       "answer": [
+        "2",
+        "2:00",
+        "2.00",
+        "two"
+       ],
+       "evidence": "daylight saving time begins Sunday at 2:00 in the morning"
+      },
+      {
+       "n": 2,
+       "prompt": "",
+       "answer": [
+        "Arizona"
+       ],
+       "evidence": "The state of Hawaii and most of the state of Arizona do not make the spring change."
+      },
+      {
+       "n": 3,
+       "prompt": "",
+       "answer": [
+        "7",
+        "seven"
+       ],
+       "evidence": "not getting the suggested seven hours of nightly sleep"
+      },
+      {
+       "n": 4,
+       "prompt": "",
+       "answer": [
+        "circadian"
+       ],
+       "evidence": "This clock, known as the circadian rhythm"
+      },
+      {
+       "n": 5,
+       "prompt": "",
+       "answer": [
+        "melatonin"
+       ],
+       "evidence": "levels of a hormone called melatonin begin to increase"
+      }
+     ]
+    },
+    {
+     "id": "RL07-1b",
+     "type": "mcq_single",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "questions": [
+      {
+       "n": 6,
+       "prompt": "When is the risk of car crashes highest after the spring change?",
+       "options": [
+        {
+         "key": "A",
+         "text": "in the morning"
+        },
+        {
+         "key": "B",
+         "text": "in the evening"
+        },
+        {
+         "key": "C",
+         "text": "at weekends"
+        }
+       ],
+       "answer": [
+        "A"
+       ],
+       "evidence": "The risk of crashes is highest in the morning, it found."
+      },
+      {
+       "n": 7,
+       "prompt": "Studies suggest more heart attacks on",
+       "options": [
+        {
+         "key": "A",
+         "text": "the Sunday of the change."
+        },
+        {
+         "key": "B",
+         "text": "the Monday after the change."
+        },
+        {
+         "key": "C",
+         "text": "the whole following week."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "an increase in heart attacks on the Monday after daylight saving time begins"
+      },
+      {
+       "n": 8,
+       "prompt": "Experts suggest moving bedtime earlier by",
+       "options": [
+        {
+         "key": "A",
+         "text": "5 to 10 minutes."
+        },
+        {
+         "key": "B",
+         "text": "15 or 20 minutes."
+        },
+        {
+         "key": "C",
+         "text": "one hour."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "Slowly move bedtimes about 15 or 20 minutes earlier"
+      },
+      {
+       "n": 9,
+       "prompt": "Which of these can make an earlier bedtime harder?",
+       "options": [
+        {
+         "key": "A",
+         "text": "morning exercise"
+        },
+        {
+         "key": "B",
+         "text": "caffeine"
+        },
+        {
+         "key": "C",
+         "text": "eating dinner early"
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "Daytime sleeping, the drug caffeine and light from phones"
+      },
+      {
+       "n": 10,
+       "prompt": "What do health groups such as the American Medical Association recommend?",
+       "options": [
+        {
+         "key": "A",
+         "text": "permanent daylight saving time"
+        },
+        {
+         "key": "B",
+         "text": "standard time all year"
+        },
+        {
+         "key": "C",
+         "text": "changing clocks twice a year"
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "staying with standard time year-round works better for human biology"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "The Paradox Museum Miami Aims to Trick the Eye",
+   "context": "A report on a museum of optical illusions in Miami.",
+   "audio": {
+    "file": "RL07-2.mp3",
+    "remote": "https://voa-audio.voanews.eu/vle/2025/02/06/32c86d6c-e524-4e95-841f-edf5a7134713.mp3",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/the-paradox-museum-miami-aims-to-trick-the-eye-/7965013.html",
+    "license": "Public domain (Voice of America)",
+    "speed": 1.15
+   },
+   "speakers": [
+    {
+     "id": "N",
+     "name": "John Russell",
+     "gender": "m",
+     "accent": "US"
+    }
+   ],
+   "script": [
+    {
+     "pause": 30
+    },
+    {
+     "s": "N",
+     "t": "Paradox Museum Miami is a mixture of art, science, and fun."
+    },
+    {
+     "s": "N",
+     "t": "The 1,000-square-meter museum is housed in Miami's Wynwood arts and entertainment area. It has more than 70 public displays known as exhibits. Executive director Samantha Impellizeri says these exhibits challenge the imagination."
+    },
+    {
+     "s": "N",
+     "t": "She added that visitors can walk away from the experience with some really fun and interesting material for social media."
+    },
+    {
+     "s": "N",
+     "t": "Paradox Museum has more than ten locations throughout North America, Europe and Asia. The Miami location, which opened in 2022, was the first in North America."
+    },
+    {
+     "s": "N",
+     "t": "The term paradox is central to the museum and what visitors experience. A paradox is a situation or thing that has seemingly opposite or contradictory qualities."
+    },
+    {
+     "s": "N",
+     "t": "\"Each paradox is uniquely tied to its community,\" Impellizeri said. \"So as you walk throughout the experience, you'll notice different themes and art installations that directly reflect not only Miami but the Wynwood community specifically.\""
+    },
+    {
+     "s": "N",
+     "t": "Many of the displays at Paradox Museum suggest old carnival funhouses – buildings that had devices and rooms designed to surprise or amaze visitors."
+    },
+    {
+     "s": "N",
+     "t": "Examples include the mirror maze, the spinning tunnel, and the upside-down room. The difference is that Paradox Museum explains the math and science behind each illusion."
+    },
+    {
+     "s": "N",
+     "t": "\"We're a top field trip destination for pre-K all the way up through college students,\" Impellizeri said. She added that the museum has a large number of educational activities that students can do before, during, and after the visit."
+    },
+    {
+     "s": "N",
+     "t": "Like any museum, Paradox Museum plans to change its exhibits to keep visitors coming back."
+    },
+    {
+     "s": "N",
+     "t": "\"We're not going to be the same space in a year to three years from now,\" Impellizeri said."
+    },
+    {
+     "s": "N",
+     "t": "Paradox Museum Miami introduced a new Zero Gravity Room last fall. Visitors can turn their smart phone cameras on and attach their phones to a spinning holder. Then they step into a large, slowly moving room designed to look like the inside of a space station. The resulting video makes it look as though they are walking up the wall and ceiling inside a room unaffected by gravity."
+    },
+    {
+     "s": "N",
+     "t": "Paradox Museum is part of a movement towards so-called \"immersive art experiences.\" These kinds of art experiences often use technology to make the visitors feel like they are taking part in art rather than just looking at it."
+    },
+    {
+     "s": "N",
+     "t": "\"Immersive experiences around the world are increasing in popularity,\" Impellizeri noted."
+    },
+    {
+     "s": "N",
+     "t": "Immersive art experiences have opened all over the world during the past 10 years or so. Examples include a company called Meow Wolf with several locations in the western United States, as well as a Van Gogh exhibit that has been traveling through North America, Europe and Asia since 2017. Superblue Miami, which opened in 2021, is another example."
+    },
+    {
+     "s": "N",
+     "t": "Visitors generally take 60 to 90 minutes to make their way through Paradox Museum. Tickets normally cost $26 for adults and teenagers and $20 for children."
+    },
+    {
+     "s": "N",
+     "t": "Seventeen-year-old Facundo Ildarraz and his family came to Miami from Argentina. Ildarraz said his mother found Paradox Museum online. He said it turned out to be a great chance to take fun photos with his family."
+    },
+    {
+     "s": "N",
+     "t": "\"I've been laughing since I went inside,\" Ildarraz said. \"It's really amazing.\""
+    },
+    {
+     "s": "N",
+     "t": "Dennis Speigel is head of a business advisory company called International Theme Park Services, Inc. Speigel said immersive experiences are a natural progression of location-based entertainment. Location-based entertainment includes go-cart tracks, laser tag, paint ball, indoor skydiving, escape rooms and trampoline parks. These are activities that take visitors a few hours to go through."
+    },
+    {
+     "s": "N",
+     "t": "\"It's a lot of little things that we've had in the industry for years, heightened by our new technology…to make the experience new and something people haven't seen,\" Speigel said."
+    }
+   ],
+   "questionSets": [
+    {
+     "id": "RL07-2a",
+     "type": "form_completion",
+     "instructions": "Complete the notes below.",
+     "wordLimit": "ONE WORD AND/OR A NUMBER",
+     "summary": {
+      "title": "Paradox Museum Miami: visitor information",
+      "text": "Size: {11} square metres\nNumber of exhibits: more than {12}\nOpened: {13}\nTime needed for a visit: 60 to {14} minutes\nAdult ticket: ${15}\nChild ticket: ${16}"
+     },
+     "questions": [
+      {
+       "n": 11,
+       "prompt": "",
+       "answer": [
+        "1,000",
+        "1000"
+       ],
+       "evidence": "The 1,000-square-meter museum"
+      },
+      {
+       "n": 12,
+       "prompt": "",
+       "answer": [
+        "70",
+        "seventy"
+       ],
+       "evidence": "It has more than 70 public displays"
+      },
+      {
+       "n": 13,
+       "prompt": "",
+       "answer": [
+        "2022"
+       ],
+       "evidence": "The Miami location, which opened in 2022"
+      },
+      {
+       "n": 14,
+       "prompt": "",
+       "answer": [
+        "90",
+        "ninety"
+       ],
+       "evidence": "Visitors generally take 60 to 90 minutes"
+      },
+      {
+       "n": 15,
+       "prompt": "",
+       "answer": [
+        "26"
+       ],
+       "evidence": "Tickets normally cost $26 for adults and teenagers"
+      },
+      {
+       "n": 16,
+       "prompt": "",
+       "answer": [
+        "20",
+        "twenty"
+       ],
+       "evidence": "and $20 for children"
+      }
+     ]
+    },
+    {
+     "id": "RL07-2b",
+     "type": "mcq_single",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "questions": [
+      {
+       "n": 17,
+       "prompt": "How is the museum different from old carnival funhouses?",
+       "options": [
+        {
+         "key": "A",
+         "text": "It explains the science behind each illusion."
+        },
+        {
+         "key": "B",
+         "text": "It has no mirrors."
+        },
+        {
+         "key": "C",
+         "text": "It is only for children."
+        }
+       ],
+       "answer": [
+        "A"
+       ],
+       "evidence": "Paradox Museum explains the math and science behind each illusion"
+      },
+      {
+       "n": 18,
+       "prompt": "In the Zero Gravity Room, visitors",
+       "options": [
+        {
+         "key": "A",
+         "text": "wear a special suit."
+        },
+        {
+         "key": "B",
+         "text": "film themselves with a phone on a spinning holder."
+        },
+        {
+         "key": "C",
+         "text": "watch a film about space."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "Visitors can turn their smart phone cameras on and attach their phones to a spinning holder."
+      },
+      {
+       "n": 19,
+       "prompt": "Immersive art experiences make visitors feel that they",
+       "options": [
+        {
+         "key": "A",
+         "text": "are taking part in the art."
+        },
+        {
+         "key": "B",
+         "text": "are in a real museum."
+        },
+        {
+         "key": "C",
+         "text": "can buy the art."
+        }
+       ],
+       "answer": [
+        "A"
+       ],
+       "evidence": "make the visitors feel like they are taking part in art rather than just looking at it"
+      },
+      {
+       "n": 20,
+       "prompt": "Dennis Speigel says immersive experiences are",
+       "options": [
+        {
+         "key": "A",
+         "text": "a passing trend."
+        },
+        {
+         "key": "B",
+         "text": "a natural progression of location-based entertainment."
+        },
+        {
+         "key": "C",
+         "text": "too expensive for most families."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "immersive experiences are a natural progression of location-based entertainment"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "In Uganda, Cost of Attending School Keeps Children Home",
+   "context": "A report on how the cost of school keeps children at home in Uganda.",
+   "audio": {
+    "file": "RL07-3.mp3",
+    "remote": "https://voa-audio.voanews.eu/vle/2024/12/13/119982c8-b0fe-416b-b3ae-74453579113e.mp3",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/in-uganda-cost-of-attending-school-keeps-children-home/7899165.html",
+    "license": "Public domain (Voice of America)",
+    "speed": 1.15
+   },
+   "speakers": [
+    {
+     "id": "N",
+     "name": "Mario Ritter Jr.",
+     "gender": "m",
+     "accent": "US"
+    }
+   ],
+   "script": [
+    {
+     "pause": 30
+    },
+    {
+     "s": "N",
+     "t": "The World Bank said last year that 54 percent of adults in Africa south of the Sahara Desert ranked the issue of paying school costs higher than medical or other costs."
+    },
+    {
+     "s": "N",
+     "t": "The aid organization said school fees were the biggest financial worry for 40 percent of people in Uganda. In that country, a top government-supported school reportedly costs $700 for a three-month term. That is a lot of money in a country where yearly economic activity per person was $864 in 2023."
+    },
+    {
+     "s": "N",
+     "t": "World Bank information shows that African countries in the area also have the highest rates of children out of school in the world. Parents in Uganda report unpredictable increases in the cost of attending school, or tuition, as a cause of tension. Some critics are calling for laws to protect parents from exploitation."
+    },
+    {
+     "s": "N",
+     "t": "The Equal Opportunities Commission is a government agency that reports on the issues of inequality and discrimination. It released a report in September that called for punishment against government-supported schools that demand fees that are too high. It warned that arbitrarily raising fees can force children to drop out of school."
+    },
+    {
+     "s": "N",
+     "t": "The Uganda Bureau of Statistics says that children's attendance in early grades is about 68 percent. But the percentage falls to 22 percent for secondary school. The main reason given is financial difficulty."
+    },
+    {
+     "s": "N",
+     "t": "Uganda has a program of secondary education for all students. It was introduced in 2007. However, schools are not in good condition. The schools usually do not require tuition, but parents must pay for uniforms, textbooks and other costs."
+    },
+    {
+     "s": "N",
+     "t": "Private schools are more popular but also more costly. Spokesperson for the Ministry of Education Dennis Mugimba said the government is not interested in making rules about prices. Mugimba said setting private school fees is \"purely administrative and it is adjusted according to the business environment.\" But he said costs linked to \"capital development\" should not be the responsibility of parents."
+    },
+    {
+     "s": "N",
+     "t": "The number of private schools across Uganda has increased. The Associated Press (AP) reports that they are now a majority of the country's schools. But some people with ties to education say placing importance on the profitability of education as a business is worrying."
+    },
+    {
+     "s": "N",
+     "t": "Fagil Mandy is a former inspector of schools. Mandy said there should be standardized rules to make school fees predictable for everyone."
+    },
+    {
+     "s": "N",
+     "t": "It is normal for both private and government-supported schools to request money for many projects. These can include buying a bus or purchasing laboratory equipment."
+    },
+    {
+     "s": "N",
+     "t": "One student's story"
+    },
+    {
+     "s": "N",
+     "t": "Shalom Mirembe is a student who spoke to the AP. Her mother takes care of four children. Her father recently died."
+    },
+    {
+     "s": "N",
+     "t": "The school Mirembe attends near Kampala costs $300 per term. But her mother sends Mirembe to school without paying. She is depending on the mercy of officials."
+    },
+    {
+     "s": "N",
+     "t": "But Joanita Seguya, a teacher at Wampewo Ntakke Secondary, said schools are taking measures to bar students from school if their parents do not pay. Seguya said of the school's 2100 students, 400 are from families that struggle to pay fees."
+    },
+    {
+     "s": "N",
+     "t": "Twenty-year-old Mirembe is taking her final exams this year. At one point, school officials were going to bar her from school because her mother had failed to pay the fees. But when school administrators found out that her father had died recently, they permitted her to return. Some of her teachers attended the funeral."
+    },
+    {
+     "s": "N",
+     "t": "But other families are not so fortunate."
+    },
+    {
+     "s": "N",
+     "t": "Moses Serikomawa is jobless with seven children. He said paying $200 in school fees each term is too much when the family lacks food sometimes. But he added, \"The children still want to go back to school.\""
+    }
+   ],
+   "questionSets": [
+    {
+     "id": "RL07-3a",
+     "type": "sentence_completion",
+     "instructions": "Complete the sentences below.",
+     "wordLimit": "ONE WORD AND/OR A NUMBER",
+     "questions": [
+      {
+       "n": 21,
+       "prompt": "School fees were the biggest financial worry for ________ per cent of people in Uganda.",
+       "answer": [
+        "40",
+        "forty"
+       ],
+       "evidence": "school fees were the biggest financial worry for 40 percent of people in Uganda"
+      },
+      {
+       "n": 22,
+       "prompt": "A top government-supported school costs $________ for a three-month term.",
+       "answer": [
+        "700"
+       ],
+       "evidence": "costs $700 for a three-month term"
+      },
+      {
+       "n": 23,
+       "prompt": "Attendance falls from about 68 per cent in early grades to ________ per cent in secondary school.",
+       "answer": [
+        "22"
+       ],
+       "evidence": "But the percentage falls to 22 percent for secondary school."
+      },
+      {
+       "n": 24,
+       "prompt": "Uganda introduced secondary education for all students in ________.",
+       "answer": [
+        "2007"
+       ],
+       "evidence": "It was introduced in 2007."
+      },
+      {
+       "n": 25,
+       "prompt": "Even when there is no tuition, parents pay for uniforms and ________.",
+       "answer": [
+        "textbooks"
+       ],
+       "evidence": "parents must pay for uniforms, textbooks and other costs"
+      }
+     ]
+    },
+    {
+     "id": "RL07-3b",
+     "type": "matching",
+     "instructions": "What does each person say or do? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 26–30.",
+     "options": [
+      {
+       "key": "A",
+       "text": "says private school fees depend on the business environment"
+      },
+      {
+       "key": "B",
+       "text": "wants standard rules to make fees predictable"
+      },
+      {
+       "key": "C",
+       "text": "attends school without her fees being paid"
+      },
+      {
+       "key": "D",
+       "text": "says many students' families struggle to pay"
+      },
+      {
+       "key": "E",
+       "text": "cannot afford fees for his seven children"
+      },
+      {
+       "key": "F",
+       "text": "runs a charity that pays school fees"
+      },
+      {
+       "key": "G",
+       "text": "wants all private schools closed"
+      }
+     ],
+     "questions": [
+      {
+       "n": 26,
+       "prompt": "Dennis Mugimba",
+       "answer": [
+        "A"
+       ],
+       "evidence": "it is adjusted according to the business environment"
+      },
+      {
+       "n": 27,
+       "prompt": "Fagil Mandy",
+       "answer": [
+        "B"
+       ],
+       "evidence": "Mandy said there should be standardized rules to make school fees predictable for everyone."
+      },
+      {
+       "n": 28,
+       "prompt": "Shalom Mirembe",
+       "answer": [
+        "C"
+       ],
+       "evidence": "her mother sends Mirembe to school without paying"
+      },
+      {
+       "n": 29,
+       "prompt": "Joanita Seguya",
+       "answer": [
+        "D"
+       ],
+       "evidence": "400 are from families that struggle to pay fees"
+      },
+      {
+       "n": 30,
+       "prompt": "Moses Serikomawa",
+       "answer": [
+        "E"
+       ],
+       "evidence": "Moses Serikomawa is jobless with seven children."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Wilbur and Orville Wright: The First Airplane",
+   "context": "A history programme about the Wright brothers and the first aeroplane.",
+   "audio": {
+    "file": "RL07-4.mp3",
+    "remote": "https://voa-audio.voanews.eu/vle/2025/03/05/e897fcf6-3ce1-4da9-a5cf-08dd5afe0892.mp3",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/wilbur-and-orville-wright-the-first-airplane/7998765.html",
+    "license": "Public domain (Voice of America)",
+    "speed": 1.15
+   },
+   "speakers": [
+    {
+     "id": "N",
+     "name": "John Russell",
+     "gender": "m",
+     "accent": "US"
+    }
+   ],
+   "script": [
+    {
+     "pause": 30
+    },
+    {
+     "s": "N",
+     "t": "Wilbur and Orville Wright are the American inventors who made a small engine-powered flying machine. They proved that flight without the aid of gas-filled balloons was possible."
+    },
+    {
+     "s": "N",
+     "t": "Wilbur Wright was born in 1867 near Melville, Indiana. His brother Orville was born four years later in Dayton, Ohio."
+    },
+    {
+     "s": "N",
+     "t": "As they grew up, the Wright brothers experimented with mechanical things. Later, the Wright brothers began to design their own flying machine. They used ideas they had developed from earlier experiments with a toy helicopter, kites, the printing machine and bicycles."
+    },
+    {
+     "s": "N",
+     "t": "Soon, they needed a place to test their ideas about flight. The best place with the best wind conditions seemed to be a piece of sandy land in North Carolina along the coast of the Atlantic Ocean. It was called Kill Devil Hill, near the town of Kitty Hawk."
+    },
+    {
+     "s": "N",
+     "t": "The Wright brothers did many tests with gliders at Kitty Hawk. With these tests, they learned how to solve many problems."
+    },
+    {
+     "s": "N",
+     "t": "By the autumn of 1903, Wilbur and Orville had designed and built an airplane powered by a gasoline engine. The plane had wings 12 meters across. It weighed about 340 kilograms, including the pilot."
+    },
+    {
+     "s": "N",
+     "t": "On December 17th, 1903, they made the world's first flight in a machine that was heavier than air and powered by an engine. Orville flew the plane 36 meters. He was in the air for 12 seconds. The two brothers made three more flights that day."
+    },
+    {
+     "s": "N",
+     "t": "Four other men watched the Wright brothers' first flights. One of the men took pictures. Few newspapers, however, noted the event."
+    },
+    {
+     "s": "N",
+     "t": "It was almost five years before the Wright brothers became famous. In 1908, Wilbur went to France. He gave demonstration flights at heights of 90 meters. A French company agreed to begin making the Wright brothers' flying machine."
+    },
+    {
+     "s": "N",
+     "t": "Orville made successful flights in the United States at the time Wilbur was in France. The United States War Department agreed to buy a Wright brothers' plane. Wilbur and Orville suddenly became world heroes. But the brothers were not seeking fame. They returned to Dayton where they continued to improve their airplanes. They taught many others how to fly."
+    },
+    {
+     "s": "N",
+     "t": "Wilbur Wright died of typhoid fever in 1912. Orville Wright continued designing and inventing until he died many years later, in 1948."
+    },
+    {
+     "s": "N",
+     "t": "Today, the Wright brothers' first airplane is in the Air and Space Museum in Washington, D.C. Visitors to the museum can look at the Wright brothers' small plane. Then they can walk to another area and see space vehicles and a rock collected from the moon. The world has changed a lot since Wilbur and Orville Wright began the modern age of flight over one hundred years ago."
+    }
+   ],
+   "questionSets": [
+    {
+     "id": "RL07-4a",
+     "type": "note_completion",
+     "instructions": "Complete the notes below.",
+     "wordLimit": "ONE WORD AND/OR A NUMBER",
+     "summary": {
+      "title": "The Wright brothers",
+      "text": "# Early life\n- Wilbur was born in {31} in Indiana.\n- Their ideas came from experiments with a toy helicopter, kites, a printing machine and {32}.\n# Kitty Hawk\n- They chose a sandy place in North Carolina because of its {33} conditions.\n- They first tested {34} there.\n# The first plane (1903)\n- Powered by a {35} engine\n- Wings: 12 metres across; weight: about {36} kg\n- First flight: 36 metres in {37} seconds\n# Fame\n- In 1908, Wilbur gave demonstration flights in {38}.\n- Wilbur died of typhoid fever in {39}.\n- The first plane is now in the Air and {40} Museum in Washington, D.C."
+     },
+     "questions": [
+      {
+       "n": 31,
+       "prompt": "",
+       "answer": [
+        "1867"
+       ],
+       "evidence": "Wilbur Wright was born in 1867 near Melville, Indiana."
+      },
+      {
+       "n": 32,
+       "prompt": "",
+       "answer": [
+        "bicycles"
+       ],
+       "evidence": "a toy helicopter, kites, the printing machine and bicycles"
+      },
+      {
+       "n": 33,
+       "prompt": "",
+       "answer": [
+        "wind"
+       ],
+       "evidence": "The best place with the best wind conditions"
+      },
+      {
+       "n": 34,
+       "prompt": "",
+       "answer": [
+        "gliders"
+       ],
+       "evidence": "The Wright brothers did many tests with gliders at Kitty Hawk."
+      },
+      {
+       "n": 35,
+       "prompt": "",
+       "answer": [
+        "gasoline",
+        "petrol"
+       ],
+       "evidence": "an airplane powered by a gasoline engine"
+      },
+      {
+       "n": 36,
+       "prompt": "",
+       "answer": [
+        "340"
+       ],
+       "evidence": "It weighed about 340 kilograms, including the pilot."
+      },
+      {
+       "n": 37,
+       "prompt": "",
+       "answer": [
+        "12",
+        "twelve"
+       ],
+       "evidence": "He was in the air for 12 seconds."
+      },
+      {
+       "n": 38,
+       "prompt": "",
+       "answer": [
+        "France"
+       ],
+       "evidence": "In 1908, Wilbur went to France."
+      },
+      {
+       "n": 39,
+       "prompt": "",
+       "answer": [
+        "1912"
+       ],
+       "evidence": "Wilbur Wright died of typhoid fever in 1912."
+      },
+      {
+       "n": 40,
+       "prompt": "",
+       "answer": [
+        "Space"
+       ],
+       "evidence": "the Air and Space Museum in Washington, D.C."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

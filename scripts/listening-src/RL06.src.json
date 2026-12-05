@@ -1,0 +1,129 @@
+{
+  "id": "RL06",
+  "title": "Real Recordings Test 6",
+  "sections": [
+    {
+      "voa": "Experts Provide Tips",
+      "speaker": "Anna Matteo and John Russell", "gender": "f",
+      "context": "A health report with advice on avoiding eye problems from screens.",
+      "questionSets": [
+        {
+          "id": "RL06-1a", "type": "note_completion", "instructions": "Complete the notes below.", "wordLimit": "ONE WORD AND/OR A NUMBER",
+          "summary": { "title": "Screens and your eyes", "text": "- About 104 million working-age Americans spend more than {1} hours a day in front of screens.\n- Blue light has not been shown to cause {2} eye damage.\n- The focusing muscle becomes too tight, like holding a light {3} above your head.\n# The 20-20-20 rule\n- Every 20 minutes, look at something 20 feet (about {4} metres) away for 20 seconds.\n# Blinking\n- Normally: 18 to 22 times per minute\n- At a screen: only three to {5} times per minute\n# Desk set-up\n- Sit an {6} length away and look down at the screen." },
+          "questions": [
+            { "n": 1, "prompt": "", "answer": ["7", "seven"], "evidence": "spend more than seven hours a day in front of screens" },
+            { "n": 2, "prompt": "", "answer": ["permanent"], "evidence": "has not been shown to cause permanent eye damage" },
+            { "n": 3, "prompt": "", "answer": ["weight"], "evidence": "it's like picking up a light weight and trying to hold it over your head for hours" },
+            { "n": 4, "prompt": "", "answer": ["6", "six"], "evidence": "about 20 feet away (6 meters)" },
+            { "n": 5, "prompt": "", "answer": ["7", "seven"], "evidence": "people might close their eyes only three to seven times per minute" },
+            { "n": 6, "prompt": "", "answer": ["arm's", "arm"], "evidence": "Sitting an arm's length away from your screen" }
+          ]
+        },
+        {
+          "id": "RL06-1b", "type": "mcq_single", "instructions": "Choose the correct letter, A, B or C.",
+          "questions": [
+            { "n": 7, "prompt": "What does the American Academy of Ophthalmology say about blue light glasses?", "options": [{ "key": "A", "text": "They are not very effective." }, { "key": "B", "text": "They prevent eye disease." }, { "key": "C", "text": "They improve sleep." }], "answer": ["A"], "evidence": "several studies have found the glasses are not very effective" },
+            { "n": 8, "prompt": "What does the extra \"2\" in the 20-20-20-2 rule for children mean?", "options": [{ "key": "A", "text": "two hours of play outside every day" }, { "key": "B", "text": "two eye tests a year" }, { "key": "C", "text": "two hours of screen time at most" }], "answer": ["A"], "evidence": "The added \"2\" stands for 2 hours of play outside every day" },
+            { "n": 9, "prompt": "Ayesha Malik suggests watching shows on", "options": [{ "key": "A", "text": "a tablet." }, { "key": "B", "text": "a television." }, { "key": "C", "text": "a laptop." }], "answer": ["B"], "evidence": "anyone watching shows should do so on a television, instead of a tablet" },
+            { "n": 10, "prompt": "For better sleep, doctors suggest turning off screens", "options": [{ "key": "A", "text": "30 minutes before bed." }, { "key": "B", "text": "one to two hours before bed." }, { "key": "C", "text": "after 8 p.m." }], "answer": ["B"], "evidence": "turning off screens one to two hours before going to sleep" }
+          ]
+        }
+      ]
+    },
+    {
+      "voa": "Using Real Trees",
+      "speaker": "Anna Matteo", "gender": "f",
+      "context": "A report on architects who bring real trees into buildings.",
+      "questionSets": [
+        {
+          "id": "RL06-2a", "type": "matching", "instructions": "Which feature does each place have? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 11–15.",
+          "options": [
+            { "key": "A", "text": "a 12-storey atrium with many kinds of trees" },
+            { "key": "B", "text": "12-metre-tall palm trees" },
+            { "key": "C", "text": "an indoor forest with walking paths" },
+            { "key": "D", "text": "a 44-storey building with 800 trees" },
+            { "key": "E", "text": "low-income flats with trees on all sides" },
+            { "key": "F", "text": "a roof garden open to the public" },
+            { "key": "G", "text": "trees grown from seeds by residents" }
+          ],
+          "questions": [
+            { "n": 11, "prompt": "the Ford Foundation building, New York", "answer": ["A"], "evidence": "has a 12-story light-filled entrance area, or atrium" },
+            { "n": 12, "prompt": "Brookfield Place, New York", "answer": ["B"], "evidence": "a collection of 12-meter-tall Washingtonia palm trees" },
+            { "n": 13, "prompt": "Jewel Changi airport, Singapore", "answer": ["C"], "evidence": "The airport includes a 2.4-hectare indoor forest with walking paths." },
+            { "n": 14, "prompt": "Bosco Verticale, Milan", "answer": ["D"], "evidence": "a 44-story building with 800 trees and other greenery" },
+            { "n": 15, "prompt": "Trudo Vertical Forest, the Netherlands", "answer": ["E"], "evidence": "This is a low-income apartment building with trees growing on all sides." }
+          ]
+        },
+        {
+          "id": "RL06-2b", "type": "sentence_completion", "instructions": "Complete the sentences below.", "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+          "questions": [
+            { "n": 16, "prompt": "Jewel Changi airport has ________ trees from several countries.", "answer": ["2,500", "2500"], "evidence": "It has 2,500 trees native to nations including Madagascar, Australia, Malaysia and Indonesia." },
+            { "n": 17, "prompt": "Grant Kirkpatrick persuaded the owners to keep a cork oak that was ________ years old.", "answer": ["300"], "evidence": "a 300-year-old antique that should be featured rather than removed" },
+            { "n": 18, "prompt": "A black pine tree rises up from the ________.", "answer": ["driveway"], "evidence": "A black pine tree rises up from the driveway like a piece of natural art." },
+            { "n": 19, "prompt": "Planting a tree indoors needs at least ________ metres of soil.", "answer": ["1.2"], "evidence": "at least 1.2 meters of soil depth is needed" },
+            { "n": 20, "prompt": "After a fire in 2016, part of a burned manzanita tree was painted ________.", "answer": ["black"], "evidence": "The piece was painted black and placed inside the property." }
+          ]
+        }
+      ]
+    },
+    {
+      "voa": "Scientists with Disabilities",
+      "speaker": "Mario Ritter Jr. and Caty Weaver",
+      "context": "A report on scientists with disabilities and the barriers they face.",
+      "questionSets": [
+        {
+          "id": "RL06-3a", "type": "mcq_single", "instructions": "Choose the correct letter, A, B or C.",
+          "questions": [
+            { "n": 21, "prompt": "Anita Marshall's subject is", "options": [{ "key": "A", "text": "geology." }, { "key": "B", "text": "biology." }, { "key": "C", "text": "palaeontology." }], "answer": ["A"], "evidence": "Anita Marshall is a geologist with the University of Florida." },
+            { "n": 22, "prompt": "How did some people see Lost Lake if they could not get there?", "options": [{ "key": "A", "text": "through drone video" }, { "key": "B", "text": "using photographs from a book" }, { "key": "C", "text": "with virtual reality headsets" }], "answer": ["A"], "evidence": "Some attendees saw the surroundings on video taken by a drone." },
+            { "n": 23, "prompt": "Taormina Lepore says a problem is that many scientists", "options": [{ "key": "A", "text": "value one traditional way of working." }, { "key": "B", "text": "do not have enough funding." }, { "key": "C", "text": "avoid field trips." }], "answer": ["A"], "evidence": "many scientists seem to value a single, traditional way of doing their work" },
+            { "n": 24, "prompt": "What percentage of the science and technology workforce is disabled?", "options": [{ "key": "A", "text": "about 3%" }, { "key": "B", "text": "about 13%" }, { "key": "C", "text": "about 30%" }], "answer": ["A"], "evidence": "disabled people make up about three percent of the science, technology, engineering, and math workforce" },
+            { "n": 25, "prompt": "Why is it hard to improve older labs?", "options": [{ "key": "A", "text": "The law does not cover them." }, { "key": "B", "text": "Changes are costly and difficult." }, { "key": "C", "text": "Scientists do not want changes." }], "answer": ["B"], "evidence": "But making changes to older labs can be costly and difficult." },
+            { "n": 26, "prompt": "What problem did Alyssa Paparella find at a former school?", "options": [{ "key": "A", "text": "There were no ramps." }, { "key": "B", "text": "The doors had no buttons to open them." }, { "key": "C", "text": "The lifts did not work." }], "answer": ["B"], "evidence": "did not have the needed buttons to open the doors" }
+          ]
+        },
+        {
+          "id": "RL06-3b", "type": "mcq_multi", "instructions": "Choose TWO letters, A–E.",
+          "questions": [
+            { "n": 27, "prompt": "Which TWO reasons does Mark Leddy give for why disabled researchers are valuable?", "options": [{ "key": "A", "text": "their life experiences" }, { "key": "B", "text": "they cost less to employ" }, { "key": "C", "text": "their problem-solving skills" }, { "key": "D", "text": "they publish more papers" }, { "key": "E", "text": "they attract government money" }], "answer": ["A", "C"], "evidence": "researchers with disabilities are invaluable because of their life experiences" }
+          ]
+        },
+        {
+          "id": "RL06-3c", "type": "short_answer", "instructions": "Answer the questions below.", "wordLimit": "ONE WORD ONLY",
+          "questions": [
+            { "n": 29, "prompt": "What does Jennifer Piatek use to move around?", "answer": ["wheelchair"], "evidence": "She uses a wheelchair but was able to see through drone video." },
+            { "n": 30, "prompt": "Where did Marshall often have to wait on field trips as a student?", "answer": ["car"], "evidence": "she often had to wait in the car" }
+          ]
+        }
+      ]
+    },
+    {
+      "voa": "A Short History of Spacecraft",
+      "speaker": "Bryan Lynn",
+      "context": "A report on the history of landings on the moon.",
+      "questionSets": [
+        {
+          "id": "RL06-4a", "type": "table_completion", "instructions": "Complete the table below.", "wordLimit": "ONE WORD AND/OR A NUMBER",
+          "table": { "title": "Moon landings", "columns": ["Country", "Mission", "Year", "Notes"], "rows": [["Soviet Union", "Luna 9", "1966", "first soft landing; first to send {31} data"], ["USA", "Surveyor 1", "1966", "first of a series of {32} robotic spacecraft"], ["USA", "Apollo 11", "{33}", "first humans on the moon"], ["China", "Yutu-2", "2019", "landed on the {34} side"], ["Russia", "Luna 25", "2023", "believed to have {35}"], ["India", "Chandrayaan-3", "2023", "India's {36} attempt"], ["Japan", "SLIM", "2024", "landed {37}"]] },
+          "questions": [
+            { "n": 31, "prompt": "", "answer": ["photographic"], "evidence": "It was also the first to send \"photographic data\" from the moon's surface to Earth." },
+            { "n": 32, "prompt": "", "answer": ["7", "seven"], "evidence": "the first of a series of seven robotic spacecraft sent to the moon" },
+            { "n": 33, "prompt": "", "answer": ["1969"], "evidence": "In 1969, NASA successfully landed Apollo 11 astronauts" },
+            { "n": 34, "prompt": "", "answer": ["far"], "evidence": "this time touching down on the moon's unexplored far side" },
+            { "n": 35, "prompt": "", "answer": ["crashed", "crash-landed"], "evidence": "it is believed to have crash landed on the moon's surface" },
+            { "n": 36, "prompt": "", "answer": ["second", "2nd"], "evidence": "India made its second attempt in 2023" },
+            { "n": 37, "prompt": "", "answer": ["upside-down", "upside down"], "evidence": "But the SLIM spacecraft landed upside down." }
+          ]
+        },
+        {
+          "id": "RL06-4b", "type": "short_answer", "instructions": "Answer the questions below.", "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+          "questions": [
+            { "n": 38, "prompt": "How many astronauts did the Apollo programme send to explore the moon?", "answer": ["12", "twelve"], "evidence": "The U.S. Apollo program sent 12 astronauts to explore the moon over six missions." },
+            { "n": 39, "prompt": "How much lunar material did China's 2020 mission bring back?", "answer": ["1.7 kilograms", "1.7 kg", "1.7"], "evidence": "The mission returned about 1.7 kilograms of lunar material" },
+            { "n": 40, "prompt": "By what year does China aim to land astronauts on the moon?", "answer": ["2030"], "evidence": "China has said it aims to land its astronauts on the moon by 2030." }
+          ]
+        }
+      ]
+    }
+  ]
+}

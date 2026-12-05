@@ -1,0 +1,112 @@
+{
+  "id": "RL08",
+  "title": "Real Recordings Test 8",
+  "sections": [
+    {
+      "voa": "How Physical Therapists",
+      "speaker": "John Russell and Jill Robbins",
+      "context": "A health report on visiting a physical therapist to prevent problems.",
+      "questionSets": [
+        {
+          "id": "RL08-1a", "type": "note_completion", "instructions": "Complete the notes below.", "wordLimit": "ONE WORD AND/OR A NUMBER",
+          "summary": { "title": "Seeing a physical therapist", "text": "- Sharon Dunn calls physical therapists \"the best-kept {1} in health care\".\n- Gammon Earhart compares a check-up to visiting a {2}.\n- An exam may find problems with {3} or unusual movements.\n- In all {4} US states, you can see a therapist without a doctor's permission.\n- A yearly exam may not be covered by health {5}.\n- Cost in the Midwest: about ${6}" },
+          "questions": [
+            { "n": 1, "prompt": "", "answer": ["secret"], "evidence": "the best-kept secret in health care" },
+            { "n": 2, "prompt": "", "answer": ["dentist"], "evidence": "Earhart urges people to think about physical therapists just as they do dentists." },
+            { "n": 3, "prompt": "", "answer": ["posture", "postural"], "evidence": "Exams might uncover things like postural issues or unusual body movements." },
+            { "n": 4, "prompt": "", "answer": ["50", "fifty"], "evidence": "you can now visit a physical therapist in all 50 states" },
+            { "n": 5, "prompt": "", "answer": ["insurance"], "evidence": "a yearly exam might not be covered by a person's health insurance" },
+            { "n": 6, "prompt": "", "answer": ["150"], "evidence": "might cost around $150" }
+          ]
+        },
+        {
+          "id": "RL08-1b", "type": "mcq_single", "instructions": "Choose the correct letter, A, B or C.",
+          "questions": [
+            { "n": 7, "prompt": "Why does Earhart suggest examining children early?", "options": [{ "key": "A", "text": "to find sports that suit how their bodies are built" }, { "key": "B", "text": "to stop them doing sport" }, { "key": "C", "text": "to check their diet" }], "answer": ["A"], "evidence": "it might be useful to examine children early to see what sports or activities might be good for them" },
+            { "n": 8, "prompt": "Roger Herr says one risk of the fear of falling is that people", "options": [{ "key": "A", "text": "stop moving and lose fitness." }, { "key": "B", "text": "take too many medicines." }, { "key": "C", "text": "fall more often at night." }], "answer": ["A"], "evidence": "so you don't move and therefore you become more out of shape" },
+            { "n": 9, "prompt": "Which exercise does Herr recommend for all ages?", "options": [{ "key": "A", "text": "walking backwards" }, { "key": "B", "text": "getting up from the floor to standing" }, { "key": "C", "text": "lifting light weights" }], "answer": ["B"], "evidence": "getting up from a lying position on the floor to stand" },
+            { "n": 10, "prompt": "About how many physical therapy patients need help with problems linked to weight?", "options": [{ "key": "A", "text": "a quarter" }, { "key": "B", "text": "half" }, { "key": "C", "text": "three-quarters" }], "answer": ["B"], "evidence": "Earhart estimated about half of physical therapy patients seek help to deal with issues related to being overweight." }
+          ]
+        }
+      ]
+    },
+    {
+      "voa": "Japan",
+      "speaker": "Bryan Lynn",
+      "context": "A report on a city-like research centre built by Toyota.",
+      "questionSets": [
+        {
+          "id": "RL08-2a", "type": "table_completion", "instructions": "Complete the table below.", "wordLimit": "ONE WORD AND/OR A NUMBER",
+          "table": { "title": "Woven City", "columns": ["Feature", "Details"], "rows": [["Location", "near the city of {11}"], ["Built on the site of", "a closed car {12}"], ["Size of first phase", "about {13} square metres"], ["Building began", "{14}"], ["Buildings connected by", "{15} passageways"], ["Planned residents", "about {16} people, called \"weavers\""], ["Main energy source", "{17}"]] },
+          "questions": [
+            { "n": 11, "prompt": "", "answer": ["Susono"], "evidence": "It sits near the southern Japanese city of Susono." },
+            { "n": 12, "prompt": "", "answer": ["factory"], "evidence": "Woven City was built on the grounds of a closed Toyota automobile factory." },
+            { "n": 13, "prompt": "", "answer": ["47,000", "47000"], "evidence": "the project's first phase covers about 47,000 square meters" },
+            { "n": 14, "prompt": "", "answer": ["2021"], "evidence": "Building operations on Woven City began in 2021." },
+            { "n": 15, "prompt": "", "answer": ["underground"], "evidence": "All the buildings are connected by underground passageways." },
+            { "n": 16, "prompt": "", "answer": ["100"], "evidence": "officials plan on having about 100 people living there" },
+            { "n": 17, "prompt": "", "answer": ["hydrogen"], "evidence": "a push for hydrogen, the energy of choice in Woven City" }
+          ]
+        },
+        {
+          "id": "RL08-2b", "type": "mcq_single", "instructions": "Choose the correct letter, A, B or C.",
+          "questions": [
+            { "n": 18, "prompt": "Daisuke Toyoda describes Woven City as", "options": [{ "key": "A", "text": "a smart city." }, { "key": "B", "text": "a test course for mobility." }, { "key": "C", "text": "a tourist attraction." }], "answer": ["B"], "evidence": "\"a test course for mobility.\"" },
+            { "n": 19, "prompt": "What did reporters see during their visit?", "options": [{ "key": "A", "text": "coffee served from a self-driving bus" }, { "key": "B", "text": "families moving into homes" }, { "key": "C", "text": "robots collecting waste" }], "answer": ["A"], "evidence": "UCC was serving hot drinks from a self-driving bus" },
+            { "n": 20, "prompt": "What do Toyota officials expect about profits?", "options": [{ "key": "A", "text": "Profits will come quickly." }, { "key": "B", "text": "It will not make money for the first few years." }, { "key": "C", "text": "Partner companies will pay all costs." }], "answer": ["B"], "evidence": "Toyota officials have said they do not expect Woven City to make money, at least not for the first few years." }
+          ]
+        }
+      ]
+    },
+    {
+      "voa": "Students with Disabilities",
+      "speaker": "Mario Ritter Jr. and Jill Robbins",
+      "context": "A report on students with disabilities who use AI tools.",
+      "questionSets": [
+        {
+          "id": "RL08-3a", "type": "mcq_single", "instructions": "Choose the correct letter, A, B or C.",
+          "questions": [
+            { "n": 21, "prompt": "What does Alexis Reid say about students using AI?", "options": [{ "key": "A", "text": "It is a form of cheating." }, { "key": "B", "text": "It meets students where they are." }, { "key": "C", "text": "It should only be used at home." }], "answer": ["B"], "evidence": "We're meeting students where they are." },
+            { "n": 22, "prompt": "How long did Ben Snyder's outline take with AI?", "options": [{ "key": "A", "text": "15 minutes" }, { "key": "B", "text": "45 minutes" }, { "key": "C", "text": "an hour and a half" }], "answer": ["A"], "evidence": "He finished the work in 15 minutes." },
+            { "n": 23, "prompt": "What would Ben NOT use AI for?", "options": [{ "key": "A", "text": "explaining maths problems" }, { "key": "B", "text": "writing an outline" }, { "key": "C", "text": "writing the report itself" }], "answer": ["C"], "evidence": "But he said he would not use AI to write the report." },
+            { "n": 24, "prompt": "Paul Sanft thinks the biggest concern for people with disabilities is", "options": [{ "key": "A", "text": "cheating." }, { "key": "B", "text": "doing things they could not do before." }, { "key": "C", "text": "the cost of devices." }], "answer": ["B"], "evidence": "who are just trying to do something that they couldn't do before" },
+            { "n": 25, "prompt": "According to Venu Govindaraju, AI is weak at understanding children's", "options": [{ "key": "A", "text": "maths." }, { "key": "B", "text": "handwriting." }, { "key": "C", "text": "questions." }], "answer": ["B"], "evidence": "AI technology is not good at understanding children's handwriting either" }
+          ]
+        },
+        {
+          "id": "RL08-3b", "type": "sentence_completion", "instructions": "Complete the sentences below.", "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+          "questions": [
+            { "n": 26, "prompt": "Makenzie Gilkison is ________ years old.", "answer": ["14", "fourteen"], "evidence": "The 14-year-old from near Indianapolis" },
+            { "n": 27, "prompt": "She has a condition called ________, which makes reading difficult.", "answer": ["dyslexia"], "evidence": "has a condition called dyslexia" },
+            { "n": 28, "prompt": "She was named to the National Junior ________ Society.", "answer": ["Honor", "Honour"], "evidence": "Gilkison was named to the National Junior Honor Society" },
+            { "n": 29, "prompt": "She uses a chatbot and a word ________ program.", "answer": ["prediction"], "evidence": "a word prediction program and other tools that read for her" },
+            { "n": 30, "prompt": "In September, her school system started using chatbots for special education students in ________.", "answer": ["high school"], "evidence": "started using chatbots to help special education students in high school" }
+          ]
+        }
+      ]
+    },
+    {
+      "voa": "How to Lower Your Risk",
+      "speaker": "Jill Robbins", "gender": "f",
+      "context": "A health report on the risk of dementia and how to reduce it.",
+      "questionSets": [
+        {
+          "id": "RL08-4a", "type": "note_completion", "instructions": "Complete the notes below.", "wordLimit": "ONE WORD AND/OR A NUMBER",
+          "summary": { "title": "Dementia risk", "text": "# The new study\n- About one million Americans a year may develop dementia by {31}.\n- It was published in Nature {32}.\n- After age 55, the chance of dementia is up to {33} per cent.\n# What dementia is\n- A progressive loss of memory, {34} and other abilities\n- The most common form is {35}.\n# The data\n- About {36} older adults were followed from 1987 to 2020.\n- Average risk for women: {37} per cent\n- Only 4 per cent developed dementia between 55 and {38}.\n# Prevention\n- \"What's good for your {39} is good for your brain.\"\n- Use hearing aids to avoid social {40}." },
+          "questions": [
+            { "n": 31, "prompt": "", "answer": ["2060"], "evidence": "one million Americans will likely develop the disease each year by 2060" },
+            { "n": 32, "prompt": "", "answer": ["Medicine"], "evidence": "It recently appeared in the publication Nature Medicine." },
+            { "n": 33, "prompt": "", "answer": ["42"], "evidence": "people face up to a 42 percent chance of developing dementia" },
+            { "n": 34, "prompt": "", "answer": ["language"], "evidence": "a progressive loss of memory, language and other cognitive abilities" },
+            { "n": 35, "prompt": "", "answer": ["Alzheimer's", "Alzheimers"], "evidence": "Dementia has many forms, the most common being Alzheimer's." },
+            { "n": 36, "prompt": "", "answer": ["15,000", "15000"], "evidence": "about 15,000 older adults from 1987 until 2020" },
+            { "n": 37, "prompt": "", "answer": ["48"], "evidence": "the risk for dementia averaged 35 percent for men and 48 percent for women" },
+            { "n": 38, "prompt": "", "answer": ["75"], "evidence": "Only 4 percent of people developed dementia between the ages of 55 and 75." },
+            { "n": 39, "prompt": "", "answer": ["heart"], "evidence": "What's good for your heart is good for your brain." },
+            { "n": 40, "prompt": "", "answer": ["isolation"], "evidence": "which can create social isolation" }
+          ]
+        }
+      ]
+    }
+  ]
+}

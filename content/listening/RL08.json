@@ -1,0 +1,1020 @@
+{
+ "id": "RL08",
+ "title": "Real Recordings Test 8",
+ "kind": "real",
+ "parts": [
+  {
+   "n": 1,
+   "title": "How Physical Therapists Can Prevent Future Health Problems",
+   "context": "A health report on visiting a physical therapist to prevent problems.",
+   "audio": {
+    "file": "RL08-1.mp3",
+    "remote": "https://voa-audio.voanews.eu/vle/2025/01/02/3f137e5a-e66e-4026-bcd1-4d31293987e5.mp3",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/how-physical-therapists-can-prevent-future-health-problems/7921334.html",
+    "license": "Public domain (Voice of America)",
+    "speed": 1.15
+   },
+   "speakers": [
+    {
+     "id": "N",
+     "name": "John Russell and Jill Robbins",
+     "gender": "m",
+     "accent": "US"
+    }
+   ],
+   "script": [
+    {
+     "pause": 30
+    },
+    {
+     "s": "N",
+     "t": "Many of us might only seek out physical therapists if we are recovering from accidental injuries or surgery. However, medical experts say these specialists can also help prevent many health problems if they are seen on a regular basis."
+    },
+    {
+     "s": "N",
+     "t": "One leader in the industry, Sharon Dunn, even calls physical therapists \"the best-kept secret in health care.\" Dunn is the past president of the American Physical Therapy Association (APTA)."
+    },
+    {
+     "s": "N",
+     "t": "She recently told The Associated Press she thinks people need to look at physical therapists in a new way – as health practitioners who can help identify possible medical issues before they appear."
+    },
+    {
+     "s": "N",
+     "t": "Other health experts share this opinion. They include Roger Herr, the current president of the APTA, and Gammon Earhart of Washington University in St. Louis. They both shared Dunn's prevention message in separate discussions with the AP."
+    },
+    {
+     "s": "N",
+     "t": "Follow the example of dental care"
+    },
+    {
+     "s": "N",
+     "t": "Earhart urges people to think about physical therapists just as they do dentists. \"Even if you're not having any problem, you go in and have everything checked out.\" She noted that such examinations could help find and deal with problems early."
+    },
+    {
+     "s": "N",
+     "t": "For example, an exam could include a patient's health history and current health – things like physical activity, sleep, nutrition, and so on. This could be followed by a look at how a person is moving. Exams might uncover things like postural issues or unusual body movements."
+    },
+    {
+     "s": "N",
+     "t": "Herr is a big supporter of yearly wellness visits. He told the AP he believes physical therapists can be helpful for all kinds of people – the young, athletes, or anyone who wants to be as \"independent as possible.\""
+    },
+    {
+     "s": "N",
+     "t": "Think prevention"
+    },
+    {
+     "s": "N",
+     "t": "In the United States, you can now visit a physical therapist in all 50 states without needing permission from a doctor or surgeon."
+    },
+    {
+     "s": "N",
+     "t": "However, a yearly exam might not be covered by a person's health insurance. This could prevent some from seeking out care."
+    },
+    {
+     "s": "N",
+     "t": "Earhart estimated such a visit in areas across the U.S. Midwest might cost around $150. Herr suggested a cost of $200-$300 in more costly areas. But both experts said that in the long run, such exams might save money and can add healthy years."
+    },
+    {
+     "s": "N",
+     "t": "\"I think if people understood more that the way they move might be setting them up for a problem down the line, they'd be much more inclined to see a physical therapist,\" Earhart said."
+    },
+    {
+     "s": "N",
+     "t": "The hips for ballet — or not"
+    },
+    {
+     "s": "N",
+     "t": "We are all built differently. So, it might be useful to examine children early to see what sports or activities might be good for them. Physical therapists can carry out such early exams."
+    },
+    {
+     "s": "N",
+     "t": "Earhart said, \"If we screened kids as they were choosing sports and said this sport is probably not the right kind of stress for the way you are put together, it could save a lot pain and problems down the line.\" She added about children, \"Maybe they don't have the hips for ballet.\""
+    },
+    {
+     "s": "N",
+     "t": "Distance runners could also think this way. Some are built to avoid injuries despite running many kilometers while others are not. Exams by physical therapists could help identify future problems."
+    },
+    {
+     "s": "N",
+     "t": "Fear of falling and issues with weight"
+    },
+    {
+     "s": "N",
+     "t": "Another area where physical therapists can help is with fall prevention. Falling – and the fear of falling – can be major issues, especially for the aging population."
+    },
+    {
+     "s": "N",
+     "t": "\"You want to show people they can get back up if they fall,\" Herr said. \"And once they know they can do it, it gives them confidence and it can help reduce the fear of falling.\""
+    },
+    {
+     "s": "N",
+     "t": "He added, \"One of the risks of falling is that people don't do anything, so you don't move and therefore you become more out of shape...\""
+    },
+    {
+     "s": "N",
+     "t": "Herr said one example could be to introduce exercises involving \"floor to stand\" movements. These can help improve flexibility, strength, balance, coordination, and planning."
+    },
+    {
+     "s": "N",
+     "t": "\"It sounds simple getting up from a lying position on the floor to stand,\" Herr said. \"But it's a great exercise for all age groups.\""
+    },
+    {
+     "s": "N",
+     "t": "Earhart estimated about half of physical therapy patients seek help to deal with issues related to being overweight. \"The more weight somebody is carrying the higher the loads are on their joints,\" she said."
+    },
+    {
+     "s": "N",
+     "t": "Herr said he had watched extremely overweight patients successfully lose large amounts of weight. He noted that some of these individuals are motivated for a specific reason. But for others, it is not always that clear and easy."
+    },
+    {
+     "s": "N",
+     "t": "\"I have seen people change based on a milestone, like having a kid and they really want to be a good parent,\" Herr said. \"They want to be a fit parent, and the same thing with a grandparent. So that motivates people to engage because of a lifestyle change.\""
+    }
+   ],
+   "questionSets": [
+    {
+     "id": "RL08-1a",
+     "type": "note_completion",
+     "instructions": "Complete the notes below.",
+     "wordLimit": "ONE WORD AND/OR A NUMBER",
+     "summary": {
+      "title": "Seeing a physical therapist",
+      "text": "- Sharon Dunn calls physical therapists \"the best-kept {1} in health care\".\n- Gammon Earhart compares a check-up to visiting a {2}.\n- An exam may find problems with {3} or unusual movements.\n- In all {4} US states, you can see a therapist without a doctor's permission.\n- A yearly exam may not be covered by health {5}.\n- Cost in the Midwest: about ${6}"
+     },
+     "questions": [
+      {
+       "n": 1,
+       "prompt": "",
+       "answer": [
+        "secret"
+       ],
+       "evidence": "the best-kept secret in health care"
+      },
+      {
+       "n": 2,
+       "prompt": "",
+       "answer": [
+        "dentist"
+       ],
+       "evidence": "Earhart urges people to think about physical therapists just as they do dentists."
+      },
+      {
+       "n": 3,
+       "prompt": "",
+       "answer": [
+        "posture",
+        "postural"
+       ],
+       "evidence": "Exams might uncover things like postural issues or unusual body movements."
+      },
+      {
+       "n": 4,
+       "prompt": "",
+       "answer": [
+        "50",
+        "fifty"
+       ],
+       "evidence": "you can now visit a physical therapist in all 50 states"
+      },
+      {
+       "n": 5,
+       "prompt": "",
+       "answer": [
+        "insurance"
+       ],
+       "evidence": "a yearly exam might not be covered by a person's health insurance"
+      },
+      {
+       "n": 6,
+       "prompt": "",
+       "answer": [
+        "150"
+       ],
+       "evidence": "might cost around $150"
+      }
+     ]
+    },
+    {
+     "id": "RL08-1b",
+     "type": "mcq_single",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "questions": [
+      {
+       "n": 7,
+       "prompt": "Why does Earhart suggest examining children early?",
+       "options": [
+        {
+         "key": "A",
+         "text": "to find sports that suit how their bodies are built"
+        },
+        {
+         "key": "B",
+         "text": "to stop them doing sport"
+        },
+        {
+         "key": "C",
+         "text": "to check their diet"
+        }
+       ],
+       "answer": [
+        "A"
+       ],
+       "evidence": "it might be useful to examine children early to see what sports or activities might be good for them"
+      },
+      {
+       "n": 8,
+       "prompt": "Roger Herr says one risk of the fear of falling is that people",
+       "options": [
+        {
+         "key": "A",
+         "text": "stop moving and lose fitness."
+        },
+        {
+         "key": "B",
+         "text": "take too many medicines."
+        },
+        {
+         "key": "C",
+         "text": "fall more often at night."
+        }
+       ],
+       "answer": [
+        "A"
+       ],
+       "evidence": "so you don't move and therefore you become more out of shape"
+      },
+      {
+       "n": 9,
+       "prompt": "Which exercise does Herr recommend for all ages?",
+       "options": [
+        {
+         "key": "A",
+         "text": "walking backwards"
+        },
+        {
+         "key": "B",
+         "text": "getting up from the floor to standing"
+        },
+        {
+         "key": "C",
+         "text": "lifting light weights"
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "getting up from a lying position on the floor to stand"
+      },
+      {
+       "n": 10,
+       "prompt": "About how many physical therapy patients need help with problems linked to weight?",
+       "options": [
+        {
+         "key": "A",
+         "text": "a quarter"
+        },
+        {
+         "key": "B",
+         "text": "half"
+        },
+        {
+         "key": "C",
+         "text": "three-quarters"
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "Earhart estimated about half of physical therapy patients seek help to deal with issues related to being overweight."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Japan's Toyota Builds a City-like Center to Test Robotics, AI",
+   "context": "A report on a city-like research centre built by Toyota.",
+   "audio": {
+    "file": "RL08-2.mp3",
+    "remote": "https://voa-audio.voanews.eu/vle/2025/02/26/00908c01-d20e-4d12-0247-08dd4a817621.mp3",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/japan-s-toyota-builds-a-city-like-center-to-test-robotics-ai/7987758.html",
+    "license": "Public domain (Voice of America)",
+    "speed": 1.15
+   },
+   "speakers": [
+    {
+     "id": "N",
+     "name": "Bryan Lynn",
+     "gender": "m",
+     "accent": "US"
+    }
+   ],
+   "script": [
+    {
+     "pause": 30
+    },
+    {
+     "s": "N",
+     "t": "Japanese automaker Toyota says it is building a research center in a city-like setting to test robotics, artificial intelligence (AI) and autonomous vehicle technologies."
+    },
+    {
+     "s": "N",
+     "t": "Toyota recently announced it had completed the first part, or phase, of the center, called Woven City. It sits near the southern Japanese city of Susono. Company officials recently showed off the latest progress to reporters from the Associated Press."
+    },
+    {
+     "s": "N",
+     "t": "Daisuke Toyoda is an executive for Toyota who is helping lead the project. He told the AP that the center was not designed to be a \"smart city.\" However, it aims to carry out technology research and development and be \"a test course for mobility.\""
+    },
+    {
+     "s": "N",
+     "t": "The company said Woven City would serve as a \"Living Laboratory.\" It aims to test technology systems to support future changes in \"the movement of people, goods, information and energy.\""
+    },
+    {
+     "s": "N",
+     "t": "Toyoda said the center is meant to be a place where researchers and technology company officials can come together and share ideas. It will also seek to establish a community with a shared desire \"to co-create, develop and refine\" new technology products and services."
+    },
+    {
+     "s": "N",
+     "t": "Woven City was built on the grounds of a closed Toyota automobile factory. The automaker said the project's first phase covers about 47,000 square meters. When completed, it will spread out over 294,000 square meters."
+    },
+    {
+     "s": "N",
+     "t": "Building operations on Woven City began in 2021. All the buildings are connected by underground passageways. Among planned testing activities will include self-driving vehicles making waste pickups and completing deliveries around the area. Testing operations will center on how people living in cities can best interact with changing technologies."
+    },
+    {
+     "s": "N",
+     "t": "Currently, no one lives in Woven City. When it opens, officials plan on having about 100 people living there. They will be called \"weavers.\" These are workers employed by Toyota and its partner companies making other products."
+    },
+    {
+     "s": "N",
+     "t": "When AP reporters visited the area, Japanese coffee maker UCC was serving hot drinks from a self-driving bus. The bus was parked in an area surrounded by still-empty housing."
+    },
+    {
+     "s": "N",
+     "t": "Toyota has supported electric vehicle (EV) technology in the past. However, the company is currently involved in a push for hydrogen, the energy of choice in Woven City."
+    },
+    {
+     "s": "N",
+     "t": "Keisuke Konishi is an automobile expert at Japan's Quick Corporate Valuation Research Center. He told the AP Toyota has plans to expand into self-driving vehicle services to compete with Google's Waymo and other large companies."
+    },
+    {
+     "s": "N",
+     "t": "Konishi noted the company has the money for such development even if it means building up a completely new business. \"Toyota has the money to do all that,\" he said."
+    },
+    {
+     "s": "N",
+     "t": "Toyota officials have said they do not expect Woven City to make money, at least not for the first few years."
+    },
+    {
+     "s": "N",
+     "t": "Several other futuristic developments have been planned in other areas of the world over the years. They have included efforts in Toronto, Canada; Saudi Arabia; Abu Dhabi; and San Francisco, California. But those projects are either still being developed or have been canceled."
+    }
+   ],
+   "questionSets": [
+    {
+     "id": "RL08-2a",
+     "type": "table_completion",
+     "instructions": "Complete the table below.",
+     "wordLimit": "ONE WORD AND/OR A NUMBER",
+     "table": {
+      "title": "Woven City",
+      "columns": [
+       "Feature",
+       "Details"
+      ],
+      "rows": [
+       [
+        "Location",
+        "near the city of {11}"
+       ],
+       [
+        "Built on the site of",
+        "a closed car {12}"
+       ],
+       [
+        "Size of first phase",
+        "about {13} square metres"
+       ],
+       [
+        "Building began",
+        "{14}"
+       ],
+       [
+        "Buildings connected by",
+        "{15} passageways"
+       ],
+       [
+        "Planned residents",
+        "about {16} people, called \"weavers\""
+       ],
+       [
+        "Main energy source",
+        "{17}"
+       ]
+      ]
+     },
+     "questions": [
+      {
+       "n": 11,
+       "prompt": "",
+       "answer": [
+        "Susono"
+       ],
+       "evidence": "It sits near the southern Japanese city of Susono."
+      },
+      {
+       "n": 12,
+       "prompt": "",
+       "answer": [
+        "factory"
+       ],
+       "evidence": "Woven City was built on the grounds of a closed Toyota automobile factory."
+      },
+      {
+       "n": 13,
+       "prompt": "",
+       "answer": [
+        "47,000",
+        "47000"
+       ],
+       "evidence": "the project's first phase covers about 47,000 square meters"
+      },
+      {
+       "n": 14,
+       "prompt": "",
+       "answer": [
+        "2021"
+       ],
+       "evidence": "Building operations on Woven City began in 2021."
+      },
+      {
+       "n": 15,
+       "prompt": "",
+       "answer": [
+        "underground"
+       ],
+       "evidence": "All the buildings are connected by underground passageways."
+      },
+      {
+       "n": 16,
+       "prompt": "",
+       "answer": [
+        "100"
+       ],
+       "evidence": "officials plan on having about 100 people living there"
+      },
+      {
+       "n": 17,
+       "prompt": "",
+       "answer": [
+        "hydrogen"
+       ],
+       "evidence": "a push for hydrogen, the energy of choice in Woven City"
+      }
+     ]
+    },
+    {
+     "id": "RL08-2b",
+     "type": "mcq_single",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "questions": [
+      {
+       "n": 18,
+       "prompt": "Daisuke Toyoda describes Woven City as",
+       "options": [
+        {
+         "key": "A",
+         "text": "a smart city."
+        },
+        {
+         "key": "B",
+         "text": "a test course for mobility."
+        },
+        {
+         "key": "C",
+         "text": "a tourist attraction."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "\"a test course for mobility.\""
+      },
+      {
+       "n": 19,
+       "prompt": "What did reporters see during their visit?",
+       "options": [
+        {
+         "key": "A",
+         "text": "coffee served from a self-driving bus"
+        },
+        {
+         "key": "B",
+         "text": "families moving into homes"
+        },
+        {
+         "key": "C",
+         "text": "robots collecting waste"
+        }
+       ],
+       "answer": [
+        "A"
+       ],
+       "evidence": "UCC was serving hot drinks from a self-driving bus"
+      },
+      {
+       "n": 20,
+       "prompt": "What do Toyota officials expect about profits?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Profits will come quickly."
+        },
+        {
+         "key": "B",
+         "text": "It will not make money for the first few years."
+        },
+        {
+         "key": "C",
+         "text": "Partner companies will pay all costs."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "Toyota officials have said they do not expect Woven City to make money, at least not for the first few years."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Students with Disabilities Praise Assistive Technology Using AI",
+   "context": "A report on students with disabilities who use AI tools.",
+   "audio": {
+    "file": "RL08-3.mp3",
+    "remote": "https://voa-audio.voanews.eu/vle/2025/01/06/1c68a19c-d59b-4be0-9166-44773b33b387.mp3",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/students-with-disabilities-praise-assistive-technology-using-ai/7926297.html",
+    "license": "Public domain (Voice of America)",
+    "speed": 1.15
+   },
+   "speakers": [
+    {
+     "id": "N",
+     "name": "Mario Ritter Jr. and Jill Robbins",
+     "gender": "m",
+     "accent": "US"
+    }
+   ],
+   "script": [
+    {
+     "pause": 30
+    },
+    {
+     "s": "N",
+     "t": "Assistive technology involves special equipment and computer software that is meant to help people with disabilities."
+    },
+    {
+     "s": "N",
+     "t": "The latest assistive technology is being powered by artificial intelligence (AI), which might help many students who have difficulties with speaking, reading, writing, and working with language. Although many schools are struggling with how and where to use AI, some are welcoming AI applications for students with disabilities."
+    },
+    {
+     "s": "N",
+     "t": "The U.S. Education Department requires schools to provide assistive technology to students with disabilities under the Individuals with Disabilities Education Act, a U.S. federal law."
+    },
+    {
+     "s": "N",
+     "t": "The Education Department has told school officials they must consider whether students need tools like text-to-speech and alternative communication devices. New rules from the Department of Justice also require schools and other government organizations to make apps and online content available to people with disabilities."
+    },
+    {
+     "s": "N",
+     "t": "Concerns about assistive technology"
+    },
+    {
+     "s": "N",
+     "t": "However, there is concern about how to make sure that students using assistive technology are still learning."
+    },
+    {
+     "s": "N",
+     "t": "Students can use AI to organize thoughts into an outline, summarize complex reading material, or even translate the works of William Shakespeare into today's English. A computer can read materials aloud for students who have vision and reading problems. More and more, those voices produced by machine sound closer to human voices."
+    },
+    {
+     "s": "N",
+     "t": "Alexis Reid is an educational therapist in the Boston area who works with students with learning disabilities. Reid said, \"I'm seeing that a lot of students are kind of exploring on their own, almost feeling like they've found a cheat code in a video game.\""
+    },
+    {
+     "s": "N",
+     "t": "But Reid said it is far from cheating: \"We're meeting students where they are.\""
+    },
+    {
+     "s": "N",
+     "t": "Ben Snyder is a 14-year-old freshman from Larchmont, New York, who was recently told he has a learning disability. He has been increasingly using AI to help with homework. He sometimes uses AI to explain math problems."
+    },
+    {
+     "s": "N",
+     "t": "He likes a program called Question AI. One day, he asked the program to help him write an outline for a book report. He finished the work in 15 minutes. Usually, it would have taken him an hour and a half to create the same outline. But he said he would not use AI to write the report. \"That's just cheating,\" Ben said."
+    },
+    {
+     "s": "N",
+     "t": "Paul Sanft is director of a Minnesota-based center where families can use assistive technology tools and borrow devices. He knows some people will use the technology to do the work they should be doing by themselves. \"That's always going to happen,\" Sanft said. \"But I don't think that's the biggest concern with people with disabilities, who are just trying to do something that they couldn't do before.\""
+    },
+    {
+     "s": "N",
+     "t": "The U.S. National Science Foundation is providing financial support for AI research and development. One group receiving support is called the National AI Institute for Exceptional Education and is linked to the University of Buffalo in New York state. It is developing tools to help children with speech and language disabilities."
+    },
+    {
+     "s": "N",
+     "t": "Venu Govindaraju is the director of the institute. He said speech-to-text technology is not as good at understanding children's voices, particularly if there is a speech problem. He said AI technology is not good at understanding children's handwriting either."
+    },
+    {
+     "s": "N",
+     "t": "The case of Makenzie Gilkison"
+    },
+    {
+     "s": "N",
+     "t": "Makenzie Gilkison had trouble spelling words. The 14-year-old from near Indianapolis, Indiana, has a condition called dyslexia. It makes reading difficult. \"I just assumed I was stupid,\" she said, thinking of her early grade school years."
+    },
+    {
+     "s": "N",
+     "t": "Last year, Gilkison was named to the National Junior Honor Society, an organization that supports leadership and academic success among middle school students. She said she improved her school performance by using a special AI-powered chatbot, a word prediction program and other tools that read for her."
+    },
+    {
+     "s": "N",
+     "t": "\"I would have just probably given up if I didn't have them,\" she said."
+    },
+    {
+     "s": "N",
+     "t": "In September, Makenzie's school system started using chatbots to help special education students in high school. She said teachers sometimes struggled to provide students with the help they needed. The students were happy when they heard about the program. Until recently, students needed to wait for someone to help them, unable to move ahead on their own."
+    },
+    {
+     "s": "N",
+     "t": "\"Now we don't need to wait anymore,\" she said."
+    }
+   ],
+   "questionSets": [
+    {
+     "id": "RL08-3a",
+     "type": "mcq_single",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "questions": [
+      {
+       "n": 21,
+       "prompt": "What does Alexis Reid say about students using AI?",
+       "options": [
+        {
+         "key": "A",
+         "text": "It is a form of cheating."
+        },
+        {
+         "key": "B",
+         "text": "It meets students where they are."
+        },
+        {
+         "key": "C",
+         "text": "It should only be used at home."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "We're meeting students where they are."
+      },
+      {
+       "n": 22,
+       "prompt": "How long did Ben Snyder's outline take with AI?",
+       "options": [
+        {
+         "key": "A",
+         "text": "15 minutes"
+        },
+        {
+         "key": "B",
+         "text": "45 minutes"
+        },
+        {
+         "key": "C",
+         "text": "an hour and a half"
+        }
+       ],
+       "answer": [
+        "A"
+       ],
+       "evidence": "He finished the work in 15 minutes."
+      },
+      {
+       "n": 23,
+       "prompt": "What would Ben NOT use AI for?",
+       "options": [
+        {
+         "key": "A",
+         "text": "explaining maths problems"
+        },
+        {
+         "key": "B",
+         "text": "writing an outline"
+        },
+        {
+         "key": "C",
+         "text": "writing the report itself"
+        }
+       ],
+       "answer": [
+        "C"
+       ],
+       "evidence": "But he said he would not use AI to write the report."
+      },
+      {
+       "n": 24,
+       "prompt": "Paul Sanft thinks the biggest concern for people with disabilities is",
+       "options": [
+        {
+         "key": "A",
+         "text": "cheating."
+        },
+        {
+         "key": "B",
+         "text": "doing things they could not do before."
+        },
+        {
+         "key": "C",
+         "text": "the cost of devices."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "who are just trying to do something that they couldn't do before"
+      },
+      {
+       "n": 25,
+       "prompt": "According to Venu Govindaraju, AI is weak at understanding children's",
+       "options": [
+        {
+         "key": "A",
+         "text": "maths."
+        },
+        {
+         "key": "B",
+         "text": "handwriting."
+        },
+        {
+         "key": "C",
+         "text": "questions."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "AI technology is not good at understanding children's handwriting either"
+      }
+     ]
+    },
+    {
+     "id": "RL08-3b",
+     "type": "sentence_completion",
+     "instructions": "Complete the sentences below.",
+     "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+     "questions": [
+      {
+       "n": 26,
+       "prompt": "Makenzie Gilkison is ________ years old.",
+       "answer": [
+        "14",
+        "fourteen"
+       ],
+       "evidence": "The 14-year-old from near Indianapolis"
+      },
+      {
+       "n": 27,
+       "prompt": "She has a condition called ________, which makes reading difficult.",
+       "answer": [
+        "dyslexia"
+       ],
+       "evidence": "has a condition called dyslexia"
+      },
+      {
+       "n": 28,
+       "prompt": "She was named to the National Junior ________ Society.",
+       "answer": [
+        "Honor",
+        "Honour"
+       ],
+       "evidence": "Gilkison was named to the National Junior Honor Society"
+      },
+      {
+       "n": 29,
+       "prompt": "She uses a chatbot and a word ________ program.",
+       "answer": [
+        "prediction"
+       ],
+       "evidence": "a word prediction program and other tools that read for her"
+      },
+      {
+       "n": 30,
+       "prompt": "In September, her school system started using chatbots for special education students in ________.",
+       "answer": [
+        "high school"
+       ],
+       "evidence": "started using chatbots to help special education students in high school"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "How to Lower Your Risk of Dementia Starting in Middle Age",
+   "context": "A health report on the risk of dementia and how to reduce it.",
+   "audio": {
+    "file": "RL08-4.mp3",
+    "remote": "https://voa-audio.voanews.eu/vle/2025/01/15/fefd9305-fec3-4dad-a30a-d51dca848dba.mp3",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/how-to-lower-your-risk-of-dementia-starting-in-middle-age/7937612.html",
+    "license": "Public domain (Voice of America)",
+    "speed": 1.15
+   },
+   "speakers": [
+    {
+     "id": "N",
+     "name": "Jill Robbins",
+     "gender": "f",
+     "accent": "US"
+    }
+   ],
+   "script": [
+    {
+     "pause": 30
+    },
+    {
+     "s": "N",
+     "t": "New research suggests the risk of Americans developing dementia over a lifetime may be much higher than once thought. A new study predicts about one million Americans will likely develop the disease each year by 2060. That is about twice the number of people estimated in earlier studies."
+    },
+    {
+     "s": "N",
+     "t": "The new finding is based on a large study involving a team from major U.S. medical centers and other research organizations. It recently appeared in the publication Nature Medicine. The study found that after age 55, people face up to a 42 percent chance of developing dementia, if they live long enough."
+    },
+    {
+     "s": "N",
+     "t": "The research showed the risk of dementia is highest after age 75. But the good news is that there are steps people can take to reduce the risks. One of them is controlling high blood pressure and other conditions, such as diabetes or being severely overweight, meaning obese. Health experts advise everyone, even those in middle age, to take steps to avoid such problems."
+    },
+    {
+     "s": "N",
+     "t": "Dr. Josef Coresh of NYU Langone Health was a lead writer of the study. He told The Associated Press, \"All of our research suggests what you do in midlife really matters.\""
+    },
+    {
+     "s": "N",
+     "t": "What is Dementia?"
+    },
+    {
+     "s": "N",
+     "t": "It can be quite common for older people to take longer to remember a name or where they placed certain objects. But research on dementia suggests it is not a normal part of aging. Rather, the disease is a progressive loss of memory, language and other cognitive abilities over time. Getting older is currently the biggest risk and the U.S. population is aging at a fast rate."
+    },
+    {
+     "s": "N",
+     "t": "Dementia has many forms, the most common being Alzheimer's. Because the disease is linked to silent changes in the brain, signs or symptoms of dementia might not start showing until many years later. Other kinds include vascular dementia, when heart disease or small strokes limit blood flow to the brain. Many people also have mixed causes, meaning vascular problems could worsen existing dementia."
+    },
+    {
+     "s": "N",
+     "t": "Dr. James Galvin is an Alzheimer's specialist at the University of Miami. He noted that aging by itself is \"not a guarantee that someone will develop dementia.\" Galvin was not involved in the new study. But he said the latest findings on that support previous research."
+    },
+    {
+     "s": "N",
+     "t": "Dementia risk by age"
+    },
+    {
+     "s": "N",
+     "t": "Earlier studies estimated about 14 percent of men and 23 percent of women would develop some form of dementia during their lifetime. Since women live longer than men, they are more likely to get it."
+    },
+    {
+     "s": "N",
+     "t": "But the latest research examined more recent data from a U.S. study that followed the heart health and cognitive abilities of about 15,000 older adults from 1987 until 2020. In that group, the risk for dementia averaged 35 percent for men and 48 percent for women."
+    },
+    {
+     "s": "N",
+     "t": "One reason for the different rates is that the group of people studied lived longer. The study shows how the risk changes with additional years of life. Only 4 percent of people developed dementia between the ages of 55 and 75. Coresh describes this difference as an important 20-year window for protecting brain health. For people surviving common health threats until 75, the dementia risk then jumped — to 20 percent by age 85 and 42 percent between the ages of 85 and 95."
+    },
+    {
+     "s": "N",
+     "t": "Black Americans had a slightly higher risk, 44 percent, than white individuals at 41 percent."
+    },
+    {
+     "s": "N",
+     "t": "Ways to help lower dementia risk"
+    },
+    {
+     "s": "N",
+     "t": "There are some health risks people cannot control. Besides age, people can inherit a gene version, or variant, called APOE4. This can raise the risk of getting Alzheimer's later in life."
+    },
+    {
+     "s": "N",
+     "t": "But medical researchers have identified some things people can do to delay, or possibly even prevent developing dementia. The University of Miami's Galvin advises people to exercise, avoid obesity and control blood pressure. He noted that, \"What's good for your heart is good for your brain.\""
+    },
+    {
+     "s": "N",
+     "t": "Stay socially and cognitively active, too, Galvin said. He urges people to try hearing aids if age brings hearing loss, which can create social isolation. He added, \"There are things that we have control over, and those things I think would be really, really important to build a better brain as we age.\""
+    }
+   ],
+   "questionSets": [
+    {
+     "id": "RL08-4a",
+     "type": "note_completion",
+     "instructions": "Complete the notes below.",
+     "wordLimit": "ONE WORD AND/OR A NUMBER",
+     "summary": {
+      "title": "Dementia risk",
+      "text": "# The new study\n- About one million Americans a year may develop dementia by {31}.\n- It was published in Nature {32}.\n- After age 55, the chance of dementia is up to {33} per cent.\n# What dementia is\n- A progressive loss of memory, {34} and other abilities\n- The most common form is {35}.\n# The data\n- About {36} older adults were followed from 1987 to 2020.\n- Average risk for women: {37} per cent\n- Only 4 per cent developed dementia between 55 and {38}.\n# Prevention\n- \"What's good for your {39} is good for your brain.\"\n- Use hearing aids to avoid social {40}."
+     },
+     "questions": [
+      {
+       "n": 31,
+       "prompt": "",
+       "answer": [
+        "2060"
+       ],
+       "evidence": "one million Americans will likely develop the disease each year by 2060"
+      },
+      {
+       "n": 32,
+       "prompt": "",
+       "answer": [
+        "Medicine"
+       ],
+       "evidence": "It recently appeared in the publication Nature Medicine."
+      },
+      {
+       "n": 33,
+       "prompt": "",
+       "answer": [
+        "42"
+       ],
+       "evidence": "people face up to a 42 percent chance of developing dementia"
+      },
+      {
+       "n": 34,
+       "prompt": "",
+       "answer": [
+        "language"
+       ],
+       "evidence": "a progressive loss of memory, language and other cognitive abilities"
+      },
+      {
+       "n": 35,
+       "prompt": "",
+       "answer": [
+        "Alzheimer's",
+        "Alzheimers"
+       ],
+       "evidence": "Dementia has many forms, the most common being Alzheimer's."
+      },
+      {
+       "n": 36,
+       "prompt": "",
+       "answer": [
+        "15,000",
+        "15000"
+       ],
+       "evidence": "about 15,000 older adults from 1987 until 2020"
+      },
+      {
+       "n": 37,
+       "prompt": "",
+       "answer": [
+        "48"
+       ],
+       "evidence": "the risk for dementia averaged 35 percent for men and 48 percent for women"
+      },
+      {
+       "n": 38,
+       "prompt": "",
+       "answer": [
+        "75"
+       ],
+       "evidence": "Only 4 percent of people developed dementia between the ages of 55 and 75."
+      },
+      {
+       "n": 39,
+       "prompt": "",
+       "answer": [
+        "heart"
+       ],
+       "evidence": "What's good for your heart is good for your brain."
+      },
+      {
+       "n": 40,
+       "prompt": "",
+       "answer": [
+        "isolation"
+       ],
+       "evidence": "which can create social isolation"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

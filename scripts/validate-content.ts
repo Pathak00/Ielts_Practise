@@ -3,7 +3,7 @@
 import fs from "fs";
 import path from "path";
 import { z } from "zod";
-import { CONTENT_FILES, Passage, VocabItem, READING_TYPES, OFFICIAL_TYPE_GROUP, T2_TYPES, T1_TYPES, type ReadingType } from "../lib/content-schemas";
+import { CONTENT_FILES, ListeningTestDef, Passage, VocabItem, READING_TYPES, OFFICIAL_TYPE_GROUP, T2_TYPES, T1_TYPES, type ReadingType } from "../lib/content-schemas";
 
 const ROOT = path.join(process.cwd(), "content");
 const errors: string[] = [];
@@ -37,6 +37,7 @@ fs.mkdirSync(path.join(ROOT, "schemas"), { recursive: true });
 const allSchemas: Record<string, z.ZodType> = {
   ...Object.fromEntries(Object.entries(CONTENT_FILES).map(([f, s]) => [f.replace(".json", ""), s])),
   "reading-passage": Passage,
+  "listening-test": ListeningTestDef,
   "vocab-items": z.array(VocabItem),
 };
 for (const [name, s] of Object.entries(allSchemas)) {
@@ -116,6 +117,65 @@ if (fs.existsSync(readingDir)) {
   }
 }
 
+// 3b. Full reading tests reference real passages
+const rtests = fs.existsSync(path.join(ROOT, "reading-tests.json")) ? (load(path.join(ROOT, "reading-tests.json")) as { id: string; passages: string[] }[]) : [];
+for (const t of rtests) for (const id of t.passages) if (!fs.existsSync(path.join(readingDir, `${id}.json`))) errors.push(`reading-tests ${t.id}: passage ${id} missing`);
+
+// 3c. Listening tests
+const listenDir = path.join(ROOT, "listening");
+let listeningTests = 0;
+const lTypes: Record<string, number> = {};
+if (fs.existsSync(listenDir)) {
+  for (const f of fs.readdirSync(listenDir).filter((x) => x.endsWith(".json")).sort()) {
+    const t = check(`listening/${f}`, ListeningTestDef, load(path.join(listenDir, f)));
+    if (!t) continue;
+    listeningTests++;
+    if (`${t.id}.json` !== f) errors.push(`listening/${f}: id ${t.id} doesn't match filename`);
+    const nums: number[] = [];
+    t.parts.forEach((part, pi) => {
+      if (part.n !== pi + 1) errors.push(`listening/${f}: part ${pi + 1} has n=${part.n}`);
+      const ids = new Set(part.speakers.map((s) => s.id));
+      const lines = part.script.filter((l): l is { s: string; t: string } => "s" in l);
+      for (const l of lines) if (!ids.has(l.s)) errors.push(`listening/${f} P${part.n}: unknown speaker ${l.s}`);
+      const words = lines.map((l) => l.t).join(" ").split(/\s+/).length;
+      if (words < 350) warnings.push(`listening/${f} P${part.n}: script only ${words} words`);
+      for (const set of part.questionSets) {
+        lTypes[set.type] = (lTypes[set.type] ?? 0) + 1;
+        const optionKeys = new Set([...(set.options ?? []).map((o) => o.key), ...(set.map?.spots ?? []).map((s) => s.key)]);
+        const gapText = [set.summary?.text ?? "", ...(set.table?.rows.flat() ?? []), ...(set.flow?.steps ?? [])].join(" ");
+        if (["form_completion", "note_completion", "summary_completion"].includes(set.type) && !set.summary) errors.push(`listening/${f} ${set.id}: needs summary text`);
+        if (set.type === "table_completion" && !set.table) errors.push(`listening/${f} ${set.id}: needs table`);
+        if (set.type === "flow_chart" && !set.flow) errors.push(`listening/${f} ${set.id}: needs flow`);
+        if (set.type === "map_plan_labelling" && !set.map) errors.push(`listening/${f} ${set.id}: needs map`);
+        if (set.type === "matching" && !set.options) errors.push(`listening/${f} ${set.id}: matching needs options`);
+        for (const q of set.questions) {
+          const span = set.type === "mcq_multi" ? q.answer.length : 1;
+          for (let i = 0; i < span; i++) nums.push(q.n + i);
+          const inLine = lines.some((l) => norm(l.t).includes(norm(q.evidence)));
+          if (!inLine) errors.push(`listening/${f} Q${q.n}: evidence not found in one script line → "${q.evidence.slice(0, 70)}"`);
+          if (["form_completion", "note_completion", "summary_completion", "table_completion", "flow_chart"].includes(set.type) && !gapText.includes(`{${q.n}}`)) errors.push(`listening/${f} Q${q.n}: gap {${q.n}} missing`);
+          if (["mcq_single", "mcq_multi"].includes(set.type)) {
+            const keys = new Set((q.options ?? set.options ?? []).map((o) => o.key));
+            if (!keys.size) errors.push(`listening/${f} Q${q.n}: needs options`);
+            for (const a of q.answer) if (!keys.has(a)) errors.push(`listening/${f} Q${q.n}: answer ${a} not an option`);
+          }
+          if (["matching", "map_plan_labelling"].includes(set.type)) for (const a of q.answer) if (!optionKeys.has(a)) errors.push(`listening/${f} Q${q.n}: answer ${a} not an option`);
+          if (set.wordLimit && !(set.options && set.options.length && set.type !== "map_plan_labelling")) {
+            const wl = set.wordLimit.toUpperCase();
+            const m = wl.match(/(ONE|TWO|THREE) WORDS?/);
+            const lim = (m ? { ONE: 1, TWO: 2, THREE: 3 }[m[1] as "ONE"] : 99) + (/NUMBER/.test(wl) ? 1 : 0);
+            for (const a of q.answer) for (const alt of a.split(" / ")) if (alt.replace(/\([^)]*\)/g, "").trim().split(/\s+/).length > lim && !/^[\d\s]+$/.test(alt)) errors.push(`listening/${f} Q${q.n}: answer "${alt}" exceeds word limit`);
+            const heard = norm(lines.map((l) => l.t).join(" "));
+            if (!q.answer.some((a) => heard.includes(norm(a.replace(/[()]/g, "")))) && !/\d/.test(q.answer[0])) warnings.push(`listening/${f} Q${q.n}: answer "${q.answer[0]}" not said verbatim`);
+          }
+        }
+      }
+    });
+    const sorted = [...nums].sort((a, b) => a - b);
+    if (sorted.length !== 40 || sorted.some((n, i) => n !== i + 1)) errors.push(`listening/${f}: questions must be numbered 1–40 exactly once (got ${sorted.length})`);
+  }
+}
+
 // 4. Vocab
 const vocabDir = path.join(ROOT, "vocab");
 let vocabCount = 0;
@@ -144,6 +204,8 @@ const targets: [string, number, number][] = [
   ["Writing Task 2 prompts", counts["writing-task2.json"] ?? 0, 30],
   ["Writing Task 1 visuals", counts["writing-task1.json"] ?? 0, 21],
   ["Reading passages", passages, 25],
+  ["Full Reading tests", rtests.length, 8],
+  ["Listening tests", listeningTests, 8],
   ["Speaking Part 1 topics", counts["speaking-part1.json"] ?? 0, 30],
   ["Speaking cue cards", counts["speaking-cuecards.json"] ?? 0, 40],
   ["Dictation items", counts["dictation.json"] ?? 0, 200],
@@ -157,6 +219,7 @@ for (const [n, have, want] of targets) {
 console.log("  Task 2 by type:", JSON.stringify(t2ByType));
 console.log("  Task 1 by type:", JSON.stringify(t1ByType));
 console.log("  Reading sets per official type:", JSON.stringify(grouped));
+console.log("  Listening sets by type:", JSON.stringify(lTypes));
 console.log("  Vocab by topic:", JSON.stringify(vocabByTopic));
 if (strict) for (const [g, n] of Object.entries(grouped)) if (n < 6) errors.push(`Reading type ${g}: only ${n} sets (need ≥ 6)`);
 

@@ -86,3 +86,16 @@ Choices made while building, so you can see (and change) them.
   - qwen2.5:3b scored 6.75 / 6.75 / 4.5, so it can't separate strong from average and isn't recommended.
   - No fixed offset is applied: three essays are too few to calibrate on. Users are told to compare against Claude while they still have it.
 - Handwriting transcription uses a vision-capable local model (gemma3:4b). This is untested on real handwriting, so the corrected-text step stays mandatory and typing the answer remains the fallback.
+
+## Everything inside the app (Listening and Reading tests)
+
+- The user could not practise Listening without going to other websites. The app now contains full tests.
+- **Real recordings, legally.** Official IELTS audio (Cambridge, British Council, IDP) is copyrighted, and the copies on free sites are mostly pirated, so it is not copied. Instead, Listening tests use **VOA Learning English** programmes. VOA is a US government broadcaster, so its work is public domain: the audio and transcripts may be reused. The questions are original, in the official IELTS formats.
+- **Limits, stated in the app.**
+  - The voices are American and mostly one presenter per section, with real interview clips.
+  - Learner programmes are read slowly, so the default speed is 1.15× (about IELTS pace).
+  - There are no Part 1-style form-filling phone calls in VOA, so 3 extra script-based tests (browser voices) cover forms, maps and bookings. They are in a collapsed "extra" section, because the user asked for real voices.
+- **Audio files are not in git.** `npm run fetch-audio` downloads them (about 2–3 MB each) into `public/listening-audio/` from the URLs stored in each test.
+- **Your own books.** The official-test page can play local audio files (object URLs, nothing uploaded), so a Cambridge book the user owns can be done inside the app and marked with its key.
+- **Full Reading tests.** These are three existing passages (`content/reading-tests.json`), renumbered 1–40 on the server (`shiftSet`). The 25 passages can't all be split into groups of exactly 40 marks, so some tests have 41–42 marks. The raw score is scaled to /40 before the official table is applied.
+- **Kinds.** Full in-app tests are saved as kind `test`. They count towards "Where you stand", labelled "full practice test" and *approx.* Single sections and passages stay `drill`.

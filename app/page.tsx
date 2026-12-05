@@ -95,7 +95,7 @@ export default function Dashboard() {
                     </span>
                   </div>
                   <div className="mt-2 text-2xl font-bold">{b ? formatBand(b.band) : "–"}</div>
-                  <div className="text-xs text-slate-500">{b ? `${isEst ? "estimate" : b.kind === "official" ? "official test" : "mock test"} · ${fmtDate(b.date.slice(0, 10))}` : "no score yet"}</div>
+                  <div className="text-xs text-slate-500">{b ? `${isEst ? "estimate" : b.kind === "official" ? "official test" : b.kind === "test" ? "full practice test" : "mock test"} · ${fmtDate(b.date.slice(0, 10))}` : "no score yet"}</div>
                 </div>
               );
             })}

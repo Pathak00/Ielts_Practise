@@ -1,0 +1,121 @@
+{
+  "id": "RL07",
+  "title": "Real Recordings Test 7",
+  "sections": [
+    {
+      "voa": "How Daylight Saving",
+      "speaker": "Caty Weaver", "gender": "f",
+      "context": "A health report on how changing the clocks affects the body.",
+      "questionSets": [
+        {
+          "id": "RL07-1a", "type": "note_completion", "instructions": "Complete the notes below.", "wordLimit": "ONE WORD AND/OR A NUMBER",
+          "summary": { "title": "Daylight saving time", "text": "- In the US it begins on Sunday at {1} in the morning.\n- It ends on November 2, when clocks \"fall back\".\n- Hawaii and most of {2} do not change their clocks.\n- A third of American adults get less than the suggested {3} hours of sleep.\n- The body clock is called the {4} rhythm and is reset by morning light.\n- In the evening, the hormone {5} makes us feel tired." },
+          "questions": [
+            { "n": 1, "prompt": "", "answer": ["2", "2:00", "2.00", "two"], "evidence": "daylight saving time begins Sunday at 2:00 in the morning" },
+            { "n": 2, "prompt": "", "answer": ["Arizona"], "evidence": "The state of Hawaii and most of the state of Arizona do not make the spring change." },
+            { "n": 3, "prompt": "", "answer": ["7", "seven"], "evidence": "not getting the suggested seven hours of nightly sleep" },
+            { "n": 4, "prompt": "", "answer": ["circadian"], "evidence": "This clock, known as the circadian rhythm" },
+            { "n": 5, "prompt": "", "answer": ["melatonin"], "evidence": "levels of a hormone called melatonin begin to increase" }
+          ]
+        },
+        {
+          "id": "RL07-1b", "type": "mcq_single", "instructions": "Choose the correct letter, A, B or C.",
+          "questions": [
+            { "n": 6, "prompt": "When is the risk of car crashes highest after the spring change?", "options": [{ "key": "A", "text": "in the morning" }, { "key": "B", "text": "in the evening" }, { "key": "C", "text": "at weekends" }], "answer": ["A"], "evidence": "The risk of crashes is highest in the morning, it found." },
+            { "n": 7, "prompt": "Studies suggest more heart attacks on", "options": [{ "key": "A", "text": "the Sunday of the change." }, { "key": "B", "text": "the Monday after the change." }, { "key": "C", "text": "the whole following week." }], "answer": ["B"], "evidence": "an increase in heart attacks on the Monday after daylight saving time begins" },
+            { "n": 8, "prompt": "Experts suggest moving bedtime earlier by", "options": [{ "key": "A", "text": "5 to 10 minutes." }, { "key": "B", "text": "15 or 20 minutes." }, { "key": "C", "text": "one hour." }], "answer": ["B"], "evidence": "Slowly move bedtimes about 15 or 20 minutes earlier" },
+            { "n": 9, "prompt": "Which of these can make an earlier bedtime harder?", "options": [{ "key": "A", "text": "morning exercise" }, { "key": "B", "text": "caffeine" }, { "key": "C", "text": "eating dinner early" }], "answer": ["B"], "evidence": "Daytime sleeping, the drug caffeine and light from phones" },
+            { "n": 10, "prompt": "What do health groups such as the American Medical Association recommend?", "options": [{ "key": "A", "text": "permanent daylight saving time" }, { "key": "B", "text": "standard time all year" }, { "key": "C", "text": "changing clocks twice a year" }], "answer": ["B"], "evidence": "staying with standard time year-round works better for human biology" }
+          ]
+        }
+      ]
+    },
+    {
+      "voa": "The Paradox Museum",
+      "speaker": "John Russell",
+      "context": "A report on a museum of optical illusions in Miami.",
+      "questionSets": [
+        {
+          "id": "RL07-2a", "type": "form_completion", "instructions": "Complete the notes below.", "wordLimit": "ONE WORD AND/OR A NUMBER",
+          "summary": { "title": "Paradox Museum Miami: visitor information", "text": "Size: {11} square metres\nNumber of exhibits: more than {12}\nOpened: {13}\nTime needed for a visit: 60 to {14} minutes\nAdult ticket: ${15}\nChild ticket: ${16}" },
+          "questions": [
+            { "n": 11, "prompt": "", "answer": ["1,000", "1000"], "evidence": "The 1,000-square-meter museum" },
+            { "n": 12, "prompt": "", "answer": ["70", "seventy"], "evidence": "It has more than 70 public displays" },
+            { "n": 13, "prompt": "", "answer": ["2022"], "evidence": "The Miami location, which opened in 2022" },
+            { "n": 14, "prompt": "", "answer": ["90", "ninety"], "evidence": "Visitors generally take 60 to 90 minutes" },
+            { "n": 15, "prompt": "", "answer": ["26"], "evidence": "Tickets normally cost $26 for adults and teenagers" },
+            { "n": 16, "prompt": "", "answer": ["20", "twenty"], "evidence": "and $20 for children" }
+          ]
+        },
+        {
+          "id": "RL07-2b", "type": "mcq_single", "instructions": "Choose the correct letter, A, B or C.",
+          "questions": [
+            { "n": 17, "prompt": "How is the museum different from old carnival funhouses?", "options": [{ "key": "A", "text": "It explains the science behind each illusion." }, { "key": "B", "text": "It has no mirrors." }, { "key": "C", "text": "It is only for children." }], "answer": ["A"], "evidence": "Paradox Museum explains the math and science behind each illusion" },
+            { "n": 18, "prompt": "In the Zero Gravity Room, visitors", "options": [{ "key": "A", "text": "wear a special suit." }, { "key": "B", "text": "film themselves with a phone on a spinning holder." }, { "key": "C", "text": "watch a film about space." }], "answer": ["B"], "evidence": "Visitors can turn their smart phone cameras on and attach their phones to a spinning holder." },
+            { "n": 19, "prompt": "Immersive art experiences make visitors feel that they", "options": [{ "key": "A", "text": "are taking part in the art." }, { "key": "B", "text": "are in a real museum." }, { "key": "C", "text": "can buy the art." }], "answer": ["A"], "evidence": "make the visitors feel like they are taking part in art rather than just looking at it" },
+            { "n": 20, "prompt": "Dennis Speigel says immersive experiences are", "options": [{ "key": "A", "text": "a passing trend." }, { "key": "B", "text": "a natural progression of location-based entertainment." }, { "key": "C", "text": "too expensive for most families." }], "answer": ["B"], "evidence": "immersive experiences are a natural progression of location-based entertainment" }
+          ]
+        }
+      ]
+    },
+    {
+      "voa": "In Uganda",
+      "speaker": "Mario Ritter Jr.",
+      "context": "A report on how the cost of school keeps children at home in Uganda.",
+      "questionSets": [
+        {
+          "id": "RL07-3a", "type": "sentence_completion", "instructions": "Complete the sentences below.", "wordLimit": "ONE WORD AND/OR A NUMBER",
+          "questions": [
+            { "n": 21, "prompt": "School fees were the biggest financial worry for ________ per cent of people in Uganda.", "answer": ["40", "forty"], "evidence": "school fees were the biggest financial worry for 40 percent of people in Uganda" },
+            { "n": 22, "prompt": "A top government-supported school costs $________ for a three-month term.", "answer": ["700"], "evidence": "costs $700 for a three-month term" },
+            { "n": 23, "prompt": "Attendance falls from about 68 per cent in early grades to ________ per cent in secondary school.", "answer": ["22"], "evidence": "But the percentage falls to 22 percent for secondary school." },
+            { "n": 24, "prompt": "Uganda introduced secondary education for all students in ________.", "answer": ["2007"], "evidence": "It was introduced in 2007." },
+            { "n": 25, "prompt": "Even when there is no tuition, parents pay for uniforms and ________.", "answer": ["textbooks"], "evidence": "parents must pay for uniforms, textbooks and other costs" }
+          ]
+        },
+        {
+          "id": "RL07-3b", "type": "matching", "instructions": "What does each person say or do? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 26–30.",
+          "options": [
+            { "key": "A", "text": "says private school fees depend on the business environment" },
+            { "key": "B", "text": "wants standard rules to make fees predictable" },
+            { "key": "C", "text": "attends school without her fees being paid" },
+            { "key": "D", "text": "says many students' families struggle to pay" },
+            { "key": "E", "text": "cannot afford fees for his seven children" },
+            { "key": "F", "text": "runs a charity that pays school fees" },
+            { "key": "G", "text": "wants all private schools closed" }
+          ],
+          "questions": [
+            { "n": 26, "prompt": "Dennis Mugimba", "answer": ["A"], "evidence": "it is adjusted according to the business environment" },
+            { "n": 27, "prompt": "Fagil Mandy", "answer": ["B"], "evidence": "Mandy said there should be standardized rules to make school fees predictable for everyone." },
+            { "n": 28, "prompt": "Shalom Mirembe", "answer": ["C"], "evidence": "her mother sends Mirembe to school without paying" },
+            { "n": 29, "prompt": "Joanita Seguya", "answer": ["D"], "evidence": "400 are from families that struggle to pay fees" },
+            { "n": 30, "prompt": "Moses Serikomawa", "answer": ["E"], "evidence": "Moses Serikomawa is jobless with seven children." }
+          ]
+        }
+      ]
+    },
+    {
+      "voa": "Wilbur and Orville",
+      "speaker": "John Russell",
+      "context": "A history programme about the Wright brothers and the first aeroplane.",
+      "questionSets": [
+        {
+          "id": "RL07-4a", "type": "note_completion", "instructions": "Complete the notes below.", "wordLimit": "ONE WORD AND/OR A NUMBER",
+          "summary": { "title": "The Wright brothers", "text": "# Early life\n- Wilbur was born in {31} in Indiana.\n- Their ideas came from experiments with a toy helicopter, kites, a printing machine and {32}.\n# Kitty Hawk\n- They chose a sandy place in North Carolina because of its {33} conditions.\n- They first tested {34} there.\n# The first plane (1903)\n- Powered by a {35} engine\n- Wings: 12 metres across; weight: about {36} kg\n- First flight: 36 metres in {37} seconds\n# Fame\n- In 1908, Wilbur gave demonstration flights in {38}.\n- Wilbur died of typhoid fever in {39}.\n- The first plane is now in the Air and {40} Museum in Washington, D.C." },
+          "questions": [
+            { "n": 31, "prompt": "", "answer": ["1867"], "evidence": "Wilbur Wright was born in 1867 near Melville, Indiana." },
+            { "n": 32, "prompt": "", "answer": ["bicycles"], "evidence": "a toy helicopter, kites, the printing machine and bicycles" },
+            { "n": 33, "prompt": "", "answer": ["wind"], "evidence": "The best place with the best wind conditions" },
+            { "n": 34, "prompt": "", "answer": ["gliders"], "evidence": "The Wright brothers did many tests with gliders at Kitty Hawk." },
+            { "n": 35, "prompt": "", "answer": ["gasoline", "petrol"], "evidence": "an airplane powered by a gasoline engine" },
+            { "n": 36, "prompt": "", "answer": ["340"], "evidence": "It weighed about 340 kilograms, including the pilot." },
+            { "n": 37, "prompt": "", "answer": ["12", "twelve"], "evidence": "He was in the air for 12 seconds." },
+            { "n": 38, "prompt": "", "answer": ["France"], "evidence": "In 1908, Wilbur went to France." },
+            { "n": 39, "prompt": "", "answer": ["1912"], "evidence": "Wilbur Wright died of typhoid fever in 1912." },
+            { "n": 40, "prompt": "", "answer": ["Space"], "evidence": "the Air and Space Museum in Washington, D.C." }
+          ]
+        }
+      ]
+    }
+  ]
+}

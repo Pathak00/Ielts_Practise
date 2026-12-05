@@ -13,7 +13,7 @@ export default function MockPage() {
       <PageHeader title="Mock tests" subtitle="A mock is a practice exam under real timing. Your results are compared with your last mock, so you can see what improved." />
       <div className="grid gap-4 md:grid-cols-2">
         <ActionCard post href="/mock/new?type=full" icon="🏁" title="Full mock exam" meta="about 2 h 45 min" highlight cta="Start full mock">
-          Official Listening, then official Reading, then Writing on paper, back to back like exam day. Gives your most reliable band.
+          Listening, then Reading, then Writing on paper, back to back like exam day. Everything runs inside the app.
         </ActionCard>
         <ActionCard post href="/mock/new?type=mini" icon="⚡" title="Mini mock" meta="about 65 min" cta="Start mini mock">
           One Reading passage, one essay and one 2-minute talk. Good for a weekday evening.

@@ -12,3 +12,6 @@ screenshots/*.tmp
 dist/*
 !dist/ielts-daily.skill
 certificates
+
+# downloaded by npm run fetch-audio (public-domain recordings)
+public/listening-audio/

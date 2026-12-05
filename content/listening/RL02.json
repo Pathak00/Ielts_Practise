@@ -1,0 +1,1073 @@
+{
+ "id": "RL02",
+ "title": "Real Recordings Test 2",
+ "kind": "real",
+ "parts": [
+  {
+   "n": 1,
+   "title": "What Is the healthiest way to prepare vegetables?",
+   "context": "A report on the healthiest ways to cook vegetables.",
+   "audio": {
+    "file": "RL02-1.mp3",
+    "remote": "https://voa-audio.voanews.eu/vle/2025/02/11/d7a267ad-2e09-4224-b6dd-08dd481ae9e5.mp3",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/what-is-the-healthiest-way-to-prepare-vegetables-/7967294.html",
+    "license": "Public domain (Voice of America)",
+    "speed": 1.15
+   },
+   "speakers": [
+    {
+     "id": "N",
+     "name": "Anna Matteo",
+     "gender": "f",
+     "accent": "US"
+    }
+   ],
+   "script": [
+    {
+     "pause": 30
+    },
+    {
+     "s": "N",
+     "t": "Carlene Thomas is a dietitian, a person who gives advice about healthy foods to eat."
+    },
+    {
+     "s": "N",
+     "t": "When it comes to eating healthy vegetables, Thomas says there are two kinds of people who ask her for advice."
+    },
+    {
+     "s": "N",
+     "t": "The first kind wants to know how different cooking methods affect the nutrition in vegetables. The other kind of person wants to know how to eat more vegetables. Thomas' simple answer to both groups is this: The best vegetables are the ones you actually want to eat."
+    },
+    {
+     "s": "N",
+     "t": "Thomas told the Associated Press that many people buy vegetables that they think they will eat. Maybe the produce is popular or someone is bringing attention to it on social media. But then they end up not using it. That means the vegetable gets thrown away after it goes bad."
+    },
+    {
+     "s": "N",
+     "t": "In that case, Thomas said, \"It doesn't matter how you cook them, because if they're going in the trash, they're not in your body.\""
+    },
+    {
+     "s": "N",
+     "t": "However, Thomas said research shows cooking methods do affect nutrition. But it is not as simple as comparing raw, or uncooked, vegetables to cooked ones. Cooking methods can include steaming, roasting, boiling, or sauteing."
+    },
+    {
+     "s": "N",
+     "t": "So, are raw vegetables healthier than cooked? Not always."
+    },
+    {
+     "s": "N",
+     "t": "When vegetables are cooked with high heat for a long period of time many nutrients break down. However, cooking softens the cell walls in vegetables, making them easier for the body to digest."
+    },
+    {
+     "s": "N",
+     "t": "Cooking changes the structure of vegetables which increases what dietitians call bioavailability. This is the body's ability to use the nutrients in vegetables, Thomas said."
+    },
+    {
+     "s": "N",
+     "t": "Cooked food is often more nutritious than raw food. For example, cooked tomatoes release more of the antioxidant lycopene than raw tomatoes, she said. Lycopene is believed to have qualities that prevent cancer."
+    },
+    {
+     "s": "N",
+     "t": "Also, cooked carrots have more beta-carotene that can be absorbed by the body. Roasting pumpkins, carrots and sweet potatoes increases available carotenoids. These antioxidants are thought to prevent inflammation in the body."
+    },
+    {
+     "s": "N",
+     "t": "Which cooking methods are the healthiest?"
+    },
+    {
+     "s": "N",
+     "t": "However, the shorter the cooking time, the more nutrients are kept in the food. That advice comes from Amber Pankonin, a dietitian in the U.S. state of Nebraska."
+    },
+    {
+     "s": "N",
+     "t": "Cooking over boiling water, or steaming, and in a microwave are considered the most nutritious methods. These two methods use little time and require no fat."
+    },
+    {
+     "s": "N",
+     "t": "Another healthy method is blanching. This is when you boil vegetables in water for a minute or two. But not too long. Boiling vegetables runs the risk of losing water-soluble nutrients including vitamin C, B1 and folate."
+    },
+    {
+     "s": "N",
+     "t": "Thomas explained the reason boiling is not good for vegetables: The nutrients are \"... leaching into the water, and you're tossing out the water.\""
+    },
+    {
+     "s": "N",
+     "t": "However, you could save the water from boiled vegetables and use it for other purposes, such as soups, or just drink it."
+    },
+    {
+     "s": "N",
+     "t": "What about taste?"
+    },
+    {
+     "s": "N",
+     "t": "Dietitians say there is no problem using a small amount of fat. Besides making vegetables taste better, a little cooking oil helps the body to absorb fat-soluble vitamins, said Pankonin."
+    },
+    {
+     "s": "N",
+     "t": "That means more vitamin A from squash, carrots, and sweet potatoes; more vitamin D from mushrooms; more vitamin E from bell peppers, leafy greens and asparagus; and more vitamin K from greens, broccoli and onions."
+    },
+    {
+     "s": "N",
+     "t": "For pan frying or sauteing, Pankonin suggests cooking with enough oil so the vegetables do not stick to the pan. The amount of oil will depend on the quantity of vegetables and the size of the pan."
+    },
+    {
+     "s": "N",
+     "t": "For roasting, you will likely need more oil. Despite the longer cooking time, roasting will still keep some nutrients and will increase the flavor with the heating of natural sugars."
+    },
+    {
+     "s": "N",
+     "t": "\"Flavor is king,\" Pankonin said. \"I would much rather see people roasting their vegetables and enjoying them.\""
+    }
+   ],
+   "questionSets": [
+    {
+     "id": "RL02-1a",
+     "type": "mcq_single",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "questions": [
+      {
+       "n": 1,
+       "prompt": "According to Carlene Thomas, the best vegetables are the ones that",
+       "options": [
+        {
+         "key": "A",
+         "text": "are popular on social media."
+        },
+        {
+         "key": "B",
+         "text": "you actually want to eat."
+        },
+        {
+         "key": "C",
+         "text": "are eaten raw."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "The best vegetables are the ones you actually want to eat."
+      },
+      {
+       "n": 2,
+       "prompt": "Why does cooking make vegetables easier to digest?",
+       "options": [
+        {
+         "key": "A",
+         "text": "It softens the cell walls."
+        },
+        {
+         "key": "B",
+         "text": "It removes the water."
+        },
+        {
+         "key": "C",
+         "text": "It adds natural sugars."
+        }
+       ],
+       "answer": [
+        "A"
+       ],
+       "evidence": "cooking softens the cell walls in vegetables, making them easier for the body to digest"
+      },
+      {
+       "n": 3,
+       "prompt": "Cooked tomatoes are mentioned because they",
+       "options": [
+        {
+         "key": "A",
+         "text": "lose most of their vitamins."
+        },
+        {
+         "key": "B",
+         "text": "release more lycopene."
+        },
+        {
+         "key": "C",
+         "text": "contain more beta-carotene."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "cooked tomatoes release more of the antioxidant lycopene than raw tomatoes"
+      }
+     ]
+    },
+    {
+     "id": "RL02-1b",
+     "type": "note_completion",
+     "instructions": "Complete the notes below.",
+     "wordLimit": "ONE WORD ONLY",
+     "summary": {
+      "title": "Cooking methods",
+      "text": "- The {4} the cooking time, the more nutrients are kept.\n- Steaming and using a {5} are the most nutritious methods: quick and with no fat.\n- Blanching means boiling vegetables for only a minute or two.\n- Boiling for too long loses nutrients such as vitamin C and {6}.\n- The water from boiled vegetables can be used in {7}.\n- A little oil helps the body absorb vitamins and improves the {8}.\n- Mushrooms are a source of vitamin {9}.\n- Roasting needs more oil but heats the natural {10}, giving more flavour."
+     },
+     "questions": [
+      {
+       "n": 4,
+       "prompt": "",
+       "answer": [
+        "shorter"
+       ],
+       "evidence": "the shorter the cooking time, the more nutrients are kept in the food"
+      },
+      {
+       "n": 5,
+       "prompt": "",
+       "answer": [
+        "microwave"
+       ],
+       "evidence": "Cooking over boiling water, or steaming, and in a microwave are considered the most nutritious methods."
+      },
+      {
+       "n": 6,
+       "prompt": "",
+       "answer": [
+        "folate",
+        "B1"
+       ],
+       "evidence": "including vitamin C, B1 and folate"
+      },
+      {
+       "n": 7,
+       "prompt": "",
+       "answer": [
+        "soups",
+        "soup"
+       ],
+       "evidence": "use it for other purposes, such as soups"
+      },
+      {
+       "n": 8,
+       "prompt": "",
+       "answer": [
+        "taste",
+        "flavour",
+        "flavor"
+       ],
+       "evidence": "Besides making vegetables taste better"
+      },
+      {
+       "n": 9,
+       "prompt": "",
+       "answer": [
+        "D"
+       ],
+       "evidence": "more vitamin D from mushrooms"
+      },
+      {
+       "n": 10,
+       "prompt": "",
+       "answer": [
+        "sugars",
+        "sugar"
+       ],
+       "evidence": "increase the flavor with the heating of natural sugars"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Yellowstone: The World's First National Park",
+   "context": "A short programme about Yellowstone National Park.",
+   "audio": {
+    "file": "RL02-2.mp3",
+    "remote": "https://voa-audio.voanews.eu/vle/2025/02/13/776add5c-bbc5-4a14-83a0-08dd4a843460.mp3",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/yellowstone-the-world-s-first-national-park/7974034.html",
+    "license": "Public domain (Voice of America)",
+    "speed": 1.15
+   },
+   "speakers": [
+    {
+     "id": "N",
+     "name": "Andrew Smith",
+     "gender": "m",
+     "accent": "US"
+    }
+   ],
+   "script": [
+    {
+     "pause": 30
+    },
+    {
+     "s": "N",
+     "t": "Yellowstone National Park in the western United States was the world's first national park."
+    },
+    {
+     "s": "N",
+     "t": "Established in 1872, it is famous for its geothermal activity and wild animals. It includes beautiful mountains, deep canyons, lakes and rivers."
+    },
+    {
+     "s": "N",
+     "t": "Yellowstone is still one of the largest national parks in the U.S. It takes up almost 9,000 square kilometers. Most of the park lies within the western state of Wyoming."
+    },
+    {
+     "s": "N",
+     "t": "The park is unusual because of what lies underneath it. It sits on top of an ancient super volcano, known as the Yellowstone Caldera. The caldera remains an active volcano."
+    },
+    {
+     "s": "N",
+     "t": "A lake of hot liquid rock is about six kilometers under the park. Experts say this lake is under huge amounts of pressure. The pressure and heat cause geysers to shoot hot water out of the ground and mud to boil at Yellowstone."
+    },
+    {
+     "s": "N",
+     "t": "The park is home to more than 300 geysers. There are more geysers and hot springs in Yellowstone than any other place on Earth. \"Old Faithful\" is the name of the park's most famous geyser because it erupts about every 90 minutes."
+    },
+    {
+     "s": "N",
+     "t": "Yellowstone is on a high plateau with an average height of 2,400 meters above sea level. This makes the weather very cold in winter, with January temperatures averaging between -18 degrees and -7 degrees Celsius. However, some areas of the park remain open to visitors throughout the year."
+    },
+    {
+     "s": "N",
+     "t": "Yellowstone Canyon is about 365 meters deep. The Yellowstone River runs through it and drops 93 meters in the Lower Falls. Visitors can walk on a path that brings them very close to the top of the falls. There, they can see and hear the powerful falls."
+    },
+    {
+     "s": "N",
+     "t": "In summer of 1988, forest fires burned large areas of the park. Most of those areas are now covered with plants and young trees."
+    },
+    {
+     "s": "N",
+     "t": "Home to wildlife"
+    },
+    {
+     "s": "N",
+     "t": "Yellowstone is home to the largest group of wild animals in the lower 48 United States. These include bison, grizzly bear, elk, deer, moose, fox, beaver, coyote and wolves. In 2024, park officials estimated the bison population to be about 4,500 animals. That makes it the largest group of wild bison in the world."
+    },
+    {
+     "s": "N",
+     "t": "There is still a wild west in America…and its name is Yellowstone."
+    }
+   ],
+   "questionSets": [
+    {
+     "id": "RL02-2a",
+     "type": "table_completion",
+     "instructions": "Complete the table below.",
+     "wordLimit": "ONE WORD AND/OR A NUMBER",
+     "table": {
+      "title": "Yellowstone in numbers",
+      "columns": [
+       "Fact",
+       "Figure"
+      ],
+      "rows": [
+       [
+        "Year established",
+        "{11}"
+       ],
+       [
+        "Area",
+        "almost {12} square kilometres"
+       ],
+       [
+        "Depth of the hot liquid rock",
+        "about {13} kilometres"
+       ],
+       [
+        "Number of geysers",
+        "more than {14}"
+       ],
+       [
+        "Old Faithful erupts",
+        "about every {15} minutes"
+       ],
+       [
+        "Average height of the plateau",
+        "{16} metres"
+       ],
+       [
+        "Bison population (2024)",
+        "about {17}"
+       ]
+      ]
+     },
+     "questions": [
+      {
+       "n": 11,
+       "prompt": "",
+       "answer": [
+        "1872"
+       ],
+       "evidence": "Established in 1872"
+      },
+      {
+       "n": 12,
+       "prompt": "",
+       "answer": [
+        "9,000",
+        "9000"
+       ],
+       "evidence": "It takes up almost 9,000 square kilometers."
+      },
+      {
+       "n": 13,
+       "prompt": "",
+       "answer": [
+        "6",
+        "six"
+       ],
+       "evidence": "A lake of hot liquid rock is about six kilometers under the park."
+      },
+      {
+       "n": 14,
+       "prompt": "",
+       "answer": [
+        "300"
+       ],
+       "evidence": "The park is home to more than 300 geysers."
+      },
+      {
+       "n": 15,
+       "prompt": "",
+       "answer": [
+        "90",
+        "ninety"
+       ],
+       "evidence": "it erupts about every 90 minutes"
+      },
+      {
+       "n": 16,
+       "prompt": "",
+       "answer": [
+        "2,400",
+        "2400"
+       ],
+       "evidence": "an average height of 2,400 meters above sea level"
+      },
+      {
+       "n": 17,
+       "prompt": "",
+       "answer": [
+        "4,500",
+        "4500"
+       ],
+       "evidence": "the bison population to be about 4,500 animals"
+      }
+     ]
+    },
+    {
+     "id": "RL02-2b",
+     "type": "mcq_single",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "questions": [
+      {
+       "n": 18,
+       "prompt": "Most of Yellowstone is in the state of",
+       "options": [
+        {
+         "key": "A",
+         "text": "Montana."
+        },
+        {
+         "key": "B",
+         "text": "Wyoming."
+        },
+        {
+         "key": "C",
+         "text": "Idaho."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "Most of the park lies within the western state of Wyoming."
+      },
+      {
+       "n": 19,
+       "prompt": "What is said about the park in winter?",
+       "options": [
+        {
+         "key": "A",
+         "text": "The whole park closes."
+        },
+        {
+         "key": "B",
+         "text": "Some areas stay open."
+        },
+        {
+         "key": "C",
+         "text": "The geysers stop erupting."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "some areas of the park remain open to visitors throughout the year"
+      },
+      {
+       "n": 20,
+       "prompt": "What happened to the areas burned in 1988?",
+       "options": [
+        {
+         "key": "A",
+         "text": "They are mostly covered with plants again."
+        },
+        {
+         "key": "B",
+         "text": "They are closed to visitors."
+        },
+        {
+         "key": "C",
+         "text": "They were turned into farmland."
+        }
+       ],
+       "answer": [
+        "A"
+       ],
+       "evidence": "Most of those areas are now covered with plants and young trees."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Make a Memory Palace to Improve Your English",
+   "context": "An education programme explains a memory technique for learning English.",
+   "audio": {
+    "file": "RL02-3.mp3",
+    "remote": "https://voa-audio.voanews.eu/vle/2021/04/20/6dffc231-cb3e-4662-afd5-f1208cbffed8.mp3",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/improve-your-english-with-a-memory-palace/5855771.html",
+    "license": "Public domain (Voice of America)",
+    "speed": 1.15
+   },
+   "speakers": [
+    {
+     "id": "N",
+     "name": "John Russell and Alice Bryant",
+     "gender": "m",
+     "accent": "US"
+    }
+   ],
+   "script": [
+    {
+     "pause": 30
+    },
+    {
+     "s": "N",
+     "t": "Sherlock Holmes is an imaginary private detective created by British writer Arthur Conan Doyle in the late 1880s. Doyle's stories about the detective have been turned into movies and television shows."
+    },
+    {
+     "s": "N",
+     "t": "One of Sherlock Holmes' great skills is a powerful memory. In a recent BBC television series, the character uses a memory technique called a \"mind palace\" or \"memory palace.\""
+    },
+    {
+     "s": "N",
+     "t": "On one show, for example, Holmes has been severely wounded in a shooting and retreats into his mind to search for ways to survive. He visits rooms in his mind palace, looking for helpful memories. In one room, he finds his childhood dog, and the memory helps calm the detective."
+    },
+    {
+     "s": "N",
+     "t": "The memory palace idea was not a BBC creation. The method for remembering has existed for thousands of years. Many language educators today teach their students how to use the method to improve their language skills."
+    },
+    {
+     "s": "N",
+     "t": "But what exactly is a memory palace? It is a real structure, such as a home or building, that you can picture in your head. You then imagine placing things you want to remember inside the structure."
+    },
+    {
+     "s": "N",
+     "t": "You can use a memory palace to remember words, phrases, facts, or even the order of events. If you can see the inside of a house or building in your mind, you can make your own memory palace. On today's Education Tips, we will show you how."
+    },
+    {
+     "s": "N",
+     "t": "Making your palace"
+    },
+    {
+     "s": "N",
+     "t": "Start with a list of words or phrases that you want to remember. Then, close your eyes and choose a physical space that you know well, such as your home, a school you attended, or a current or former workplace. If your chosen space has only one or two rooms, do not worry. You can also use things like doors, passageways, steps or other permanent places along the physical path."
+    },
+    {
+     "s": "N",
+     "t": "The next step is to imagine walking through the space using the path that you would normally take through it. As you walk through, put objects that you want to remember at specific places along the path. Leave the objects there to pick up later when you visit your memory palace."
+    },
+    {
+     "s": "N",
+     "t": "Now, let's try this technique by using six ingredients for a pizza: flour, water, dry yeast, tomato sauce, cheese and basil."
+    },
+    {
+     "s": "N",
+     "t": "Close your eyes and picture a home."
+    },
+    {
+     "s": "N",
+     "t": "First, you open the front door and see a bag of flour on the floor. The bag is broken and some of the flour has spilled. You are worried that you might slip, so you carefully step over the area."
+    },
+    {
+     "s": "N",
+     "t": "Second, you walk into your bedroom. On top of your bed sits a cup of water. The cup is shaped like an upside-down piece of pizza. You think about how funny that is and laugh about it."
+    },
+    {
+     "s": "N",
+     "t": "Third, as you enter the living room, you see a very large spoon of dry yeast sitting on the sofa. The spoon is watching a cooking show on television."
+    },
+    {
+     "s": "N",
+     "t": "Fourth, while standing in the living room, you notice the room has a strange smell to it. You look above the television and see a block of cheese hanging on the wall."
+    },
+    {
+     "s": "N",
+     "t": "Fifth, you walk into the kitchen and see two tomatoes chasing each other around the room. Suddenly, they crash and explode, covering the floor in red."
+    },
+    {
+     "s": "N",
+     "t": "And sixth, you open the back door and go outside. There, you see a group of very tall green basil plants. In a funny voice, the tallest plant says, \"Choose me! Choose me!\""
+    },
+    {
+     "s": "N",
+     "t": "Did you notice anything strange about the palace? It was full of extraordinary and humorous imagery. We will say more about that in a few minutes."
+    },
+    {
+     "s": "N",
+     "t": "But first, let's check how well our technique worked. See if you can answer these questions:"
+    },
+    {
+     "s": "N",
+     "t": "1-What was on the wall above the television?"
+    },
+    {
+     "s": "N",
+     "t": "2-Where were the tomatoes and what were they doing?"
+    },
+    {
+     "s": "N",
+     "t": "3-Which object was sitting on the bed?"
+    },
+    {
+     "s": "N",
+     "t": "4-Where was the yeast and what was it doing?"
+    },
+    {
+     "s": "N",
+     "t": "5-Which ingredient spoke and what did it say?"
+    },
+    {
+     "s": "N",
+     "t": "6-What did you see when you opened the front door?"
+    },
+    {
+     "s": "N",
+     "t": "My guess is that you remembered everything in our memory palace. That's good news."
+    },
+    {
+     "s": "N",
+     "t": "Make memory strong"
+    },
+    {
+     "s": "N",
+     "t": "Experts offer some advice for making strong memory palaces."
+    },
+    {
+     "s": "N",
+     "t": "For instance, if you want to remember a lot of words, memory trainer Anthony Metivier suggests first drawing a simple map of your memory palace. Then, number the places along your path where you will put the things that you want to remember. You can put more than one thing in each room or area. Later, you will add the mental imagery."
+    },
+    {
+     "s": "N",
+     "t": "English teacher James, of the YouTube channel JamesESL English Lessons, has additional advice. In his video on memory palaces, he says that there are three keys to a strong memory palace. They are: emotion, movement, and connections between the object and something permanent."
+    },
+    {
+     "s": "N",
+     "t": "Both he and Metivier say imagining things in a humorous or crazy way improves your ability to remember them. These experts also agree that connecting images to actions or movement will create lasting memories. For instance, the tomatoes were chasing each other and the basil spoke."
+    },
+    {
+     "s": "N",
+     "t": "And finally, teacher James suggests placing the objects next to or on something permanent in your palace. Beds, sofas, floors, walls, doors – all of these are permanent. The block of cheese was on the wall, for example."
+    },
+    {
+     "s": "N",
+     "t": "Now, it's your turn. Pick a list of English words or phrases that you have trouble remembering and try this method on your own."
+    },
+    {
+     "s": "N",
+     "t": "Let us know how it goes."
+    }
+   ],
+   "questionSets": [
+    {
+     "id": "RL02-3a",
+     "type": "mcq_single",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "questions": [
+      {
+       "n": 21,
+       "prompt": "What does the speaker say about the memory palace method?",
+       "options": [
+        {
+         "key": "A",
+         "text": "It was invented for a BBC series."
+        },
+        {
+         "key": "B",
+         "text": "It has existed for thousands of years."
+        },
+        {
+         "key": "C",
+         "text": "It only works for vocabulary."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "The method for remembering has existed for thousands of years."
+      },
+      {
+       "n": 22,
+       "prompt": "A memory palace should be based on",
+       "options": [
+        {
+         "key": "A",
+         "text": "a place you know well."
+        },
+        {
+         "key": "B",
+         "text": "a building with many rooms."
+        },
+        {
+         "key": "C",
+         "text": "an imaginary castle."
+        }
+       ],
+       "answer": [
+        "A"
+       ],
+       "evidence": "choose a physical space that you know well"
+      }
+     ]
+    },
+    {
+     "id": "RL02-3b",
+     "type": "matching",
+     "instructions": "In the pizza example, where was each ingredient? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 23–27.",
+     "options": [
+      {
+       "key": "A",
+       "text": "by the front door"
+      },
+      {
+       "key": "B",
+       "text": "on the bed"
+      },
+      {
+       "key": "C",
+       "text": "on the sofa"
+      },
+      {
+       "key": "D",
+       "text": "on the wall"
+      },
+      {
+       "key": "E",
+       "text": "in the kitchen"
+      },
+      {
+       "key": "F",
+       "text": "outside the back door"
+      },
+      {
+       "key": "G",
+       "text": "in the bathroom"
+      }
+     ],
+     "questions": [
+      {
+       "n": 23,
+       "prompt": "flour",
+       "answer": [
+        "A"
+       ],
+       "evidence": "you open the front door and see a bag of flour on the floor"
+      },
+      {
+       "n": 24,
+       "prompt": "water",
+       "answer": [
+        "B"
+       ],
+       "evidence": "On top of your bed sits a cup of water."
+      },
+      {
+       "n": 25,
+       "prompt": "yeast",
+       "answer": [
+        "C"
+       ],
+       "evidence": "you see a very large spoon of dry yeast sitting on the sofa"
+      },
+      {
+       "n": 26,
+       "prompt": "cheese",
+       "answer": [
+        "D"
+       ],
+       "evidence": "a block of cheese hanging on the wall"
+      },
+      {
+       "n": 27,
+       "prompt": "basil",
+       "answer": [
+        "F"
+       ],
+       "evidence": "you open the back door and go outside. There, you see a group of very tall green basil plants."
+      }
+     ]
+    },
+    {
+     "id": "RL02-3c",
+     "type": "mcq_multi",
+     "instructions": "Choose THREE letters, A–F.",
+     "questions": [
+      {
+       "n": 28,
+       "prompt": "Which THREE things does teacher James say make a memory palace strong?",
+       "options": [
+        {
+         "key": "A",
+         "text": "emotion"
+        },
+        {
+         "key": "B",
+         "text": "colour"
+        },
+        {
+         "key": "C",
+         "text": "movement"
+        },
+        {
+         "key": "D",
+         "text": "repetition"
+        },
+        {
+         "key": "E",
+         "text": "connections to something permanent"
+        },
+        {
+         "key": "F",
+         "text": "a large building"
+        }
+       ],
+       "answer": [
+        "A",
+        "C",
+        "E"
+       ],
+       "evidence": "emotion, movement, and connections between the object and something permanent"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Methods for Protecting Earth against an Asteroid Strike",
+   "context": "A science report on ways to protect Earth from an asteroid.",
+   "audio": {
+    "file": "RL02-4.mp3",
+    "remote": "https://voa-audio.voanews.eu/vle/2025/02/26/f1280f11-54e8-4c21-eab3-08dd4a81f35f.mp3",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/methods-for-protecting-earth-against-an-asteroid-strike/7989189.html",
+    "license": "Public domain (Voice of America)",
+    "speed": 1.15
+   },
+   "speakers": [
+    {
+     "id": "N",
+     "name": "Jill Robbins",
+     "gender": "f",
+     "accent": "US"
+    }
+   ],
+   "script": [
+    {
+     "pause": 30
+    },
+    {
+     "s": "N",
+     "t": "Astronomers following asteroid activity in space estimate there is a very small chance an object large enough to destroy a whole city could strike Earth in 2032."
+    },
+    {
+     "s": "N",
+     "t": "But space agency officials say even if such an asteroid keeps heading on a path toward Earth, the world is now much better-equipped to defend itself against such a threat."
+    },
+    {
+     "s": "N",
+     "t": "The American space agency NASA recently estimated there was a 3.1 percent chance that asteroid 2024 YR4 would hit Earth on December 22, 2032. That is the highest probability predicted for such a large space rock in modern times."
+    },
+    {
+     "s": "N",
+     "t": "Richard Moissl is head of the European Space Agency's (ESA) planetary defense office. While recognizing the risk the asteroid could present, he told the French news agency AFP people should not panic over such predictions."
+    },
+    {
+     "s": "N",
+     "t": "Astronomers have noted that the more data they gather, the odds of a direct asteroid hit are expected to keep rising over time. However, scientists say at a certain point the odds will likely drop down to zero."
+    },
+    {
+     "s": "N",
+     "t": "Moissl said he thinks it is important to remember that even in the unlikely event the probability keeps rising to 100 percent, the world is \"not defenseless.\""
+    },
+    {
+     "s": "N",
+     "t": "Here are some methods currently being considered as defensive measures to keep humanity safe in case there is a real threat."
+    },
+    {
+     "s": "N",
+     "t": "Send a spacecraft to hit it"
+    },
+    {
+     "s": "N",
+     "t": "Only one planetary defense method has been tried against an asteroid. In 2022, NASA's Double Asteroid Redirection Test (DART) sent a spacecraft into the 160-meter-wide Dimorphos asteroid. The effort successfully changed the asteroid's orbit around a larger space rock."
+    },
+    {
+     "s": "N",
+     "t": "Bruce Betts is chief scientist for the nonprofit Planetary Society. He told AFP that space agencies could hit the 2024 YR4 asteroid with several spacecrafts, observing how each one changed the path."
+    },
+    {
+     "s": "N",
+     "t": "The asteroid discovered in December is estimated to be 40-90 meters wide -- about half the size of Dimorphos."
+    },
+    {
+     "s": "N",
+     "t": "\"You have to take care not to overdo it,\" Moissl warned. He said this is because if a spacecraft only partly destroys an asteroid, it could send smaller pieces of the space rock heading toward Earth."
+    },
+    {
+     "s": "N",
+     "t": "Non-contact methods"
+    },
+    {
+     "s": "N",
+     "t": "A separate idea would involve sending a large spacecraft to fly alongside a threatening asteroid. The spacecraft would not touch the asteroid, but would use its gravitational force to pull it away from Earth."
+    },
+    {
+     "s": "N",
+     "t": "Moissl said another non-contact plan would put a spacecraft near the asteroid to eject a continuous flow of atoms to push the asteroid off course."
+    },
+    {
+     "s": "N",
+     "t": "Scientists have also considered painting one side of the asteroid white. They believe this could increase the light the object reflects to make it slowly change course."
+    },
+    {
+     "s": "N",
+     "t": "Contact methods"
+    },
+    {
+     "s": "N",
+     "t": "One idea is to use a nuclear weapon against a threatening asteroid. In laboratory tests, researchers found that X-rays from a nuclear blast could move a rock. But this is considered more of a plan for kilometers-wide asteroids like the one that killed off the dinosaurs. And this method also carries the risk that a nuclear explosion could send additional pieces of the asteroid falling toward Earth."
+    },
+    {
+     "s": "N",
+     "t": "A similar method – but one considered less dangerous – would involve shooting laser beams from a spacecraft to destroy the side of an asteroid in an effort to push it away from Earth."
+    },
+    {
+     "s": "N",
+     "t": "If all else fails"
+    },
+    {
+     "s": "N",
+     "t": "Moissl said that if all else fails, at least the world will have a good idea where a threatening asteroid would strike. Since astronomers believe most asteroids would at most threaten to destroy one city, efforts could be organized to get people out of an area before a strike."
+    },
+    {
+     "s": "N",
+     "t": "\"Seven-and-a-half years is a long time to prepare,\" Moissl added. He also noted that even with the rising odds involving 2024 YR4, there is still about a 97 percent chance the asteroid will miss Earth."
+    }
+   ],
+   "questionSets": [
+    {
+     "id": "RL02-4a",
+     "type": "note_completion",
+     "instructions": "Complete the notes below.",
+     "wordLimit": "ONE WORD AND/OR A NUMBER",
+     "summary": {
+      "title": "Defending Earth against asteroids",
+      "text": "# Asteroid 2024 YR4\n- NASA estimated a {31} per cent chance of hitting Earth in 2032.\n- It is about {32} the size of Dimorphos.\n# Contact by spacecraft\n- In 2022, the DART mission changed the {33} of the Dimorphos asteroid.\n- Risk: smaller {34} of rock could still head towards Earth.\n# Non-contact methods\n- A large spacecraft could use its {35} to pull the asteroid away.\n- A spacecraft could push it with a continuous flow of {36}.\n- Painting one side white would make it reflect more {37}.\n# Other methods\n- Nuclear weapons: tests showed {38} from a blast could move a rock.\n- A safer idea is to use {39} beams.\n# If all else fails\n- There is still about a {40} per cent chance it will miss Earth."
+     },
+     "questions": [
+      {
+       "n": 31,
+       "prompt": "",
+       "answer": [
+        "3.1"
+       ],
+       "evidence": "there was a 3.1 percent chance that asteroid 2024 YR4 would hit Earth"
+      },
+      {
+       "n": 32,
+       "prompt": "",
+       "answer": [
+        "half"
+       ],
+       "evidence": "about half the size of Dimorphos"
+      },
+      {
+       "n": 33,
+       "prompt": "",
+       "answer": [
+        "orbit"
+       ],
+       "evidence": "The effort successfully changed the asteroid's orbit around a larger space rock."
+      },
+      {
+       "n": 34,
+       "prompt": "",
+       "answer": [
+        "pieces"
+       ],
+       "evidence": "it could send smaller pieces of the space rock heading toward Earth"
+      },
+      {
+       "n": 35,
+       "prompt": "",
+       "answer": [
+        "gravity",
+        "gravitational"
+       ],
+       "evidence": "would use its gravitational force to pull it away from Earth"
+      },
+      {
+       "n": 36,
+       "prompt": "",
+       "answer": [
+        "atoms"
+       ],
+       "evidence": "to eject a continuous flow of atoms to push the asteroid off course"
+      },
+      {
+       "n": 37,
+       "prompt": "",
+       "answer": [
+        "light"
+       ],
+       "evidence": "this could increase the light the object reflects"
+      },
+      {
+       "n": 38,
+       "prompt": "",
+       "answer": [
+        "X-rays",
+        "x-rays"
+       ],
+       "evidence": "researchers found that X-rays from a nuclear blast could move a rock"
+      },
+      {
+       "n": 39,
+       "prompt": "",
+       "answer": [
+        "laser"
+       ],
+       "evidence": "would involve shooting laser beams from a spacecraft"
+      },
+      {
+       "n": 40,
+       "prompt": "",
+       "answer": [
+        "97"
+       ],
+       "evidence": "there is still about a 97 percent chance the asteroid will miss Earth"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

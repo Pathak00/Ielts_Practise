@@ -128,7 +128,7 @@ export function latestBands() {
   const db = getDb();
   const out: Partial<Record<Section, { band: number; kind: string; date: string; approx: boolean }>> = {};
   for (const s of SECTIONS) {
-    const kinds = s === "listening" || s === "reading" ? ["official", "mock"] : ["official", "mock", "drill"];
+    const kinds = s === "listening" || s === "reading" ? ["official", "mock", "test"] : ["official", "mock", "drill"];
     const row = db
       .select()
       .from(schema.attempts)

@@ -1,0 +1,1020 @@
+{
+ "id": "RL04",
+ "title": "Real Recordings Test 4",
+ "kind": "real",
+ "parts": [
+  {
+   "n": 1,
+   "title": "How to Reduce Risks of Bad Air Quality",
+   "context": "A health report on air pollution and how to protect yourself.",
+   "audio": {
+    "file": "RL04-1.mp3",
+    "remote": "https://voa-audio.voanews.eu/vle/2025/02/20/fe24b90e-d502-4e9d-e588-08dd4a81f35f.mp3",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/how-to-reduce-risks-of-bad-air-quality/7980912.html",
+    "license": "Public domain (Voice of America)",
+    "speed": 1.15
+   },
+   "speakers": [
+    {
+     "id": "N",
+     "name": "John Russell and Caty Weaver",
+     "gender": "m",
+     "accent": "US"
+    }
+   ],
+   "script": [
+    {
+     "pause": 30
+    },
+    {
+     "s": "N",
+     "t": "Air quality differs from place to place and day to day. But about 99 percent of the world's population breathes air at some point that does not meet pollution guidelines set by the World Health Organization (WHO)."
+    },
+    {
+     "s": "N",
+     "t": "Different forms of air pollution kill about 7 million people each year, the U.N. health agency estimates. But health experts say there are some actions individuals can take to protect themselves, even in the world's most polluted cities."
+    },
+    {
+     "s": "N",
+     "t": "The first step is to start with the understanding that air is not only polluted when it looks smoky or smoggy, said Tanushree Ganguly. She is an air quality expert with the Energy Policy Institute of Chicago's India program."
+    },
+    {
+     "s": "N",
+     "t": "\"Blue skies can't guarantee you clean air,\" Ganguly told The Associated Press."
+    },
+    {
+     "s": "N",
+     "t": "Pollutants and their sources"
+    },
+    {
+     "s": "N",
+     "t": "Air pollutants often come from people burning things. Examples include fuels as well as clearing operations involving crops or trees. Pollutants can also be released from wildfires."
+    },
+    {
+     "s": "N",
+     "t": "Among the most dangerous particles we can breathe in are called particulate matter. The smallest of these are known as PM 2.5. This is because they are less than 2.5 microns in diameter. These particles can travel deep inside human lungs and are mostly created by burning fuels. Larger particles, known as PM 10, are linked to agriculture, roadways, mining or wind-blown dust."
+    },
+    {
+     "s": "N",
+     "t": "Other dangerous pollutants include gases like nitrogen dioxide or sulfur dioxide, which are also produced from burning fuels. This information comes from Anumita Roychowdhury, an air pollution expert at the Center for Science and Environment in New Delhi."
+    },
+    {
+     "s": "N",
+     "t": "Health effects"
+    },
+    {
+     "s": "N",
+     "t": "The American-based Health Effects Institute says air pollution is the second-largest risk factor for early death worldwide, behind high blood pressure."
+    },
+    {
+     "s": "N",
+     "t": "Short-term exposure can cause asthma attacks and increase the risk of heart attacks and stroke, especially in older people and those with existing medical problems. Long-term exposure can cause serious heart and lung problems that can lead to death."
+    },
+    {
+     "s": "N",
+     "t": "A recent study by the U.N. children's agency UNICEF found that more than 500 million children in East Asia and Pacific countries breathe unhealthy air. The pollution is linked to the deaths of 100 children under age 5 every day. June Kunugi, UNICEF's Regional Director for East Asia, said the polluted air limits growth, harms lungs and affects thinking abilities."
+    },
+    {
+     "s": "N",
+     "t": "\"Every breath matters, but for too many children every breath can bring harm,\" she said."
+    },
+    {
+     "s": "N",
+     "t": "How to tell if air is safe?"
+    },
+    {
+     "s": "N",
+     "t": "Over 6,000 cities in 117 countries now record and follow air quality levels. Many mobile apps include air quality information as well. But it can be difficult to know how bad the air is by looking at these numbers."
+    },
+    {
+     "s": "N",
+     "t": "To help people better understand air quality levels, many countries have established an air quality index, or AQI. Larger numbers on this index mean worse air."
+    },
+    {
+     "s": "N",
+     "t": "Different countries have different air quality standards. For example, India's daily PM 2.5 limit is more than 1.5 times higher than in Thailand and 4 times higher than WHO standards."
+    },
+    {
+     "s": "N",
+     "t": "How can you protect yourself?"
+    },
+    {
+     "s": "N",
+     "t": "For individuals, experts say the goal should be to limit exposure when air quality is bad, by staying indoors or wearing a mask. This is not always possible, though. Danny Djarum is with the World Resources Institute. He told the AP there are many people who live or work outside and \"can't really afford\" to stay indoors."
+    },
+    {
+     "s": "N",
+     "t": "People also need to watch indoor air pollution that can be caused by common household activities like cooking or burning incense."
+    },
+    {
+     "s": "N",
+     "t": "What are the benefits — and limitations — of air purifiers?"
+    },
+    {
+     "s": "N",
+     "t": "While air purifiers can help reduce indoor air pollution, experts say they do have limitations. The devices work by pulling air from a room and then pushing it through a filter that traps pollutants. The filtered air is then sent back into the room."
+    },
+    {
+     "s": "N",
+     "t": "Air purifiers work best when used in small spaces and when people are nearby. This is because they can only clean a certain amount of air, said Rajasekhar Balasubramanian of the National University of Singapore. He added, \"If we have a tiny air purifier in a large room, it won't be effective.\""
+    }
+   ],
+   "questionSets": [
+    {
+     "id": "RL04-1a",
+     "type": "note_completion",
+     "instructions": "Complete the notes below.",
+     "wordLimit": "ONE WORD AND/OR A NUMBER",
+     "summary": {
+      "title": "Air pollution",
+      "text": "- About {1} per cent of people breathe air that does not meet WHO guidelines.\n- Air pollution kills about {2} million people a year.\n- Clear blue {3} do not guarantee clean air.\n- PM 2.5 particles travel deep into the {4} and come mostly from burning fuels.\n- Larger PM 10 particles are linked to farming, roads, mining and {5}.\n- Pollution is the second-largest risk factor for early death, after high blood {6}."
+     },
+     "questions": [
+      {
+       "n": 1,
+       "prompt": "",
+       "answer": [
+        "99",
+        "ninety-nine"
+       ],
+       "evidence": "about 99 percent of the world's population breathes air"
+      },
+      {
+       "n": 2,
+       "prompt": "",
+       "answer": [
+        "7",
+        "seven"
+       ],
+       "evidence": "Different forms of air pollution kill about 7 million people each year"
+      },
+      {
+       "n": 3,
+       "prompt": "",
+       "answer": [
+        "skies"
+       ],
+       "evidence": "Blue skies can't guarantee you clean air"
+      },
+      {
+       "n": 4,
+       "prompt": "",
+       "answer": [
+        "lungs"
+       ],
+       "evidence": "These particles can travel deep inside human lungs"
+      },
+      {
+       "n": 5,
+       "prompt": "",
+       "answer": [
+        "dust"
+       ],
+       "evidence": "linked to agriculture, roadways, mining or wind-blown dust"
+      },
+      {
+       "n": 6,
+       "prompt": "",
+       "answer": [
+        "pressure"
+       ],
+       "evidence": "behind high blood pressure"
+      }
+     ]
+    },
+    {
+     "id": "RL04-1b",
+     "type": "mcq_single",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "questions": [
+      {
+       "n": 7,
+       "prompt": "According to UNICEF, how many children under five die each day from pollution in East Asia and the Pacific?",
+       "options": [
+        {
+         "key": "A",
+         "text": "100"
+        },
+        {
+         "key": "B",
+         "text": "500"
+        },
+        {
+         "key": "C",
+         "text": "6,000"
+        }
+       ],
+       "answer": [
+        "A"
+       ],
+       "evidence": "The pollution is linked to the deaths of 100 children under age 5 every day."
+      },
+      {
+       "n": 8,
+       "prompt": "On an air quality index, a larger number means",
+       "options": [
+        {
+         "key": "A",
+         "text": "better air."
+        },
+        {
+         "key": "B",
+         "text": "worse air."
+        },
+        {
+         "key": "C",
+         "text": "more cities are measured."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "Larger numbers on this index mean worse air."
+      },
+      {
+       "n": 9,
+       "prompt": "Which household activity is mentioned as a cause of indoor pollution?",
+       "options": [
+        {
+         "key": "A",
+         "text": "cleaning"
+        },
+        {
+         "key": "B",
+         "text": "cooking"
+        },
+        {
+         "key": "C",
+         "text": "painting"
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "common household activities like cooking or burning incense"
+      },
+      {
+       "n": 10,
+       "prompt": "Air purifiers work best",
+       "options": [
+        {
+         "key": "A",
+         "text": "in small spaces."
+        },
+        {
+         "key": "B",
+         "text": "when nobody is in the room."
+        },
+        {
+         "key": "C",
+         "text": "in large rooms."
+        }
+       ],
+       "answer": [
+        "A"
+       ],
+       "evidence": "Air purifiers work best when used in small spaces and when people are nearby."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Buddhist Women in Nepal Practice Kung Fu for Self-Defense, Strength",
+   "context": "A report on Buddhist nuns in Nepal who practise kung fu.",
+   "audio": {
+    "file": "RL04-2.mp3",
+    "remote": "https://voa-audio.voanews.eu/vle/2025/01/02/303dce88-a171-4fca-a70e-16d7ce577569.mp3",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/buddhist-women-in-nepal-practice-kung-fu-for-self-defense-strength/7922266.html",
+    "license": "Public domain (Voice of America)",
+    "speed": 1.15
+   },
+   "speakers": [
+    {
+     "id": "N",
+     "name": "Jill Robbins",
+     "gender": "f",
+     "accent": "US"
+    }
+   ],
+   "script": [
+    {
+     "pause": 30
+    },
+    {
+     "s": "N",
+     "t": "Buddhist nuns in Nepal are once again performing martial arts for the public after a five-year break caused by the COVID-19 pandemic."
+    },
+    {
+     "s": "N",
+     "t": "The women recently put on a show for onlookers at their religious community, called a monastery, outside the capital Kathmandu. The performance was attended by reporters from Reuters news agency."
+    },
+    {
+     "s": "N",
+     "t": "Members of the hilltop Druk Amitabha Monastery are part of the 1,000-year-old Drukpa religious organization. The group gives nuns equal status to male community members called monks."
+    },
+    {
+     "s": "N",
+     "t": "The Drukpa lineage includes the only female order in the male-led Buddhist monastery system. The nun community was established in 2009 and now has 300 members between the ages of six and 54."
+    },
+    {
+     "s": "N",
+     "t": "The nuns come from Bhutan, India and Nepal. They are all trained in kung fu, the ancient Chinese style martial art that promotes self-defense and strength."
+    },
+    {
+     "s": "N",
+     "t": "In their recent performance, the nuns were seen moving their hands quickly and kicking their legs high, with some holding swords. Hundreds of people gathered to watch the performance and cheered the group on."
+    },
+    {
+     "s": "N",
+     "t": "Usually, such religious organizations expect nuns to cook and clean and not practice any form of martial arts. But one monk, Gyalwang Drukpa, decided to train women in kung fu to improve their health and spiritual well-being. He has a position just slightly below the Dalai Lama in the Tibetan Buddhist leadership."
+    },
+    {
+     "s": "N",
+     "t": "Jigme Jangchub Chosdon is a 23-year-old nun who came from Ladakh in India. She told Reuters, \"We do kung fu to keep ourselves mentally and physically fit, and our aim is to promote women's empowerment and gender equality.\""
+    },
+    {
+     "s": "N",
+     "t": "Another performer was 24-year-old Jigme Yangchen Gamo, a nun from Ramechhap in Nepal. She said, \"With the confidence from kung fu, I really want to help the community, young girls to build their own strength.\""
+    },
+    {
+     "s": "N",
+     "t": "The nuns' website explains that the combination of gender equality, physical strength and respect for all living things represents the order's return to its \"true spiritual roots.\""
+    },
+    {
+     "s": "N",
+     "t": "In the past, the nuns have traveled long distances on foot and by bike in the Himalayas to raise money for disaster relief and to promote environment-friendly living."
+    },
+    {
+     "s": "N",
+     "t": "Another member of the group is Jigme Konchok Lhamo, a 30-year-old nun from India. She said her main goal for the future is to reach enlightenment like Lord Buddha, who founded Buddhism 2,600 years ago."
+    },
+    {
+     "s": "N",
+     "t": "She added, \"But for now as I am a normal person... I think I will be focusing more on helping others. Helping others is our religion.\""
+    }
+   ],
+   "questionSets": [
+    {
+     "id": "RL04-2a",
+     "type": "note_completion",
+     "instructions": "Complete the notes below.",
+     "wordLimit": "ONE WORD AND/OR A NUMBER",
+     "summary": {
+      "title": "The kung fu nuns",
+      "text": "- Performances restarted after a break of {11} years.\n- The monastery is outside the capital, {12}.\n- The nun community was set up in {13}.\n- It has {14} members, aged six to 54.\n- Nuns come from Bhutan, India and Nepal.\n- Some performers held {15} during the show."
+     },
+     "questions": [
+      {
+       "n": 11,
+       "prompt": "",
+       "answer": [
+        "5",
+        "five"
+       ],
+       "evidence": "after a five-year break caused by the COVID-19 pandemic"
+      },
+      {
+       "n": 12,
+       "prompt": "",
+       "answer": [
+        "Kathmandu"
+       ],
+       "evidence": "outside the capital Kathmandu"
+      },
+      {
+       "n": 13,
+       "prompt": "",
+       "answer": [
+        "2009"
+       ],
+       "evidence": "The nun community was established in 2009"
+      },
+      {
+       "n": 14,
+       "prompt": "",
+       "answer": [
+        "300"
+       ],
+       "evidence": "now has 300 members between the ages of six and 54"
+      },
+      {
+       "n": 15,
+       "prompt": "",
+       "answer": [
+        "swords"
+       ],
+       "evidence": "with some holding swords"
+      }
+     ]
+    },
+    {
+     "id": "RL04-2b",
+     "type": "mcq_single",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "questions": [
+      {
+       "n": 16,
+       "prompt": "Traditionally, nuns in such organisations were expected to",
+       "options": [
+        {
+         "key": "A",
+         "text": "teach children."
+        },
+        {
+         "key": "B",
+         "text": "cook and clean."
+        },
+        {
+         "key": "C",
+         "text": "travel to raise money."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "Usually, such religious organizations expect nuns to cook and clean"
+      },
+      {
+       "n": 17,
+       "prompt": "Why did Gyalwang Drukpa start training women in kung fu?",
+       "options": [
+        {
+         "key": "A",
+         "text": "for their health and spiritual well-being"
+        },
+        {
+         "key": "B",
+         "text": "to attract tourists"
+        },
+        {
+         "key": "C",
+         "text": "to win competitions"
+        }
+       ],
+       "answer": [
+        "A"
+       ],
+       "evidence": "to train women in kung fu to improve their health and spiritual well-being"
+      },
+      {
+       "n": 18,
+       "prompt": "Jigme Yangchen Gamo wants to",
+       "options": [
+        {
+         "key": "A",
+         "text": "become a kung fu teacher in India."
+        },
+        {
+         "key": "B",
+         "text": "help young girls build strength."
+        },
+        {
+         "key": "C",
+         "text": "travel across the Himalayas."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "I really want to help the community, young girls to build their own strength."
+      },
+      {
+       "n": 19,
+       "prompt": "In the past, the nuns travelled long distances to",
+       "options": [
+        {
+         "key": "A",
+         "text": "raise money for disaster relief."
+        },
+        {
+         "key": "B",
+         "text": "visit other monasteries."
+        },
+        {
+         "key": "C",
+         "text": "perform for the public."
+        }
+       ],
+       "answer": [
+        "A"
+       ],
+       "evidence": "to raise money for disaster relief and to promote environment-friendly living"
+      },
+      {
+       "n": 20,
+       "prompt": "For now, Jigme Konchok Lhamo plans to focus on",
+       "options": [
+        {
+         "key": "A",
+         "text": "reaching enlightenment."
+        },
+        {
+         "key": "B",
+         "text": "helping others."
+        },
+        {
+         "key": "C",
+         "text": "training new nuns."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "I think I will be focusing more on helping others."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Images Can Help You Retain Vocabulary",
+   "context": "An education programme about using images to remember vocabulary.",
+   "audio": {
+    "file": "RL04-3.mp3",
+    "remote": "https://voa-audio.voanews.eu/vle/2020/11/13/bf4cb69f-3423-4c94-989a-e8238a9aeebb.mp3",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/images-can-help-you-retain-vocabulary/5651046.html",
+    "license": "Public domain (Voice of America)",
+    "speed": 1.15
+   },
+   "speakers": [
+    {
+     "id": "N",
+     "name": "Alice Bryant",
+     "gender": "f",
+     "accent": "US"
+    }
+   ],
+   "script": [
+    {
+     "pause": 30
+    },
+    {
+     "s": "N",
+     "t": "Suppose you are listening to a program in English and hear the word \"borrow.\" You have heard this word many times but forget its meaning. So, you look up the equivalent word in your own language. Ahh, yes, now you remember! A few days later, you see the word again, but again cannot remember its meaning. Why?"
+    },
+    {
+     "s": "N",
+     "t": "It is easy to blame yourself or think, \"I have a terrible memory!\" But your memory is not the problem."
+    },
+    {
+     "s": "N",
+     "t": "The problem is that translating a word to its equivalent word in your language is not an effective way to learn vocabulary. This is because it does not create strong connections in the brain, something critical for remembering information."
+    },
+    {
+     "s": "N",
+     "t": "To really learn words, you have to bring attention to them and connect them with mental images or your existing knowledge. This helps your brain recall words quickly and easily when you need them. On today's Education Tips, we will discuss three methods that use images to retain vocabulary."
+    },
+    {
+     "s": "N",
+     "t": "1-Use pictures"
+    },
+    {
+     "s": "N",
+     "t": "First, let's discuss the most straightforward method: Using pictures as visual aids."
+    },
+    {
+     "s": "N",
+     "t": "Danielle Zelin is an English teacher and teacher trainer. She has taught for nearly 25 years, including in South Africa, Latvia and Mauritius, her homeland."
+    },
+    {
+     "s": "N",
+     "t": "Zelin says visual aids are important for language learners because humans think in images."
+    },
+    {
+     "s": "N",
+     "t": "\"When we hear a sentence...[when] somebody is talking to us, we see the pictures. We don't see the words. We don't see the sentence in our brain. Like 'Yesterday, I went to the beach.' If I tell you that, you will see me on the beach. You will not see the sentence in written form.\""
+    },
+    {
+     "s": "N",
+     "t": "She uses pictures or images with her beginning students and some of her mid-level students."
+    },
+    {
+     "s": "N",
+     "t": "Cristiane Galvão has used pictures to teach vocabulary to students of every level, from grade school to the university level."
+    },
+    {
+     "s": "N",
+     "t": "Galvão, who is based in California, has taught English for 20 years, including in the United States and Brazil."
+    },
+    {
+     "s": "N",
+     "t": "She suggests learners make visual dictionaries with pictures from the internet, for example. This would involve writing an English word next to its image. Before you make the dictionary, think about your goals, she says. If the goal is to reinforce what you already learned about, put the words in alphabetical order. And organize them into related groups. But if the goal is to write a sentence using each new word, then you probably do not need to put the words into groups."
+    },
+    {
+     "s": "N",
+     "t": "2-Use mnemonics tools"
+    },
+    {
+     "s": "N",
+     "t": "Next, let's talk about mnemonics."
+    },
+    {
+     "s": "N",
+     "t": "These are mental tools you can use to recall information better. Most mnemonics tools involve creating mental imagery to trigger your memory. Some of you have probably already done this without realizing there is a name for it."
+    },
+    {
+     "s": "N",
+     "t": "One great mnemonics tool is keywords. This involves making a mental image that ties two similar-sounding words together."
+    },
+    {
+     "s": "N",
+     "t": "Take the word \"bald\" as an example. It means having little or no hair. The word \"ball\" sounds like \"bald\" and can help us remember the target word. In your mind, make a mental picture of a ball with a face on it. Then, picture it with no hair on top, maybe a little on the sides. Keep this image in your mind for maybe 15 seconds. The next time you try to recall \"bald,\" it will be easier because of the keyword and connected imagery."
+    },
+    {
+     "s": "N",
+     "t": "Alex Mullen is a biomedical engineer and one of the world's top memory competitors. In 2016, he was the USA Memory Champion. Mullen calls the mnemonics keywords tool \"the art of memory\" because your mind makes a kind of picture stories."
+    },
+    {
+     "s": "N",
+     "t": "In his video on mnemonics keywords, he talks about remembering the target word \"corral\" by joining its imagery with an image of a sea coral. He draws a group of stick figures trapped -- or corralled – in a coral. In real life, you would probably make a mental image rather than a drawing. But Mullen's drawing demonstrates the idea of connecting a mental image of the target word with its keyword."
+    },
+    {
+     "s": "N",
+     "t": "3-Use word maps"
+    },
+    {
+     "s": "N",
+     "t": "One final method for today is word maps, also known as semantic maps or word webs."
+    },
+    {
+     "s": "N",
+     "t": "In a word map, you write a central word or idea in the middle and connect it with lines to related words. This helps to build mental associations between related ideas."
+    },
+    {
+     "s": "N",
+     "t": "Danielle Zelin gives the example of the word \"sharp.\" If you center that word, you can connect it to words of things that are sharp, such as knife, paper and scissors."
+    },
+    {
+     "s": "N",
+     "t": "Zelin says words are much easier to remember when they have meaning in your own life. For instance, one of her French students has an English-speaking dentist. So, she learned words that she needed for her recent dental visit."
+    },
+    {
+     "s": "N",
+     "t": "Cristiane Galvão also says that context is important. She uses word maps in the classroom only after she has already discussed a subject and shown pictures. This makes the words meaningful before putting them into map form. Otherwise, she says, you are just reading and memorizing words, which is a bad idea."
+    },
+    {
+     "s": "N",
+     "t": "\"Vocabulary is a big part of language learning. So, the more meaningful it is, the easier it is for the student to absorb.\""
+    },
+    {
+     "s": "N",
+     "t": "Galvão says not every student will learn through a word map. But the maps can help you visualize and create a method that works for you."
+    }
+   ],
+   "questionSets": [
+    {
+     "id": "RL04-3a",
+     "type": "mcq_single",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "questions": [
+      {
+       "n": 21,
+       "prompt": "Why is translating words a poor way to learn them?",
+       "options": [
+        {
+         "key": "A",
+         "text": "It does not create strong connections in the brain."
+        },
+        {
+         "key": "B",
+         "text": "Dictionaries are often wrong."
+        },
+        {
+         "key": "C",
+         "text": "It takes too much time."
+        }
+       ],
+       "answer": [
+        "A"
+       ],
+       "evidence": "it does not create strong connections in the brain"
+      },
+      {
+       "n": 22,
+       "prompt": "Danielle Zelin says visual aids work because humans",
+       "options": [
+        {
+         "key": "A",
+         "text": "think in images."
+        },
+        {
+         "key": "B",
+         "text": "prefer colours to words."
+        },
+        {
+         "key": "C",
+         "text": "remember written sentences."
+        }
+       ],
+       "answer": [
+        "A"
+       ],
+       "evidence": "because humans think in images"
+      },
+      {
+       "n": 23,
+       "prompt": "According to Cristiane Galvão, if your goal is to reinforce what you know, you should put words in",
+       "options": [
+        {
+         "key": "A",
+         "text": "sentences."
+        },
+        {
+         "key": "B",
+         "text": "alphabetical order."
+        },
+        {
+         "key": "C",
+         "text": "your own language."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "put the words in alphabetical order"
+      }
+     ]
+    },
+    {
+     "id": "RL04-3b",
+     "type": "table_completion",
+     "instructions": "Complete the table below.",
+     "wordLimit": "ONE WORD AND/OR A NUMBER",
+     "table": {
+      "title": "Three methods",
+      "columns": [
+       "Method",
+       "Example",
+       "Notes"
+      ],
+      "rows": [
+       [
+        "visual dictionary",
+        "pictures from the internet",
+        "write the English word next to its {24}"
+       ],
+       [
+        "mnemonic keyword",
+        "\"{25}\" helps you remember \"bald\"",
+        "hold the picture in your mind for about {26} seconds"
+       ],
+       [
+        "word map",
+        "\"sharp\" linked to knife, paper and {27}",
+        "use only after discussing a subject and showing {28}"
+       ]
+      ]
+     },
+     "questions": [
+      {
+       "n": 24,
+       "prompt": "",
+       "answer": [
+        "image",
+        "picture"
+       ],
+       "evidence": "writing an English word next to its image"
+      },
+      {
+       "n": 25,
+       "prompt": "",
+       "answer": [
+        "ball"
+       ],
+       "evidence": "The word \"ball\" sounds like \"bald\""
+      },
+      {
+       "n": 26,
+       "prompt": "",
+       "answer": [
+        "15",
+        "fifteen"
+       ],
+       "evidence": "Keep this image in your mind for maybe 15 seconds."
+      },
+      {
+       "n": 27,
+       "prompt": "",
+       "answer": [
+        "scissors"
+       ],
+       "evidence": "such as knife, paper and scissors"
+      },
+      {
+       "n": 28,
+       "prompt": "",
+       "answer": [
+        "pictures"
+       ],
+       "evidence": "after she has already discussed a subject and shown pictures"
+      }
+     ]
+    },
+    {
+     "id": "RL04-3c",
+     "type": "short_answer",
+     "instructions": "Answer the questions below.",
+     "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+     "questions": [
+      {
+       "n": 29,
+       "prompt": "In which year was Alex Mullen the USA Memory Champion?",
+       "answer": [
+        "2016"
+       ],
+       "evidence": "In 2016, he was the USA Memory Champion."
+      },
+      {
+       "n": 30,
+       "prompt": "What kind of professional did Zelin's French student need English for?",
+       "answer": [
+        "dentist",
+        "a dentist"
+       ],
+       "evidence": "one of her French students has an English-speaking dentist"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "New Discovery Could Explain What Gives Mars its Red Color",
+   "context": "A science report about why Mars is red.",
+   "audio": {
+    "file": "RL04-4.mp3",
+    "remote": "https://voa-audio.voanews.eu/vle/2025/02/27/58e7f806-65ba-4432-0363-08dd4a817621.mp3",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/new-discovery-could-explain-what-gives-mars-its-red-color/7990107.html",
+    "license": "Public domain (Voice of America)",
+    "speed": 1.15
+   },
+   "speakers": [
+    {
+     "id": "N",
+     "name": "Bryan Lynn",
+     "gender": "m",
+     "accent": "US"
+    }
+   ],
+   "script": [
+    {
+     "pause": 30
+    },
+    {
+     "s": "N",
+     "t": "Scientists say they might have identified the mineral on Mars that is responsible for making the planet appear red."
+    },
+    {
+     "s": "N",
+     "t": "New data collected on Mars through several methods suggests the substance, called ferrihydrite, is likely found in dust and rock material across wide areas of the planet. The team carrying out the research describes ferrihydrite as an \"iron oxide mineral.\""
+    },
+    {
+     "s": "N",
+     "t": "The mineral appears reddish in color and can form in water-rich environments. The scientists said discovering large amounts of it on Mars adds to existing evidence that the planet might have held a large supply of liquid water in the past."
+    },
+    {
+     "s": "N",
+     "t": "The research was carried out by an international team led by America's Brown University and the University of Bern in Switzerland. The findings recently appeared in a study published in Nature Communications."
+    },
+    {
+     "s": "N",
+     "t": "The researchers noted that scientists have long wondered about the exact substance that gives Mars – which is also known as the Red Planet – its deep red color. Past studies had suggested a mineral called hematite might be the cause."
+    },
+    {
+     "s": "N",
+     "t": "The study is based on Martian data collected by several spacecraft. These include the Mars Reconnaissance Orbiter, operated by the American space agency NASA. In addition, information was captured by instruments aboard the European Space Agency's (ESA's) Mars Express and Trace Gas orbiters. Some data also came from exploring vehicles, called rovers, operating on Mars."
+    },
+    {
+     "s": "N",
+     "t": "In their examinations, the researchers also used manmade, or synthetic, material designed to look and feel similar to real Martian dust."
+    },
+    {
+     "s": "N",
+     "t": "Adomas Valantinas currently works as a researcher at Brown University's Department of Earth, Environment & Planetary Sciences. He helped write the study. Valantinas noted the mystery of why Mars is red had been considered \"for hundreds, if not thousands, of years.\""
+    },
+    {
+     "s": "N",
+     "t": "Valantinas recognized his team was not the first to consider ferrihydrite as a possible reason for the coloring of Mars. But he noted, \"it has never been proven as we have now, using observational data and novel laboratory methods…\""
+    },
+    {
+     "s": "N",
+     "t": "Valantinas noted the discovery of widespread ferrihydrite suggests Mars once held liquid water that would have made it possible for the planet to support some form of life."
+    },
+    {
+     "s": "N",
+     "t": "\"Our study reveals that ferrihydrite formation on Mars required the presence of both oxygen…and water capable of reacting with iron,\" he added. \"These conditions were very different from the dry, cold environment of Mars today.\""
+    },
+    {
+     "s": "N",
+     "t": "John Mustard is a planetary expert at Brown University and was a co-writer of the study. He called it \"a door-opening opportunity\" for future research. But he added that additional study is needed to confirm the team's latest findings."
+    },
+    {
+     "s": "N",
+     "t": "\"As exciting as the new findings are, we realize that our results can only be verified by samples from Mars, which are currently being collected by NASA's Perseverance rover,\" Mustard said. He added, \"When we get those back, we will be able to check whether our theory about ferrihydrite is correct.\""
+    }
+   ],
+   "questionSets": [
+    {
+     "id": "RL04-4a",
+     "type": "note_completion",
+     "instructions": "Complete the notes below.",
+     "wordLimit": "ONE WORD ONLY",
+     "summary": {
+      "title": "Why is Mars red?",
+      "text": "# The mineral\n- Ferrihydrite is an {31} oxide mineral found in dust and rock.\n- It can form in environments rich in {32}.\n- Earlier studies suggested a mineral called {33} was the cause.\n# The research\n- Led by Brown University and the University of Bern in {34}.\n- Data came from orbiting spacecraft and from {35} on the surface.\n- Researchers also used {36} material similar to Martian dust.\n# What it means\n- Mars may once have been able to support some form of {37}.\n- Ferrihydrite needs both {38} and water to form.\n- Today Mars is dry and {39}.\n- The theory can only be checked with {40} collected by the Perseverance rover."
+     },
+     "questions": [
+      {
+       "n": 31,
+       "prompt": "",
+       "answer": [
+        "iron"
+       ],
+       "evidence": "describes ferrihydrite as an \"iron oxide mineral.\""
+      },
+      {
+       "n": 32,
+       "prompt": "",
+       "answer": [
+        "water"
+       ],
+       "evidence": "can form in water-rich environments"
+      },
+      {
+       "n": 33,
+       "prompt": "",
+       "answer": [
+        "hematite"
+       ],
+       "evidence": "Past studies had suggested a mineral called hematite might be the cause."
+      },
+      {
+       "n": 34,
+       "prompt": "",
+       "answer": [
+        "Switzerland"
+       ],
+       "evidence": "the University of Bern in Switzerland"
+      },
+      {
+       "n": 35,
+       "prompt": "",
+       "answer": [
+        "rovers"
+       ],
+       "evidence": "Some data also came from exploring vehicles, called rovers, operating on Mars."
+      },
+      {
+       "n": 36,
+       "prompt": "",
+       "answer": [
+        "synthetic",
+        "manmade"
+       ],
+       "evidence": "the researchers also used manmade, or synthetic, material"
+      },
+      {
+       "n": 37,
+       "prompt": "",
+       "answer": [
+        "life"
+       ],
+       "evidence": "possible for the planet to support some form of life"
+      },
+      {
+       "n": 38,
+       "prompt": "",
+       "answer": [
+        "oxygen"
+       ],
+       "evidence": "required the presence of both oxygen"
+      },
+      {
+       "n": 39,
+       "prompt": "",
+       "answer": [
+        "cold"
+       ],
+       "evidence": "These conditions were very different from the dry, cold environment of Mars today."
+      },
+      {
+       "n": 40,
+       "prompt": "",
+       "answer": [
+        "samples"
+       ],
+       "evidence": "our results can only be verified by samples from Mars"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

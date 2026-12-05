@@ -91,6 +91,112 @@ export const Passage = z.object({
 });
 export type Passage = z.infer<typeof Passage>;
 
+/** A full Academic Reading test: three passages, 40 questions, 60 minutes. */
+export const ReadingTestDef = z.object({
+  id: z.string().regex(/^RT\d{2}$/),
+  title: z.string(),
+  passages: z.array(z.string().regex(/^R\d{2}$/)).length(3),
+});
+export type ReadingTestDef = z.infer<typeof ReadingTestDef>;
+
+/* ---------- Listening (full tests, played with the browser's voices) ---------- */
+
+export const L_TYPES = [
+  "form_completion",
+  "note_completion",
+  "table_completion",
+  "sentence_completion",
+  "summary_completion",
+  "flow_chart",
+  "mcq_single",
+  "mcq_multi",
+  "matching",
+  "map_plan_labelling",
+  "short_answer",
+] as const;
+export type LType = (typeof L_TYPES)[number];
+
+const MapItem = z.object({
+  label: z.string(),
+  x: z.number().min(0).max(100),
+  y: z.number().min(0).max(100),
+  w: z.number().min(1).max(100),
+  h: z.number().min(1).max(100),
+  kind: z.enum(["building", "room", "path", "water", "green", "parking", "entrance"]),
+});
+export const MapDef = z.object({
+  title: z.string(),
+  items: z.array(MapItem).min(2),
+  /** Lettered spots the answers refer to. */
+  spots: z.array(z.object({ key: z.string(), x: z.number().min(0).max(100), y: z.number().min(0).max(100) })).min(4),
+  /** Where "you are here" is (optional). */
+  here: z.object({ x: z.number(), y: z.number(), label: z.string() }).optional(),
+});
+
+const LQuestion = z.object({
+  n: z.number().int().min(1).max(40),
+  prompt: z.string(),
+  options: z.array(Option).optional(),
+  answer: z.array(z.string().min(1)).min(1),
+  /** Words copied exactly from the script where the answer is heard. */
+  evidence: z.string().min(6),
+  explanation: z.string().optional(),
+});
+
+export const LSet = z.object({
+  id: z.string(),
+  type: z.enum(L_TYPES),
+  instructions: z.string(),
+  wordLimit: z.string().optional(),
+  options: z.array(Option).optional(),
+  /** Gap text for form/note/summary completion: "{7}" = gap for Q7. Lines starting "# " are headings, "- " bullets. */
+  summary: z.object({ title: z.string().optional(), text: z.string() }).optional(),
+  table: z.object({ title: z.string().optional(), columns: z.array(z.string()).min(2), rows: z.array(z.array(z.string())).min(1) }).optional(),
+  flow: z.object({ title: z.string().optional(), steps: z.array(z.string()).min(3) }).optional(),
+  map: MapDef.optional(),
+  questions: z.array(LQuestion).min(1),
+});
+export type LSet = z.infer<typeof LSet>;
+
+export const ACCENTS = ["GB", "AU", "US", "CA", "NZ", "IE", "IN", "ZA"] as const;
+const Speaker = z.object({ id: z.string(), name: z.string(), gender: z.enum(["f", "m"]), accent: z.enum(ACCENTS) });
+const Line = z.union([
+  z.object({ s: z.string(), t: z.string().min(1) }),
+  /** A silent pause (e.g. time to read the questions); optional announcement before it. */
+  z.object({ pause: z.number().min(1).max(60), say: z.string().optional() }),
+]);
+
+/** A real human recording (public domain or openly licensed), stored in public/listening-audio/. */
+export const RealAudio = z.object({
+  file: z.string().regex(/^[\w-]+\.mp3$/),
+  remote: z.string().url(),
+  sourceName: z.string(),
+  sourceUrl: z.string().url(),
+  license: z.string(),
+  /** Natural speed is about 1.15× for slowed learner recordings. */
+  speed: z.number().min(0.8).max(1.5).optional(),
+});
+
+export const ListeningPart = z.object({
+  n: z.number().int().min(1).max(4),
+  title: z.string(),
+  context: z.string(),
+  audio: RealAudio.optional(),
+  speakers: z.array(Speaker).min(1),
+  script: z.array(Line).min(5),
+  questionSets: z.array(LSet).min(1),
+});
+export type ListeningPart = z.infer<typeof ListeningPart>;
+
+export const ListeningTestDef = z.object({
+  id: z.string().regex(/^R?L\d{2}$/),
+  title: z.string(),
+  /** "real" = human recordings; "tts" = written scripts read by the browser's voices. */
+  kind: z.enum(["real", "tts"]).optional(),
+  parts: z.array(ListeningPart).length(4),
+});
+export type ListeningTestDef = z.infer<typeof ListeningTestDef>;
+
 /* ---------- Writing ---------- */
 
 export const T2_TYPES = ["opinion", "discussion", "adv_disadv", "problem_solution", "two_part"] as const;
@@ -241,4 +347,5 @@ export const CONTENT_FILES = {
   "speaking-cuecards.json": z.array(CueCard),
   "dictation.json": z.array(DictationItem),
   "official-sources.json": z.array(OfficialSource),
+  "reading-tests.json": z.array(ReadingTestDef),
 } as const;

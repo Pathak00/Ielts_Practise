@@ -1,7 +1,7 @@
 import "server-only";
 import { and, desc, eq, inArray } from "drizzle-orm";
 import { getDb, schema } from "./db";
-import { getPassages, getTask1, getTask2, getCueCards } from "./content";
+import { getPassages, getTask1, getTask2, getCueCards, getListeningTests, getReadingTests } from "./content";
 import { pickFresh, latestBands } from "./data";
 import { overallBand, type Section } from "./scoring";
 
@@ -11,6 +11,8 @@ export interface MockState {
   t2?: string;
   passage?: string;
   cueCard?: string;
+  listeningTest?: string;
+  readingTest?: string;
 }
 export interface MockStep {
   key: string;
@@ -24,7 +26,7 @@ export interface MockStep {
 export function createMock(type: MockType): number {
   const state: MockState =
     type === "full"
-      ? { t1: pickFresh(getTask1())?.id, t2: pickFresh(getTask2())?.id }
+      ? { t1: pickFresh(getTask1())?.id, t2: pickFresh(getTask2())?.id, listeningTest: pickFresh(getListeningTests().filter((t) => t.kind === "real"))?.id ?? pickFresh(getListeningTests())?.id, readingTest: pickFresh(getReadingTests())?.id }
       : { passage: pickFresh(getPassages())?.id, t2: pickFresh(getTask2())?.id, cueCard: pickFresh(getCueCards())?.id };
   const r = getDb()
     .insert(schema.mocks)
@@ -37,8 +39,12 @@ export function createMock(type: MockType): number {
 export function stepsFor(id: number, type: MockType, st: MockState): MockStep[] {
   if (type === "full")
     return [
-      { key: "listening", section: "listening", label: "Listening — official test", minutes: 32, href: `/official?section=listening&mock=${id}`, note: "Play one Listening test from an official book/site with the audio, answer on screen or paper, then enter your answers + key here. No pausing." },
-      { key: "reading", section: "reading", label: "Reading — official test", minutes: 60, href: `/official?section=reading&mock=${id}`, note: "Do one full official Academic Reading test (3 passages, 60 min) straight after Listening, then enter answers + key." },
+      st.listeningTest
+        ? { key: "listening", section: "listening", label: "Listening — full test (4 parts)", minutes: 32, href: `/listening/test/${st.listeningTest}?mock=${id}`, note: "The app plays 4 real recordings once, like the exam. No pausing. 2 minutes at the end to check." }
+        : { key: "listening", section: "listening", label: "Listening — official test", minutes: 32, href: `/official?section=listening&mock=${id}`, note: "Play an official Listening test, then enter your answers + key here." },
+      st.readingTest
+        ? { key: "reading", section: "reading", label: "Reading — full test (3 passages)", minutes: 60, href: `/reading/test/${st.readingTest}?mock=${id}`, note: "60 minutes, 40 questions, straight after Listening." }
+        : { key: "reading", section: "reading", label: "Reading — official test", minutes: 60, href: `/official?section=reading&mock=${id}`, note: "Do an official Academic Reading test, then enter answers + key." },
       { key: "writing", section: "writing", label: "Writing — Task 1 + Task 2 on paper", minutes: 60, href: `/writing/exam?mock=${id}&t1=${st.t1}&t2=${st.t2}&mode=hand`, note: "Handwrite both tasks (60 min total, ~20 + 40). Photograph the pages; marking happens at the end." },
     ];
   return [

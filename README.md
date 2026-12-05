@@ -8,10 +8,10 @@ A personal IELTS Academic practice app for a computer-delivered test with **Writ
 - Folder: [`skills/ielts-daily`](skills/ielts-daily). A matching Claude skill (`dist/ielts-daily.skill`) gives you the same coach in ordinary claude.ai chats.
 
 > **Honesty rules built in.**
-> - Reading and Listening bands are predicted **only from official tests** (Cambridge books, IELTS Ready, BC/IDP familiarisation tests).
-> - Practice drills show **"Drill — not score-predictive"** with an *approx.* band.
+> - Everything you need is inside the app: full Listening tests (real recordings), full Reading tests, Writing and Speaking. Official websites are listed only as optional extra practice.
+> - Listening and Reading bands use the official raw-score table and are labelled *approx.*, because the tests are practice material, not official papers.
 > - Writing and Speaking scores are always labelled **estimates**.
-> - All practice content in `content/` is original. Official material is only linked to, never copied.
+> - Reading, Writing and Speaking content is original. The real Listening recordings are **public-domain VOA Learning English** programmes (US government work) with original IELTS-format questions; each one links to its source page. Official Cambridge/British Council/IDP material is never copied. You can play the audio of a book **you own** inside the app (Mark an official test → "Play your own test audio here").
 
 ---
 
@@ -21,6 +21,7 @@ You need **Node.js 20+** (22 LTS recommended). Check with `node -v`.
 
 ```bash
 npm install
+npm run fetch-audio                  # downloads the Listening recordings (≈ 80 MB, once)
 cp .env.local.example .env.local     # optional, see below
 npm run dev                          # → http://localhost:3000
 ```
@@ -131,11 +132,11 @@ Live transcription uses the browser's speech recognition, so it needs **Chrome o
 |---|---|
 | **Today** (home) | Countdown, today's plan for the day/night session (phase-aware weekly rotation plus automatic extra drills for question types under 70 %), latest bands, predicted overall, target gap, streak, weakest 3 types |
 | **Writing** | Handwritten mode (default): timer → write on paper → photograph pages → transcription → correct it → mark. Typed mode is also available. Includes all Task 1 visuals as SVG charts and a structures page |
-| **Reading** | Computer-test style, by question type. Split screen, highlighter, flags, navigator and a timer. Results show the **evidence sentence** for every answer. Tag a reason for each mistake |
-| **Listening** | **Official entry:** enter your answers and the key from an official test; get raw → band and type accuracy, and tag errors. **Dictation drill:** 200 items covering names, numbers, dates, addresses and spelling |
+| **Reading** | **8 full tests** (3 passages, 60 min, Part 1–3 tabs, one band) and 25 single passages. Computer-test style, by question type. Split screen, highlighter, flags, navigator and a timer. Results show the **evidence sentence** for every answer. Tag a reason for each mistake |
+| **Listening** | **8 full tests with real recordings** (4 sections × 10 questions, heard once in exam mode, 2 minutes to check, then marked). Every section can also be practised alone with pause and speed control (recordings are slowed for learners, so 1.15× ≈ IELTS speed). After marking you get the transcript with each answer highlighted and a player to re-listen. **3 extra tests** with everyday conversations (forms, a map, bookings) read by the browser's voices. **Your own book:** play its audio inside the app and mark it with the key. **Dictation drill:** 200 items |
 | **Speaking** | Parts 1–3 or a full mock with examiner mode (questions read aloud). Records audio, transcribes live, and lets you replay. Shows wpm, fillers and repeated words, then marks the transcript (pronunciation flagged as not reliably assessable from text) |
 | **Vocab** | About 400 words in 12 topic sets with SM-2 spaced repetition (15 new a day). Upgrades suggested by your marking are added automatically |
-| **Mock** | **Full:** official L → official R → handwritten W, on one clock. **Mini:** drill passage + Task 2 + Part 2. Results are compared with your previous mock |
+| **Mock** | **Full:** Listening test → Reading test → handwritten Writing, on one clock, all inside the app. **Mini:** drill passage + Task 2 + Part 2. Results are compared with your previous mock |
 | **Tracker** | Bands over time, accuracy per type, Writing/Speaking criterion lines, speaking rate, study time (per day, per section, day vs night), mistake log with review mode, CSV/JSON export |
 | **Settings** | Exam date, target, session times, model, DB backup, exports, skill history |
 
@@ -173,10 +174,13 @@ All content is plain JSON in `content/`. The app re-reads it on every request, s
 | `speaking-cuecards.json` | `{id: "CC-41", topic, title, bullets[], closing, part3[]}` |
 | `dictation.json` | `{id: "D201", category: name\|number\|date\|address\|spelling\|vocab, say, answer, acceptable?[]}` |
 | `vocab/<topic>.json` | `{id, word, meaning, collocations[], example, topic}`, seeded into the review deck automatically |
-| `official-sources.json` | Links and books for official tests (link-out only) |
+| `reading-tests.json` | Full Reading tests: `{id: "RT09", title, passages: [three passage ids]}` (questions are renumbered 1–40 automatically) |
+| `listening/L04.json` | A Listening test written as a script (read by the browser's voices): 4 parts, each with `speakers`, `script` lines `{s, t}` or pauses `{pause, say?}`, and `questionSets` (form/note/table/flow-chart/summary/sentence completion, MCQ, matching, map labelling with `map`, short answer) |
+| `listening/RL09.json` | A real-recording test. Don't write these by hand: write `scripts/listening-src/RL09.src.json` (questions + which VOA programme) and run `python scripts/listening-src/build_real.py scripts/listening-src/RL09.src.json`, then `npm run fetch-audio`. New programmes can be added to the cache with `python scripts/listening-src/voa_grab.py <section-id…>` |
+| `official-sources.json` | Links and books for official tests (optional extra practice) |
 
 Rules:
-- Every Reading answer needs an `evidence` string copied **verbatim** from the passage.
+- Every Reading answer needs an `evidence` string copied **verbatim** from the passage; every Listening answer needs one copied from a single line of the script/transcript (it is highlighted after marking).
 - Answer keys may contain alternatives (`"ten / 10"`) and optional words (`"(the) river"`).
 - `mcq_multi` answers list each correct letter, and each letter scores 1 mark.
 

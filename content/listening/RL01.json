@@ -1,0 +1,1019 @@
+{
+ "id": "RL01",
+ "title": "Real Recordings Test 1",
+ "kind": "real",
+ "parts": [
+  {
+   "n": 1,
+   "title": "How to Write a Good Email",
+   "context": "A radio programme gives advice on writing better emails.",
+   "audio": {
+    "file": "RL01-1.mp3",
+    "remote": "https://voa-audio.voanews.eu/vle/2020/11/05/01dc0158-15fe-40de-916a-09a1237678eb.mp3",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/how-to-write-a-good-email/5649722.html",
+    "license": "Public domain (Voice of America)",
+    "speed": 1.15
+   },
+   "speakers": [
+    {
+     "id": "N",
+     "name": "Gregory Stachel",
+     "gender": "m",
+     "accent": "US"
+    }
+   ],
+   "script": [
+    {
+     "pause": 30
+    },
+    {
+     "s": "N",
+     "t": "Email is one of the most important ways through which we communicate. It has become part of most everyone's day-to-day life."
+    },
+    {
+     "s": "N",
+     "t": "Writing a good email can mean the difference between someone reading it and writing back, and someone ignoring it all together. Do you have questions on how to make your message more effective?"
+    },
+    {
+     "s": "N",
+     "t": "Today on Education Tips, we will answer the question, \"How can I make my emails better?\""
+    },
+    {
+     "s": "N",
+     "t": "Emails are made up of four different parts:"
+    },
+    {
+     "s": "N",
+     "t": "Let us explore how to make each of these parts better."
+    },
+    {
+     "s": "N",
+     "t": "Subject line"
+    },
+    {
+     "s": "N",
+     "t": "The subject line is what the other person, or receiver, will read first. The subject line is usually the most important part of an email. It should be short but contain enough details that the receiver recognizes the subject of the email. A good subject line sets the expectations for the email. A bad subject line can mean the receiver will not read the email."
+    },
+    {
+     "s": "N",
+     "t": "Some people will add the word \"important\" to the subject line, but this does not provide enough information. Instead of writing \"important,\" two better choices for subject lines are:"
+    },
+    {
+     "s": "N",
+     "t": "Meeting Tomorrow at 10am to Discuss New Changes"
+    },
+    {
+     "s": "N",
+     "t": "Question About Future Classes"
+    },
+    {
+     "s": "N",
+     "t": "Opening an email"
+    },
+    {
+     "s": "N",
+     "t": "As in any form of writing, you should know your audience. The opening of an email depends on things like how formal the relationship is."
+    },
+    {
+     "s": "N",
+     "t": "If you are sending an email to a friend or someone you work with, two good openings or greetings are:"
+    },
+    {
+     "s": "N",
+     "t": "Good Morning/Afternoon,"
+    },
+    {
+     "s": "N",
+     "t": "Hello, or Hello [name],"
+    },
+    {
+     "s": "N",
+     "t": "If you are sending the email to someone you do not know and it is a formal situation, some possible openings are:"
+    },
+    {
+     "s": "N",
+     "t": "Dear [name of department],"
+    },
+    {
+     "s": "N",
+     "t": "To Whom it May Concern,"
+    },
+    {
+     "s": "N",
+     "t": "In a formal situation, when you know the name of the person, a good opening is simply:"
+    },
+    {
+     "s": "N",
+     "t": "Dear [title] [family name],"
+    },
+    {
+     "s": "N",
+     "t": "As in, Dear Mister Brown,"
+    },
+    {
+     "s": "N",
+     "t": "Body"
+    },
+    {
+     "s": "N",
+     "t": "The body of the email is where you ask for what you need or make clear your reason for writing the email. This could be asking them a question or keeping them informed. The body of the email should prioritize the most important information. It should be direct, and it is wise to keep it short."
+    },
+    {
+     "s": "N",
+     "t": "If the person you are emailing does not know you, you should introduce yourself in the first few lines. You might write:"
+    },
+    {
+     "s": "N",
+     "t": "My name is Patricia Jones. I am sending this email to get some more information about the job you advertised."
+    },
+    {
+     "s": "N",
+     "t": "After you have introduced yourself and given your reason for writing, you can follow this with the body of your email. The most important information should come first. This makes your email clear to your receiver and saves them time. Here is an example."
+    },
+    {
+     "s": "N",
+     "t": "I wanted to know if you are currently accepting applications. If so, where can I send my information? Additionally, will you be meeting people in-person or online?"
+    },
+    {
+     "s": "N",
+     "t": "It is important to clearly explain yourself in as few words as possible. Try to keep your email short, but polite. This is important because you want to make yourself clear to your receiver."
+    },
+    {
+     "s": "N",
+     "t": "Closings"
+    },
+    {
+     "s": "N",
+     "t": "The last part to a good email is the closing. It is usually one or two words that let the receiver know that this is the end of the email. The ending should include your name and tell the receiver where you work and what you do. A few different closings are:"
+    },
+    {
+     "s": "N",
+     "t": "Kind regards,"
+    },
+    {
+     "s": "N",
+     "t": "Best,"
+    },
+    {
+     "s": "N",
+     "t": "Thank you,"
+    },
+    {
+     "s": "N",
+     "t": "Some applications create an automatic signature for the sender. This is useful because it saves time when you are writing."
+    },
+    {
+     "s": "N",
+     "t": "Example email"
+    },
+    {
+     "s": "N",
+     "t": "So, what does a completed email look like? Here is an example email:"
+    },
+    {
+     "s": "N",
+     "t": "If you follow these suggestions, you will find that you receive more responses to your emails. Effective email writing is important especially now when so much of what we do is online."
+    }
+   ],
+   "questionSets": [
+    {
+     "id": "RL01-1a",
+     "type": "note_completion",
+     "instructions": "Complete the notes below.",
+     "wordLimit": "ONE WORD ONLY",
+     "summary": {
+      "title": "Writing a good email",
+      "text": "- The subject line is usually the most {1} part of the email.\n- Just writing \"important\" in the subject line does not give enough {2}.\n- The opening depends on how {3} the relationship is.\n- If the receiver does not know you, {4} yourself in the first few lines.\n- The most important information should come {5}.\n- Keep the email short but {6}."
+     },
+     "questions": [
+      {
+       "n": 1,
+       "prompt": "",
+       "answer": [
+        "important"
+       ],
+       "evidence": "The subject line is usually the most important part of an email."
+      },
+      {
+       "n": 2,
+       "prompt": "",
+       "answer": [
+        "information"
+       ],
+       "evidence": "this does not provide enough information"
+      },
+      {
+       "n": 3,
+       "prompt": "",
+       "answer": [
+        "formal"
+       ],
+       "evidence": "depends on things like how formal the relationship is"
+      },
+      {
+       "n": 4,
+       "prompt": "",
+       "answer": [
+        "introduce"
+       ],
+       "evidence": "you should introduce yourself in the first few lines"
+      },
+      {
+       "n": 5,
+       "prompt": "",
+       "answer": [
+        "first"
+       ],
+       "evidence": "The most important information should come first."
+      },
+      {
+       "n": 6,
+       "prompt": "",
+       "answer": [
+        "polite"
+       ],
+       "evidence": "Try to keep your email short, but polite."
+      }
+     ]
+    },
+    {
+     "id": "RL01-1b",
+     "type": "mcq_single",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "questions": [
+      {
+       "n": 7,
+       "prompt": "According to the speaker, a good subject line",
+       "options": [
+        {
+         "key": "A",
+         "text": "sets the expectations for the email."
+        },
+        {
+         "key": "B",
+         "text": "always includes the word \"important\"."
+        },
+        {
+         "key": "C",
+         "text": "gives every detail of the message."
+        }
+       ],
+       "answer": [
+        "A"
+       ],
+       "evidence": "A good subject line sets the expectations for the email."
+      },
+      {
+       "n": 8,
+       "prompt": "Which opening is suggested for a formal email to someone you do not know?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Hello [name],"
+        },
+        {
+         "key": "B",
+         "text": "To Whom it May Concern,"
+        },
+        {
+         "key": "C",
+         "text": "Good Morning,"
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "To Whom it May Concern,"
+      },
+      {
+       "n": 9,
+       "prompt": "The ending of an email should include",
+       "options": [
+        {
+         "key": "A",
+         "text": "your name, workplace and job."
+        },
+        {
+         "key": "B",
+         "text": "your phone number."
+        },
+        {
+         "key": "C",
+         "text": "a summary of the email."
+        }
+       ],
+       "answer": [
+        "A"
+       ],
+       "evidence": "The ending should include your name and tell the receiver where you work and what you do."
+      },
+      {
+       "n": 10,
+       "prompt": "Automatic signatures are useful because they",
+       "options": [
+        {
+         "key": "A",
+         "text": "look more professional."
+        },
+        {
+         "key": "B",
+         "text": "save time."
+        },
+        {
+         "key": "C",
+         "text": "are required by most companies."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "This is useful because it saves time when you are writing."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Nepal Increases Cost of Permits to Climb Everest",
+   "context": "A news report about new fees for climbing Mount Everest.",
+   "audio": {
+    "file": "RL01-2.mp3",
+    "remote": "https://voa-audio.voanews.eu/vle/2025/02/07/8ad9cca1-83d2-45dd-b6d4-6ab39de4d628.mp3",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/nepal-increases-cost-of-permits-to-climb-everest-/7967044.html",
+    "license": "Public domain (Voice of America)",
+    "speed": 1.15
+   },
+   "speakers": [
+    {
+     "id": "N",
+     "name": "Andrew Smith",
+     "gender": "m",
+     "accent": "US"
+    }
+   ],
+   "script": [
+    {
+     "pause": 30
+    },
+    {
+     "s": "N",
+     "t": "The government of Nepal has increased the cost of a permit to climb Mount Everest by about one-third. Officials say the price increase aims to help reduce pollution and increase safety on the world's highest mountain."
+    },
+    {
+     "s": "N",
+     "t": "The director of Nepal's tourism department is Narayan Prasad Regmi. He told the French news agency AFP the cost for a permit in the popular spring climbing season will increase from $11,000 to $15,000. Regmi noted the price had remained the same for about 10 years, so the government decided it was time to make a change."
+    },
+    {
+     "s": "N",
+     "t": "The costs, or fees, for climbing during less popular and more difficult times of year -- such as during winter or the summer monsoon rains -- have also increased. This includes an increase from $5,500 to $7,500 during the autumn climbing season."
+    },
+    {
+     "s": "N",
+     "t": "Thousands of climbers come to Nepal each year. The country is home to eight of 14 of the world's tallest mountains over 8,000 meters. Everest is 8,849-meters tall and sits on the border between Nepal and China."
+    },
+    {
+     "s": "N",
+     "t": "Foreign climbers spend tens of thousands of dollars on their efforts to climb Everest. More than 400 people bought climbing permits for Everest last year. This brought in around $4 million to the government."
+    },
+    {
+     "s": "N",
+     "t": "Nepal uses the money to remove waste from the mountain and to finance search and rescue operations."
+    },
+    {
+     "s": "N",
+     "t": "Some mountain climbing companies worry the higher price could lower the number of climbers wanting to climb Everest from the Nepalese side. The companies warn that some climbers might decide to climb Everest through China."
+    },
+    {
+     "s": "N",
+     "t": "\"Some climbers might shift to Tibet where the facilities are much better,\" said Mingma G Sherpa. He runs the Imagine Nepal mountaineering company and says Nepal must use the money to improve conditions."
+    },
+    {
+     "s": "N",
+     "t": "\"Our government just increases the royalty, but doesn't do much. It needs to also provide support to the climbers and guides,\" he added."
+    },
+    {
+     "s": "N",
+     "t": "Some groups have criticized Nepal for permitting too many climbers on Everest while not doing enough to keep the mountain clean."
+    },
+    {
+     "s": "N",
+     "t": "Last year, Nepal's government ordered all Everest climbers to carry trackers and bags to remove their human waste. The government approved the fee increase in January, but it was first published on February 3."
+    }
+   ],
+   "questionSets": [
+    {
+     "id": "RL01-2a",
+     "type": "table_completion",
+     "instructions": "Complete the table below.",
+     "wordLimit": "ONE WORD AND/OR A NUMBER",
+     "table": {
+      "title": "Everest climbing permits (per person)",
+      "columns": [
+       "Season",
+       "Old cost",
+       "New cost"
+      ],
+      "rows": [
+       [
+        "Spring",
+        "${11}",
+        "$15,000"
+       ],
+       [
+        "Autumn",
+        "$5,500",
+        "${12}"
+       ]
+      ]
+     },
+     "questions": [
+      {
+       "n": 11,
+       "prompt": "",
+       "answer": [
+        "11,000",
+        "11000"
+       ],
+       "evidence": "will increase from $11,000 to $15,000"
+      },
+      {
+       "n": 12,
+       "prompt": "",
+       "answer": [
+        "7,500",
+        "7500"
+       ],
+       "evidence": "This includes an increase from $5,500 to $7,500 during the autumn climbing season."
+      }
+     ]
+    },
+    {
+     "id": "RL01-2b",
+     "type": "note_completion",
+     "instructions": "Complete the notes below.",
+     "wordLimit": "ONE WORD AND/OR A NUMBER",
+     "summary": {
+      "text": "- Before this change, the price had stayed the same for about {13} years.\n- Height of Everest: {14} metres\n- Permits sold last year earned the government about ${15} million.\n- The money pays to remove {16} from the mountain and for search and rescue."
+     },
+     "questions": [
+      {
+       "n": 13,
+       "prompt": "",
+       "answer": [
+        "10",
+        "ten"
+       ],
+       "evidence": "the price had remained the same for about 10 years"
+      },
+      {
+       "n": 14,
+       "prompt": "",
+       "answer": [
+        "8,849",
+        "8849"
+       ],
+       "evidence": "Everest is 8,849-meters tall"
+      },
+      {
+       "n": 15,
+       "prompt": "",
+       "answer": [
+        "4",
+        "four"
+       ],
+       "evidence": "This brought in around $4 million to the government."
+      },
+      {
+       "n": 16,
+       "prompt": "",
+       "answer": [
+        "waste",
+        "rubbish"
+       ],
+       "evidence": "Nepal uses the money to remove waste from the mountain"
+      }
+     ]
+    },
+    {
+     "id": "RL01-2c",
+     "type": "mcq_single",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "questions": [
+      {
+       "n": 17,
+       "prompt": "What are the officials' reasons for the increase?",
+       "options": [
+        {
+         "key": "A",
+         "text": "to reduce pollution and improve safety"
+        },
+        {
+         "key": "B",
+         "text": "to reduce the number of climbers"
+        },
+        {
+         "key": "C",
+         "text": "to pay mountain guides more"
+        }
+       ],
+       "answer": [
+        "A"
+       ],
+       "evidence": "the price increase aims to help reduce pollution and increase safety"
+      },
+      {
+       "n": 18,
+       "prompt": "How many of the world's 14 tallest mountains are in Nepal?",
+       "options": [
+        {
+         "key": "A",
+         "text": "eight"
+        },
+        {
+         "key": "B",
+         "text": "eleven"
+        },
+        {
+         "key": "C",
+         "text": "fourteen"
+        }
+       ],
+       "answer": [
+        "A"
+       ],
+       "evidence": "The country is home to eight of 14 of the world's tallest mountains"
+      },
+      {
+       "n": 19,
+       "prompt": "Climbing companies are worried that climbers may",
+       "options": [
+        {
+         "key": "A",
+         "text": "climb from the Chinese side instead."
+        },
+        {
+         "key": "B",
+         "text": "choose the winter season."
+        },
+        {
+         "key": "C",
+         "text": "climb without a permit."
+        }
+       ],
+       "answer": [
+        "A"
+       ],
+       "evidence": "some climbers might decide to climb Everest through China"
+      },
+      {
+       "n": 20,
+       "prompt": "Last year, climbers were ordered to carry",
+       "options": [
+        {
+         "key": "A",
+         "text": "extra oxygen."
+        },
+        {
+         "key": "B",
+         "text": "trackers and waste bags."
+        },
+        {
+         "key": "C",
+         "text": "satellite phones."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "ordered all Everest climbers to carry trackers and bags to remove their human waste"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Learn New Skills with Microcredentials",
+   "context": "A programme about short professional courses called microcredentials.",
+   "audio": {
+    "file": "RL01-3.mp3",
+    "remote": "https://voa-audio.voanews.eu/vle/2025/01/07/191de2c9-f532-4ac6-bfb3-4c2a26adcc0b.mp3",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/learn-new-skills-with-microcredentials-/7908673.html",
+    "license": "Public domain (Voice of America)",
+    "speed": 1.15
+   },
+   "speakers": [
+    {
+     "id": "N",
+     "name": "John Russell",
+     "gender": "m",
+     "accent": "US"
+    }
+   ],
+   "script": [
+    {
+     "pause": 30
+    },
+    {
+     "s": "N",
+     "t": "In today's workplace, what you learned in the usual college courses may not be very useful later in life."
+    },
+    {
+     "s": "N",
+     "t": "For example, in the field of information technology, workers might never use BASIC, the computer language that was taught in the 1990s. But they might need to know Python or SQL."
+    },
+    {
+     "s": "N",
+     "t": "The answer for students or workers is a professional certificate program, or what is called microcredential."
+    },
+    {
+     "s": "N",
+     "t": "What is microcredential?"
+    },
+    {
+     "s": "N",
+     "t": "UNESCO, the world's education agency, defines microcredential as professional certification that centers on a set of learning outcomes in a narrow field. It is completed over a shorter time than a traditional university program, from a week to a month."
+    },
+    {
+     "s": "N",
+     "t": "The most popular fields in which microcredentials appear are data analytics, information technology support and cybersecurity. The courses are often developed by technology businesses like Google, Salesforce, Meta, Intuit and IBM. The businesses provide a certificate when a student finishes the course."
+    },
+    {
+     "s": "N",
+     "t": "Coursera, an online educational service, recently released a report on how microcredentials are preparing students for jobs and affecting higher education schools. It says that 51 percent of colleges in the United States that offer microcredentials also provide school credit and more plan to do so in the next few years."
+    },
+    {
+     "s": "N",
+     "t": "Some colleges include one or more courses leading to microcredentials as part of their usual programs. At Hawaii Pacific University, school leaders say including professional certifications in its business program has sharply increased the number of interested students."
+    },
+    {
+     "s": "N",
+     "t": "How to find the right microcredential?"
+    },
+    {
+     "s": "N",
+     "t": "For students, Credential Finder offers a way to search for the right microcredential offerings by field of study or industry."
+    },
+    {
+     "s": "N",
+     "t": "For example, if you are studying information science, you may take Google Data Analytics or an IBM Data Analyst course. If you are working toward a degree in business administration, you may take a Google Project Management course. Your university program's advisors should be helpful in identifying the best certificate programs for your area of study."
+    },
+    {
+     "s": "N",
+     "t": "Be sure to check with your country's government for more information on special training programs. One example is Ukraine, which is aiming to meet its shortage of skilled workers with its ReSkill UA initiative. It provides help with finding training and employment."
+    },
+    {
+     "s": "N",
+     "t": "How much do microcredentials cost?"
+    },
+    {
+     "s": "N",
+     "t": "Many of the course providers permit learners to use the materials for free, but to earn a certification, payment is required."
+    },
+    {
+     "s": "N",
+     "t": "Coursera has a monthly fee of $59 or a yearly fee of $399 for its Coursera Plus membership. For courses that universities offer for credit, the payment will depend on the price set by the school."
+    },
+    {
+     "s": "N",
+     "t": "The languages available in Coursera are English, German, Spanish, French, Russian and Portuguese (Brazilian). Other available languages include Japanese, Korean, Chinese (traditional and simplified) and Arabic."
+    },
+    {
+     "s": "N",
+     "t": "The online education service also provides automatic translation of course materials in Swedish, Greek, Polish, Bahasa Indonesian, Italian, Turkish, Thai and Kazakh."
+    }
+   ],
+   "questionSets": [
+    {
+     "id": "RL01-3a",
+     "type": "sentence_completion",
+     "instructions": "Complete the sentences below.",
+     "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+     "questions": [
+      {
+       "n": 21,
+       "prompt": "UNESCO says a microcredential focuses on learning outcomes in a ________.",
+       "answer": [
+        "narrow field"
+       ],
+       "evidence": "centers on a set of learning outcomes in a narrow field"
+      },
+      {
+       "n": 22,
+       "prompt": "A microcredential usually takes between a week and a ________ to complete.",
+       "answer": [
+        "month"
+       ],
+       "evidence": "from a week to a month"
+      },
+      {
+       "n": 23,
+       "prompt": "________ per cent of US colleges that offer microcredentials also give school credit.",
+       "answer": [
+        "51",
+        "fifty-one"
+       ],
+       "evidence": "It says that 51 percent of colleges in the United States"
+      },
+      {
+       "n": 24,
+       "prompt": "Hawaii Pacific University added certificates to its ________ programme.",
+       "answer": [
+        "business"
+       ],
+       "evidence": "including professional certifications in its business program"
+      }
+     ]
+    },
+    {
+     "id": "RL01-3b",
+     "type": "mcq_multi",
+     "instructions": "Choose TWO letters, A–E.",
+     "questions": [
+      {
+       "n": 25,
+       "prompt": "Which TWO fields are mentioned as among the most popular for microcredentials?",
+       "options": [
+        {
+         "key": "A",
+         "text": "data analytics"
+        },
+        {
+         "key": "B",
+         "text": "cybersecurity"
+        },
+        {
+         "key": "C",
+         "text": "graphic design"
+        },
+        {
+         "key": "D",
+         "text": "foreign languages"
+        },
+        {
+         "key": "E",
+         "text": "engineering"
+        }
+       ],
+       "answer": [
+        "A",
+        "B"
+       ],
+       "evidence": "data analytics, information technology support and cybersecurity"
+      }
+     ]
+    },
+    {
+     "id": "RL01-3c",
+     "type": "mcq_multi",
+     "instructions": "Choose TWO letters, A–E.",
+     "questions": [
+      {
+       "n": 27,
+       "prompt": "Which TWO statements about cost are made?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Course materials can often be used free of charge."
+        },
+        {
+         "key": "B",
+         "text": "Certificates are always free."
+        },
+        {
+         "key": "C",
+         "text": "Coursera Plus costs $399 a year."
+        },
+        {
+         "key": "D",
+         "text": "University courses cost the same as Coursera."
+        },
+        {
+         "key": "E",
+         "text": "Translations cost extra."
+        }
+       ],
+       "answer": [
+        "A",
+        "C"
+       ],
+       "evidence": "Many of the course providers permit learners to use the materials for free"
+      }
+     ]
+    },
+    {
+     "id": "RL01-3d",
+     "type": "short_answer",
+     "instructions": "Answer the questions below.",
+     "wordLimit": "NO MORE THAN TWO WORDS",
+     "questions": [
+      {
+       "n": 29,
+       "prompt": "Which online tool lets students search for microcredentials by field of study?",
+       "answer": [
+        "Credential Finder"
+       ],
+       "evidence": "Credential Finder offers a way to search"
+      },
+      {
+       "n": 30,
+       "prompt": "Which country is mentioned for its programme to deal with a shortage of skilled workers?",
+       "answer": [
+        "Ukraine"
+       ],
+       "evidence": "One example is Ukraine"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Study Shows How Earth's Orbit Affects Ice Ages",
+   "context": "A science report on research into the timing of ice ages.",
+   "audio": {
+    "file": "RL01-4.mp3",
+    "remote": "https://voa-audio.voanews.eu/vle/2025/03/05/f9ea33c3-b1e6-41e4-a601-08dd5afe0892.mp3",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/study-shows-how-earth-s-orbit-affects-ice-ages/7997495.html",
+    "license": "Public domain (Voice of America)",
+    "speed": 1.15
+   },
+   "speakers": [
+    {
+     "id": "N",
+     "name": "Andrew Smith",
+     "gender": "m",
+     "accent": "US"
+    }
+   ],
+   "script": [
+    {
+     "pause": 30
+    },
+    {
+     "s": "N",
+     "t": "A recent study suggests the next ice age will likely begin in about 11,000 years unless emissions change the effects of natural climate cycles."
+    },
+    {
+     "s": "N",
+     "t": "An ice age is a period of reduced temperatures causing ice to cover large areas of the northern and southern parts of the world."
+    },
+    {
+     "s": "N",
+     "t": "A group of scientists studied changes in the shape of the Earth's orbit around the sun, the tilt of the Earth's axis and the movement of the axis itself, called a wobble. These three motions are believed to happen in cycles. The Serbian scientist Milutin Milankovitch developed a theory about 100 years ago that these cycles affected Earth's long-term climate."
+    },
+    {
+     "s": "N",
+     "t": "The team noted that small changes in Earth's orbit around the Sun caused predictable cycles of warming and cooling over a period of about 100,000 years."
+    },
+    {
+     "s": "N",
+     "t": "These findings permitted the team to determine how the three factors of tilt, wobble, and the shape of Earth's orbit might have affected the Earth's climate over the last 900,000 years."
+    },
+    {
+     "s": "N",
+     "t": "The group published its findings in Science on February 27."
+    },
+    {
+     "s": "N",
+     "t": "The scientists examined a million-year record of climate by looking at ice sheets across the northern half of the world and deep ocean temperatures."
+    },
+    {
+     "s": "N",
+     "t": "They then compared this data with small but regular changes in Earth's orbit over time."
+    },
+    {
+     "s": "N",
+     "t": "The lead writer of the study is Stephen Barker, a professor at Cardiff University in Britain. He told the French News Agency (AFP) that for many years it has been difficult for scientists to show exactly how small changes in Earth's orbit have led to huge changes between warm and cold periods."
+    },
+    {
+     "s": "N",
+     "t": "Earth is believed to go through cycles of ice ages and warm periods. The last ice age is thought to have ended around 11,700 years ago. Scientists, such as Milankovitch, have long seen a connection between Earth's orbit and climate."
+    },
+    {
+     "s": "N",
+     "t": "However, researchers have struggled to precisely date when each of the climate changes happened. It has also been difficult for them to know exactly which orbit positions affect the start and stop of cold or warm periods."
+    },
+    {
+     "s": "N",
+     "t": "Barker said his team of researchers studied slow changes in temperature over long periods of time instead of only looking at shorter periods of change between cold and warm climates."
+    },
+    {
+     "s": "N",
+     "t": "Barker told AFP, \"We would expect a glaciation to occur within the next 11,000 years, and it would end in 66,000 years' time.\""
+    },
+    {
+     "s": "N",
+     "t": "Lorraine Lisiecki is a professor at the University of California, Santa Barbara, and a co-writer of the study. She said the study shows that changes in climate over tens of thousands of years are not random."
+    },
+    {
+     "s": "N",
+     "t": "The team aims to expand its findings to investigate the long-term effects of human activity on climate. They also want to find out how it might affect Earth's natural climate cycles."
+    }
+   ],
+   "questionSets": [
+    {
+     "id": "RL01-4a",
+     "type": "note_completion",
+     "instructions": "Complete the notes below.",
+     "wordLimit": "ONE WORD AND/OR A NUMBER",
+     "summary": {
+      "title": "Earth's orbit and ice ages",
+      "text": "# The study\n- The next ice age will probably start in about {31} years.\n- Three motions: the shape of Earth's orbit, the {32} of its axis, and a wobble.\n- The theory came from a {33} scientist about 100 years ago.\n- Warming and cooling cycles last about {34} years.\n- The results were published in the journal {35}.\n# Method\n- Data came from ice sheets and deep {36} temperatures.\n- The lead writer is a professor at {37} University.\n# Findings\n- The last ice age ended around {38} years ago.\n- The next glaciation would end in about {39} years' time.\n- Long-term climate changes are not {40}."
+     },
+     "questions": [
+      {
+       "n": 31,
+       "prompt": "",
+       "answer": [
+        "11,000",
+        "11000"
+       ],
+       "evidence": "the next ice age will likely begin in about 11,000 years"
+      },
+      {
+       "n": 32,
+       "prompt": "",
+       "answer": [
+        "tilt"
+       ],
+       "evidence": "the tilt of the Earth's axis"
+      },
+      {
+       "n": 33,
+       "prompt": "",
+       "answer": [
+        "Serbian"
+       ],
+       "evidence": "The Serbian scientist Milutin Milankovitch"
+      },
+      {
+       "n": 34,
+       "prompt": "",
+       "answer": [
+        "100,000",
+        "100000"
+       ],
+       "evidence": "over a period of about 100,000 years"
+      },
+      {
+       "n": 35,
+       "prompt": "",
+       "answer": [
+        "Science"
+       ],
+       "evidence": "The group published its findings in Science on February 27."
+      },
+      {
+       "n": 36,
+       "prompt": "",
+       "answer": [
+        "ocean"
+       ],
+       "evidence": "deep ocean temperatures"
+      },
+      {
+       "n": 37,
+       "prompt": "",
+       "answer": [
+        "Cardiff"
+       ],
+       "evidence": "a professor at Cardiff University in Britain"
+      },
+      {
+       "n": 38,
+       "prompt": "",
+       "answer": [
+        "11,700",
+        "11700"
+       ],
+       "evidence": "ended around 11,700 years ago"
+      },
+      {
+       "n": 39,
+       "prompt": "",
+       "answer": [
+        "66,000",
+        "66000"
+       ],
+       "evidence": "it would end in 66,000 years' time"
+      },
+      {
+       "n": 40,
+       "prompt": "",
+       "answer": [
+        "random"
+       ],
+       "evidence": "are not random"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

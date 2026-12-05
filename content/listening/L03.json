@@ -1,0 +1,289 @@
+{
+  "id": "L03",
+  "title": "Listening Test 3",
+  "parts": [
+    {
+      "n": 1,
+      "title": "Reporting a lost bag",
+      "context": "A woman calls a railway lost property office about a bag she left on a train.",
+      "speakers": [
+        { "id": "O", "name": "Officer", "gender": "m", "accent": "GB" },
+        { "id": "W", "name": "Caller", "gender": "f", "accent": "NZ" }
+      ],
+      "script": [
+        { "pause": 20, "say": "You will hear a woman phoning a lost property office. First, you have some time to look at questions 1 to 10." },
+        { "s": "O", "t": "Northern Rail lost property, Graham speaking." },
+        { "s": "W", "t": "Hi, I left a bag on a train yesterday and I'm hoping someone handed it in." },
+        { "s": "O", "t": "Let's see what we can do. Which train were you on?" },
+        { "s": "W", "t": "It was the train from Leeds to York. It left Leeds at about quarter past five, I think. No, actually, it was the five forty-five, because I missed the earlier one." },
+        { "s": "O", "t": "The seventeen forty-five, then. And where did you leave the bag?" },
+        { "s": "W", "t": "On the luggage rack above my seat. I was in the first carriage, near the front." },
+        { "s": "O", "t": "Can you describe the bag?" },
+        { "s": "W", "t": "It's a small backpack, dark green, with a brown leather strap at the top." },
+        { "s": "O", "t": "Any brand name on it?" },
+        { "s": "W", "t": "Yes, it says Trailhead on the front pocket. T-R-A-I-L-H-E-A-D." },
+        { "s": "O", "t": "And what was inside?" },
+        { "s": "W", "t": "Mainly my work things. A laptop charger, a notebook, and a pair of reading glasses in a red case. Oh, and an umbrella." },
+        { "s": "O", "t": "Was there a wallet or anything valuable?" },
+        { "s": "W", "t": "No, thank goodness, I had my wallet in my coat. But the notebook is really important to me. It has all my notes for a course I'm doing." },
+        { "s": "O", "t": "OK, I'll fill in a report. Can I have your full name?" },
+        { "s": "W", "t": "Sophie Delacroix. Delacroix is D-E-L-A-C-R-O-I-X." },
+        { "s": "O", "t": "And a phone number?" },
+        { "s": "W", "t": "It's 0113 496 0782." },
+        { "s": "O", "t": "Thank you. If the bag has been handed in, it would be sent to our main office at York station. You'd need to collect it in person and bring proof of identity." },
+        { "s": "W", "t": "Is there a charge?" },
+        { "s": "O", "t": "There's a handling fee of three pounds for each item, but it's free if the item is worth less than ten pounds." },
+        { "s": "W", "t": "And how long do you keep things?" },
+        { "s": "O", "t": "We keep items for one month. After that they're given to charity. I'll give you a reference number for your report: it's LP 2096." },
+        { "s": "W", "t": "LP 2096. Thank you so much." }
+      ],
+      "questionSets": [
+        {
+          "id": "L03-1a",
+          "type": "form_completion",
+          "instructions": "Complete the form below.",
+          "wordLimit": "ONE WORD AND/OR A NUMBER",
+          "summary": {
+            "title": "Lost Property Report",
+            "text": "Train: Leeds to York, departing Leeds at {1}\nLocation: luggage rack in the {2} carriage\nItem: small backpack, dark {3}\nBrand name: {4}\nContents: laptop charger, notebook, reading glasses in a {5} case, umbrella\nOwner's name: Sophie {6}\nPhone: 0113 496 0782"
+          },
+          "questions": [
+            { "n": 1, "prompt": "", "answer": ["5.45", "17.45", "5:45", "17:45"], "evidence": "it was the five forty-five", "explanation": "She first says quarter past five, then corrects herself." },
+            { "n": 2, "prompt": "", "answer": ["first", "1st"], "evidence": "I was in the first carriage" },
+            { "n": 3, "prompt": "", "answer": ["green"], "evidence": "It's a small backpack, dark green" },
+            { "n": 4, "prompt": "", "answer": ["Trailhead"], "evidence": "T-R-A-I-L-H-E-A-D" },
+            { "n": 5, "prompt": "", "answer": ["red"], "evidence": "a pair of reading glasses in a red case" },
+            { "n": 6, "prompt": "", "answer": ["Delacroix"], "evidence": "Delacroix is D-E-L-A-C-R-O-I-X" }
+          ]
+        },
+        {
+          "id": "L03-1b",
+          "type": "note_completion",
+          "instructions": "Complete the notes below.",
+          "wordLimit": "ONE WORD AND/OR A NUMBER",
+          "summary": {
+            "title": "Collecting the bag",
+            "text": "- Collect from the main office at {7} station\n- Bring proof of identity\n- Fee: £{8} per item (free if worth under £10)\n- Items are kept for one {9}\n- Reference number: LP {10}"
+          },
+          "questions": [
+            { "n": 7, "prompt": "", "answer": ["York"], "evidence": "it would be sent to our main office at York station" },
+            { "n": 8, "prompt": "", "answer": ["3", "three"], "evidence": "There's a handling fee of three pounds for each item" },
+            { "n": 9, "prompt": "", "answer": ["month"], "evidence": "We keep items for one month." },
+            { "n": 10, "prompt": "", "answer": ["2096"], "evidence": "it's LP 2096" }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "A new cycling scheme",
+      "context": "A council officer talks on local radio about a new bike-sharing scheme.",
+      "speakers": [
+        { "id": "H", "name": "Presenter", "gender": "f", "accent": "GB" },
+        { "id": "K", "name": "Council officer", "gender": "m", "accent": "IE" }
+      ],
+      "script": [
+        { "pause": 30, "say": "You will hear a radio interview about a bike-sharing scheme. First, you have some time to look at questions 11 to 15." },
+        { "s": "H", "t": "This morning I'm joined by Kevin Doyle from the city council, who's here to tell us about the new bike-sharing scheme. Kevin, welcome." },
+        { "s": "K", "t": "Thanks for having me. Yes, from the first of June, there'll be five hundred bikes available at sixty docking stations around the city." },
+        { "s": "H", "t": "Why has the council decided to do this now?" },
+        { "s": "K", "t": "Well, people often think it's about reducing pollution, and that's part of it, but the main reason is traffic. Journeys across the city centre at rush hour now take twice as long as they did ten years ago." },
+        { "s": "H", "t": "How does it work?" },
+        { "s": "K", "t": "You download our app, register with a bank card, and then unlock a bike by scanning the code on the handlebars. When you've finished, you return it to any docking station." },
+        { "s": "H", "t": "And the cost?" },
+        { "s": "K", "t": "The first thirty minutes of every journey are free. After that it's one pound for each extra half hour. Or you can buy an annual membership for sixty pounds, which gives you unlimited forty-five-minute rides." },
+        { "s": "H", "t": "Some listeners are worried about safety. What's being done about that?" },
+        { "s": "K", "t": "We've added twelve kilometres of new cycle lanes, separated from the traffic by a low kerb. And all the bikes have lights that come on automatically when you start pedalling. We don't provide helmets, though, for hygiene reasons, so we do recommend people bring their own." },
+        { "pause": 30, "say": "Now look at questions 16 to 20." },
+        { "s": "H", "t": "Where will the docking stations be?" },
+        { "s": "K", "t": "We've chosen sites based on where people travel most. Let me mention a few of the bigger ones." },
+        { "s": "K", "t": "The station at the Central Library will be the largest, with forty bikes, because so many students use the library." },
+        { "s": "K", "t": "At Victoria Park, the docking station will be next to the main gate. That one's special because it's the only station with electric bikes, which are useful for the steep hill up to the university." },
+        { "s": "K", "t": "The railway station dock will be open twenty-four hours a day, but others close at midnight." },
+        { "s": "K", "t": "The one at the Riverside shopping centre will be in the underground car park, so it's covered, which is good when it rains." },
+        { "s": "K", "t": "And at the hospital, the docking station is mainly intended for staff working night shifts, when buses aren't running. Staff there will get a fifty per cent discount on membership." },
+        { "s": "H", "t": "That sounds great. Kevin Doyle, thank you." }
+      ],
+      "questionSets": [
+        {
+          "id": "L03-2a",
+          "type": "mcq_single",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "questions": [
+            { "n": 11, "prompt": "What is the main reason for the scheme?", "options": [{ "key": "A", "text": "to reduce pollution" }, { "key": "B", "text": "to reduce traffic" }, { "key": "C", "text": "to improve people's health" }], "answer": ["B"], "evidence": "the main reason is traffic" },
+            { "n": 12, "prompt": "To unlock a bike, users", "options": [{ "key": "A", "text": "scan a code on the bike." }, { "key": "B", "text": "enter a PIN at the dock." }, { "key": "C", "text": "use a membership card." }], "answer": ["A"], "evidence": "unlock a bike by scanning the code on the handlebars" },
+            { "n": 13, "prompt": "How much does a one-hour journey cost without membership?", "options": [{ "key": "A", "text": "nothing" }, { "key": "B", "text": "£1" }, { "key": "C", "text": "£2" }], "answer": ["B"], "evidence": "After that it's one pound for each extra half hour." },
+            { "n": 14, "prompt": "The new cycle lanes are", "options": [{ "key": "A", "text": "painted on the road." }, { "key": "B", "text": "separated by a kerb." }, { "key": "C", "text": "only in the city centre." }], "answer": ["B"], "evidence": "separated from the traffic by a low kerb" },
+            { "n": 15, "prompt": "What does Kevin say about helmets?", "options": [{ "key": "A", "text": "They are provided at each dock." }, { "key": "B", "text": "They must be worn by law." }, { "key": "C", "text": "Riders should bring their own." }], "answer": ["C"], "evidence": "we do recommend people bring their own" }
+          ]
+        },
+        {
+          "id": "L03-2b",
+          "type": "matching",
+          "instructions": "Which feature does each docking station have? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 16–20.",
+          "options": [
+            { "key": "A", "text": "has electric bikes" },
+            { "key": "B", "text": "is under cover" },
+            { "key": "C", "text": "has the most bikes" },
+            { "key": "D", "text": "never closes" },
+            { "key": "E", "text": "offers cheaper membership to some users" },
+            { "key": "F", "text": "is temporary" },
+            { "key": "G", "text": "has a repair service" }
+          ],
+          "questions": [
+            { "n": 16, "prompt": "Central Library", "answer": ["C"], "evidence": "The station at the Central Library will be the largest" },
+            { "n": 17, "prompt": "Victoria Park", "answer": ["A"], "evidence": "it's the only station with electric bikes" },
+            { "n": 18, "prompt": "railway station", "answer": ["D"], "evidence": "The railway station dock will be open twenty-four hours a day" },
+            { "n": 19, "prompt": "Riverside shopping centre", "answer": ["B"], "evidence": "it's covered, which is good when it rains" },
+            { "n": 20, "prompt": "hospital", "answer": ["E"], "evidence": "Staff there will get a fifty per cent discount on membership." }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Choosing a dissertation topic in marine biology",
+      "context": "Two students, Amira and Tom, talk about possible dissertation topics.",
+      "speakers": [
+        { "id": "A", "name": "Amira", "gender": "f", "accent": "ZA" },
+        { "id": "T", "name": "Tom", "gender": "m", "accent": "AU" }
+      ],
+      "script": [
+        { "pause": 30, "say": "You will hear two students discussing their dissertation topics. First, you have some time to look at questions 21 to 24." },
+        { "s": "T", "t": "Hi Amira. Have you decided on your dissertation topic yet? The proposal's due next Friday." },
+        { "s": "A", "t": "Not completely. I've narrowed it down to coral reefs or seagrass meadows. What about you?" },
+        { "s": "T", "t": "I'm going to do something on jellyfish populations. There's been a huge increase off the coast here, and nobody is quite sure why." },
+        { "s": "A", "t": "Oh, that's a great topic. Is it because the water is getting warmer?" },
+        { "s": "T", "t": "That's one theory. But the one I find most convincing is overfishing. When the fish that eat jellyfish are removed, the jellyfish have fewer predators and less competition for food." },
+        { "s": "A", "t": "Makes sense. How will you collect data?" },
+        { "s": "T", "t": "I was planning to go out on boats and count them myself, but it's too expensive. So I'll use records from local fishermen, who've been noting jellyfish in their nets for about fifteen years." },
+        { "s": "A", "t": "That's clever. I'm struggling with methods for my topic, actually. If I do coral reefs, I'd have to rely on satellite images, because I can't afford to travel to a reef." },
+        { "s": "T", "t": "And seagrass?" },
+        { "s": "A", "t": "There's a seagrass meadow in the bay just twenty minutes from campus, so I could dive there myself. I've got my diving certificate already." },
+        { "s": "T", "t": "Then that seems like the obvious choice." },
+        { "s": "A", "t": "You're right. I think the chance to do proper fieldwork is the deciding factor. Seagrass it is." },
+        { "pause": 30, "say": "Now look at questions 25 to 30." },
+        { "s": "T", "t": "What will your seagrass project focus on?" },
+        { "s": "A", "t": "Probably how much carbon the meadows store. Seagrass absorbs carbon much faster than tropical forests do, which most people don't realise." },
+        { "s": "T", "t": "Really? I didn't know that." },
+        { "s": "A", "t": "Yes, and it stores it in the sediment for thousands of years. The problem is that meadows are disappearing quickly, mainly because of boat anchors and pollution from farms." },
+        { "s": "T", "t": "Which of the lecturers would be best as your supervisor?" },
+        { "s": "A", "t": "I was thinking of Dr Okafor. She's an expert on carbon storage, although she's very busy and only takes two students a year." },
+        { "s": "T", "t": "What about Professor Lin?" },
+        { "s": "A", "t": "He knows a lot about seagrass, but he's on research leave next semester, so he'd only be able to supervise by email." },
+        { "s": "T", "t": "And Dr Bell?" },
+        { "s": "A", "t": "Dr Bell's specialism is diving safety, so she'd be useful for the fieldwork, but she's not really a biologist." },
+        { "s": "T", "t": "Maybe you could ask Dr Okafor first, and if she says no, try Professor Lin." },
+        { "s": "A", "t": "That's what I'll do. And I'll ask Dr Bell to check my diving plan, because the university requires a safety assessment for any underwater work." },
+        { "s": "T", "t": "Good idea. Let's meet next week to look at each other's proposals." }
+      ],
+      "questionSets": [
+        {
+          "id": "L03-3a",
+          "type": "mcq_single",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "questions": [
+            { "n": 21, "prompt": "Which explanation for the rise in jellyfish does Tom find most convincing?", "options": [{ "key": "A", "text": "warmer water" }, { "key": "B", "text": "overfishing" }, { "key": "C", "text": "pollution" }], "answer": ["B"], "evidence": "the one I find most convincing is overfishing" },
+            { "n": 22, "prompt": "How will Tom collect his data?", "options": [{ "key": "A", "text": "by counting jellyfish from boats" }, { "key": "B", "text": "by using satellite images" }, { "key": "C", "text": "by using fishermen's records" }], "answer": ["C"], "evidence": "So I'll use records from local fishermen" },
+            { "n": 23, "prompt": "Why would a coral reef project be difficult for Amira?", "options": [{ "key": "A", "text": "She could not afford to travel." }, { "key": "B", "text": "She does not have a diving certificate." }, { "key": "C", "text": "There is little research on coral." }], "answer": ["A"], "evidence": "because I can't afford to travel to a reef" },
+            { "n": 24, "prompt": "Why does Amira choose seagrass?", "options": [{ "key": "A", "text": "It is a more popular topic." }, { "key": "B", "text": "She can do fieldwork herself." }, { "key": "C", "text": "Tom recommends it." }], "answer": ["B"], "evidence": "I think the chance to do proper fieldwork is the deciding factor." }
+          ]
+        },
+        {
+          "id": "L03-3b",
+          "type": "sentence_completion",
+          "instructions": "Complete the sentences below.",
+          "wordLimit": "NO MORE THAN TWO WORDS",
+          "questions": [
+            { "n": 25, "prompt": "Seagrass absorbs carbon faster than ________.", "answer": ["tropical forests"], "evidence": "Seagrass absorbs carbon much faster than tropical forests do" },
+            { "n": 26, "prompt": "Seagrass stores carbon in the ________ for thousands of years.", "answer": ["sediment"], "evidence": "it stores it in the sediment for thousands of years" },
+            { "n": 27, "prompt": "The main threats to seagrass are pollution from farms and ________.", "answer": ["boat anchors", "anchors"], "evidence": "mainly because of boat anchors and pollution from farms" }
+          ]
+        },
+        {
+          "id": "L03-3c",
+          "type": "matching",
+          "instructions": "What does Amira say about each lecturer? Choose THREE answers from the box and write the correct letter, A–E, next to Questions 28–30.",
+          "options": [
+            { "key": "A", "text": "will not be on campus" },
+            { "key": "B", "text": "has limited places for students" },
+            { "key": "C", "text": "has supervised Amira before" },
+            { "key": "D", "text": "lacks expertise in biology" },
+            { "key": "E", "text": "is new to the university" }
+          ],
+          "questions": [
+            { "n": 28, "prompt": "Dr Okafor", "answer": ["B"], "evidence": "only takes two students a year" },
+            { "n": 29, "prompt": "Professor Lin", "answer": ["A"], "evidence": "he's on research leave next semester" },
+            { "n": 30, "prompt": "Dr Bell", "answer": ["D"], "evidence": "she's not really a biologist" }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Lecture: Green roofs in cities",
+      "context": "A lecturer in urban planning talks about green roofs.",
+      "speakers": [{ "id": "L", "name": "Lecturer", "gender": "f", "accent": "US" }],
+      "script": [
+        { "pause": 45, "say": "You will hear a lecture about green roofs. First, you have some time to look at questions 31 to 40." },
+        { "s": "L", "t": "Today's topic is green roofs: roofs that are partly or completely covered with plants. They're becoming common in many cities, and I want to look at how they're built, what benefits they bring, and some of the problems." },
+        { "s": "L", "t": "Green roofs are not new. People in Scandinavia have covered their houses with grass for centuries, mainly because the grass kept the buildings warm in winter. But the modern green roof industry really began in Germany in the 1970s." },
+        { "s": "L", "t": "There are two main types. Extensive green roofs have a thin layer of soil and are planted with tough, low plants such as sedum, which need very little water. Intensive green roofs have much deeper soil and can support shrubs and even small trees, but they are heavy, and the building has to be strong enough to carry them." },
+        { "s": "L", "t": "Let me explain the layers. At the bottom, directly on the roof, there's a waterproof membrane. Above that is a root barrier, which stops roots from damaging the roof. Next comes a drainage layer, which removes excess water, and then a filter fabric that prevents soil from blocking the drainage. Finally there's the growing medium, which is lighter than ordinary soil, and the plants on top." },
+        { "s": "L", "t": "Now, the benefits. The first is water management. A green roof can hold up to seventy per cent of the rain that falls on it, which reduces the risk of flooding when heavy storms overload city drains." },
+        { "s": "L", "t": "Secondly, green roofs reduce what's called the urban heat island effect, where cities are several degrees warmer than the surrounding countryside. Plants cool the air by releasing water vapour." },
+        { "s": "L", "t": "Third, insulation. A green roof keeps a building cooler in summer, so less energy is needed for air conditioning. In one study in Toronto, energy use for cooling fell by about a quarter." },
+        { "s": "L", "t": "There's also a benefit for wildlife. Green roofs provide habitats for insects and birds, especially in city centres where there's little open space." },
+        { "s": "L", "t": "However, there are drawbacks. The biggest one is cost. A green roof can cost up to three times as much to install as a conventional roof. Maintenance is also needed, especially for intensive roofs, which may need regular watering and weeding." },
+        { "s": "L", "t": "Because of these costs, some cities now use regulations to encourage green roofs. In Copenhagen, for example, all new buildings with flat roofs must have one. Other cities offer grants that pay part of the installation cost." }
+      ],
+      "questionSets": [
+        {
+          "id": "L03-4a",
+          "type": "note_completion",
+          "instructions": "Complete the notes below.",
+          "wordLimit": "ONE WORD ONLY",
+          "summary": {
+            "title": "Green roofs",
+            "text": "# History\n- In Scandinavia, grass roofs kept houses {31} in winter.\n- The modern industry started in {32} in the 1970s.\n# Types\n- Extensive: thin soil; low plants such as {33}\n- Intensive: deep soil; very {34}, so the building must be strong"
+          },
+          "questions": [
+            { "n": 31, "prompt": "", "answer": ["warm"], "evidence": "the grass kept the buildings warm in winter" },
+            { "n": 32, "prompt": "", "answer": ["Germany"], "evidence": "the modern green roof industry really began in Germany" },
+            { "n": 33, "prompt": "", "answer": ["sedum"], "evidence": "planted with tough, low plants such as sedum" },
+            { "n": 34, "prompt": "", "answer": ["heavy"], "evidence": "but they are heavy" }
+          ]
+        },
+        {
+          "id": "L03-4b",
+          "type": "flow_chart",
+          "instructions": "Complete the diagram of the layers, from the bottom up.",
+          "wordLimit": "ONE WORD ONLY",
+          "flow": {
+            "title": "Layers of a green roof (bottom to top)",
+            "steps": ["waterproof membrane", "root {35}", "drainage layer", "filter {36}", "growing medium", "plants"]
+          },
+          "questions": [
+            { "n": 35, "prompt": "", "answer": ["barrier"], "evidence": "Above that is a root barrier" },
+            { "n": 36, "prompt": "", "answer": ["fabric"], "evidence": "and then a filter fabric that prevents soil from blocking the drainage" }
+          ]
+        },
+        {
+          "id": "L03-4c",
+          "type": "summary_completion",
+          "instructions": "Complete the summary below.",
+          "wordLimit": "ONE WORD AND/OR A NUMBER",
+          "summary": {
+            "text": "Green roofs can hold up to {37} per cent of rainfall, reducing flooding. They also reduce the urban heat island effect. In Toronto, energy used for cooling fell by about a {38}. However, they can cost three times as much as normal roofs, and intensive roofs need {39}. In Copenhagen, new buildings with {40} roofs must have one."
+          },
+          "questions": [
+            { "n": 37, "prompt": "", "answer": ["70", "seventy"], "evidence": "A green roof can hold up to seventy per cent of the rain" },
+            { "n": 38, "prompt": "", "answer": ["quarter"], "evidence": "energy use for cooling fell by about a quarter" },
+            { "n": 39, "prompt": "", "answer": ["maintenance", "watering", "weeding"], "evidence": "Maintenance is also needed, especially for intensive roofs" },
+            { "n": 40, "prompt": "", "answer": ["flat"], "evidence": "all new buildings with flat roofs must have one" }
+          ]
+        }
+      ]
+    }
+  ]
+}

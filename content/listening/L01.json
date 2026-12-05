@@ -1,0 +1,1145 @@
+{
+ "id": "L01",
+ "title": "Listening Test 1",
+ "parts": [
+  {
+   "n": 1,
+   "title": "Joining a community gym",
+   "context": "A man phones a community sports centre to ask about membership.",
+   "speakers": [
+    {
+     "id": "R",
+     "name": "Receptionist",
+     "gender": "f",
+     "accent": "GB"
+    },
+    {
+     "id": "M",
+     "name": "Caller",
+     "gender": "m",
+     "accent": "AU"
+    }
+   ],
+   "script": [
+    {
+     "pause": 20,
+     "say": "You will hear a man phoning a sports centre. First, you have some time to look at questions 1 to 6."
+    },
+    {
+     "s": "R",
+     "t": "Good morning, Riverside Sports Centre, Megan speaking. How can I help?"
+    },
+    {
+     "s": "M",
+     "t": "Oh, hi. I've just moved to the area and I'm thinking of joining the gym. Could you tell me a bit about membership?"
+    },
+    {
+     "s": "R",
+     "t": "Of course. I'll take a few details first, and then I can explain the options. Can I have your name, please?"
+    },
+    {
+     "s": "M",
+     "t": "Yes, it's Daniel Kowalski."
+    },
+    {
+     "s": "R",
+     "t": "Could you spell the surname for me?"
+    },
+    {
+     "s": "M",
+     "t": "Sure. K-O-W-A-L-S-K-I."
+    },
+    {
+     "s": "R",
+     "t": "Thank you. And what's your address, Daniel?"
+    },
+    {
+     "s": "M",
+     "t": "It's flat 4, 27 Thornbury Road."
+    },
+    {
+     "s": "R",
+     "t": "Is that Thornbury with a Y at the end?"
+    },
+    {
+     "s": "M",
+     "t": "That's right. T-H-O-R-N-B-U-R-Y."
+    },
+    {
+     "s": "R",
+     "t": "And the postcode?"
+    },
+    {
+     "s": "M",
+     "t": "BR3 7LN."
+    },
+    {
+     "s": "R",
+     "t": "Lovely. And a contact phone number?"
+    },
+    {
+     "s": "M",
+     "t": "My mobile is 07946 381 520. Actually, sorry, that's my old number. The new one is 07946 381 250."
+    },
+    {
+     "s": "R",
+     "t": "No problem, I'll put down 07946 381 250. Now, how did you hear about us?"
+    },
+    {
+     "s": "M",
+     "t": "I was going to say the website, but actually a neighbour told me about you first, so let's say a neighbour."
+    },
+    {
+     "s": "R",
+     "t": "Great. And do you have any health conditions we should know about before you start exercising?"
+    },
+    {
+     "s": "M",
+     "t": "Nothing serious. I had a knee injury playing football last year, but it's fine now."
+    },
+    {
+     "s": "R",
+     "t": "OK, I'll note the knee, just so the trainers are aware."
+    },
+    {
+     "pause": 20,
+     "say": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10."
+    },
+    {
+     "s": "R",
+     "t": "So, we have three types of membership. The Basic membership is twenty-two pounds a month and gives you the gym only."
+    },
+    {
+     "s": "M",
+     "t": "Does that include classes?"
+    },
+    {
+     "s": "R",
+     "t": "No, classes are extra on Basic. The Standard membership is thirty-five pounds a month, and that includes the gym and the swimming pool."
+    },
+    {
+     "s": "M",
+     "t": "And the third one?"
+    },
+    {
+     "s": "R",
+     "t": "That's Premium, at forty-eight pounds a month. You get everything, including unlimited classes, and you can also bring a guest free of charge once a month."
+    },
+    {
+     "s": "M",
+     "t": "I'm not really a classes person. I mostly swim. Is there a joining fee?"
+    },
+    {
+     "s": "R",
+     "t": "Normally it's thirty pounds, but this month it's waived for anyone who signs up online."
+    },
+    {
+     "s": "M",
+     "t": "Good to know. And what about the opening hours? I work quite long days."
+    },
+    {
+     "s": "R",
+     "t": "On weekdays we open at six thirty in the morning and close at ten at night. At weekends it's eight until six."
+    },
+    {
+     "s": "M",
+     "t": "And if I join, do I need to book an induction?"
+    },
+    {
+     "s": "R",
+     "t": "Yes, everyone has a free induction with a trainer. It lasts about forty-five minutes, and you'll need to bring some photo identification, like a passport or a driving licence, to collect your membership card."
+    },
+    {
+     "s": "M",
+     "t": "Perfect. I think I'll go for the one with the pool, then."
+    },
+    {
+     "s": "R",
+     "t": "The Standard membership. I'll email you the link to sign up online so you don't pay the joining fee."
+    }
+   ],
+   "questionSets": [
+    {
+     "id": "L01-1a",
+     "type": "form_completion",
+     "instructions": "Complete the form below.",
+     "wordLimit": "ONE WORD AND/OR A NUMBER",
+     "summary": {
+      "title": "Riverside Sports Centre: New Member Details",
+      "text": "Name: Daniel {1}\nAddress: Flat 4, 27 {2} Road\nPostcode: {3}\nPhone: {4}\nHeard about the centre from: a {5}\nHealth: previous injury to his {6}"
+     },
+     "questions": [
+      {
+       "n": 1,
+       "prompt": "Surname",
+       "answer": [
+        "Kowalski"
+       ],
+       "evidence": "K-O-W-A-L-S-K-I"
+      },
+      {
+       "n": 2,
+       "prompt": "Road",
+       "answer": [
+        "Thornbury"
+       ],
+       "evidence": "T-H-O-R-N-B-U-R-Y"
+      },
+      {
+       "n": 3,
+       "prompt": "Postcode",
+       "answer": [
+        "BR3 7LN",
+        "BR37LN"
+       ],
+       "evidence": "BR3 7LN"
+      },
+      {
+       "n": 4,
+       "prompt": "Phone",
+       "answer": [
+        "07946 381 250",
+        "07946381250"
+       ],
+       "evidence": "The new one is 07946 381 250",
+       "explanation": "He first gives his old number, then corrects it."
+      },
+      {
+       "n": 5,
+       "prompt": "Heard from",
+       "answer": [
+        "neighbour",
+        "neighbor"
+       ],
+       "evidence": "actually a neighbour told me about you first",
+       "explanation": "The website is a distractor: he changes his mind."
+      },
+      {
+       "n": 6,
+       "prompt": "Injury",
+       "answer": [
+        "knee"
+       ],
+       "evidence": "I had a knee injury playing football last year"
+      }
+     ]
+    },
+    {
+     "id": "L01-1b",
+     "type": "table_completion",
+     "instructions": "Complete the table below.",
+     "wordLimit": "ONE WORD AND/OR A NUMBER",
+     "table": {
+      "title": "Membership options",
+      "columns": [
+       "Type",
+       "Cost per month",
+       "Includes"
+      ],
+      "rows": [
+       [
+        "Basic",
+        "£22",
+        "gym only"
+       ],
+       [
+        "Standard",
+        "£{7}",
+        "gym and {8}"
+       ],
+       [
+        "Premium",
+        "£48",
+        "everything, plus one free {9} each month"
+       ]
+      ]
+     },
+     "questions": [
+      {
+       "n": 7,
+       "prompt": "Standard cost",
+       "answer": [
+        "35",
+        "thirty-five"
+       ],
+       "evidence": "The Standard membership is thirty-five pounds a month"
+      },
+      {
+       "n": 8,
+       "prompt": "Standard includes",
+       "answer": [
+        "(swimming) pool",
+        "swimming"
+       ],
+       "evidence": "that includes the gym and the swimming pool"
+      },
+      {
+       "n": 9,
+       "prompt": "Premium extra",
+       "answer": [
+        "guest"
+       ],
+       "evidence": "you can also bring a guest free of charge once a month"
+      }
+     ]
+    },
+    {
+     "id": "L01-1c",
+     "type": "sentence_completion",
+     "instructions": "Complete the sentence below.",
+     "wordLimit": "NO MORE THAN TWO WORDS",
+     "questions": [
+      {
+       "n": 10,
+       "prompt": "To collect the membership card, new members must bring ________.",
+       "answer": [
+        "photo identification",
+        "(photo) ID",
+        "identification"
+       ],
+       "evidence": "you'll need to bring some photo identification"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "A guided tour of Hollins Farm Park",
+   "context": "A guide welcomes visitors to a farm park and explains the day.",
+   "speakers": [
+    {
+     "id": "G",
+     "name": "Guide",
+     "gender": "m",
+     "accent": "GB"
+    }
+   ],
+   "script": [
+    {
+     "pause": 25,
+     "say": "You will hear a guide talking to visitors at a farm park. First, you have some time to look at questions 11 to 15."
+    },
+    {
+     "s": "G",
+     "t": "Good morning, everyone, and welcome to Hollins Farm Park. My name's Tom, and I'll be looking after you this morning. Before we set off, let me tell you a little about the park and how the day works."
+    },
+    {
+     "s": "G",
+     "t": "The farm has been in the Hollins family for over a hundred years, but it only opened to the public in 1998. At first it was just a small petting area for local schools. These days we welcome around sixty thousand visitors a year."
+    },
+    {
+     "s": "G",
+     "t": "A lot of people assume we make most of our money from ticket sales, but in fact the biggest part of our income comes from the farm shop and café, where we sell our own cheese and meat."
+    },
+    {
+     "s": "G",
+     "t": "Now, a few practical points. You're welcome to take photos anywhere on the farm. What we do ask is that you don't feed the animals with food you've brought from home, because it can make them ill. You can buy special animal feed at the entrance, for one pound a bag."
+    },
+    {
+     "s": "G",
+     "t": "If you're with young children, please keep them with you near the pond. We do have a lifeguard there on Saturdays and Sundays, but not during the week."
+    },
+    {
+     "s": "G",
+     "t": "Today's highlight for many of you will be the sheepdog display. It's usually at eleven, but today it's been moved to half past two, because our dog handler is away this morning. So please don't miss it this afternoon."
+    },
+    {
+     "s": "G",
+     "t": "And finally, the tractor ride. It's free for children under five, and for everyone else it's two pounds. Tickets for that are sold on the tractor itself, not at the entrance."
+    },
+    {
+     "pause": 25,
+     "say": "Now look at the map for questions 16 to 20."
+    },
+    {
+     "s": "G",
+     "t": "Right, let's look at the map you've been given. We're standing at the main entrance, at the bottom of the map."
+    },
+    {
+     "s": "G",
+     "t": "If you walk straight ahead along the main path, the first building on your left is the café. It's the long building next to the path, and it has a terrace looking over the fields."
+    },
+    {
+     "s": "G",
+     "t": "Opposite the café, on the right of the path, you'll find the baby animal barn, where you can hold the rabbits and lambs. That's very popular, so it's best to go early."
+    },
+    {
+     "s": "G",
+     "t": "Keep going up the main path and you'll reach the pond in the centre of the park. The adventure playground is just to the right of the pond, on the east side, so parents can sit by the water and watch their children."
+    },
+    {
+     "s": "G",
+     "t": "The toilets are next to the car park, in the bottom left corner, just to the left of where we are now."
+    },
+    {
+     "s": "G",
+     "t": "If you follow the path round the north side of the pond, at the very top of the map, you'll come to the milking shed. That's where you can watch the cows being milked at four o'clock."
+    },
+    {
+     "s": "G",
+     "t": "And the picnic area is in the top right-hand corner, beyond the playground, under the big oak trees. Right, let's go and meet the animals."
+    }
+   ],
+   "questionSets": [
+    {
+     "id": "L01-2a",
+     "type": "mcq_single",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "questions": [
+      {
+       "n": 11,
+       "prompt": "When did the farm first open to the public?",
+       "options": [
+        {
+         "key": "A",
+         "text": "over a hundred years ago"
+        },
+        {
+         "key": "B",
+         "text": "in 1998"
+        },
+        {
+         "key": "C",
+         "text": "when it began welcoming 60,000 visitors"
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "it only opened to the public in 1998"
+      },
+      {
+       "n": 12,
+       "prompt": "Most of the farm's income comes from",
+       "options": [
+        {
+         "key": "A",
+         "text": "ticket sales."
+        },
+        {
+         "key": "B",
+         "text": "school visits."
+        },
+        {
+         "key": "C",
+         "text": "the shop and café."
+        }
+       ],
+       "answer": [
+        "C"
+       ],
+       "evidence": "the biggest part of our income comes from the farm shop and café"
+      },
+      {
+       "n": 13,
+       "prompt": "Visitors are asked not to",
+       "options": [
+        {
+         "key": "A",
+         "text": "take photographs of the animals."
+        },
+        {
+         "key": "B",
+         "text": "give animals their own food."
+        },
+        {
+         "key": "C",
+         "text": "buy feed at the entrance."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "you don't feed the animals with food you've brought from home"
+      },
+      {
+       "n": 14,
+       "prompt": "Today the sheepdog display will start at",
+       "options": [
+        {
+         "key": "A",
+         "text": "11.00."
+        },
+        {
+         "key": "B",
+         "text": "2.30."
+        },
+        {
+         "key": "C",
+         "text": "4.00."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "today it's been moved to half past two"
+      },
+      {
+       "n": 15,
+       "prompt": "Tickets for the tractor ride",
+       "options": [
+        {
+         "key": "A",
+         "text": "are bought on the tractor."
+        },
+        {
+         "key": "B",
+         "text": "cost £1 for adults."
+        },
+        {
+         "key": "C",
+         "text": "are free for all children."
+        }
+       ],
+       "answer": [
+        "A"
+       ],
+       "evidence": "Tickets for that are sold on the tractor itself"
+      }
+     ]
+    },
+    {
+     "id": "L01-2b",
+     "type": "map_plan_labelling",
+     "instructions": "Label the map below. Choose the correct letter, A–H, next to Questions 16–20.",
+     "map": {
+      "title": "Hollins Farm Park",
+      "items": [
+       {
+        "label": "",
+        "x": 47,
+        "y": 8,
+        "w": 6,
+        "h": 84,
+        "kind": "path"
+       },
+       {
+        "label": "Pond",
+        "x": 38,
+        "y": 36,
+        "w": 24,
+        "h": 20,
+        "kind": "water"
+       },
+       {
+        "label": "Car park",
+        "x": 4,
+        "y": 80,
+        "w": 22,
+        "h": 16,
+        "kind": "parking"
+       },
+       {
+        "label": "Main entrance",
+        "x": 44,
+        "y": 92,
+        "w": 12,
+        "h": 7,
+        "kind": "entrance"
+       },
+       {
+        "label": "Fields",
+        "x": 4,
+        "y": 8,
+        "w": 26,
+        "h": 30,
+        "kind": "green"
+       },
+       {
+        "label": "Shop",
+        "x": 60,
+        "y": 80,
+        "w": 14,
+        "h": 10,
+        "kind": "building"
+       }
+      ],
+      "spots": [
+       {
+        "key": "A",
+        "x": 40,
+        "y": 72
+       },
+       {
+        "key": "B",
+        "x": 60,
+        "y": 66
+       },
+       {
+        "key": "C",
+        "x": 72,
+        "y": 46
+       },
+       {
+        "key": "D",
+        "x": 30,
+        "y": 86
+       },
+       {
+        "key": "E",
+        "x": 50,
+        "y": 18
+       },
+       {
+        "key": "F",
+        "x": 88,
+        "y": 14
+       },
+       {
+        "key": "G",
+        "x": 22,
+        "y": 52
+       },
+       {
+        "key": "H",
+        "x": 86,
+        "y": 72
+       }
+      ],
+      "here": {
+       "x": 50,
+       "y": 90,
+       "label": "You are here"
+      }
+     },
+     "questions": [
+      {
+       "n": 16,
+       "prompt": "Café",
+       "answer": [
+        "A"
+       ],
+       "evidence": "the first building on your left is the café"
+      },
+      {
+       "n": 17,
+       "prompt": "Baby animal barn",
+       "answer": [
+        "B"
+       ],
+       "evidence": "Opposite the café, on the right of the path"
+      },
+      {
+       "n": 18,
+       "prompt": "Adventure playground",
+       "answer": [
+        "C"
+       ],
+       "evidence": "The adventure playground is just to the right of the pond, on the east side"
+      },
+      {
+       "n": 19,
+       "prompt": "Milking shed",
+       "answer": [
+        "E"
+       ],
+       "evidence": "at the very top of the map, you'll come to the milking shed"
+      },
+      {
+       "n": 20,
+       "prompt": "Picnic area",
+       "answer": [
+        "F"
+       ],
+       "evidence": "the picnic area is in the top right-hand corner"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Planning a presentation on urban beekeeping",
+   "context": "Two students, Priya and Liam, discuss a group presentation for their environmental science course.",
+   "speakers": [
+    {
+     "id": "P",
+     "name": "Priya",
+     "gender": "f",
+     "accent": "IN"
+    },
+    {
+     "id": "L",
+     "name": "Liam",
+     "gender": "m",
+     "accent": "IE"
+    }
+   ],
+   "script": [
+    {
+     "pause": 30,
+     "say": "You will hear two students discussing a presentation. First, you have some time to look at questions 21 to 25."
+    },
+    {
+     "s": "P",
+     "t": "So, Liam, we need to decide how to divide up the presentation on urban beekeeping. Have you had a chance to look at the reading list?"
+    },
+    {
+     "s": "L",
+     "t": "I've read most of it. The article on rooftop hives in Paris was the most useful, I thought. The government report was very long and didn't really say much about cities."
+    },
+    {
+     "s": "P",
+     "t": "I agree about the report. What surprised me in the Paris article was that the honey from city hives was cleaner than honey from the countryside."
+    },
+    {
+     "s": "L",
+     "t": "Because there are fewer pesticides in parks and gardens than on farms, yes. I'd assumed pollution would make it worse."
+    },
+    {
+     "s": "P",
+     "t": "Me too. Now, which two problems should we focus on? I've got a list of five from the reading."
+    },
+    {
+     "s": "L",
+     "t": "Well, theft of hives is a real issue in some cities, but there isn't much research on it. I'd leave that out."
+    },
+    {
+     "s": "P",
+     "t": "Fair enough. I think the lack of flowers is essential, though. If too many people keep bees in one area, there isn't enough food for them."
+    },
+    {
+     "s": "L",
+     "t": "Definitely. And the other one should be the effect on wild bees. Honeybees compete with them for the same flowers."
+    },
+    {
+     "s": "P",
+     "t": "Yes, let's do competition with wild bees. Complaints from neighbours about stings come up a lot in the media, but the evidence says it's rare."
+    },
+    {
+     "s": "L",
+     "t": "And disease is important, but it's the same in the countryside, so it's not really an urban issue."
+    },
+    {
+     "s": "P",
+     "t": "Right. Now, for the practical part, what should we recommend to city councils? I had two ideas."
+    },
+    {
+     "s": "L",
+     "t": "Go on."
+    },
+    {
+     "s": "P",
+     "t": "First, councils should require beekeepers to register their hives, so they know how many there are in each area."
+    },
+    {
+     "s": "L",
+     "t": "Yes. And the second?"
+    },
+    {
+     "s": "P",
+     "t": "Planting more wildflowers on roundabouts and road edges. It's cheap, and it helps all pollinators, not just honeybees."
+    },
+    {
+     "s": "L",
+     "t": "Good. I was going to suggest banning hives on rooftops altogether, but that seems too extreme. Let's stick with registration and wildflowers."
+    },
+    {
+     "pause": 30,
+     "say": "Now look at questions 26 to 30."
+    },
+    {
+     "s": "P",
+     "t": "OK, let's think about who does which section. We've got five sections. What about the history of urban beekeeping?"
+    },
+    {
+     "s": "L",
+     "t": "I'm happy to do that. I've already got notes on it from last term."
+    },
+    {
+     "s": "P",
+     "t": "Great, that's yours. Then the case study of Paris. I'd love to do it, but I think you've read more on it."
+    },
+    {
+     "s": "L",
+     "t": "Actually, why don't we do that one together? It's the biggest section, and we both found the article interesting."
+    },
+    {
+     "s": "P",
+     "t": "Good idea. Both of us, then. The section on the problems, I'll take that. I've already made a diagram of the competition issue."
+    },
+    {
+     "s": "L",
+     "t": "Fine. Then there's the recommendations section."
+    },
+    {
+     "s": "P",
+     "t": "Hmm. Do you think we should ask Dr Evans, our tutor, whether the recommendations need to be supported by data?"
+    },
+    {
+     "s": "L",
+     "t": "Probably. Let's leave the recommendations to the tutor meeting on Thursday and decide then who writes it. For now, just mark it as undecided."
+    },
+    {
+     "s": "P",
+     "t": "OK. And the conclusion. That's usually the last thing to write."
+    },
+    {
+     "s": "L",
+     "t": "I'll do the conclusion, since I'm doing the history. It's nice to link the beginning and end."
+    },
+    {
+     "s": "P",
+     "t": "Perfect. And the slides themselves, I'll design those, because I've got the software at home."
+    },
+    {
+     "s": "L",
+     "t": "Great, thanks Priya."
+    }
+   ],
+   "questionSets": [
+    {
+     "id": "L01-3a",
+     "type": "mcq_single",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "questions": [
+      {
+       "n": 21,
+       "prompt": "What did both students think about the government report?",
+       "options": [
+        {
+         "key": "A",
+         "text": "It was too technical."
+        },
+        {
+         "key": "B",
+         "text": "It said little about cities."
+        },
+        {
+         "key": "C",
+         "text": "It was the most useful source."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "didn't really say much about cities"
+      },
+      {
+       "n": 22,
+       "prompt": "What surprised Priya about the Paris article?",
+       "options": [
+        {
+         "key": "A",
+         "text": "City honey was cleaner than country honey."
+        },
+        {
+         "key": "B",
+         "text": "Pollution damaged the honey."
+        },
+        {
+         "key": "C",
+         "text": "Farms used fewer pesticides than parks."
+        }
+       ],
+       "answer": [
+        "A"
+       ],
+       "evidence": "the honey from city hives was cleaner than honey from the countryside"
+      }
+     ]
+    },
+    {
+     "id": "L01-3b",
+     "type": "mcq_multi",
+     "instructions": "Choose TWO letters, A–E.\nWhich TWO problems will the students focus on?",
+     "questions": [
+      {
+       "n": 23,
+       "prompt": "Which TWO problems will the students focus on?",
+       "options": [
+        {
+         "key": "A",
+         "text": "theft of hives"
+        },
+        {
+         "key": "B",
+         "text": "a shortage of flowers"
+        },
+        {
+         "key": "C",
+         "text": "competition with wild bees"
+        },
+        {
+         "key": "D",
+         "text": "complaints about stings"
+        },
+        {
+         "key": "E",
+         "text": "disease"
+        }
+       ],
+       "answer": [
+        "B",
+        "C"
+       ],
+       "evidence": "Yes, let's do competition with wild bees."
+      }
+     ]
+    },
+    {
+     "id": "L01-3c",
+     "type": "mcq_multi",
+     "instructions": "Choose TWO letters, A–E.\nWhich TWO recommendations will the students make to city councils?",
+     "questions": [
+      {
+       "n": 25,
+       "prompt": "Which TWO recommendations will the students make?",
+       "options": [
+        {
+         "key": "A",
+         "text": "ban hives on rooftops"
+        },
+        {
+         "key": "B",
+         "text": "limit the number of hives per person"
+        },
+        {
+         "key": "C",
+         "text": "make beekeepers register hives"
+        },
+        {
+         "key": "D",
+         "text": "plant wildflowers beside roads"
+        },
+        {
+         "key": "E",
+         "text": "train new beekeepers"
+        }
+       ],
+       "answer": [
+        "C",
+        "D"
+       ],
+       "evidence": "Let's stick with registration and wildflowers."
+      }
+     ]
+    },
+    {
+     "id": "L01-3d",
+     "type": "matching",
+     "instructions": "Who will prepare each part of the presentation? Choose the correct letter, A, B, C or D, next to Questions 27–30.",
+     "options": [
+      {
+       "key": "A",
+       "text": "Priya"
+      },
+      {
+       "key": "B",
+       "text": "Liam"
+      },
+      {
+       "key": "C",
+       "text": "both Priya and Liam"
+      },
+      {
+       "key": "D",
+       "text": "not decided yet"
+      }
+     ],
+     "questions": [
+      {
+       "n": 27,
+       "prompt": "the case study of Paris",
+       "answer": [
+        "C"
+       ],
+       "evidence": "why don't we do that one together?"
+      },
+      {
+       "n": 28,
+       "prompt": "the problems",
+       "answer": [
+        "A"
+       ],
+       "evidence": "The section on the problems, I'll take that."
+      },
+      {
+       "n": 29,
+       "prompt": "the recommendations",
+       "answer": [
+        "D"
+       ],
+       "evidence": "just mark it as undecided"
+      },
+      {
+       "n": 30,
+       "prompt": "the conclusion",
+       "answer": [
+        "B"
+       ],
+       "evidence": "I'll do the conclusion, since I'm doing the history."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Lecture: The science of sleep and memory",
+   "context": "A university lecturer talks about how sleep affects memory.",
+   "speakers": [
+    {
+     "id": "D",
+     "name": "Lecturer",
+     "gender": "f",
+     "accent": "NZ"
+    }
+   ],
+   "script": [
+    {
+     "pause": 45,
+     "say": "You will hear part of a lecture about sleep and memory. First, you have some time to look at questions 31 to 40."
+    },
+    {
+     "s": "D",
+     "t": "Good afternoon. Today I want to look at one of the most active areas of research in psychology: the relationship between sleep and memory."
+    },
+    {
+     "s": "D",
+     "t": "For a long time, sleep was seen as a passive state, a kind of switching off. That view began to change in the 1950s, when researchers discovered rapid eye movement sleep, or REM sleep, and realised the brain was extremely active during the night."
+    },
+    {
+     "s": "D",
+     "t": "Let's start with the stages of sleep. Each night we pass through cycles that last roughly ninety minutes. Within each cycle there is light sleep, deep sleep, and REM sleep. Deep sleep is concentrated in the first half of the night, while REM sleep becomes longer towards the morning."
+    },
+    {
+     "s": "D",
+     "t": "So why does this matter for memory? The key idea is consolidation, which is the process by which a new, fragile memory becomes stable and long-lasting."
+    },
+    {
+     "s": "D",
+     "t": "During deep sleep, a part of the brain called the hippocampus replays the events of the day. You can think of the hippocampus as a temporary storage area. During deep sleep, information is gradually transferred to the cortex, where it is stored more permanently."
+    },
+    {
+     "s": "D",
+     "t": "Different kinds of memory seem to benefit from different stages. Facts and events, what we call declarative memory, are helped mostly by deep sleep. Skills, such as playing a musical instrument or typing, seem to depend more on REM sleep and on light sleep late in the night."
+    },
+    {
+     "s": "D",
+     "t": "One classic experiment illustrates this. Participants learned a list of word pairs in the evening. Half of them then slept normally, while the other half stayed awake. When tested twelve hours later, the group who had slept remembered about twenty per cent more of the pairs."
+    },
+    {
+     "s": "D",
+     "t": "Interestingly, sleep doesn't just protect memories; it also seems to help us find connections between them. In another study, people were given a mathematical puzzle with a hidden shortcut. After a night's sleep, participants were more than twice as likely to discover the shortcut as those who had stayed awake."
+    },
+    {
+     "s": "D",
+     "t": "Now, what does all this mean in practical terms, especially for students like you? The first point is that staying up all night before an exam is likely to be counterproductive. You may gain a few hours of study, but you lose the consolidation that would have fixed the material in your memory."
+    },
+    {
+     "s": "D",
+     "t": "Second, short naps can help. Research suggests that a nap of around twenty minutes improves alertness, while a longer nap of about ninety minutes, which includes a full cycle, can improve the learning of skills."
+    },
+    {
+     "s": "D",
+     "t": "Third, the timing of study matters. Material reviewed shortly before sleep tends to be remembered better than material reviewed in the morning, presumably because there is less interference from other information before consolidation takes place."
+    },
+    {
+     "s": "D",
+     "t": "Finally, a word about light. The blue light from phone and laptop screens delays the release of melatonin, the hormone that makes us feel sleepy. So if you study on a screen late at night, it's a good idea to stop about an hour before you go to bed."
+    },
+    {
+     "s": "D",
+     "t": "In the next lecture, we'll look at what happens to memory when sleep is disturbed over long periods, for example in shift workers."
+    }
+   ],
+   "questionSets": [
+    {
+     "id": "L01-4a",
+     "type": "note_completion",
+     "instructions": "Complete the notes below.",
+     "wordLimit": "ONE WORD ONLY",
+     "summary": {
+      "title": "Sleep and memory",
+      "text": "# Background\n- Sleep used to be considered a {31} state.\n- The discovery of REM sleep showed that the brain is very active at night.\n# Sleep stages\n- Sleep cycles last about ninety minutes.\n- {32} sleep mainly happens in the first half of the night.\n# Consolidation\n- The hippocampus works as a {33} storage area.\n- During deep sleep, information moves to the {34} for permanent storage.\n- REM sleep is important for learning {35}, e.g. typing.\n# Research\n- Word pairs: people who slept recalled about {36} per cent more.\n- Puzzle study: sleep helped people find a hidden {37}.\n# Advice for students\n- Studying all night before an exam is counterproductive.\n- A ninety-minute nap can help learning because it contains a whole {38}.\n- Review material shortly before sleep, as there is less {39}.\n- Screens delay the release of the hormone {40}."
+     },
+     "questions": [
+      {
+       "n": 31,
+       "prompt": "",
+       "answer": [
+        "passive"
+       ],
+       "evidence": "sleep was seen as a passive state"
+      },
+      {
+       "n": 32,
+       "prompt": "",
+       "answer": [
+        "deep"
+       ],
+       "evidence": "Deep sleep is concentrated in the first half of the night"
+      },
+      {
+       "n": 33,
+       "prompt": "",
+       "answer": [
+        "temporary"
+       ],
+       "evidence": "You can think of the hippocampus as a temporary storage area."
+      },
+      {
+       "n": 34,
+       "prompt": "",
+       "answer": [
+        "cortex"
+       ],
+       "evidence": "information is gradually transferred to the cortex"
+      },
+      {
+       "n": 35,
+       "prompt": "",
+       "answer": [
+        "skills"
+       ],
+       "evidence": "Skills, such as playing a musical instrument or typing, seem to depend more on REM sleep"
+      },
+      {
+       "n": 36,
+       "prompt": "",
+       "answer": [
+        "20",
+        "twenty"
+       ],
+       "evidence": "remembered about twenty per cent more of the pairs"
+      },
+      {
+       "n": 37,
+       "prompt": "",
+       "answer": [
+        "shortcut"
+       ],
+       "evidence": "were more than twice as likely to discover the shortcut"
+      },
+      {
+       "n": 38,
+       "prompt": "",
+       "answer": [
+        "cycle"
+       ],
+       "evidence": "a longer nap of about ninety minutes, which includes a full cycle"
+      },
+      {
+       "n": 39,
+       "prompt": "",
+       "answer": [
+        "interference"
+       ],
+       "evidence": "there is less interference from other information"
+      },
+      {
+       "n": 40,
+       "prompt": "",
+       "answer": [
+        "melatonin"
+       ],
+       "evidence": "delays the release of melatonin"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

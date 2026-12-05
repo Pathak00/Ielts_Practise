@@ -1,0 +1,126 @@
+{
+  "id": "RL01",
+  "title": "Real Recordings Test 1",
+  "sections": [
+    {
+      "voa": "How to Write a Good Email",
+      "speaker": "Gregory Stachel",
+      "context": "A radio programme gives advice on writing better emails.",
+      "questionSets": [
+        {
+          "id": "RL01-1a", "type": "note_completion", "instructions": "Complete the notes below.", "wordLimit": "ONE WORD ONLY",
+          "summary": { "title": "Writing a good email", "text": "- The subject line is usually the most {1} part of the email.\n- Just writing \"important\" in the subject line does not give enough {2}.\n- The opening depends on how {3} the relationship is.\n- If the receiver does not know you, {4} yourself in the first few lines.\n- The most important information should come {5}.\n- Keep the email short but {6}." },
+          "questions": [
+            { "n": 1, "prompt": "", "answer": ["important"], "evidence": "The subject line is usually the most important part of an email." },
+            { "n": 2, "prompt": "", "answer": ["information"], "evidence": "this does not provide enough information" },
+            { "n": 3, "prompt": "", "answer": ["formal"], "evidence": "depends on things like how formal the relationship is" },
+            { "n": 4, "prompt": "", "answer": ["introduce"], "evidence": "you should introduce yourself in the first few lines" },
+            { "n": 5, "prompt": "", "answer": ["first"], "evidence": "The most important information should come first." },
+            { "n": 6, "prompt": "", "answer": ["polite"], "evidence": "Try to keep your email short, but polite." }
+          ]
+        },
+        {
+          "id": "RL01-1b", "type": "mcq_single", "instructions": "Choose the correct letter, A, B or C.",
+          "questions": [
+            { "n": 7, "prompt": "According to the speaker, a good subject line", "options": [{ "key": "A", "text": "sets the expectations for the email." }, { "key": "B", "text": "always includes the word \"important\"." }, { "key": "C", "text": "gives every detail of the message." }], "answer": ["A"], "evidence": "A good subject line sets the expectations for the email." },
+            { "n": 8, "prompt": "Which opening is suggested for a formal email to someone you do not know?", "options": [{ "key": "A", "text": "Hello [name]," }, { "key": "B", "text": "To Whom it May Concern," }, { "key": "C", "text": "Good Morning," }], "answer": ["B"], "evidence": "To Whom it May Concern," },
+            { "n": 9, "prompt": "The ending of an email should include", "options": [{ "key": "A", "text": "your name, workplace and job." }, { "key": "B", "text": "your phone number." }, { "key": "C", "text": "a summary of the email." }], "answer": ["A"], "evidence": "The ending should include your name and tell the receiver where you work and what you do." },
+            { "n": 10, "prompt": "Automatic signatures are useful because they", "options": [{ "key": "A", "text": "look more professional." }, { "key": "B", "text": "save time." }, { "key": "C", "text": "are required by most companies." }], "answer": ["B"], "evidence": "This is useful because it saves time when you are writing." }
+          ]
+        }
+      ]
+    },
+    {
+      "voa": "Nepal Increases Cost of Permits",
+      "speaker": "Andrew Smith",
+      "context": "A news report about new fees for climbing Mount Everest.",
+      "questionSets": [
+        {
+          "id": "RL01-2a", "type": "table_completion", "instructions": "Complete the table below.", "wordLimit": "ONE WORD AND/OR A NUMBER",
+          "table": { "title": "Everest climbing permits (per person)", "columns": ["Season", "Old cost", "New cost"], "rows": [["Spring", "${11}", "$15,000"], ["Autumn", "$5,500", "${12}"]] },
+          "questions": [
+            { "n": 11, "prompt": "", "answer": ["11,000", "11000"], "evidence": "will increase from $11,000 to $15,000" },
+            { "n": 12, "prompt": "", "answer": ["7,500", "7500"], "evidence": "This includes an increase from $5,500 to $7,500 during the autumn climbing season." }
+          ]
+        },
+        {
+          "id": "RL01-2b", "type": "note_completion", "instructions": "Complete the notes below.", "wordLimit": "ONE WORD AND/OR A NUMBER",
+          "summary": { "text": "- Before this change, the price had stayed the same for about {13} years.\n- Height of Everest: {14} metres\n- Permits sold last year earned the government about ${15} million.\n- The money pays to remove {16} from the mountain and for search and rescue." },
+          "questions": [
+            { "n": 13, "prompt": "", "answer": ["10", "ten"], "evidence": "the price had remained the same for about 10 years" },
+            { "n": 14, "prompt": "", "answer": ["8,849", "8849"], "evidence": "Everest is 8,849-meters tall" },
+            { "n": 15, "prompt": "", "answer": ["4", "four"], "evidence": "This brought in around $4 million to the government." },
+            { "n": 16, "prompt": "", "answer": ["waste", "rubbish"], "evidence": "Nepal uses the money to remove waste from the mountain" }
+          ]
+        },
+        {
+          "id": "RL01-2c", "type": "mcq_single", "instructions": "Choose the correct letter, A, B or C.",
+          "questions": [
+            { "n": 17, "prompt": "What are the officials' reasons for the increase?", "options": [{ "key": "A", "text": "to reduce pollution and improve safety" }, { "key": "B", "text": "to reduce the number of climbers" }, { "key": "C", "text": "to pay mountain guides more" }], "answer": ["A"], "evidence": "the price increase aims to help reduce pollution and increase safety" },
+            { "n": 18, "prompt": "How many of the world's 14 tallest mountains are in Nepal?", "options": [{ "key": "A", "text": "eight" }, { "key": "B", "text": "eleven" }, { "key": "C", "text": "fourteen" }], "answer": ["A"], "evidence": "The country is home to eight of 14 of the world's tallest mountains" },
+            { "n": 19, "prompt": "Climbing companies are worried that climbers may", "options": [{ "key": "A", "text": "climb from the Chinese side instead." }, { "key": "B", "text": "choose the winter season." }, { "key": "C", "text": "climb without a permit." }], "answer": ["A"], "evidence": "some climbers might decide to climb Everest through China" },
+            { "n": 20, "prompt": "Last year, climbers were ordered to carry", "options": [{ "key": "A", "text": "extra oxygen." }, { "key": "B", "text": "trackers and waste bags." }, { "key": "C", "text": "satellite phones." }], "answer": ["B"], "evidence": "ordered all Everest climbers to carry trackers and bags to remove their human waste" }
+          ]
+        }
+      ]
+    },
+    {
+      "voa": "Learn New Skills with Microcredentials",
+      "speaker": "John Russell",
+      "context": "A programme about short professional courses called microcredentials.",
+      "questionSets": [
+        {
+          "id": "RL01-3a", "type": "sentence_completion", "instructions": "Complete the sentences below.", "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+          "questions": [
+            { "n": 21, "prompt": "UNESCO says a microcredential focuses on learning outcomes in a ________.", "answer": ["narrow field"], "evidence": "centers on a set of learning outcomes in a narrow field" },
+            { "n": 22, "prompt": "A microcredential usually takes between a week and a ________ to complete.", "answer": ["month"], "evidence": "from a week to a month" },
+            { "n": 23, "prompt": "________ per cent of US colleges that offer microcredentials also give school credit.", "answer": ["51", "fifty-one"], "evidence": "It says that 51 percent of colleges in the United States" },
+            { "n": 24, "prompt": "Hawaii Pacific University added certificates to its ________ programme.", "answer": ["business"], "evidence": "including professional certifications in its business program" }
+          ]
+        },
+        {
+          "id": "RL01-3b", "type": "mcq_multi", "instructions": "Choose TWO letters, A–E.",
+          "questions": [
+            { "n": 25, "prompt": "Which TWO fields are mentioned as among the most popular for microcredentials?", "options": [{ "key": "A", "text": "data analytics" }, { "key": "B", "text": "cybersecurity" }, { "key": "C", "text": "graphic design" }, { "key": "D", "text": "foreign languages" }, { "key": "E", "text": "engineering" }], "answer": ["A", "B"], "evidence": "data analytics, information technology support and cybersecurity" }
+          ]
+        },
+        {
+          "id": "RL01-3c", "type": "mcq_multi", "instructions": "Choose TWO letters, A–E.",
+          "questions": [
+            { "n": 27, "prompt": "Which TWO statements about cost are made?", "options": [{ "key": "A", "text": "Course materials can often be used free of charge." }, { "key": "B", "text": "Certificates are always free." }, { "key": "C", "text": "Coursera Plus costs $399 a year." }, { "key": "D", "text": "University courses cost the same as Coursera." }, { "key": "E", "text": "Translations cost extra." }], "answer": ["A", "C"], "evidence": "Many of the course providers permit learners to use the materials for free" }
+          ]
+        },
+        {
+          "id": "RL01-3d", "type": "short_answer", "instructions": "Answer the questions below.", "wordLimit": "NO MORE THAN TWO WORDS",
+          "questions": [
+            { "n": 29, "prompt": "Which online tool lets students search for microcredentials by field of study?", "answer": ["Credential Finder"], "evidence": "Credential Finder offers a way to search" },
+            { "n": 30, "prompt": "Which country is mentioned for its programme to deal with a shortage of skilled workers?", "answer": ["Ukraine"], "evidence": "One example is Ukraine" }
+          ]
+        }
+      ]
+    },
+    {
+      "voa": "Study Shows How Earth",
+      "speaker": "Andrew Smith",
+      "context": "A science report on research into the timing of ice ages.",
+      "questionSets": [
+        {
+          "id": "RL01-4a", "type": "note_completion", "instructions": "Complete the notes below.", "wordLimit": "ONE WORD AND/OR A NUMBER",
+          "summary": { "title": "Earth's orbit and ice ages", "text": "# The study\n- The next ice age will probably start in about {31} years.\n- Three motions: the shape of Earth's orbit, the {32} of its axis, and a wobble.\n- The theory came from a {33} scientist about 100 years ago.\n- Warming and cooling cycles last about {34} years.\n- The results were published in the journal {35}.\n# Method\n- Data came from ice sheets and deep {36} temperatures.\n- The lead writer is a professor at {37} University.\n# Findings\n- The last ice age ended around {38} years ago.\n- The next glaciation would end in about {39} years' time.\n- Long-term climate changes are not {40}." },
+          "questions": [
+            { "n": 31, "prompt": "", "answer": ["11,000", "11000"], "evidence": "the next ice age will likely begin in about 11,000 years" },
+            { "n": 32, "prompt": "", "answer": ["tilt"], "evidence": "the tilt of the Earth's axis" },
+            { "n": 33, "prompt": "", "answer": ["Serbian"], "evidence": "The Serbian scientist Milutin Milankovitch" },
+            { "n": 34, "prompt": "", "answer": ["100,000", "100000"], "evidence": "over a period of about 100,000 years" },
+            { "n": 35, "prompt": "", "answer": ["Science"], "evidence": "The group published its findings in Science on February 27." },
+            { "n": 36, "prompt": "", "answer": ["ocean"], "evidence": "deep ocean temperatures" },
+            { "n": 37, "prompt": "", "answer": ["Cardiff"], "evidence": "a professor at Cardiff University in Britain" },
+            { "n": 38, "prompt": "", "answer": ["11,700", "11700"], "evidence": "ended around 11,700 years ago" },
+            { "n": 39, "prompt": "", "answer": ["66,000", "66000"], "evidence": "it would end in 66,000 years' time" },
+            { "n": 40, "prompt": "", "answer": ["random"], "evidence": "are not random" }
+          ]
+        }
+      ]
+    }
+  ]
+}

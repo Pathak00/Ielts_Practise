@@ -51,10 +51,10 @@ export interface WeakType {
 const W_HAND = { title: "Writing Task 2: an essay on paper", minutes: 40, href: "/writing/start?task=2", note: "Timed like the real test. Photograph your sheets afterwards to get marked." };
 const W_T1 = { title: "Writing Task 1: describe a chart on paper", minutes: 20, href: "/writing/start?task=1", note: "At least 150 words, with a clear overview." };
 const L_2PARTS = {
-  title: "Listening: 2 parts of an official test",
+  title: "Listening: practise 2 parts",
   minutes: 20,
-  href: "/listening",
-  note: "Play the official audio, then type your answers here to mark them.",
+  href: "/listening?go=part",
+  note: "The app plays the recording. Do one part, check the transcript, then do another.",
 };
 const S_FULL = { title: "Speaking: practice test, Parts 1–3", minutes: 25, href: "/speaking/mock", note: "Answer out loud. The app asks the questions and records you." };
 const VOCAB = { title: "Vocabulary: review today's cards", minutes: 15, href: "/vocab" };
@@ -62,8 +62,8 @@ const R_PASSAGE = { title: "Reading: one timed passage", minutes: 35, href: "/re
 const R_TYPE = { title: "Reading: practise one question type", minutes: 25, href: "/reading#types", note: "Pick the type you find hardest." };
 const REWRITE = { title: "Writing: rewrite using your last feedback", minutes: 20, href: "/writing/history", note: "Fix the weakest paragraph the marker pointed out." };
 const S_P2 = { title: "Speaking Part 2: talk for 2 minutes (3 topics)", minutes: 20, href: "/speaking?part=2", note: "1 minute to prepare, then speak for up to 2 minutes." };
-const L_FULL = { title: "Listening: full official test + review", minutes: 40, href: "/listening", note: "Official test, so it predicts your band." };
-const R_FULL = { title: "Reading: full official test (60 min)", minutes: 60, href: "/official?section=reading", note: "Official test, so it predicts your band." };
+const L_FULL = { title: "Listening: full test + review", minutes: 40, href: "/listening?go=test", note: "All 4 parts, heard once. Then read the transcript for every mistake." };
+const R_FULL = { title: "Reading: full test (60 min)", minutes: 60, href: "/reading?go=test", note: "Three passages, 40 questions, one timer. Gives you a band." };
 const MISTAKES = { title: "Go over your mistake log", minutes: 20, href: "/tracker/mistakes" };
 
 function adaptiveDrills(weak: WeakType[]): PlanItem[] {
@@ -103,9 +103,10 @@ export function planFor(date: string, examDate: string, weak: WeakType[] = []): 
 
   switch (phase) {
     case "diagnostic":
-      headline = "Find your starting level: take one free official practice test, then a Writing and a Speaking test.";
+      headline = "Find your starting level: a full Listening and Reading test, then a Writing and a Speaking test.";
       day = [
-        { title: "Official practice test: Listening + Reading", minutes: 60, href: "/official", note: "Free British Council test online. Enter your answers here afterwards." },
+        { title: "Listening test: all 4 parts", minutes: 35, href: "/listening?go=test", note: "The app plays the recording. Heard once, like the exam." },
+        { title: "Reading test: 3 passages", minutes: 60, href: "/reading?go=test", note: "60 minutes, 40 questions." },
       ];
       night = [
         { title: "Writing test: both tasks on paper", minutes: 60, href: "/writing/start?task=both", note: "Photograph your sheets afterwards to get marked." },

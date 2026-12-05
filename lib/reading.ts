@@ -1,74 +1,40 @@
 import "server-only";
-import { findPassage } from "./content";
-import { isCorrect, scoreMulti } from "./answers";
-import type { Passage, QuestionSet } from "./content-schemas";
+import { findPassage, getReadingTests } from "./content";
+import { markSets, sanitizeSets, shiftSet, setMarks, type ClientSet, type QResult, type AnySet } from "./qsets";
+import type { Passage } from "./content-schemas";
 
-/** Passage as sent to the browser: no answers, no evidence. */
-export type ClientQuestion = { n: number; prompt: string; options?: { key: string; text: string }[]; selectCount?: number };
-export type ClientSet = Omit<QuestionSet, "questions"> & { questions: ClientQuestion[] };
+export type { ClientSet, QResult, ClientQuestion } from "./qsets";
 export type ClientPassage = Omit<Passage, "questionSets"> & { questionSets: ClientSet[] };
 
+/** Passage as sent to the browser: no answers, no evidence. */
 export function sanitizePassage(p: Passage, types?: string[]): ClientPassage {
-  return {
-    ...p,
-    questionSets: p.questionSets
-      .filter((s) => !types || types.includes(s.type))
-      .map((s) => ({
-        ...s,
-        questions: s.questions.map((q) => ({
-          n: q.n,
-          prompt: q.prompt,
-          options: q.options,
-          selectCount: s.type === "mcq_multi" ? q.answer.length : undefined,
-        })),
-      })),
-  };
-}
-
-export interface QResult {
-  n: number;
-  marks: number;
-  maxMarks: number;
-  type: string;
-  given: string;
-  correct: string;
-  evidence: string;
-  explanation?: string;
+  return { ...p, questionSets: sanitizeSets(p.questionSets.filter((s) => !types || types.includes(s.type))) };
 }
 
 export function markReading(passageId: string, setIds: string[], answers: Record<string, string | string[]>) {
   const p = findPassage(passageId);
   if (!p) throw new Error("Passage not found");
-  const results: QResult[] = [];
-  for (const s of p.questionSets.filter((x) => setIds.includes(x.id))) {
-    for (const q of s.questions) {
-      const a = answers[String(q.n)];
-      if (s.type === "mcq_multi") {
-        const chosen = Array.isArray(a) ? a : a ? [a] : [];
-        results.push({
-          n: q.n,
-          marks: scoreMulti(chosen, q.answer),
-          maxMarks: q.answer.length,
-          type: s.type,
-          given: chosen.join(", "),
-          correct: q.answer.join(", "),
-          evidence: q.evidence,
-          explanation: q.explanation,
-        });
-      } else {
-        const given = Array.isArray(a) ? a.join(" ") : a ?? "";
-        results.push({
-          n: q.n,
-          marks: isCorrect(given, q.answer) ? 1 : 0,
-          maxMarks: 1,
-          type: s.type,
-          given,
-          correct: q.answer.join(" / "),
-          evidence: q.evidence,
-          explanation: q.explanation,
-        });
-      }
-    }
+  return { passage: p, results: markSets(p.questionSets.filter((x) => setIds.includes(x.id)) as AnySet[], answers) };
+}
+
+/** A full test's passages with questions renumbered 1–40 across the three passages. */
+export function fullReadingTest(testId: string) {
+  const t = getReadingTests().find((x) => x.id === testId);
+  if (!t) return null;
+  let off = 0;
+  const passages: Passage[] = [];
+  for (const id of t.passages) {
+    const p = findPassage(id);
+    if (!p) return null;
+    const sets = p.questionSets.map((s) => shiftSet(s as AnySet, off));
+    off += p.questionSets.reduce((a, s) => a + setMarks(s as AnySet), 0);
+    passages.push({ ...p, questionSets: sets as Passage["questionSets"] });
   }
-  return { passage: p, results };
+  return { test: t, passages, total: off };
+}
+
+export function markReadingTest(testId: string, answers: Record<string, string | string[]>): { title: string; results: QResult[] } {
+  const ft = fullReadingTest(testId);
+  if (!ft) throw new Error("Test not found");
+  return { title: ft.test.title, results: markSets(ft.passages.flatMap((p) => p.questionSets) as AnySet[], answers) };
 }

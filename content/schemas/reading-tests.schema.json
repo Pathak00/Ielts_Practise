@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^RT\\d{2}$"
+      },
+      "title": {
+        "type": "string"
+      },
+      "passages": {
+        "minItems": 3,
+        "maxItems": 3,
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^R\\d{2}$"
+        }
+      }
+    },
+    "required": [
+      "id",
+      "title",
+      "passages"
+    ]
+  }
+}

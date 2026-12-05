@@ -5,6 +5,7 @@ import { READING_TYPE_LABELS } from "@/lib/content-schemas";
 import { fmtDateTime } from "@/lib/time";
 import { Band } from "@/components/ui";
 import OfficialEntry from "./OfficialEntry";
+import LocalAudio from "./LocalAudio";
 import { PageHeader } from "@/components/page";
 
 export const dynamic = "force-dynamic";
@@ -19,8 +20,9 @@ export default async function OfficialPage({ searchParams }: { searchParams: Pro
     <div className="space-y-4">
       <PageHeader title="Mark an official test" back={{ href: "/practice", label: "Practise" }} subtitle="Enter the answers you wrote and the official answer key. You get your raw score, your band and the question types you lose marks on." />
       <p className="muted">
-        Do the test at the official source (links open in a new tab), then enter your answers and the answer key here. Only official tests feed the Listening/Reading band prediction.
+        For tests from a book or website you own. Answer here, then type the official answer key to get marked. The app&apos;s own tests are on the Listening and Reading pages.
       </p>
+      {section === "listening" && <LocalAudio />}
       <OfficialEntry sources={sources} initialSection={section} readingLabels={READING_TYPE_LABELS} mockId={sp.mock ? Number(sp.mock) : undefined} />
       {recent.length > 0 && (
         <section className="card">
