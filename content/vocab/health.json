@@ -1,0 +1,347 @@
+[
+ {
+  "id": "V-HEAL-01",
+  "word": "sedentary lifestyle",
+  "meaning": "a way of life involving little physical activity",
+  "collocations": [
+   "lead a sedentary lifestyle"
+  ],
+  "example": "A sedentary lifestyle increases the risk of heart disease.",
+  "topic": "health"
+ },
+ {
+  "id": "V-HEAL-02",
+  "word": "balanced diet",
+  "meaning": "a diet containing the right amounts of different foods",
+  "collocations": [
+   "maintain a balanced diet",
+   "eat a balanced diet"
+  ],
+  "example": "A balanced diet should include plenty of fruit and vegetables.",
+  "topic": "health"
+ },
+ {
+  "id": "V-HEAL-03",
+  "word": "obesity",
+  "meaning": "the condition of being very overweight",
+  "collocations": [
+   "childhood obesity",
+   "obesity rates",
+   "tackle obesity"
+  ],
+  "example": "Obesity rates have doubled in the past twenty years.",
+  "topic": "health"
+ },
+ {
+  "id": "V-HEAL-04",
+  "word": "life expectancy",
+  "meaning": "the average number of years a person is expected to live",
+  "collocations": [
+   "increase life expectancy",
+   "average life expectancy"
+  ],
+  "example": "Life expectancy has risen thanks to better healthcare and nutrition.",
+  "topic": "health"
+ },
+ {
+  "id": "V-HEAL-05",
+  "word": "preventive healthcare",
+  "meaning": "healthcare aimed at preventing illness",
+  "collocations": [
+   "invest in preventive healthcare",
+   "preventive measures"
+  ],
+  "example": "Preventive healthcare is cheaper than treating diseases once they develop.",
+  "topic": "health"
+ },
+ {
+  "id": "V-HEAL-06",
+  "word": "chronic disease",
+  "meaning": "a long-lasting illness",
+  "collocations": [
+   "suffer from a chronic disease",
+   "chronic conditions"
+  ],
+  "example": "Diabetes is a chronic disease that requires lifelong management.",
+  "topic": "health"
+ },
+ {
+  "id": "V-HEAL-07",
+  "word": "mental health",
+  "meaning": "a person's psychological and emotional well-being",
+  "collocations": [
+   "mental health problems",
+   "mental health services"
+  ],
+  "example": "Schools should provide better support for students' mental health.",
+  "topic": "health"
+ },
+ {
+  "id": "V-HEAL-08",
+  "word": "well-being",
+  "meaning": "the state of being comfortable, healthy and happy",
+  "collocations": [
+   "physical and mental well-being",
+   "promote well-being"
+  ],
+  "example": "Regular exercise improves both physical and mental well-being.",
+  "topic": "health"
+ },
+ {
+  "id": "V-HEAL-09",
+  "word": "epidemic",
+  "meaning": "a widespread outbreak of disease in a community",
+  "collocations": [
+   "an epidemic of",
+   "obesity epidemic"
+  ],
+  "example": "Health officials warned of an epidemic of type 2 diabetes.",
+  "topic": "health"
+ },
+ {
+  "id": "V-HEAL-10",
+  "word": "vaccination",
+  "meaning": "giving people a vaccine to protect them from disease",
+  "collocations": [
+   "vaccination programme",
+   "compulsory vaccination"
+  ],
+  "example": "The vaccination programme has almost eliminated polio.",
+  "topic": "health"
+ },
+ {
+  "id": "V-HEAL-11",
+  "word": "healthcare system",
+  "meaning": "the organisation of health services in a country",
+  "collocations": [
+   "a public healthcare system",
+   "strain on the healthcare system"
+  ],
+  "example": "An ageing population puts increasing strain on the healthcare system.",
+  "topic": "health"
+ },
+ {
+  "id": "V-HEAL-12",
+  "word": "nutritious",
+  "meaning": "containing substances that are good for health",
+  "collocations": [
+   "nutritious meals",
+   "nutritious food"
+  ],
+  "example": "Free nutritious school meals improve children's concentration.",
+  "topic": "health"
+ },
+ {
+  "id": "V-HEAL-13",
+  "word": "processed food",
+  "meaning": "food that has been changed with additives, salt or sugar",
+  "collocations": [
+   "highly processed food",
+   "cut down on processed food"
+  ],
+  "example": "Processed food is often high in salt and sugar.",
+  "topic": "health"
+ },
+ {
+  "id": "V-HEAL-14",
+  "word": "sugar tax",
+  "meaning": "a tax on drinks or foods with added sugar",
+  "collocations": [
+   "introduce a sugar tax"
+  ],
+  "example": "The sugar tax led manufacturers to reduce the sugar in soft drinks.",
+  "topic": "health"
+ },
+ {
+  "id": "V-HEAL-15",
+  "word": "symptom",
+  "meaning": "a sign of an illness",
+  "collocations": [
+   "show symptoms",
+   "common symptoms"
+  ],
+  "example": "Fever and a dry cough are common symptoms of the infection.",
+  "topic": "health"
+ },
+ {
+  "id": "V-HEAL-16",
+  "word": "diagnose",
+  "meaning": "to identify an illness",
+  "collocations": [
+   "be diagnosed with",
+   "early diagnosis"
+  ],
+  "example": "Early diagnosis greatly improves the chances of recovery.",
+  "topic": "health"
+ },
+ {
+  "id": "V-HEAL-17",
+  "word": "side effect",
+  "meaning": "an unwanted effect of a medicine",
+  "collocations": [
+   "serious side effects",
+   "have side effects"
+  ],
+  "example": "All medicines carry the risk of side effects.",
+  "topic": "health"
+ },
+ {
+  "id": "V-HEAL-18",
+  "word": "sanitation",
+  "meaning": "systems for clean water and the disposal of waste",
+  "collocations": [
+   "improve sanitation",
+   "poor sanitation"
+  ],
+  "example": "Poor sanitation is a major cause of disease in developing countries.",
+  "topic": "health"
+ },
+ {
+  "id": "V-HEAL-19",
+  "word": "stress-related",
+  "meaning": "caused by stress",
+  "collocations": [
+   "stress-related illness"
+  ],
+  "example": "Stress-related illness is a leading cause of absence from work.",
+  "topic": "health"
+ },
+ {
+  "id": "V-HEAL-20",
+  "word": "fitness",
+  "meaning": "the condition of being physically strong and healthy",
+  "collocations": [
+   "improve fitness",
+   "fitness levels"
+  ],
+  "example": "Fitness levels among teenagers have declined.",
+  "topic": "health"
+ },
+ {
+  "id": "V-HEAL-21",
+  "word": "deteriorate",
+  "meaning": "to become worse",
+  "collocations": [
+   "health deteriorates",
+   "deteriorating conditions"
+  ],
+  "example": "His health deteriorated rapidly after he stopped exercising.",
+  "topic": "health"
+ },
+ {
+  "id": "V-HEAL-22",
+  "word": "medical breakthrough",
+  "meaning": "an important new medical discovery",
+  "collocations": [
+   "a major medical breakthrough"
+  ],
+  "example": "Antibiotics were one of the greatest medical breakthroughs of the twentieth century.",
+  "topic": "health"
+ },
+ {
+  "id": "V-HEAL-23",
+  "word": "ageing population",
+  "meaning": "a population with a rising proportion of elderly people",
+  "collocations": [
+   "cope with an ageing population"
+  ],
+  "example": "Japan faces the challenge of an ageing population.",
+  "topic": "health"
+ },
+ {
+  "id": "V-HEAL-24",
+  "word": "public health",
+  "meaning": "the health of the population as a whole",
+  "collocations": [
+   "a public health campaign",
+   "a threat to public health"
+  ],
+  "example": "Smoking in public places was banned to protect public health.",
+  "topic": "health"
+ },
+ {
+  "id": "V-HEAL-25",
+  "word": "consultation",
+  "meaning": "a meeting with a doctor for advice",
+  "collocations": [
+   "a medical consultation",
+   "online consultations"
+  ],
+  "example": "Online consultations save patients long journeys to hospital.",
+  "topic": "health"
+ },
+ {
+  "id": "V-HEAL-26",
+  "word": "addiction",
+  "meaning": "being unable to stop taking or doing something harmful",
+  "collocations": [
+   "drug addiction",
+   "overcome an addiction"
+  ],
+  "example": "Rehabilitation centres help people overcome addiction.",
+  "topic": "health"
+ },
+ {
+  "id": "V-HEAL-27",
+  "word": "lifestyle choices",
+  "meaning": "decisions people make about how they live",
+  "collocations": [
+   "unhealthy lifestyle choices"
+  ],
+  "example": "Many health problems are linked to lifestyle choices such as smoking.",
+  "topic": "health"
+ },
+ {
+  "id": "V-HEAL-28",
+  "word": "moderation",
+  "meaning": "the quality of not doing something too much",
+  "collocations": [
+   "in moderation"
+  ],
+  "example": "Sweets are fine if eaten in moderation.",
+  "topic": "health"
+ },
+ {
+  "id": "V-HEAL-29",
+  "word": "burnout",
+  "meaning": "exhaustion caused by long-term stress, especially at work",
+  "collocations": [
+   "suffer from burnout",
+   "employee burnout"
+  ],
+  "example": "Long working hours are leading to burnout among young doctors.",
+  "topic": "health"
+ },
+ {
+  "id": "V-HEAL-30",
+  "word": "immune system",
+  "meaning": "the body's defences against disease",
+  "collocations": [
+   "strengthen the immune system",
+   "a weakened immune system"
+  ],
+  "example": "Sleep plays an important role in maintaining a healthy immune system.",
+  "topic": "health"
+ },
+ {
+  "id": "V-HEAL-31",
+  "word": "hygiene",
+  "meaning": "keeping yourself and your surroundings clean to prevent disease",
+  "collocations": [
+   "personal hygiene",
+   "food hygiene"
+  ],
+  "example": "Good hand hygiene reduces the spread of infection.",
+  "topic": "health"
+ },
+ {
+  "id": "V-HEAL-32",
+  "word": "over-the-counter",
+  "meaning": "(medicine) that can be bought without a prescription",
+  "collocations": [
+   "over-the-counter medicines"
+  ],
+  "example": "Many over-the-counter painkillers can be harmful if overused.",
+  "topic": "health"
+ }
+]

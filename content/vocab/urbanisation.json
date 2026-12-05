@@ -1,0 +1,339 @@
+[
+ {
+  "id": "V-URBN-01",
+  "word": "urban sprawl",
+  "meaning": "the uncontrolled spread of a city into surrounding land",
+  "collocations": [
+   "tackle urban sprawl"
+  ],
+  "example": "Urban sprawl has swallowed up farmland around the capital.",
+  "topic": "urbanisation"
+ },
+ {
+  "id": "V-URBN-02",
+  "word": "overcrowding",
+  "meaning": "having too many people in one place",
+  "collocations": [
+   "severe overcrowding",
+   "overcrowded cities"
+  ],
+  "example": "Overcrowding in cities leads to poor housing conditions.",
+  "topic": "urbanisation"
+ },
+ {
+  "id": "V-URBN-03",
+  "word": "infrastructure",
+  "meaning": "basic facilities such as roads, water and electricity",
+  "collocations": [
+   "urban infrastructure",
+   "strain on infrastructure"
+  ],
+  "example": "Rapid growth has placed enormous strain on the city's infrastructure.",
+  "topic": "urbanisation"
+ },
+ {
+  "id": "V-URBN-04",
+  "word": "traffic congestion",
+  "meaning": "too many vehicles on the roads",
+  "collocations": [
+   "ease traffic congestion",
+   "severe congestion"
+  ],
+  "example": "Traffic congestion costs the economy billions in lost working hours.",
+  "topic": "urbanisation"
+ },
+ {
+  "id": "V-URBN-05",
+  "word": "public transport",
+  "meaning": "buses, trains, etc. available for everyone to use",
+  "collocations": [
+   "invest in public transport",
+   "an efficient public transport system"
+  ],
+  "example": "An efficient public transport system reduces the need for private cars.",
+  "topic": "urbanisation"
+ },
+ {
+  "id": "V-URBN-06",
+  "word": "affordable housing",
+  "meaning": "homes that people on average incomes can afford",
+  "collocations": [
+   "a shortage of affordable housing"
+  ],
+  "example": "The shortage of affordable housing forces families to live far from work.",
+  "topic": "urbanisation"
+ },
+ {
+  "id": "V-URBN-07",
+  "word": "slum",
+  "meaning": "an overcrowded and poor area of a city",
+  "collocations": [
+   "live in slums",
+   "slum dwellers"
+  ],
+  "example": "Millions of people live in slums without clean water.",
+  "topic": "urbanisation"
+ },
+ {
+  "id": "V-URBN-08",
+  "word": "rural-urban migration",
+  "meaning": "the movement of people from countryside to cities",
+  "collocations": [
+   "rapid rural-urban migration"
+  ],
+  "example": "Rural-urban migration has emptied many mountain villages.",
+  "topic": "urbanisation"
+ },
+ {
+  "id": "V-URBN-09",
+  "word": "amenities",
+  "meaning": "useful facilities such as shops, parks and hospitals",
+  "collocations": [
+   "local amenities",
+   "basic amenities"
+  ],
+  "example": "The new estate lacks basic amenities such as schools and clinics.",
+  "topic": "urbanisation"
+ },
+ {
+  "id": "V-URBN-10",
+  "word": "green spaces",
+  "meaning": "areas of grass and trees in a city",
+  "collocations": [
+   "preserve green spaces",
+   "urban green spaces"
+  ],
+  "example": "Green spaces improve residents' mental health.",
+  "topic": "urbanisation"
+ },
+ {
+  "id": "V-URBN-11",
+  "word": "high-rise",
+  "meaning": "a tall building with many floors",
+  "collocations": [
+   "high-rise apartments",
+   "high-rise buildings"
+  ],
+  "example": "High-rise apartments make efficient use of limited land.",
+  "topic": "urbanisation"
+ },
+ {
+  "id": "V-URBN-12",
+  "word": "pedestrianise",
+  "meaning": "to make a street car-free",
+  "collocations": [
+   "pedestrianised zones"
+  ],
+  "example": "The old city centre has been pedestrianised.",
+  "topic": "urbanisation"
+ },
+ {
+  "id": "V-URBN-13",
+  "word": "cost of living",
+  "meaning": "the amount of money needed for basic expenses",
+  "collocations": [
+   "a high cost of living",
+   "rising cost of living"
+  ],
+  "example": "The high cost of living in cities makes it hard for young people to save.",
+  "topic": "urbanisation"
+ },
+ {
+  "id": "V-URBN-14",
+  "word": "urban planning",
+  "meaning": "the design and organisation of cities",
+  "collocations": [
+   "careful urban planning",
+   "urban planners"
+  ],
+  "example": "Careful urban planning can prevent the growth of slums.",
+  "topic": "urbanisation"
+ },
+ {
+  "id": "V-URBN-15",
+  "word": "gentrification",
+  "meaning": "the process of wealthier people moving into a poor area, changing it",
+  "collocations": [
+   "the effects of gentrification"
+  ],
+  "example": "Gentrification has pushed long-term residents out of the neighbourhood.",
+  "topic": "urbanisation"
+ },
+ {
+  "id": "V-URBN-16",
+  "word": "suburb",
+  "meaning": "a residential area on the edge of a city",
+  "collocations": [
+   "live in the suburbs",
+   "suburban areas"
+  ],
+  "example": "Many families move to the suburbs in search of more space.",
+  "topic": "urbanisation"
+ },
+ {
+  "id": "V-URBN-17",
+  "word": "commuter",
+  "meaning": "a person who travels to work each day",
+  "collocations": [
+   "commuter towns",
+   "daily commuters"
+  ],
+  "example": "Trains are packed with commuters during the rush hour.",
+  "topic": "urbanisation"
+ },
+ {
+  "id": "V-URBN-18",
+  "word": "rush hour",
+  "meaning": "the busiest time of day on roads and transport",
+  "collocations": [
+   "during the rush hour"
+  ],
+  "example": "Travelling during the rush hour can take twice as long.",
+  "topic": "urbanisation"
+ },
+ {
+  "id": "V-URBN-19",
+  "word": "noise pollution",
+  "meaning": "harmful or annoying levels of noise",
+  "collocations": [
+   "suffer from noise pollution"
+  ],
+  "example": "Residents near the airport suffer from constant noise pollution.",
+  "topic": "urbanisation"
+ },
+ {
+  "id": "V-URBN-20",
+  "word": "cycle lane",
+  "meaning": "a part of a road reserved for bicycles",
+  "collocations": [
+   "build cycle lanes",
+   "dedicated cycle lanes"
+  ],
+  "example": "Dedicated cycle lanes have made cycling safer in the city.",
+  "topic": "urbanisation"
+ },
+ {
+  "id": "V-URBN-21",
+  "word": "densely populated",
+  "meaning": "having many people living in a small area",
+  "collocations": [
+   "a densely populated city"
+  ],
+  "example": "Kathmandu is one of the most densely populated cities in South Asia.",
+  "topic": "urbanisation"
+ },
+ {
+  "id": "V-URBN-22",
+  "word": "regeneration",
+  "meaning": "the redevelopment of a run-down area",
+  "collocations": [
+   "urban regeneration",
+   "regeneration projects"
+  ],
+  "example": "The regeneration of the old docks created thousands of jobs.",
+  "topic": "urbanisation"
+ },
+ {
+  "id": "V-URBN-23",
+  "word": "homelessness",
+  "meaning": "the state of having no home",
+  "collocations": [
+   "tackle homelessness",
+   "rising homelessness"
+  ],
+  "example": "Rising rents have contributed to an increase in homelessness.",
+  "topic": "urbanisation"
+ },
+ {
+  "id": "V-URBN-24",
+  "word": "zoning",
+  "meaning": "dividing land into areas for different uses",
+  "collocations": [
+   "zoning laws",
+   "zoning regulations"
+  ],
+  "example": "Zoning laws separate industrial areas from housing.",
+  "topic": "urbanisation"
+ },
+ {
+  "id": "V-URBN-25",
+  "word": "metropolis",
+  "meaning": "a very large and important city",
+  "collocations": [
+   "a sprawling metropolis"
+  ],
+  "example": "Lagos has grown into a sprawling metropolis of over fifteen million people.",
+  "topic": "urbanisation"
+ },
+ {
+  "id": "V-URBN-26",
+  "word": "community spirit",
+  "meaning": "feelings of friendship among people in an area",
+  "collocations": [
+   "a strong sense of community spirit"
+  ],
+  "example": "Villages often have a stronger community spirit than big cities.",
+  "topic": "urbanisation"
+ },
+ {
+  "id": "V-URBN-27",
+  "word": "anonymity",
+  "meaning": "being unknown to others",
+  "collocations": [
+   "the anonymity of city life"
+  ],
+  "example": "Some people enjoy the anonymity of city life.",
+  "topic": "urbanisation"
+ },
+ {
+  "id": "V-URBN-28",
+  "word": "vibrant",
+  "meaning": "full of energy and activity",
+  "collocations": [
+   "a vibrant city",
+   "vibrant nightlife"
+  ],
+  "example": "Bangkok is famous for its vibrant street life.",
+  "topic": "urbanisation"
+ },
+ {
+  "id": "V-URBN-29",
+  "word": "smart city",
+  "meaning": "a city that uses technology to improve services",
+  "collocations": [
+   "develop smart cities"
+  ],
+  "example": "Smart cities use sensors to manage traffic lights according to demand.",
+  "topic": "urbanisation"
+ },
+ {
+  "id": "V-URBN-30",
+  "word": "heat island",
+  "meaning": "an urban area much warmer than surrounding areas",
+  "collocations": [
+   "the urban heat island effect"
+  ],
+  "example": "Planting trees can reduce the urban heat island effect.",
+  "topic": "urbanisation"
+ },
+ {
+  "id": "V-URBN-31",
+  "word": "housing shortage",
+  "meaning": "a lack of available homes",
+  "collocations": [
+   "an acute housing shortage"
+  ],
+  "example": "An acute housing shortage has pushed rents to record levels.",
+  "topic": "urbanisation"
+ },
+ {
+  "id": "V-URBN-32",
+  "word": "ghost town",
+  "meaning": "a town where few or no people live any more",
+  "collocations": [
+   "become a ghost town"
+  ],
+  "example": "Without jobs, the mining town became a ghost town.",
+  "topic": "urbanisation"
+ }
+]

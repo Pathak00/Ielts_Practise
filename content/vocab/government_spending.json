@@ -1,0 +1,339 @@
+[
+ {
+  "id": "V-GOVT-01",
+  "word": "public funds",
+  "meaning": "money controlled by the government",
+  "collocations": [
+   "misuse of public funds",
+   "allocate public funds"
+  ],
+  "example": "Building the stadium was criticised as a waste of public funds.",
+  "topic": "government_spending"
+ },
+ {
+  "id": "V-GOVT-02",
+  "word": "taxpayer",
+  "meaning": "a person who pays tax",
+  "collocations": [
+   "at the taxpayer's expense",
+   "taxpayers' money"
+  ],
+  "example": "The project was funded at the taxpayer's expense.",
+  "topic": "government_spending"
+ },
+ {
+  "id": "V-GOVT-03",
+  "word": "allocate",
+  "meaning": "to give money for a particular purpose",
+  "collocations": [
+   "allocate resources",
+   "allocate funding to"
+  ],
+  "example": "The government allocated more funding to rural healthcare.",
+  "topic": "government_spending"
+ },
+ {
+  "id": "V-GOVT-04",
+  "word": "budget deficit",
+  "meaning": "when a government spends more than it receives",
+  "collocations": [
+   "reduce the budget deficit"
+  ],
+  "example": "Cutting the budget deficit required painful spending cuts.",
+  "topic": "government_spending"
+ },
+ {
+  "id": "V-GOVT-05",
+  "word": "welfare state",
+  "meaning": "a system where the government provides social services",
+  "collocations": [
+   "the welfare state",
+   "welfare benefits"
+  ],
+  "example": "The welfare state provides support for the unemployed and elderly.",
+  "topic": "government_spending"
+ },
+ {
+  "id": "V-GOVT-06",
+  "word": "subsidise",
+  "meaning": "to pay part of the cost of something",
+  "collocations": [
+   "subsidise public transport",
+   "government subsidies"
+  ],
+  "example": "Subsidising public transport encourages people to leave their cars at home.",
+  "topic": "government_spending"
+ },
+ {
+  "id": "V-GOVT-07",
+  "word": "public services",
+  "meaning": "services such as health, education and transport provided by the state",
+  "collocations": [
+   "invest in public services",
+   "cuts to public services"
+  ],
+  "example": "Cuts to public services hit the poorest hardest.",
+  "topic": "government_spending"
+ },
+ {
+  "id": "V-GOVT-08",
+  "word": "priority",
+  "meaning": "something more important than other things",
+  "collocations": [
+   "a top priority",
+   "prioritise"
+  ],
+  "example": "Healthcare should be a top priority for government spending.",
+  "topic": "government_spending"
+ },
+ {
+  "id": "V-GOVT-09",
+  "word": "infrastructure project",
+  "meaning": "a large construction scheme such as roads or bridges",
+  "collocations": [
+   "major infrastructure projects"
+  ],
+  "example": "Major infrastructure projects create thousands of construction jobs.",
+  "topic": "government_spending"
+ },
+ {
+  "id": "V-GOVT-10",
+  "word": "austerity",
+  "meaning": "strict reduction of government spending",
+  "collocations": [
+   "austerity measures"
+  ],
+  "example": "Austerity measures led to cuts in libraries and youth services.",
+  "topic": "government_spending"
+ },
+ {
+  "id": "V-GOVT-11",
+  "word": "social security",
+  "meaning": "government payments to people in need",
+  "collocations": [
+   "social security benefits"
+  ],
+  "example": "Social security benefits protect families from extreme poverty.",
+  "topic": "government_spending"
+ },
+ {
+  "id": "V-GOVT-12",
+  "word": "cost-effective",
+  "meaning": "giving good value for the money spent",
+  "collocations": [
+   "a cost-effective solution"
+  ],
+  "example": "Vaccination is one of the most cost-effective health interventions.",
+  "topic": "government_spending"
+ },
+ {
+  "id": "V-GOVT-13",
+  "word": "foreign aid",
+  "meaning": "money given by one country to help another",
+  "collocations": [
+   "cut foreign aid",
+   "foreign aid budget"
+  ],
+  "example": "Foreign aid has helped build schools in remote districts.",
+  "topic": "government_spending"
+ },
+ {
+  "id": "V-GOVT-14",
+  "word": "pension",
+  "meaning": "regular money paid to retired people",
+  "collocations": [
+   "state pension",
+   "pension scheme"
+  ],
+  "example": "An ageing population makes state pensions more expensive.",
+  "topic": "government_spending"
+ },
+ {
+  "id": "V-GOVT-15",
+  "word": "the arts",
+  "meaning": "music, painting, theatre, etc.",
+  "collocations": [
+   "fund the arts",
+   "arts funding"
+  ],
+  "example": "Critics argue that funding the arts is less urgent than healthcare.",
+  "topic": "government_spending"
+ },
+ {
+  "id": "V-GOVT-16",
+  "word": "space exploration",
+  "meaning": "travel and research beyond Earth",
+  "collocations": [
+   "spending on space exploration"
+  ],
+  "example": "Spending on space exploration has produced useful technologies.",
+  "topic": "government_spending"
+ },
+ {
+  "id": "V-GOVT-17",
+  "word": "national defence",
+  "meaning": "protection of a country by its armed forces",
+  "collocations": [
+   "spend on national defence"
+  ],
+  "example": "Some countries spend more on national defence than on education.",
+  "topic": "government_spending"
+ },
+ {
+  "id": "V-GOVT-18",
+  "word": "wasteful",
+  "meaning": "using more money than necessary",
+  "collocations": [
+   "wasteful spending"
+  ],
+  "example": "Wasteful spending on official cars angered taxpayers.",
+  "topic": "government_spending"
+ },
+ {
+  "id": "V-GOVT-19",
+  "word": "accountability",
+  "meaning": "responsibility to explain decisions",
+  "collocations": [
+   "public accountability",
+   "lack of accountability"
+  ],
+  "example": "Public accountability is necessary when spending taxpayers' money.",
+  "topic": "government_spending"
+ },
+ {
+  "id": "V-GOVT-20",
+  "word": "means-tested",
+  "meaning": "given only to those whose income is low enough",
+  "collocations": [
+   "means-tested benefits"
+  ],
+  "example": "Means-tested benefits target help at those who need it most.",
+  "topic": "government_spending"
+ },
+ {
+  "id": "V-GOVT-21",
+  "word": "universal",
+  "meaning": "available to everyone",
+  "collocations": [
+   "universal healthcare",
+   "universal basic income"
+  ],
+  "example": "Universal healthcare means treatment is free for all citizens.",
+  "topic": "government_spending"
+ },
+ {
+  "id": "V-GOVT-22",
+  "word": "levy",
+  "meaning": "a tax",
+  "collocations": [
+   "impose a levy on"
+  ],
+  "example": "The government imposed a levy on plastic bags.",
+  "topic": "government_spending"
+ },
+ {
+  "id": "V-GOVT-23",
+  "word": "revenue",
+  "meaning": "income, especially of a government",
+  "collocations": [
+   "tax revenue",
+   "generate revenue"
+  ],
+  "example": "Tourism generates significant tax revenue.",
+  "topic": "government_spending"
+ },
+ {
+  "id": "V-GOVT-24",
+  "word": "grassroots",
+  "meaning": "ordinary people rather than leaders",
+  "collocations": [
+   "grassroots projects",
+   "at grassroots level"
+  ],
+  "example": "Funding grassroots sports clubs encourages children to exercise.",
+  "topic": "government_spending"
+ },
+ {
+  "id": "V-GOVT-25",
+  "word": "long-term investment",
+  "meaning": "spending that brings benefits in the future",
+  "collocations": [
+   "a long-term investment in"
+  ],
+  "example": "Education is a long-term investment in a country's future.",
+  "topic": "government_spending"
+ },
+ {
+  "id": "V-GOVT-26",
+  "word": "short-sighted",
+  "meaning": "not considering the future",
+  "collocations": [
+   "a short-sighted policy"
+  ],
+  "example": "Cutting research funding is a short-sighted policy.",
+  "topic": "government_spending"
+ },
+ {
+  "id": "V-GOVT-27",
+  "word": "fund",
+  "meaning": "to provide money for something",
+  "collocations": [
+   "publicly funded",
+   "fund research"
+  ],
+  "example": "Most universities in Europe are publicly funded.",
+  "topic": "government_spending"
+ },
+ {
+  "id": "V-GOVT-28",
+  "word": "expenditure",
+  "meaning": "the amount of money spent",
+  "collocations": [
+   "public expenditure",
+   "healthcare expenditure"
+  ],
+  "example": "Public expenditure on health has risen steadily.",
+  "topic": "government_spending"
+ },
+ {
+  "id": "V-GOVT-29",
+  "word": "heritage conservation",
+  "meaning": "protecting historic buildings and traditions",
+  "collocations": [
+   "fund heritage conservation"
+  ],
+  "example": "Heritage conservation attracts tourists and preserves national identity.",
+  "topic": "government_spending"
+ },
+ {
+  "id": "V-GOVT-30",
+  "word": "incentivise",
+  "meaning": "to encourage by offering a reward",
+  "collocations": [
+   "incentivise companies to"
+  ],
+  "example": "Tax breaks incentivise companies to invest in green energy.",
+  "topic": "government_spending"
+ },
+ {
+  "id": "V-GOVT-31",
+  "word": "burden",
+  "meaning": "a heavy responsibility or cost",
+  "collocations": [
+   "a financial burden on",
+   "place a burden on"
+  ],
+  "example": "Free university education would place a heavy burden on taxpayers.",
+  "topic": "government_spending"
+ },
+ {
+  "id": "V-GOVT-32",
+  "word": "return on investment",
+  "meaning": "the benefit gained from spending money",
+  "collocations": [
+   "a high return on investment"
+  ],
+  "example": "Early childhood education offers a high return on investment.",
+  "topic": "government_spending"
+ }
+]

@@ -1,0 +1,203 @@
+{
+ "id": "R09",
+ "title": "How Honeybees Find Their Way",
+ "topic": "animal behaviour",
+ "paragraphs": [
+  {
+   "label": "A",
+   "text": "A honeybee colony may forage over an area of more than a hundred square kilometres, and individual worker bees regularly fly several kilometres from the hive in search of nectar and pollen. Yet they almost always return home, often by the most direct route, and they are able to tell their nestmates exactly where good sources of food can be found. How an insect with a brain smaller than a grain of rice achieves this has fascinated scientists for more than a century, and the answers have revealed a navigation system of remarkable sophistication."
+  },
+  {
+   "label": "B",
+   "text": "The bee's primary navigational tool is the sun. By keeping track of the angle between its direction of flight and the position of the sun, a bee can maintain a straight course. This would be of limited use if the bee could not allow for the sun's movement across the sky during the day, but experiments have shown that bees have an internal clock that enables them to compensate. In one classic study, bees were trained to feed at a particular place in the afternoon and then transported overnight to an unfamiliar location. The next morning, they searched in the same compass direction as before, even though the sun was now in a completely different part of the sky."
+  },
+  {
+   "label": "C",
+   "text": "Bees can navigate even when the sun is hidden by clouds, provided a small patch of blue sky is visible. This is because sunlight becomes polarised as it passes through the atmosphere, creating a pattern across the sky that depends on the sun's position. Humans cannot see this pattern, but bees can, thanks to specialised light receptors in a region at the top of each compound eye. When the whole sky is covered by thick cloud, bees appear to rely more on landmarks such as rows of trees, rivers and roads, which they memorise during their first flights from the hive."
+  },
+  {
+   "label": "D",
+   "text": "Equally remarkable is the way bees measure distance. Early researchers assumed that bees judged distance by the energy they used, but this theory was abandoned when experiments showed that bees flying into a headwind did not overestimate distances. Instead, bees appear to measure how much the image of the landscape moves across their eyes, a quantity known as optic flow. Researchers in Australia demonstrated this by training bees to fly through a narrow tunnel whose walls were covered with a pattern of stripes. Because the stripes passed close to their eyes, the bees experienced a large amount of optic flow, and when they returned to the hive, they signalled to other bees that the food was much further away than it really was."
+  },
+  {
+   "label": "E",
+   "text": "This signalling takes the form of the famous waggle dance, first decoded by the Austrian scientist Karl von Frisch, who received a Nobel Prize for his work in 1973. A returning forager performs the dance on the vertical surface of the honeycomb inside the dark hive. She runs forward in a straight line while vibrating her body from side to side, then circles back to the starting point and repeats the movement. The angle of the straight run relative to vertical indicates the direction of the food relative to the sun. The duration of the waggle run indicates the distance: roughly speaking, each second of waggling represents about one kilometre."
+  },
+  {
+   "label": "F",
+   "text": "For many years, some scientists doubted whether other bees actually used the information contained in the dance, arguing that recruits might simply follow the scent of flowers carried on the dancer's body. The question was finally settled in 2005 using harmonic radar, a technology that can track individual insects. Researchers attached tiny transponders to bees that had watched a dance and found that they flew directly towards the area indicated, before searching locally for the exact spot. Scent, it seems, helps with the final stage of the search, but the dance provides the essential map."
+  },
+  {
+   "label": "G",
+   "text": "Understanding bee navigation has practical as well as scientific value. Engineers designing small flying robots have borrowed the bees' use of optic flow to help their machines avoid obstacles and land smoothly without heavy, expensive sensors. Meanwhile, ecologists worry that certain pesticides may interfere with the bees' ability to learn and remember routes. In field studies, bees exposed to low doses of some chemicals were significantly less likely to find their way back to the hive, a finding that may help to explain recent declines in bee populations. Since bees pollinate around a third of the crops that humans eat, the ability of a small insect to find its way home turns out to matter a great deal to us all."
+  }
+ ],
+ "questionSets": [
+  {
+   "id": "R09-S1",
+   "type": "matching_sentence_endings",
+   "instructions": "Complete each sentence with the correct ending, A–G, below.",
+   "options": [
+    {
+     "key": "A",
+     "text": "even when they were moved to a new place overnight."
+    },
+    {
+     "key": "B",
+     "text": "because they could see patterns of polarised light."
+    },
+    {
+     "key": "C",
+     "text": "because the walls were close to their eyes."
+    },
+    {
+     "key": "D",
+     "text": "because flying into the wind made them tired."
+    },
+    {
+     "key": "E",
+     "text": "to locate the precise source of food."
+    },
+    {
+     "key": "F",
+     "text": "to signal the direction of food in relation to the sun."
+    },
+    {
+     "key": "G",
+     "text": "to communicate with bees from other colonies."
+    }
+   ],
+   "questions": [
+    {
+     "n": 1,
+     "prompt": "Bees trained to feed in the afternoon looked in the same compass direction",
+     "answer": [
+      "A"
+     ],
+     "evidence": "they searched in the same compass direction as before, even though the sun was now in a completely different part of the sky"
+    },
+    {
+     "n": 2,
+     "prompt": "Bees can find their way under a small area of blue sky",
+     "answer": [
+      "B"
+     ],
+     "evidence": "Humans cannot see this pattern, but bees can"
+    },
+    {
+     "n": 3,
+     "prompt": "Bees in the striped tunnel overestimated the distance",
+     "answer": [
+      "C"
+     ],
+     "evidence": "Because the stripes passed close to their eyes, the bees experienced a large amount of optic flow"
+    },
+    {
+     "n": 4,
+     "prompt": "The angle of the waggle run is used",
+     "answer": [
+      "F"
+     ],
+     "evidence": "The angle of the straight run relative to vertical indicates the direction of the food relative to the sun."
+    },
+    {
+     "n": 5,
+     "prompt": "Bees rely on scent at the end of their journey",
+     "answer": [
+      "E"
+     ],
+     "evidence": "Scent, it seems, helps with the final stage of the search"
+    }
+   ]
+  },
+  {
+   "id": "R09-S2",
+   "type": "short_answer",
+   "wordLimit": "NO MORE THAN THREE WORDS",
+   "instructions": "Answer the questions below. Choose NO MORE THAN THREE WORDS from the passage for each answer.",
+   "questions": [
+    {
+     "n": 6,
+     "prompt": "Where on a bee's eye are the receptors that detect polarised light?",
+     "answer": [
+      "at the top",
+      "the top",
+      "top"
+     ],
+     "evidence": "specialised light receptors in a region at the top of each compound eye"
+    },
+    {
+     "n": 7,
+     "prompt": "What do bees rely on when the sky is completely cloudy?",
+     "answer": [
+      "landmarks"
+     ],
+     "evidence": "bees appear to rely more on landmarks such as rows of trees, rivers and roads"
+    },
+    {
+     "n": 8,
+     "prompt": "What technology allowed scientists to track individual bees in 2005?",
+     "answer": [
+      "harmonic radar"
+     ],
+     "evidence": "The question was finally settled in 2005 using harmonic radar"
+    },
+    {
+     "n": 9,
+     "prompt": "Who has copied the bees' use of optic flow?",
+     "answer": [
+      "engineers"
+     ],
+     "evidence": "Engineers designing small flying robots have borrowed the bees' use of optic flow"
+    }
+   ]
+  },
+  {
+   "id": "R09-S3",
+   "type": "tfng",
+   "instructions": "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+   "questions": [
+    {
+     "n": 10,
+     "prompt": "Worker bees normally forage within one kilometre of the hive.",
+     "answer": [
+      "FALSE"
+     ],
+     "evidence": "individual worker bees regularly fly several kilometres from the hive"
+    },
+    {
+     "n": 11,
+     "prompt": "The idea that bees measure distance by energy use was rejected.",
+     "answer": [
+      "TRUE"
+     ],
+     "evidence": "this theory was abandoned when experiments showed that bees flying into a headwind did not overestimate distances"
+    },
+    {
+     "n": 12,
+     "prompt": "The waggle dance is performed outside the hive in sunlight.",
+     "answer": [
+      "FALSE"
+     ],
+     "evidence": "performs the dance on the vertical surface of the honeycomb inside the dark hive"
+    },
+    {
+     "n": 13,
+     "prompt": "Karl von Frisch was the first person to keep bees for scientific research.",
+     "answer": [
+      "NOT GIVEN"
+     ],
+     "evidence": "first decoded by the Austrian scientist Karl von Frisch"
+    },
+    {
+     "n": 14,
+     "prompt": "Some pesticides may reduce bees' ability to return home.",
+     "answer": [
+      "TRUE"
+     ],
+     "evidence": "bees exposed to low doses of some chemicals were significantly less likely to find their way back to the hive"
+    }
+   ]
+  }
+ ]
+}

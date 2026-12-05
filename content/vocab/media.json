@@ -1,0 +1,334 @@
+[
+ {
+  "id": "V-MEDI-01",
+  "word": "mass media",
+  "meaning": "newspapers, TV, radio and the internet that reach many people",
+  "collocations": [
+   "the influence of the mass media"
+  ],
+  "example": "The mass media play a key role in shaping public opinion.",
+  "topic": "media"
+ },
+ {
+  "id": "V-MEDI-02",
+  "word": "public opinion",
+  "meaning": "what most people think about something",
+  "collocations": [
+   "shape public opinion",
+   "sway public opinion"
+  ],
+  "example": "Television debates can sway public opinion before an election.",
+  "topic": "media"
+ },
+ {
+  "id": "V-MEDI-03",
+  "word": "biased",
+  "meaning": "unfairly favouring one side",
+  "collocations": [
+   "biased reporting",
+   "politically biased"
+  ],
+  "example": "Some newspapers are accused of politically biased reporting.",
+  "topic": "media"
+ },
+ {
+  "id": "V-MEDI-04",
+  "word": "sensationalism",
+  "meaning": "presenting news in a shocking way to attract attention",
+  "collocations": [
+   "tabloid sensationalism"
+  ],
+  "example": "Sensationalism sells newspapers but distorts the truth.",
+  "topic": "media"
+ },
+ {
+  "id": "V-MEDI-05",
+  "word": "censorship",
+  "meaning": "controlling what can be published or broadcast",
+  "collocations": [
+   "government censorship",
+   "impose censorship"
+  ],
+  "example": "Strict censorship prevents journalists from criticising the government.",
+  "topic": "media"
+ },
+ {
+  "id": "V-MEDI-06",
+  "word": "press freedom",
+  "meaning": "the right of the media to report without government control",
+  "collocations": [
+   "threats to press freedom"
+  ],
+  "example": "Press freedom is essential for a healthy democracy.",
+  "topic": "media"
+ },
+ {
+  "id": "V-MEDI-07",
+  "word": "investigative journalism",
+  "meaning": "reporting that uncovers hidden wrongdoing",
+  "collocations": [
+   "fund investigative journalism"
+  ],
+  "example": "Investigative journalism exposed the corruption scandal.",
+  "topic": "media"
+ },
+ {
+  "id": "V-MEDI-08",
+  "word": "fake news",
+  "meaning": "false stories presented as news",
+  "collocations": [
+   "spread fake news",
+   "combat fake news"
+  ],
+  "example": "Fake news spreads faster than corrections on social media.",
+  "topic": "media"
+ },
+ {
+  "id": "V-MEDI-09",
+  "word": "paywall",
+  "meaning": "a system requiring payment to read online content",
+  "collocations": [
+   "put content behind a paywall"
+  ],
+  "example": "Many newspapers have introduced paywalls to fund their journalism.",
+  "topic": "media"
+ },
+ {
+  "id": "V-MEDI-10",
+  "word": "advertising revenue",
+  "meaning": "money earned from adverts",
+  "collocations": [
+   "rely on advertising revenue"
+  ],
+  "example": "Falling advertising revenue has forced local newspapers to close.",
+  "topic": "media"
+ },
+ {
+  "id": "V-MEDI-11",
+  "word": "celebrity culture",
+  "meaning": "great public interest in famous people",
+  "collocations": [
+   "the obsession with celebrity culture"
+  ],
+  "example": "Celebrity culture can give young people unrealistic expectations.",
+  "topic": "media"
+ },
+ {
+  "id": "V-MEDI-12",
+  "word": "role model",
+  "meaning": "a person others admire and copy",
+  "collocations": [
+   "a positive role model"
+  ],
+  "example": "Athletes can be powerful role models for children.",
+  "topic": "media"
+ },
+ {
+  "id": "V-MEDI-13",
+  "word": "coverage",
+  "meaning": "the reporting of an event in the media",
+  "collocations": [
+   "media coverage",
+   "extensive coverage"
+  ],
+  "example": "The election received extensive media coverage.",
+  "topic": "media"
+ },
+ {
+  "id": "V-MEDI-14",
+  "word": "broadcast",
+  "meaning": "to send out a programme on TV or radio",
+  "collocations": [
+   "broadcast live",
+   "public broadcaster"
+  ],
+  "example": "The match was broadcast live to millions of viewers.",
+  "topic": "media"
+ },
+ {
+  "id": "V-MEDI-15",
+  "word": "echo chamber",
+  "meaning": "an environment where people only hear views like their own",
+  "collocations": [
+   "social media echo chambers"
+  ],
+  "example": "Algorithms can trap users in echo chambers.",
+  "topic": "media"
+ },
+ {
+  "id": "V-MEDI-16",
+  "word": "go viral",
+  "meaning": "to spread quickly online",
+  "collocations": [
+   "a video goes viral"
+  ],
+  "example": "The video went viral within hours.",
+  "topic": "media"
+ },
+ {
+  "id": "V-MEDI-17",
+  "word": "influencer",
+  "meaning": "a person who affects others' buying decisions via social media",
+  "collocations": [
+   "social media influencers"
+  ],
+  "example": "Brands pay influencers to promote their products.",
+  "topic": "media"
+ },
+ {
+  "id": "V-MEDI-18",
+  "word": "target audience",
+  "meaning": "the people a product or message is aimed at",
+  "collocations": [
+   "reach the target audience"
+  ],
+  "example": "The advert's target audience is teenagers.",
+  "topic": "media"
+ },
+ {
+  "id": "V-MEDI-19",
+  "word": "commercial",
+  "meaning": "an advertisement on TV or radio; also, related to making money",
+  "collocations": [
+   "TV commercials",
+   "commercial pressure"
+  ],
+  "example": "Children's channels are full of commercials for sugary snacks.",
+  "topic": "media"
+ },
+ {
+  "id": "V-MEDI-20",
+  "word": "manipulate",
+  "meaning": "to influence someone unfairly",
+  "collocations": [
+   "manipulate public opinion",
+   "manipulative advertising"
+  ],
+  "example": "Advertisers can manipulate children into wanting products.",
+  "topic": "media"
+ },
+ {
+  "id": "V-MEDI-21",
+  "word": "credible",
+  "meaning": "able to be believed",
+  "collocations": [
+   "a credible source",
+   "credibility"
+  ],
+  "example": "Students should learn how to identify credible sources.",
+  "topic": "media"
+ },
+ {
+  "id": "V-MEDI-22",
+  "word": "headline",
+  "meaning": "the title of a news story",
+  "collocations": [
+   "hit the headlines",
+   "misleading headlines"
+  ],
+  "example": "Misleading headlines encourage readers to click without reading.",
+  "topic": "media"
+ },
+ {
+  "id": "V-MEDI-23",
+  "word": "editorial",
+  "meaning": "an article expressing the editor's opinion",
+  "collocations": [
+   "an editorial stance"
+  ],
+  "example": "The newspaper's editorial criticised the new tax.",
+  "topic": "media"
+ },
+ {
+  "id": "V-MEDI-24",
+  "word": "documentary",
+  "meaning": "a film presenting facts about real events",
+  "collocations": [
+   "a wildlife documentary"
+  ],
+  "example": "Nature documentaries have raised awareness of plastic pollution.",
+  "topic": "media"
+ },
+ {
+  "id": "V-MEDI-25",
+  "word": "privacy invasion",
+  "meaning": "unwanted intrusion into someone's private life",
+  "collocations": [
+   "an invasion of privacy"
+  ],
+  "example": "Photographing celebrities' children is an invasion of privacy.",
+  "topic": "media"
+ },
+ {
+  "id": "V-MEDI-26",
+  "word": "digital literacy",
+  "meaning": "the ability to use and evaluate digital information",
+  "collocations": [
+   "teach digital literacy"
+  ],
+  "example": "Digital literacy should be part of every school curriculum.",
+  "topic": "media"
+ },
+ {
+  "id": "V-MEDI-27",
+  "word": "attention span",
+  "meaning": "how long someone can concentrate",
+  "collocations": [
+   "a short attention span"
+  ],
+  "example": "Short videos may be reducing young people's attention spans.",
+  "topic": "media"
+ },
+ {
+  "id": "V-MEDI-28",
+  "word": "user-generated content",
+  "meaning": "material created by ordinary users rather than professionals",
+  "collocations": [
+   "platforms built on user-generated content"
+  ],
+  "example": "Much online news now begins as user-generated content.",
+  "topic": "media"
+ },
+ {
+  "id": "V-MEDI-29",
+  "word": "mainstream media",
+  "meaning": "large, established news organisations",
+  "collocations": [
+   "distrust of the mainstream media"
+  ],
+  "example": "Trust in the mainstream media has declined in many countries.",
+  "topic": "media"
+ },
+ {
+  "id": "V-MEDI-30",
+  "word": "watchdog",
+  "meaning": "an organisation that monitors behaviour; the press as a check on power",
+  "collocations": [
+   "act as a watchdog",
+   "media watchdog"
+  ],
+  "example": "A free press acts as a watchdog on government.",
+  "topic": "media"
+ },
+ {
+  "id": "V-MEDI-31",
+  "word": "subscribe",
+  "meaning": "to pay regularly for a service",
+  "collocations": [
+   "subscribe to a streaming service"
+  ],
+  "example": "More households subscribe to streaming services than to cable TV.",
+  "topic": "media"
+ },
+ {
+  "id": "V-MEDI-32",
+  "word": "propaganda",
+  "meaning": "biased information used to promote a political cause",
+  "collocations": [
+   "wartime propaganda",
+   "state propaganda"
+  ],
+  "example": "State propaganda portrayed the leader as a hero.",
+  "topic": "media"
+ }
+]

@@ -1,0 +1,174 @@
+{
+ "id": "R11",
+ "title": "When a Language Falls Silent",
+ "topic": "linguistics & culture",
+ "paragraphs": [
+  {
+   "label": "A",
+   "text": "Of the roughly 7,000 languages spoken in the world today, almost half are considered endangered, and linguists estimate that one disappears on average every few months. Many are spoken by only a few hundred people, most of them elderly. When the last fluent speaker of a language dies, something irreplaceable is lost: not only a set of words and grammatical rules, but a way of understanding the world that has been developed over thousands of years. I believe that this loss, though it rarely makes headlines, is one of the quietest tragedies of our time."
+  },
+  {
+   "label": "B",
+   "text": "Languages have always risen and fallen, of course. Latin gave way to Italian, French and Spanish; ancient Egyptian was eventually replaced by Arabic. What is different today is the speed and scale of the decline. The main cause is not the physical death of speakers but a process known as language shift, in which communities gradually abandon their own language in favour of a more dominant one. Parents who believe that their children's future depends on speaking a national or global language may choose not to pass on their mother tongue, and within two or three generations the language may be gone. Migration to cities accelerates this process, since families from different language backgrounds living side by side naturally adopt a shared language for daily life. Schools, television and the internet, which operate overwhelmingly in a small number of major languages, add further pressure."
+  },
+  {
+   "label": "C",
+   "text": "It is sometimes argued that the disappearance of small languages is simply the price of progress, and that a world with fewer languages would make communication easier. I find this argument unconvincing. Nobody would suggest that the extinction of plant or animal species is acceptable because it makes the natural world simpler, and the loss of linguistic diversity should be viewed in a similar way. Moreover, speaking a global language and preserving a local one are not mutually exclusive. Most people in the world are already multilingual, and there is good evidence that children who grow up with two languages perform at least as well at school as those who speak only one."
+  },
+  {
+   "label": "D",
+   "text": "Linguists also stress the scientific value of endangered languages. The linguist Nicholas Evans has argued that each language represents a unique experiment in how human beings can organise thought, and that studying the full range of languages is essential if we are to understand the limits of human cognition. Some languages, for instance, have no words for left and right, describing positions instead in terms of compass directions, and their speakers appear to have an unusually strong sense of orientation. Others encode information about how the speaker knows something, distinguishing grammatically between what was seen directly and what was heard from others."
+  },
+  {
+   "label": "E",
+   "text": "Endangered languages also contain practical knowledge. Indigenous communities often have detailed vocabularies for local plants, animals and environmental conditions, and this knowledge has occasionally led to important discoveries. The ethnobotanist Paul Cox, working with healers in Samoa, identified a plant compound that was later investigated as a possible treatment for viral infections. Much of this kind of knowledge is never written down, and it may vanish along with the language in which it is expressed. Names for winds, tides, soil types and seasonal events can contain centuries of careful observation that scientists are only beginning to appreciate."
+  },
+  {
+   "label": "F",
+   "text": "Can dying languages be saved? There are some encouraging examples. Welsh, which was in steep decline for much of the twentieth century, is now spoken by a growing number of young people, thanks largely to Welsh-medium schools and the language's official status. Hebrew offers an even more striking case: having been used for many centuries mainly in religious contexts, it was revived as an everyday language in the late nineteenth and early twentieth centuries and now has millions of native speakers. Researchers such as Leanne Hinton have developed 'master-apprentice' programmes, in which a fluent elder and a young learner spend many hours together using only the endangered language."
+  },
+  {
+   "label": "G",
+   "text": "Technology may also help. Smartphone apps, online dictionaries and recordings allow scattered speakers to stay in contact and enable learners to hear the language spoken naturally. However, I would caution against seeing technology as a solution in itself. A language survives only if people actually use it in their daily lives, at home, at work and with their friends. Recordings can preserve a language for scholars, but they cannot keep it alive. The decision to speak a language, in the end, belongs to its community, and outsiders can do little more than support that choice with resources, respect and recognition."
+  }
+ ],
+ "questionSets": [
+  {
+   "id": "R11-S1",
+   "type": "ynng",
+   "instructions": "Do the following statements agree with the claims of the writer? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
+   "questions": [
+    {
+     "n": 1,
+     "prompt": "The loss of languages receives a great deal of attention in the media.",
+     "answer": [
+      "NO"
+     ],
+     "evidence": "this loss, though it rarely makes headlines"
+    },
+    {
+     "n": 2,
+     "prompt": "The current decline of languages is faster than in the past.",
+     "answer": [
+      "YES"
+     ],
+     "evidence": "What is different today is the speed and scale of the decline."
+    },
+    {
+     "n": 3,
+     "prompt": "Having fewer languages in the world would be a sign of progress.",
+     "answer": [
+      "NO"
+     ],
+     "evidence": "I find this argument unconvincing."
+    },
+    {
+     "n": 4,
+     "prompt": "Bilingual children usually achieve better exam results than monolingual children.",
+     "answer": [
+      "NOT GIVEN"
+     ],
+     "evidence": "children who grow up with two languages perform at least as well at school as those who speak only one",
+     "explanation": "'At least as well' does not mean better."
+    },
+    {
+     "n": 5,
+     "prompt": "Recordings alone are not enough to keep a language in use.",
+     "answer": [
+      "YES"
+     ],
+     "evidence": "Recordings can preserve a language for scholars, but they cannot keep it alive."
+    }
+   ]
+  },
+  {
+   "id": "R11-S2",
+   "type": "matching_features",
+   "instructions": "Look at the following statements (Questions 6–8) and the list of people below. Match each statement with the correct person, A, B or C. You may use any letter more than once.",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nicholas Evans"
+    },
+    {
+     "key": "B",
+     "text": "Paul Cox"
+    },
+    {
+     "key": "C",
+     "text": "Leanne Hinton"
+    }
+   ],
+   "questions": [
+    {
+     "n": 6,
+     "prompt": "developed a method pairing older speakers with young learners",
+     "answer": [
+      "C"
+     ],
+     "evidence": "Researchers such as Leanne Hinton have developed 'master-apprentice' programmes"
+    },
+    {
+     "n": 7,
+     "prompt": "found a substance that was studied as a possible medicine",
+     "answer": [
+      "B"
+     ],
+     "evidence": "identified a plant compound that was later investigated as a possible treatment for viral infections"
+    },
+    {
+     "n": 8,
+     "prompt": "believes languages show the different ways humans can structure thought",
+     "answer": [
+      "A"
+     ],
+     "evidence": "each language represents a unique experiment in how human beings can organise thought"
+    }
+   ]
+  },
+  {
+   "id": "R11-S3",
+   "type": "summary_completion",
+   "wordLimit": "ONE WORD ONLY",
+   "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+   "summary": {
+    "title": "Language revival",
+    "text": "Some languages have been successfully revived. In Wales, schools teaching in Welsh and the language's {9} status have increased the number of young speakers. Hebrew, previously used mostly in {10} settings, became an everyday language again and now has millions of native speakers. New tools such as apps and online {11} help speakers who live far apart. However, a language survives only if its {12} decides to use it daily."
+   },
+   "questions": [
+    {
+     "n": 9,
+     "prompt": "Gap 9",
+     "answer": [
+      "official"
+     ],
+     "evidence": "thanks largely to Welsh-medium schools and the language's official status"
+    },
+    {
+     "n": 10,
+     "prompt": "Gap 10",
+     "answer": [
+      "religious"
+     ],
+     "evidence": "having been used for many centuries mainly in religious contexts"
+    },
+    {
+     "n": 11,
+     "prompt": "Gap 11",
+     "answer": [
+      "dictionaries"
+     ],
+     "evidence": "Smartphone apps, online dictionaries and recordings allow scattered speakers to stay in contact"
+    },
+    {
+     "n": 12,
+     "prompt": "Gap 12",
+     "answer": [
+      "community"
+     ],
+     "evidence": "The decision to speak a language, in the end, belongs to its community"
+    }
+   ]
+  }
+ ]
+}

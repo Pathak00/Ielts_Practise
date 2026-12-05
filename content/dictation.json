@@ -1,1 +1,1522 @@
-[]
+[
+ {
+  "id": "D001",
+  "category": "name",
+  "say": "My name is Oliver Harrington. That's H, A, double R, I, N, G, T, O, N.",
+  "answer": "Harrington"
+ },
+ {
+  "id": "D002",
+  "category": "name",
+  "say": "My name is Hannah Fitzgerald. That's F, I, T, Z, G, E, R, A, L, D.",
+  "answer": "Fitzgerald"
+ },
+ {
+  "id": "D003",
+  "category": "name",
+  "say": "My name is Thomas Whitmore. That's W, H, I, T, M, O, R, E.",
+  "answer": "Whitmore"
+ },
+ {
+  "id": "D004",
+  "category": "name",
+  "say": "My name is Oliver Pemberton. That's P, E, M, B, E, R, T, O, N.",
+  "answer": "Pemberton"
+ },
+ {
+  "id": "D005",
+  "category": "name",
+  "say": "My name is Hannah Castellano. That's C, A, S, T, E, double L, A, N, O.",
+  "answer": "Castellano"
+ },
+ {
+  "id": "D006",
+  "category": "name",
+  "say": "My name is Daniel Okonkwo. That's O, K, O, N, K, W, O.",
+  "answer": "Okonkwo"
+ },
+ {
+  "id": "D007",
+  "category": "name",
+  "say": "My name is Michael Lindqvist. That's L, I, N, D, Q, V, I, S, T.",
+  "answer": "Lindqvist"
+ },
+ {
+  "id": "D008",
+  "category": "name",
+  "say": "My name is Emily Thornbury. That's T, H, O, R, N, B, U, R, Y.",
+  "answer": "Thornbury"
+ },
+ {
+  "id": "D009",
+  "category": "name",
+  "say": "My name is Hannah Abernathy. That's A, B, E, R, N, A, T, H, Y.",
+  "answer": "Abernathy"
+ },
+ {
+  "id": "D010",
+  "category": "name",
+  "say": "My name is Emily Rossiter. That's R, O, double S, I, T, E, R.",
+  "answer": "Rossiter"
+ },
+ {
+  "id": "D011",
+  "category": "name",
+  "say": "My name is James MacAllister. That's M, A, C, A, double L, I, S, T, E, R.",
+  "answer": "MacAllister"
+ },
+ {
+  "id": "D012",
+  "category": "name",
+  "say": "My name is Grace Delacroix. That's D, E, L, A, C, R, O, I, X.",
+  "answer": "Delacroix"
+ },
+ {
+  "id": "D013",
+  "category": "name",
+  "say": "My name is James Ferreira. That's F, E, double R, E, I, R, A.",
+  "answer": "Ferreira"
+ },
+ {
+  "id": "D014",
+  "category": "name",
+  "say": "My name is Oliver Kowalczyk. That's K, O, W, A, L, C, Z, Y, K.",
+  "answer": "Kowalczyk"
+ },
+ {
+  "id": "D015",
+  "category": "name",
+  "say": "My name is Michael Ashworth. That's A, S, H, W, O, R, T, H.",
+  "answer": "Ashworth"
+ },
+ {
+  "id": "D016",
+  "category": "name",
+  "say": "My name is Michael Greenhalgh. That's G, R, double E, N, H, A, L, G, H.",
+  "answer": "Greenhalgh"
+ },
+ {
+  "id": "D017",
+  "category": "name",
+  "say": "My name is Emily Vaughan. That's V, A, U, G, H, A, N.",
+  "answer": "Vaughan"
+ },
+ {
+  "id": "D018",
+  "category": "name",
+  "say": "My name is Sarah Sutcliffe. That's S, U, T, C, L, I, double F, E.",
+  "answer": "Sutcliffe"
+ },
+ {
+  "id": "D019",
+  "category": "name",
+  "say": "My name is Hannah Brennan. That's B, R, E, double N, A, N.",
+  "answer": "Brennan"
+ },
+ {
+  "id": "D020",
+  "category": "name",
+  "say": "My name is Rachel Hutchinson. That's H, U, T, C, H, I, N, S, O, N.",
+  "answer": "Hutchinson"
+ },
+ {
+  "id": "D021",
+  "category": "name",
+  "say": "My name is Hannah Montague. That's M, O, N, T, A, G, U, E.",
+  "answer": "Montague"
+ },
+ {
+  "id": "D022",
+  "category": "name",
+  "say": "My name is James Gallagher. That's G, A, double L, A, G, H, E, R.",
+  "answer": "Gallagher"
+ },
+ {
+  "id": "D023",
+  "category": "name",
+  "say": "My name is Rachel Waverley. That's W, A, V, E, R, L, E, Y.",
+  "answer": "Waverley"
+ },
+ {
+  "id": "D024",
+  "category": "name",
+  "say": "My name is Hannah Chamberlain. That's C, H, A, M, B, E, R, L, A, I, N.",
+  "answer": "Chamberlain"
+ },
+ {
+  "id": "D025",
+  "category": "name",
+  "say": "My name is Oliver Pettigrew. That's P, E, double T, I, G, R, E, W.",
+  "answer": "Pettigrew"
+ },
+ {
+  "id": "D026",
+  "category": "name",
+  "say": "My name is Rachel Blackwood. That's B, L, A, C, K, W, double O, D.",
+  "answer": "Blackwood"
+ },
+ {
+  "id": "D027",
+  "category": "name",
+  "say": "My name is Emily Llewellyn. That's double L, E, W, E, double L, Y, N.",
+  "answer": "Llewellyn"
+ },
+ {
+  "id": "D028",
+  "category": "name",
+  "say": "My name is Hannah Fairbanks. That's F, A, I, R, B, A, N, K, S.",
+  "answer": "Fairbanks"
+ },
+ {
+  "id": "D029",
+  "category": "name",
+  "say": "My name is Michael Holloway. That's H, O, double L, O, W, A, Y.",
+  "answer": "Holloway"
+ },
+ {
+  "id": "D030",
+  "category": "name",
+  "say": "My name is Oliver Prendergast. That's P, R, E, N, D, E, R, G, A, S, T.",
+  "answer": "Prendergast"
+ },
+ {
+  "id": "D031",
+  "category": "name",
+  "say": "My name is Rachel Shrestha. That's S, H, R, E, S, T, H, A.",
+  "answer": "Shrestha"
+ },
+ {
+  "id": "D032",
+  "category": "name",
+  "say": "My name is Emily Tamang. That's T, A, M, A, N, G.",
+  "answer": "Tamang"
+ },
+ {
+  "id": "D033",
+  "category": "name",
+  "say": "My name is Emily Gurung. That's G, U, R, U, N, G.",
+  "answer": "Gurung"
+ },
+ {
+  "id": "D034",
+  "category": "name",
+  "say": "My name is Emily Nakamura. That's N, A, K, A, M, U, R, A.",
+  "answer": "Nakamura"
+ },
+ {
+  "id": "D035",
+  "category": "name",
+  "say": "My name is Oliver Johansson. That's J, O, H, A, N, double S, O, N.",
+  "answer": "Johansson"
+ },
+ {
+  "id": "D036",
+  "category": "name",
+  "say": "My name is Michael Callaghan. That's C, A, double L, A, G, H, A, N.",
+  "answer": "Callaghan"
+ },
+ {
+  "id": "D037",
+  "category": "name",
+  "say": "My name is Oliver Ellsworth. That's E, double L, S, W, O, R, T, H.",
+  "answer": "Ellsworth"
+ },
+ {
+  "id": "D038",
+  "category": "name",
+  "say": "My name is Grace Radcliffe. That's R, A, D, C, L, I, double F, E.",
+  "answer": "Radcliffe"
+ },
+ {
+  "id": "D039",
+  "category": "name",
+  "say": "My name is Michael Merriweather. That's M, E, double R, I, W, E, A, T, H, E, R.",
+  "answer": "Merriweather"
+ },
+ {
+  "id": "D040",
+  "category": "name",
+  "say": "My name is Daniel Quigley. That's Q, U, I, G, L, E, Y.",
+  "answer": "Quigley"
+ },
+ {
+  "id": "D041",
+  "category": "number",
+  "say": "The phone number is oh, 3, 8, 9, 6 ... 4, 1, 4, 9, 3, 1.",
+  "answer": "03896414931",
+  "acceptable": [
+   "03896 414931"
+  ]
+ },
+ {
+  "id": "D042",
+  "category": "number",
+  "say": "The phone number is oh, 8, 3, 6, 5 ... 7, 9, 3, 3, 7, 2.",
+  "answer": "08365793372",
+  "acceptable": [
+   "08365 793372"
+  ]
+ },
+ {
+  "id": "D043",
+  "category": "number",
+  "say": "The phone number is oh, 6, 5, oh, 2 ... 4, 4, 7, 8, 2, oh.",
+  "answer": "06502447820",
+  "acceptable": [
+   "06502 447820"
+  ]
+ },
+ {
+  "id": "D044",
+  "category": "number",
+  "say": "The phone number is oh, 7, 4, 6, 8 ... 4, 4, 3, 2, 9, oh.",
+  "answer": "07468443290",
+  "acceptable": [
+   "07468 443290"
+  ]
+ },
+ {
+  "id": "D045",
+  "category": "number",
+  "say": "The phone number is oh, 4, 7, 2, 1 ... 5, 7, 6, 1, 3, 3.",
+  "answer": "04721576133",
+  "acceptable": [
+   "04721 576133"
+  ]
+ },
+ {
+  "id": "D046",
+  "category": "number",
+  "say": "The phone number is oh, 5, 8, 3, 2 ... 5, 3, 7, 8, 8, oh.",
+  "answer": "05832537880",
+  "acceptable": [
+   "05832 537880"
+  ]
+ },
+ {
+  "id": "D047",
+  "category": "number",
+  "say": "The phone number is oh, 9, oh, 3, 2 ... 5, 3, 9, 6, 6, 7.",
+  "answer": "09032539667",
+  "acceptable": [
+   "09032 539667"
+  ]
+ },
+ {
+  "id": "D048",
+  "category": "number",
+  "say": "The phone number is oh, 5, 4, 9, 3 ... 5, oh, 9, 2, 8, 9.",
+  "answer": "05493509289",
+  "acceptable": [
+   "05493 509289"
+  ]
+ },
+ {
+  "id": "D049",
+  "category": "number",
+  "say": "The phone number is oh, 9, oh, 4, 1 ... 6, 5, 1, 1, 3, 5.",
+  "answer": "09041651135",
+  "acceptable": [
+   "09041 651135"
+  ]
+ },
+ {
+  "id": "D050",
+  "category": "number",
+  "say": "The phone number is oh, 8, 4, 7, 3 ... 2, 8, 3, oh, 3, 3.",
+  "answer": "08473283033",
+  "acceptable": [
+   "08473 283033"
+  ]
+ },
+ {
+  "id": "D051",
+  "category": "number",
+  "say": "It costs 12 pounds 50 pence.",
+  "answer": "£12.50",
+  "acceptable": [
+   "12.50",
+   "12.50 pounds"
+  ]
+ },
+ {
+  "id": "D052",
+  "category": "number",
+  "say": "It costs 7 pounds 95 pence.",
+  "answer": "£7.95",
+  "acceptable": [
+   "7.95",
+   "7.95 pounds"
+  ]
+ },
+ {
+  "id": "D053",
+  "category": "number",
+  "say": "The fee is 249 pounds.",
+  "answer": "£249",
+  "acceptable": [
+   "249",
+   "249 pounds"
+  ]
+ },
+ {
+  "id": "D054",
+  "category": "number",
+  "say": "It costs 18 pounds 75 pence.",
+  "answer": "£18.75",
+  "acceptable": [
+   "18.75",
+   "18.75 pounds"
+  ]
+ },
+ {
+  "id": "D055",
+  "category": "number",
+  "say": "It costs 3 pounds 40 pence.",
+  "answer": "£3.40",
+  "acceptable": [
+   "3.40",
+   "3.40 pounds"
+  ]
+ },
+ {
+  "id": "D056",
+  "category": "number",
+  "say": "The fee is 1250 pounds.",
+  "answer": "£1250",
+  "acceptable": [
+   "1250",
+   "1250 pounds"
+  ]
+ },
+ {
+  "id": "D057",
+  "category": "number",
+  "say": "The fee is 65 pounds.",
+  "answer": "£65",
+  "acceptable": [
+   "65",
+   "65 pounds"
+  ]
+ },
+ {
+  "id": "D058",
+  "category": "number",
+  "say": "It costs 89 pounds 99 pence.",
+  "answer": "£89.99",
+  "acceptable": [
+   "89.99",
+   "89.99 pounds"
+  ]
+ },
+ {
+  "id": "D059",
+  "category": "number",
+  "say": "The fee is 420 pounds.",
+  "answer": "£420",
+  "acceptable": [
+   "420",
+   "420 pounds"
+  ]
+ },
+ {
+  "id": "D060",
+  "category": "number",
+  "say": "It costs 16 pounds 20 pence.",
+  "answer": "£16.20",
+  "acceptable": [
+   "16.20",
+   "16.20 pounds"
+  ]
+ },
+ {
+  "id": "D061",
+  "category": "number",
+  "say": "There were 15 people on the waiting list.",
+  "answer": "15",
+  "acceptable": [
+   "15"
+  ]
+ },
+ {
+  "id": "D062",
+  "category": "number",
+  "say": "There were 34 people on the waiting list.",
+  "answer": "34",
+  "acceptable": [
+   "34"
+  ]
+ },
+ {
+  "id": "D063",
+  "category": "number",
+  "say": "There were 72 people on the waiting list.",
+  "answer": "72",
+  "acceptable": [
+   "72"
+  ]
+ },
+ {
+  "id": "D064",
+  "category": "number",
+  "say": "There were 8 people on the waiting list.",
+  "answer": "8",
+  "acceptable": [
+   "8"
+  ]
+ },
+ {
+  "id": "D065",
+  "category": "number",
+  "say": "There were 150 people on the waiting list.",
+  "answer": "150",
+  "acceptable": [
+   "150"
+  ]
+ },
+ {
+  "id": "D066",
+  "category": "number",
+  "say": "The total was 1,500.",
+  "answer": "1500",
+  "acceptable": [
+   "1,500"
+  ]
+ },
+ {
+  "id": "D067",
+  "category": "number",
+  "say": "The total was 2,300.",
+  "answer": "2300",
+  "acceptable": [
+   "2,300"
+  ]
+ },
+ {
+  "id": "D068",
+  "category": "number",
+  "say": "The total was 45,000.",
+  "answer": "45000",
+  "acceptable": [
+   "45,000"
+  ]
+ },
+ {
+  "id": "D069",
+  "category": "number",
+  "say": "There were 13 people on the waiting list.",
+  "answer": "13",
+  "acceptable": [
+   "13"
+  ]
+ },
+ {
+  "id": "D070",
+  "category": "number",
+  "say": "There were 30 people on the waiting list.",
+  "answer": "30",
+  "acceptable": [
+   "30"
+  ]
+ },
+ {
+  "id": "D071",
+  "category": "number",
+  "say": "Your booking reference is B, X, 4, 9, 2, 7.",
+  "answer": "BX4927",
+  "acceptable": [
+   "BX4927",
+   "BX4927"
+  ]
+ },
+ {
+  "id": "D072",
+  "category": "number",
+  "say": "Your booking reference is T, R, 8, 0, 3, K.",
+  "answer": "TR803K",
+  "acceptable": [
+   "TR803K",
+   "TR803K"
+  ]
+ },
+ {
+  "id": "D073",
+  "category": "number",
+  "say": "Your booking reference is H, N, 5, 5, L, 2.",
+  "answer": "HN55L2",
+  "acceptable": [
+   "HN55L2",
+   "HN55L2"
+  ]
+ },
+ {
+  "id": "D074",
+  "category": "number",
+  "say": "Your booking reference is Q, Z, 7, 1, dash, 0, 9.",
+  "answer": "QZ71-09",
+  "acceptable": [
+   "QZ7109",
+   "QZ71 09"
+  ]
+ },
+ {
+  "id": "D075",
+  "category": "number",
+  "say": "Your booking reference is M, K, 2, 0, 4, 0.",
+  "answer": "MK2040",
+  "acceptable": [
+   "MK2040",
+   "MK2040"
+  ]
+ },
+ {
+  "id": "D076",
+  "category": "number",
+  "say": "Your booking reference is P, L, 3, R, 8, 8.",
+  "answer": "PL3R88",
+  "acceptable": [
+   "PL3R88",
+   "PL3R88"
+  ]
+ },
+ {
+  "id": "D077",
+  "category": "number",
+  "say": "Your booking reference is Z, T, 0, 6, 1, 3.",
+  "answer": "ZT0613",
+  "acceptable": [
+   "ZT0613",
+   "ZT0613"
+  ]
+ },
+ {
+  "id": "D078",
+  "category": "number",
+  "say": "Your booking reference is K, W, 9, 1, B, 4.",
+  "answer": "KW91B4",
+  "acceptable": [
+   "KW91B4",
+   "KW91B4"
+  ]
+ },
+ {
+  "id": "D079",
+  "category": "number",
+  "say": "Your booking reference is D, F, 2, 2, 7, 6.",
+  "answer": "DF2276",
+  "acceptable": [
+   "DF2276",
+   "DF2276"
+  ]
+ },
+ {
+  "id": "D080",
+  "category": "number",
+  "say": "Your booking reference is V, S, 7, 7, 0, 3.",
+  "answer": "VS7703",
+  "acceptable": [
+   "VS7703",
+   "VS7703"
+  ]
+ },
+ {
+  "id": "D081",
+  "category": "date",
+  "say": "The course starts on the 25th of January.",
+  "answer": "25 January",
+  "acceptable": [
+   "25th January",
+   "January 25",
+   "January 25th"
+  ]
+ },
+ {
+  "id": "D082",
+  "category": "date",
+  "say": "The course starts on the 21st of May.",
+  "answer": "21 May",
+  "acceptable": [
+   "21st May",
+   "May 21",
+   "May 21st"
+  ]
+ },
+ {
+  "id": "D083",
+  "category": "date",
+  "say": "The course starts on the 17th of October.",
+  "answer": "17 October",
+  "acceptable": [
+   "17th October",
+   "October 17",
+   "October 17th"
+  ]
+ },
+ {
+  "id": "D084",
+  "category": "date",
+  "say": "The course starts on the 1st of January.",
+  "answer": "1 January",
+  "acceptable": [
+   "1st January",
+   "January 1",
+   "January 1st"
+  ]
+ },
+ {
+  "id": "D085",
+  "category": "date",
+  "say": "The course starts on the 10th of April.",
+  "answer": "10 April",
+  "acceptable": [
+   "10th April",
+   "April 10",
+   "April 10th"
+  ]
+ },
+ {
+  "id": "D086",
+  "category": "date",
+  "say": "The course starts on the 16th of April.",
+  "answer": "16 April",
+  "acceptable": [
+   "16th April",
+   "April 16",
+   "April 16th"
+  ]
+ },
+ {
+  "id": "D087",
+  "category": "date",
+  "say": "The course starts on the 23rd of December.",
+  "answer": "23 December",
+  "acceptable": [
+   "23rd December",
+   "December 23",
+   "December 23rd"
+  ]
+ },
+ {
+  "id": "D088",
+  "category": "date",
+  "say": "The course starts on the 17th of July.",
+  "answer": "17 July",
+  "acceptable": [
+   "17th July",
+   "July 17",
+   "July 17th"
+  ]
+ },
+ {
+  "id": "D089",
+  "category": "date",
+  "say": "The course starts on the 6th of June.",
+  "answer": "6 June",
+  "acceptable": [
+   "6th June",
+   "June 6",
+   "June 6th"
+  ]
+ },
+ {
+  "id": "D090",
+  "category": "date",
+  "say": "The course starts on the 11th of June.",
+  "answer": "11 June",
+  "acceptable": [
+   "11th June",
+   "June 11",
+   "June 11th"
+  ]
+ },
+ {
+  "id": "D091",
+  "category": "date",
+  "say": "The course starts on the 23rd of September.",
+  "answer": "23 September",
+  "acceptable": [
+   "23rd September",
+   "September 23",
+   "September 23rd"
+  ]
+ },
+ {
+  "id": "D092",
+  "category": "date",
+  "say": "The course starts on the 27th of September.",
+  "answer": "27 September",
+  "acceptable": [
+   "27th September",
+   "September 27",
+   "September 27th"
+  ]
+ },
+ {
+  "id": "D093",
+  "category": "date",
+  "say": "The course starts on the 11th of June.",
+  "answer": "11 June",
+  "acceptable": [
+   "11th June",
+   "June 11",
+   "June 11th"
+  ]
+ },
+ {
+  "id": "D094",
+  "category": "date",
+  "say": "The course starts on the 9th of January.",
+  "answer": "9 January",
+  "acceptable": [
+   "9th January",
+   "January 9",
+   "January 9th"
+  ]
+ },
+ {
+  "id": "D095",
+  "category": "date",
+  "say": "The course starts on the 8th of April.",
+  "answer": "8 April",
+  "acceptable": [
+   "8th April",
+   "April 8",
+   "April 8th"
+  ]
+ },
+ {
+  "id": "D096",
+  "category": "date",
+  "say": "The tour leaves at half past nine.",
+  "answer": "9.30",
+  "acceptable": [
+   "9:30",
+   "9.30 am",
+   "9.30 pm",
+   "half past nine"
+  ]
+ },
+ {
+  "id": "D097",
+  "category": "date",
+  "say": "The tour leaves at quarter to eleven.",
+  "answer": "10.45",
+  "acceptable": [
+   "10:45",
+   "10.45 am",
+   "10.45 pm",
+   "quarter to eleven"
+  ]
+ },
+ {
+  "id": "D098",
+  "category": "date",
+  "say": "The tour leaves at quarter past two.",
+  "answer": "2.15",
+  "acceptable": [
+   "2:15",
+   "2.15 am",
+   "2.15 pm",
+   "quarter past two"
+  ]
+ },
+ {
+  "id": "D099",
+  "category": "date",
+  "say": "The tour leaves at seven forty.",
+  "answer": "7.40",
+  "acceptable": [
+   "7:40",
+   "7.40 am",
+   "7.40 pm",
+   "seven forty"
+  ]
+ },
+ {
+  "id": "D100",
+  "category": "date",
+  "say": "The tour leaves at eleven o'clock.",
+  "answer": "11.00",
+  "acceptable": [
+   "11:00",
+   "11.00 am",
+   "11.00 pm",
+   "eleven o'clock"
+  ]
+ },
+ {
+  "id": "D101",
+  "category": "date",
+  "say": "The tour leaves at twenty past six.",
+  "answer": "6.20",
+  "acceptable": [
+   "6:20",
+   "6.20 am",
+   "6.20 pm",
+   "twenty past six"
+  ]
+ },
+ {
+  "id": "D102",
+  "category": "date",
+  "say": "The tour leaves at ten to nine.",
+  "answer": "8.50",
+  "acceptable": [
+   "8:50",
+   "8.50 am",
+   "8.50 pm",
+   "ten to nine"
+  ]
+ },
+ {
+  "id": "D103",
+  "category": "date",
+  "say": "The tour leaves at four thirty.",
+  "answer": "4.30",
+  "acceptable": [
+   "4:30",
+   "4.30 am",
+   "4.30 pm",
+   "four thirty"
+  ]
+ },
+ {
+  "id": "D104",
+  "category": "date",
+  "say": "The tour leaves at a quarter past twelve.",
+  "answer": "12.15",
+  "acceptable": [
+   "12:15",
+   "12.15 am",
+   "12.15 pm",
+   "a quarter past twelve"
+  ]
+ },
+ {
+  "id": "D105",
+  "category": "date",
+  "say": "The tour leaves at a quarter to six.",
+  "answer": "5.45",
+  "acceptable": [
+   "5:45",
+   "5.45 am",
+   "5.45 pm",
+   "a quarter to six"
+  ]
+ },
+ {
+  "id": "D106",
+  "category": "date",
+  "say": "The building was opened in nineteen eighty-seven.",
+  "answer": "1987"
+ },
+ {
+  "id": "D107",
+  "category": "date",
+  "say": "The building was opened in two thousand and four.",
+  "answer": "2004"
+ },
+ {
+  "id": "D108",
+  "category": "date",
+  "say": "The building was opened in nineteen ninety-nine.",
+  "answer": "1999"
+ },
+ {
+  "id": "D109",
+  "category": "date",
+  "say": "The building was opened in twenty fifteen.",
+  "answer": "2015"
+ },
+ {
+  "id": "D110",
+  "category": "date",
+  "say": "The building was opened in eighteen fifty.",
+  "answer": "1850"
+ },
+ {
+  "id": "D111",
+  "category": "address",
+  "say": "I live at 165 Kingsley Road. That's K, I, N, G, S, L, E, Y.",
+  "answer": "165 Kingsley Road"
+ },
+ {
+  "id": "D112",
+  "category": "address",
+  "say": "I live at 134 Elmfield Avenue. That's E, L, M, F, I, E, L, D.",
+  "answer": "134 Elmfield Avenue"
+ },
+ {
+  "id": "D113",
+  "category": "address",
+  "say": "I live at 216 Marston Lane. That's M, A, R, S, T, O, N.",
+  "answer": "216 Marston Lane"
+ },
+ {
+  "id": "D114",
+  "category": "address",
+  "say": "I live at 154 Harbour Street. That's H, A, R, B, O, U, R.",
+  "answer": "154 Harbour Street"
+ },
+ {
+  "id": "D115",
+  "category": "address",
+  "say": "I live at 131 Westbury Close. That's W, E, S, T, B, U, R, Y.",
+  "answer": "131 Westbury Close"
+ },
+ {
+  "id": "D116",
+  "category": "address",
+  "say": "I live at 103 Ashgrove Crescent. That's A, S, H, G, R, O, V, E.",
+  "answer": "103 Ashgrove Crescent"
+ },
+ {
+  "id": "D117",
+  "category": "address",
+  "say": "I live at 43 Belmont Drive. That's B, E, L, M, O, N, T.",
+  "answer": "43 Belmont Drive"
+ },
+ {
+  "id": "D118",
+  "category": "address",
+  "say": "I live at 90 Fernhill Way. That's F, E, R, N, H, I, double L.",
+  "answer": "90 Fernhill Way"
+ },
+ {
+  "id": "D119",
+  "category": "address",
+  "say": "I live at 96 Quarry Road. That's Q, U, A, double R, Y.",
+  "answer": "96 Quarry Road"
+ },
+ {
+  "id": "D120",
+  "category": "address",
+  "say": "I live at 200 Victoria Terrace. That's V, I, C, T, O, R, I, A.",
+  "answer": "200 Victoria Terrace"
+ },
+ {
+  "id": "D121",
+  "category": "address",
+  "say": "I live at 14 Larkspur Gardens. That's L, A, R, K, S, P, U, R.",
+  "answer": "14 Larkspur Gardens"
+ },
+ {
+  "id": "D122",
+  "category": "address",
+  "say": "I live at 18 Chesterfield Place. That's C, H, E, S, T, E, R, F, I, E, L, D.",
+  "answer": "18 Chesterfield Place"
+ },
+ {
+  "id": "D123",
+  "category": "address",
+  "say": "I live at 166 Oakridge Lane. That's O, A, K, R, I, D, G, E.",
+  "answer": "166 Oakridge Lane"
+ },
+ {
+  "id": "D124",
+  "category": "address",
+  "say": "I live at 220 Riverside Walk. That's R, I, V, E, R, S, I, D, E.",
+  "answer": "220 Riverside Walk"
+ },
+ {
+  "id": "D125",
+  "category": "address",
+  "say": "I live at 176 Thistle Grove. That's T, H, I, S, T, L, E.",
+  "answer": "176 Thistle Grove"
+ },
+ {
+  "id": "D126",
+  "category": "address",
+  "say": "And the postcode is B, S, 7, space, 4, Q, T.",
+  "answer": "BS7 4QT",
+  "acceptable": [
+   "BS74QT"
+  ]
+ },
+ {
+  "id": "D127",
+  "category": "address",
+  "say": "And the postcode is C, B, 2, space, 1, E, Z.",
+  "answer": "CB2 1EZ",
+  "acceptable": [
+   "CB21EZ"
+  ]
+ },
+ {
+  "id": "D128",
+  "category": "address",
+  "say": "And the postcode is L, S, 6, space, 3, H, N.",
+  "answer": "LS6 3HN",
+  "acceptable": [
+   "LS63HN"
+  ]
+ },
+ {
+  "id": "D129",
+  "category": "address",
+  "say": "And the postcode is M, 1, 4, space, 6, P, L.",
+  "answer": "M14 6PL",
+  "acceptable": [
+   "M146PL"
+  ]
+ },
+ {
+  "id": "D130",
+  "category": "address",
+  "say": "And the postcode is O, X, 4, space, 2, D, W.",
+  "answer": "OX4 2DW",
+  "acceptable": [
+   "OX42DW"
+  ]
+ },
+ {
+  "id": "D131",
+  "category": "address",
+  "say": "And the postcode is N, E, 1, space, 7, R, U.",
+  "answer": "NE1 7RU",
+  "acceptable": [
+   "NE17RU"
+  ]
+ },
+ {
+  "id": "D132",
+  "category": "address",
+  "say": "And the postcode is S, W, 9, space, 8, J, G.",
+  "answer": "SW9 8JG",
+  "acceptable": [
+   "SW98JG"
+  ]
+ },
+ {
+  "id": "D133",
+  "category": "address",
+  "say": "And the postcode is E, H, 3, space, 5, L, A.",
+  "answer": "EH3 5LA",
+  "acceptable": [
+   "EH35LA"
+  ]
+ },
+ {
+  "id": "D134",
+  "category": "address",
+  "say": "And the postcode is G, 1, 2, space, 8, double Q.",
+  "answer": "G12 8QQ",
+  "acceptable": [
+   "G128QQ"
+  ]
+ },
+ {
+  "id": "D135",
+  "category": "address",
+  "say": "And the postcode is B, T, 9, space, 6, A, X.",
+  "answer": "BT9 6AX",
+  "acceptable": [
+   "BT96AX"
+  ]
+ },
+ {
+  "id": "D136",
+  "category": "address",
+  "say": "And the postcode is C, F, 1, 0, space, 3, N, B.",
+  "answer": "CF10 3NB",
+  "acceptable": [
+   "CF103NB"
+  ]
+ },
+ {
+  "id": "D137",
+  "category": "address",
+  "say": "And the postcode is Y, O, 3, 1, space, 7, E, P.",
+  "answer": "YO31 7EP",
+  "acceptable": [
+   "YO317EP"
+  ]
+ },
+ {
+  "id": "D138",
+  "category": "address",
+  "say": "And the postcode is R, G, 1, space, 5, A, Q.",
+  "answer": "RG1 5AQ",
+  "acceptable": [
+   "RG15AQ"
+  ]
+ },
+ {
+  "id": "D139",
+  "category": "address",
+  "say": "And the postcode is P, L, 4, space, 8, double A.",
+  "answer": "PL4 8AA",
+  "acceptable": [
+   "PL48AA"
+  ]
+ },
+ {
+  "id": "D140",
+  "category": "address",
+  "say": "And the postcode is D, E, 2, 2, space, 1, G, B.",
+  "answer": "DE22 1GB",
+  "acceptable": [
+   "DE221GB"
+  ]
+ },
+ {
+  "id": "D141",
+  "category": "spelling",
+  "say": "The word is accommodation. A, double C, O, double M, O, D, A, T, I, O, N.",
+  "answer": "accommodation"
+ },
+ {
+  "id": "D142",
+  "category": "spelling",
+  "say": "The word is necessary. N, E, C, E, double S, A, R, Y.",
+  "answer": "necessary"
+ },
+ {
+  "id": "D143",
+  "category": "spelling",
+  "say": "The word is environment. E, N, V, I, R, O, N, M, E, N, T.",
+  "answer": "environment"
+ },
+ {
+  "id": "D144",
+  "category": "spelling",
+  "say": "The word is government. G, O, V, E, R, N, M, E, N, T.",
+  "answer": "government"
+ },
+ {
+  "id": "D145",
+  "category": "spelling",
+  "say": "The word is questionnaire. Q, U, E, S, T, I, O, double N, A, I, R, E.",
+  "answer": "questionnaire"
+ },
+ {
+  "id": "D146",
+  "category": "spelling",
+  "say": "The word is occasionally. O, double C, A, S, I, O, N, A, double L, Y.",
+  "answer": "occasionally"
+ },
+ {
+  "id": "D147",
+  "category": "spelling",
+  "say": "The word is recommend. R, E, C, O, double M, E, N, D.",
+  "answer": "recommend"
+ },
+ {
+  "id": "D148",
+  "category": "spelling",
+  "say": "The word is beginning. B, E, G, I, double N, I, N, G.",
+  "answer": "beginning"
+ },
+ {
+  "id": "D149",
+  "category": "spelling",
+  "say": "The word is definitely. D, E, F, I, N, I, T, E, L, Y.",
+  "answer": "definitely"
+ },
+ {
+  "id": "D150",
+  "category": "spelling",
+  "say": "The word is maintenance. M, A, I, N, T, E, N, A, N, C, E.",
+  "answer": "maintenance"
+ },
+ {
+  "id": "D151",
+  "category": "spelling",
+  "say": "The word is receipt. R, E, C, E, I, P, T.",
+  "answer": "receipt"
+ },
+ {
+  "id": "D152",
+  "category": "spelling",
+  "say": "The word is library. L, I, B, R, A, R, Y.",
+  "answer": "library"
+ },
+ {
+  "id": "D153",
+  "category": "spelling",
+  "say": "The word is February. F, E, B, R, U, A, R, Y.",
+  "answer": "February"
+ },
+ {
+  "id": "D154",
+  "category": "spelling",
+  "say": "The word is Wednesday. W, E, D, N, E, S, D, A, Y.",
+  "answer": "Wednesday"
+ },
+ {
+  "id": "D155",
+  "category": "spelling",
+  "say": "The word is temperature. T, E, M, P, E, R, A, T, U, R, E.",
+  "answer": "temperature"
+ },
+ {
+  "id": "D156",
+  "category": "spelling",
+  "say": "The word is restaurant. R, E, S, T, A, U, R, A, N, T.",
+  "answer": "restaurant"
+ },
+ {
+  "id": "D157",
+  "category": "spelling",
+  "say": "The word is colleague. C, O, double L, E, A, G, U, E.",
+  "answer": "colleague"
+ },
+ {
+  "id": "D158",
+  "category": "spelling",
+  "say": "The word is neighbour. N, E, I, G, H, B, O, U, R.",
+  "answer": "neighbour"
+ },
+ {
+  "id": "D159",
+  "category": "spelling",
+  "say": "The word is separate. S, E, P, A, R, A, T, E.",
+  "answer": "separate"
+ },
+ {
+  "id": "D160",
+  "category": "spelling",
+  "say": "The word is guarantee. G, U, A, R, A, N, T, double E.",
+  "answer": "guarantee"
+ },
+ {
+  "id": "D161",
+  "category": "spelling",
+  "say": "The word is committee. C, O, double M, I, double T, double E.",
+  "answer": "committee"
+ },
+ {
+  "id": "D162",
+  "category": "spelling",
+  "say": "The word is conscious. C, O, N, S, C, I, O, U, S.",
+  "answer": "conscious"
+ },
+ {
+  "id": "D163",
+  "category": "spelling",
+  "say": "The word is embarrass. E, M, B, A, double R, A, double S.",
+  "answer": "embarrass"
+ },
+ {
+  "id": "D164",
+  "category": "spelling",
+  "say": "The word is rhythm. R, H, Y, T, H, M.",
+  "answer": "rhythm"
+ },
+ {
+  "id": "D165",
+  "category": "spelling",
+  "say": "The word is pharmacy. P, H, A, R, M, A, C, Y.",
+  "answer": "pharmacy"
+ },
+ {
+  "id": "D166",
+  "category": "spelling",
+  "say": "The word is sandwich. S, A, N, D, W, I, C, H.",
+  "answer": "sandwich"
+ },
+ {
+  "id": "D167",
+  "category": "spelling",
+  "say": "The word is equipment. E, Q, U, I, P, M, E, N, T.",
+  "answer": "equipment"
+ },
+ {
+  "id": "D168",
+  "category": "spelling",
+  "say": "The word is dormitory. D, O, R, M, I, T, O, R, Y.",
+  "answer": "dormitory"
+ },
+ {
+  "id": "D169",
+  "category": "spelling",
+  "say": "The word is insurance. I, N, S, U, R, A, N, C, E.",
+  "answer": "insurance"
+ },
+ {
+  "id": "D170",
+  "category": "spelling",
+  "say": "The word is itinerary. I, T, I, N, E, R, A, R, Y.",
+  "answer": "itinerary"
+ },
+ {
+  "id": "D171",
+  "category": "vocab",
+  "say": "Please bring your deposit.",
+  "answer": "deposit"
+ },
+ {
+  "id": "D172",
+  "category": "vocab",
+  "say": "Please bring your registration.",
+  "answer": "registration"
+ },
+ {
+  "id": "D173",
+  "category": "vocab",
+  "say": "Please bring your brochure.",
+  "answer": "brochure"
+ },
+ {
+  "id": "D174",
+  "category": "vocab",
+  "say": "Please bring your certificate.",
+  "answer": "certificate"
+ },
+ {
+  "id": "D175",
+  "category": "vocab",
+  "say": "Please bring your parking.",
+  "answer": "parking"
+ },
+ {
+  "id": "D176",
+  "category": "vocab",
+  "say": "Please bring your luggage.",
+  "answer": "luggage"
+ },
+ {
+  "id": "D177",
+  "category": "vocab",
+  "say": "Please bring your lecture.",
+  "answer": "lecture"
+ },
+ {
+  "id": "D178",
+  "category": "vocab",
+  "say": "Please bring your seminar.",
+  "answer": "seminar"
+ },
+ {
+  "id": "D179",
+  "category": "vocab",
+  "say": "Please bring your tutorial.",
+  "answer": "tutorial"
+ },
+ {
+  "id": "D180",
+  "category": "vocab",
+  "say": "Please bring your volunteer.",
+  "answer": "volunteer"
+ },
+ {
+  "id": "D181",
+  "category": "vocab",
+  "say": "Please bring your membership.",
+  "answer": "membership"
+ },
+ {
+  "id": "D182",
+  "category": "vocab",
+  "say": "Please bring your discount.",
+  "answer": "discount"
+ },
+ {
+  "id": "D183",
+  "category": "vocab",
+  "say": "Please bring your appointment.",
+  "answer": "appointment"
+ },
+ {
+  "id": "D184",
+  "category": "vocab",
+  "say": "Please bring your reception.",
+  "answer": "reception"
+ },
+ {
+  "id": "D185",
+  "category": "vocab",
+  "say": "Please bring your facilities.",
+  "answer": "facilities"
+ },
+ {
+  "id": "D186",
+  "category": "vocab",
+  "say": "Please bring your workshop.",
+  "answer": "workshop"
+ },
+ {
+  "id": "D187",
+  "category": "vocab",
+  "say": "Please bring your headphones.",
+  "answer": "headphones"
+ },
+ {
+  "id": "D188",
+  "category": "vocab",
+  "say": "Please bring your timetable.",
+  "answer": "timetable"
+ },
+ {
+  "id": "D189",
+  "category": "vocab",
+  "say": "Please bring your laboratory.",
+  "answer": "laboratory"
+ },
+ {
+  "id": "D190",
+  "category": "vocab",
+  "say": "Please bring your canteen.",
+  "answer": "canteen"
+ },
+ {
+  "id": "D191",
+  "category": "vocab",
+  "say": "Please bring your passport.",
+  "answer": "passport"
+ },
+ {
+  "id": "D192",
+  "category": "vocab",
+  "say": "Please bring your souvenir.",
+  "answer": "souvenir"
+ },
+ {
+  "id": "D193",
+  "category": "vocab",
+  "say": "Please bring your harbour.",
+  "answer": "harbour"
+ },
+ {
+  "id": "D194",
+  "category": "vocab",
+  "say": "Please bring your museum.",
+  "answer": "museum"
+ },
+ {
+  "id": "D195",
+  "category": "vocab",
+  "say": "Please bring your allergy.",
+  "answer": "allergy"
+ },
+ {
+  "id": "D196",
+  "category": "vocab",
+  "say": "Please bring your vegetarian.",
+  "answer": "vegetarian"
+ },
+ {
+  "id": "D197",
+  "category": "vocab",
+  "say": "Please bring your cottage.",
+  "answer": "cottage"
+ },
+ {
+  "id": "D198",
+  "category": "vocab",
+  "say": "Please bring your ferry.",
+  "answer": "ferry"
+ },
+ {
+  "id": "D199",
+  "category": "vocab",
+  "say": "You need to fill in the insurance policy.",
+  "answer": "insurance policy"
+ },
+ {
+  "id": "D200",
+  "category": "vocab",
+  "say": "You need to fill in the application form.",
+  "answer": "application form"
+ }
+]

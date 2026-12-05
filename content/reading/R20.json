@@ -1,0 +1,272 @@
+{
+ "id": "R20",
+ "title": "The Alien Intelligence of the Octopus",
+ "topic": "animal cognition",
+ "paragraphs": [
+  {
+   "label": "A",
+   "text": "When scientists study intelligence in animals, they usually focus on creatures that are closely related to humans, such as chimpanzees, or on animals with large brains and complex social lives, such as dolphins, elephants and crows. The octopus fits none of these categories. It is a mollusc, more closely related to snails and clams than to any vertebrate, and most species live alone and survive for only one or two years. Yet octopuses have repeatedly demonstrated abilities that rival those of much longer-lived animals, and they have become a focus of research into how intelligence can evolve along entirely different paths. The last common ancestor of humans and octopuses lived more than 500 million years ago and was probably a simple, worm-like creature, so whatever intelligence the octopus possesses must have developed independently of our own."
+  },
+  {
+   "label": "B",
+   "text": "The common octopus has around 500 million nerve cells, or neurons, a number comparable to that of a dog. What is unusual is how these neurons are distributed. Only about a third are located in the central brain; the remaining two-thirds are found in the eight arms. Each arm can taste and touch, and it can perform complex movements, such as reaching for food, with relatively little direction from the brain. Experiments have shown that an arm that has been separated from the body will still reach for and grasp food for some time. Some researchers have compared the octopus to an orchestra in which the brain acts as a conductor, giving general instructions that the arms interpret for themselves."
+  },
+  {
+   "label": "C",
+   "text": "Octopuses are skilled problem-solvers. In laboratory tests, they have learned to unscrew the lids of jars to reach crabs inside, sometimes from the inside of the jar as well as the outside, and to find their way through mazes. In the wild, the veined octopus of Indonesia has been filmed collecting halves of coconut shells discarded by humans, carrying them across the seabed and assembling them into a shelter when needed. Because the octopus carries the shells for later use rather than for an immediate purpose, researchers have argued that this behaviour counts as tool use, a capacity once thought to be unique to humans."
+  },
+  {
+   "label": "D",
+   "text": "Stories of octopuses escaping from aquariums are common, and some are well documented. Individuals have been known to squeeze through tiny gaps, since they have no bones and can pass through any opening larger than their beak. At one research station in New Zealand, an octopus named Inky escaped from its tank in 2016, crossed the floor and slid down a drainage pipe into the sea. Keepers in several aquariums have reported octopuses that repeatedly squirted water at particular members of staff, suggesting that the animals could recognise and respond differently to individual humans."
+  },
+  {
+   "label": "E",
+   "text": "Perhaps the most striking ability of the octopus is camouflage. Its skin contains thousands of special cells called chromatophores, each filled with pigment and surrounded by muscles. By expanding or contracting these cells, the octopus can change colour in a fraction of a second. It can also alter the texture of its skin, raising small bumps to imitate rocks or seaweed. The mimic octopus goes further, changing both its colour and its body shape to resemble other, more dangerous animals, such as poisonous lionfish and sea snakes. Remarkably, octopuses appear to be colour-blind, and how they match their surroundings so precisely remains a subject of debate. One theory is that light-sensitive proteins in the skin itself may help."
+  },
+  {
+   "label": "F",
+   "text": "Why should a short-lived, solitary animal have evolved such intelligence? One widely discussed explanation focuses on the loss of the shell. The ancestors of octopuses, like those of snails, were protected by hard shells. When octopuses abandoned this protection, perhaps to become more mobile hunters, they became vulnerable to predators such as fish and seals. Intelligence, flexible behaviour and sophisticated camouflage may have evolved to compensate. The octopus's soft body also offers almost unlimited possibilities of movement, and controlling such a body may itself have required considerable processing power."
+  },
+  {
+   "label": "G",
+   "text": "The growing recognition of octopus intelligence has practical consequences. In 2021, a government-commissioned review in the United Kingdom concluded that octopuses, along with crabs and lobsters, are capable of feeling pain, and they were subsequently included in animal welfare legislation. The findings have also fuelled opposition to proposals for commercial octopus farming. Critics argue that keeping such curious and active animals in crowded tanks would cause serious suffering, and several countries are now considering whether such farms should be permitted. The American state of Washington became one of the first places to ban octopus farming in 2024."
+  }
+ ],
+ "questionSets": [
+  {
+   "id": "R20-S1",
+   "type": "matching_sentence_endings",
+   "instructions": "Complete each sentence with the correct ending, A–G, below.",
+   "options": [
+    {
+     "key": "A",
+     "text": "even after it is detached from the body."
+    },
+    {
+     "key": "B",
+     "text": "because it has no bones."
+    },
+    {
+     "key": "C",
+     "text": "because the shells were kept for future use."
+    },
+    {
+     "key": "D",
+     "text": "although it seems unable to see colour."
+    },
+    {
+     "key": "E",
+     "text": "because it lives in large social groups."
+    },
+    {
+     "key": "F",
+     "text": "to protect themselves after losing their shells."
+    },
+    {
+     "key": "G",
+     "text": "because they had been trained by aquarium staff."
+    }
+   ],
+   "questions": [
+    {
+     "n": 1,
+     "prompt": "An octopus arm may continue to grasp food",
+     "answer": [
+      "A"
+     ],
+     "evidence": "an arm that has been separated from the body will still reach for and grasp food for some time"
+    },
+    {
+     "n": 2,
+     "prompt": "The veined octopus's behaviour was classed as tool use",
+     "answer": [
+      "C"
+     ],
+     "evidence": "Because the octopus carries the shells for later use rather than for an immediate purpose"
+    },
+    {
+     "n": 3,
+     "prompt": "An octopus can pass through very small openings",
+     "answer": [
+      "B"
+     ],
+     "evidence": "since they have no bones and can pass through any opening larger than their beak"
+    },
+    {
+     "n": 4,
+     "prompt": "The octopus can match its surroundings",
+     "answer": [
+      "D"
+     ],
+     "evidence": "Remarkably, octopuses appear to be colour-blind"
+    },
+    {
+     "n": 5,
+     "prompt": "Octopuses may have developed intelligence",
+     "answer": [
+      "F"
+     ],
+     "evidence": "Intelligence, flexible behaviour and sophisticated camouflage may have evolved to compensate."
+    }
+   ]
+  },
+  {
+   "id": "R20-S2",
+   "type": "matching_headings",
+   "instructions": "The passage has 7 paragraphs, A–G. Choose the correct heading for each paragraph from the list of headings below. Write the correct number, i–viii.",
+   "options": [
+    {
+     "key": "i",
+     "text": "An unusual animal for the study of intelligence"
+    },
+    {
+     "key": "ii",
+     "text": "A nervous system spread throughout the body"
+    },
+    {
+     "key": "iii",
+     "text": "Evidence that octopuses can identify people"
+    },
+    {
+     "key": "iv",
+     "text": "Changing appearance to deceive"
+    },
+    {
+     "key": "v",
+     "text": "A possible evolutionary explanation"
+    },
+    {
+     "key": "vi",
+     "text": "Legal and ethical implications"
+    },
+    {
+     "key": "vii",
+     "text": "Octopuses as social learners"
+    },
+    {
+     "key": "viii",
+     "text": "Why octopuses live such short lives"
+    }
+   ],
+   "questions": [
+    {
+     "n": 6,
+     "prompt": "Paragraph A",
+     "answer": [
+      "i"
+     ],
+     "evidence": "The octopus fits none of these categories."
+    },
+    {
+     "n": 7,
+     "prompt": "Paragraph B",
+     "answer": [
+      "ii"
+     ],
+     "evidence": "the remaining two-thirds are found in the eight arms"
+    },
+    {
+     "n": 8,
+     "prompt": "Paragraph D",
+     "answer": [
+      "iii"
+     ],
+     "evidence": "suggesting that the animals could recognise and respond differently to individual humans"
+    },
+    {
+     "n": 9,
+     "prompt": "Paragraph E",
+     "answer": [
+      "iv"
+     ],
+     "evidence": "Perhaps the most striking ability of the octopus is camouflage."
+    },
+    {
+     "n": 10,
+     "prompt": "Paragraph F",
+     "answer": [
+      "v"
+     ],
+     "evidence": "One widely discussed explanation focuses on the loss of the shell."
+    },
+    {
+     "n": 11,
+     "prompt": "Paragraph G",
+     "answer": [
+      "vi"
+     ],
+     "evidence": "they were subsequently included in animal welfare legislation"
+    }
+   ]
+  },
+  {
+   "id": "R20-S3",
+   "type": "mcq_multi",
+   "instructions": "Choose TWO letters, A–E, for each question.",
+   "questions": [
+    {
+     "n": 12,
+     "prompt": "Questions 12–13. Which TWO abilities of octopuses are described in the passage?",
+     "answer": [
+      "A",
+      "B"
+     ],
+     "evidence": "sometimes from the inside of the jar as well as the outside",
+     "options": [
+      {
+       "key": "A",
+       "text": "opening jars from inside"
+      },
+      {
+       "key": "B",
+       "text": "building shelters from shells"
+      },
+      {
+       "key": "C",
+       "text": "using rocks to break crab shells"
+      },
+      {
+       "key": "D",
+       "text": "working in groups to hunt"
+      },
+      {
+       "key": "E",
+       "text": "teaching skills to their young"
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "prompt": "Questions 14–15. Which TWO animals does the mimic octopus imitate?",
+     "answer": [
+      "A",
+      "B"
+     ],
+     "evidence": "such as poisonous lionfish and sea snakes",
+     "options": [
+      {
+       "key": "A",
+       "text": "poisonous lionfish"
+      },
+      {
+       "key": "B",
+       "text": "sea snakes"
+      },
+      {
+       "key": "C",
+       "text": "crabs"
+      },
+      {
+       "key": "D",
+       "text": "seals"
+      },
+      {
+       "key": "E",
+       "text": "coconut shells"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

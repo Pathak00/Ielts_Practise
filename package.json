@@ -11,7 +11,8 @@
     "validate-content": "tsx scripts/validate-content.ts",
     "screenshots": "tsx scripts/screenshots.ts",
     "package-skill": "tsx scripts/package-skill.ts",
-    "backup": "tsx scripts/backup.ts"
+    "backup": "tsx scripts/backup.ts",
+    "dev:https": "next dev -H 0.0.0.0 -p 3000 --experimental-https"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.17.0",

@@ -1,0 +1,228 @@
+{
+ "id": "R16",
+ "title": "The Hidden Workforce in a Compost Heap",
+ "topic": "soil science",
+ "paragraphs": [
+  {
+   "label": "A",
+   "text": "In many households, around a third of all rubbish consists of food scraps and garden waste. When this organic material is buried in a landfill site, it decomposes without oxygen and releases methane, a greenhouse gas that is roughly eighty times more powerful than carbon dioxide over a twenty-year period. Composting offers an alternative. By allowing organic waste to break down in the presence of air, it produces a dark, crumbly material that can improve soil, while greatly reducing methane emissions. Although composting may look like a simple matter of piling up waste and waiting, it is in fact a carefully balanced biological process carried out by billions of microscopic organisms."
+  },
+  {
+   "label": "B",
+   "text": "The most important of these organisms are bacteria. A single teaspoon of active compost may contain as many as a billion bacterial cells, belonging to thousands of different species. They feed on the organic material, breaking down sugars, proteins and other compounds, and in doing so they release heat. Fungi also play a vital role, particularly in breaking down tough materials such as woody stems and paper, which bacteria find difficult to digest. Later in the process, larger creatures such as earthworms, mites and beetles move in, shredding the material further and mixing it. Their tunnels also allow air to reach deeper parts of the heap."
+  },
+  {
+   "label": "C",
+   "text": "A well-managed compost heap passes through several distinct stages. In the first few days, bacteria that thrive at moderate temperatures, called mesophiles, multiply rapidly and begin to consume the most easily digestible material. Their activity raises the temperature of the heap, and once it rises above about forty degrees Celsius, these organisms are replaced by heat-loving thermophiles. During this second stage, which may last from a few days to several weeks, the centre of the heap can reach between fifty-five and seventy degrees. These high temperatures are useful because they kill most weed seeds and disease-causing organisms."
+  },
+  {
+   "label": "D",
+   "text": "As the supply of easily digestible material runs out, the temperature gradually falls and mesophilic organisms return. This cooling stage is followed by a long period of maturation, or curing, which may last several months. During this final stage, fungi and soil animals continue to break down the more resistant materials, and the compost develops the stable, earthy smell that indicates it is ready to use. Compost that is applied to soil before it has matured can actually harm plants, because the organisms still active in it compete with plant roots for nitrogen."
+  },
+  {
+   "label": "E",
+   "text": "Successful composting depends on getting the balance of ingredients right. Gardeners often divide materials into 'greens', which are rich in nitrogen, such as vegetable peelings and fresh grass cuttings, and 'browns', which are rich in carbon, such as dry leaves, straw and cardboard. Microorganisms need both: carbon provides energy, while nitrogen is used to build proteins. The ideal ratio is roughly thirty parts carbon to one part nitrogen. If there is too much nitrogen, the excess is released as ammonia, producing an unpleasant smell. If there is too much carbon, decomposition slows down dramatically."
+  },
+  {
+   "label": "F",
+   "text": "Air and water are equally important. The organisms responsible for efficient composting require oxygen, so the heap must be turned regularly or built with materials that leave air spaces. If the heap becomes compacted, oxygen runs out and different organisms take over, producing methane and foul-smelling compounds. Moisture is needed too, because microorganisms can only absorb nutrients that are dissolved in water. A common rule of thumb is that compost should feel like a wrung-out sponge: damp, but not dripping."
+  },
+  {
+   "label": "G",
+   "text": "The benefits of finished compost extend well beyond waste reduction. When added to soil, compost improves its structure, helping sandy soils to hold water and allowing heavy clay soils to drain more freely. It provides a slow release of nutrients and supports a rich community of soil organisms that help plants resist disease. Some studies have found that adding compost to farmland can increase the amount of carbon stored in the soil, potentially helping to slow climate change, although scientists disagree about how large and long-lasting this effect is."
+  },
+  {
+   "label": "H",
+   "text": "Many cities now collect food waste separately and compost it on an industrial scale. In San Francisco, for example, residents have been required by law since 2009 to separate their food scraps, and the city's compost is sold to local farms and vineyards. Large facilities can control temperature, moisture and aeration precisely, producing compost in a matter of weeks. Nevertheless, home composting remains valuable, since it avoids the need to transport waste and gives households a direct understanding of the natural cycles on which their food depends."
+  }
+ ],
+ "questionSets": [
+  {
+   "id": "R16-S1",
+   "type": "diagram_label",
+   "wordLimit": "ONE WORD ONLY",
+   "instructions": "Label the diagram below. Choose ONE WORD ONLY from the passage for each answer.",
+   "diagram": {
+    "title": "Stages of composting",
+    "nodes": [
+     {
+      "x": 0,
+      "y": 5,
+      "label": "Stage 1: {1} multiply; temperature rises"
+     },
+     {
+      "x": 50,
+      "y": 5,
+      "label": "Stage 2: thermophiles; heat kills weed {2}"
+     },
+     {
+      "x": 100,
+      "y": 5,
+      "label": "Stage 3: cooling as easily digested material runs out"
+     },
+     {
+      "x": 100,
+      "y": 80,
+      "label": "Stage 4: maturation or {3} (several months)"
+     },
+     {
+      "x": 50,
+      "y": 80,
+      "label": "Finished compost: stable, earthy {4}"
+     }
+    ],
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ]
+    ]
+   },
+   "questions": [
+    {
+     "n": 1,
+     "prompt": "Label 1",
+     "answer": [
+      "mesophiles"
+     ],
+     "evidence": "bacteria that thrive at moderate temperatures, called mesophiles, multiply rapidly"
+    },
+    {
+     "n": 2,
+     "prompt": "Label 2",
+     "answer": [
+      "seeds"
+     ],
+     "evidence": "they kill most weed seeds and disease-causing organisms"
+    },
+    {
+     "n": 3,
+     "prompt": "Label 3",
+     "answer": [
+      "curing"
+     ],
+     "evidence": "This cooling stage is followed by a long period of maturation, or curing"
+    },
+    {
+     "n": 4,
+     "prompt": "Label 4",
+     "answer": [
+      "smell"
+     ],
+     "evidence": "the compost develops the stable, earthy smell that indicates it is ready to use"
+    }
+   ]
+  },
+  {
+   "id": "R16-S2",
+   "type": "summary_completion",
+   "wordLimit": "ONE WORD ONLY",
+   "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+   "summary": {
+    "title": "Getting the balance right",
+    "text": "Compost materials can be described as 'greens', which contain a lot of nitrogen, and 'browns', which contain a lot of {5}. Microorganisms use carbon for {6} and nitrogen to make proteins. Too much nitrogen causes a smell of {7}, while too much carbon makes decomposition much slower. The heap also needs oxygen; if it becomes {8}, other organisms take over and produce methane. Finally, it should be as damp as a wrung-out {9}."
+   },
+   "questions": [
+    {
+     "n": 5,
+     "prompt": "Gap 5",
+     "answer": [
+      "carbon"
+     ],
+     "evidence": "'browns', which are rich in carbon"
+    },
+    {
+     "n": 6,
+     "prompt": "Gap 6",
+     "answer": [
+      "energy"
+     ],
+     "evidence": "carbon provides energy"
+    },
+    {
+     "n": 7,
+     "prompt": "Gap 7",
+     "answer": [
+      "ammonia"
+     ],
+     "evidence": "the excess is released as ammonia, producing an unpleasant smell"
+    },
+    {
+     "n": 8,
+     "prompt": "Gap 8",
+     "answer": [
+      "compacted"
+     ],
+     "evidence": "If the heap becomes compacted, oxygen runs out"
+    },
+    {
+     "n": 9,
+     "prompt": "Gap 9",
+     "answer": [
+      "sponge"
+     ],
+     "evidence": "compost should feel like a wrung-out sponge"
+    }
+   ]
+  },
+  {
+   "id": "R16-S3",
+   "type": "matching_information",
+   "instructions": "The passage has 8 paragraphs, A–H. Which paragraph contains the following information? Write the correct letter, A–H. You may use any letter more than once.",
+   "questions": [
+    {
+     "n": 10,
+     "prompt": "a warning about using compost too early",
+     "answer": [
+      "D"
+     ],
+     "evidence": "Compost that is applied to soil before it has matured can actually harm plants"
+    },
+    {
+     "n": 11,
+     "prompt": "an example of a legal requirement to separate waste",
+     "answer": [
+      "H"
+     ],
+     "evidence": "residents have been required by law since 2009 to separate their food scraps"
+    },
+    {
+     "n": 12,
+     "prompt": "a comparison between the effects of two gases on the climate",
+     "answer": [
+      "A"
+     ],
+     "evidence": "roughly eighty times more powerful than carbon dioxide over a twenty-year period"
+    },
+    {
+     "n": 13,
+     "prompt": "a reference to uncertainty among scientists",
+     "answer": [
+      "G"
+     ],
+     "evidence": "although scientists disagree about how large and long-lasting this effect is"
+    },
+    {
+     "n": 14,
+     "prompt": "the names of animals that help to break down material",
+     "answer": [
+      "B"
+     ],
+     "evidence": "larger creatures such as earthworms, mites and beetles move in"
+    }
+   ]
+  }
+ ]
+}

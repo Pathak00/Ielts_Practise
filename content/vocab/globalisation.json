@@ -1,0 +1,334 @@
+[
+ {
+  "id": "V-GLOB-01",
+  "word": "multinational corporation",
+  "meaning": "a company operating in many countries",
+  "collocations": [
+   "the power of multinational corporations"
+  ],
+  "example": "Multinational corporations can move production to wherever labour is cheapest.",
+  "topic": "globalisation"
+ },
+ {
+  "id": "V-GLOB-02",
+  "word": "outsourcing",
+  "meaning": "paying another company, often abroad, to do work",
+  "collocations": [
+   "the outsourcing of jobs"
+  ],
+  "example": "The outsourcing of call centres has created jobs in South Asia.",
+  "topic": "globalisation"
+ },
+ {
+  "id": "V-GLOB-03",
+  "word": "cultural identity",
+  "meaning": "the feeling of belonging to a particular culture",
+  "collocations": [
+   "preserve cultural identity",
+   "lose cultural identity"
+  ],
+  "example": "Some fear globalisation will erode local cultural identity.",
+  "topic": "globalisation"
+ },
+ {
+  "id": "V-GLOB-04",
+  "word": "homogenisation",
+  "meaning": "the process of becoming the same",
+  "collocations": [
+   "cultural homogenisation"
+  ],
+  "example": "Critics warn of a homogenisation of culture driven by global brands.",
+  "topic": "globalisation"
+ },
+ {
+  "id": "V-GLOB-05",
+  "word": "free trade",
+  "meaning": "international trade without taxes or restrictions",
+  "collocations": [
+   "free trade agreements",
+   "promote free trade"
+  ],
+  "example": "Free trade agreements have lowered the price of imported goods.",
+  "topic": "globalisation"
+ },
+ {
+  "id": "V-GLOB-06",
+  "word": "interdependence",
+  "meaning": "dependence of countries on each other",
+  "collocations": [
+   "economic interdependence"
+  ],
+  "example": "Economic interdependence makes war between trading partners less likely.",
+  "topic": "globalisation"
+ },
+ {
+  "id": "V-GLOB-07",
+  "word": "migrant worker",
+  "meaning": "a person who moves to another country for work",
+  "collocations": [
+   "migrant workers' rights"
+  ],
+  "example": "Millions of Nepali migrant workers are employed in the Gulf.",
+  "topic": "globalisation"
+ },
+ {
+  "id": "V-GLOB-08",
+  "word": "remittances",
+  "meaning": "money sent home by workers abroad",
+  "collocations": [
+   "rely on remittances",
+   "remittance income"
+  ],
+  "example": "Remittances make up around a quarter of Nepal's GDP.",
+  "topic": "globalisation"
+ },
+ {
+  "id": "V-GLOB-09",
+  "word": "exploitation",
+  "meaning": "unfair treatment of people for profit",
+  "collocations": [
+   "the exploitation of workers",
+   "labour exploitation"
+  ],
+  "example": "Global supply chains can lead to the exploitation of workers.",
+  "topic": "globalisation"
+ },
+ {
+  "id": "V-GLOB-10",
+  "word": "global village",
+  "meaning": "the idea that the world is connected like one community",
+  "collocations": [
+   "the world as a global village"
+  ],
+  "example": "The internet has turned the world into a global village.",
+  "topic": "globalisation"
+ },
+ {
+  "id": "V-GLOB-11",
+  "word": "cultural exchange",
+  "meaning": "sharing ideas and customs between cultures",
+  "collocations": [
+   "promote cultural exchange"
+  ],
+  "example": "Student exchange programmes promote cultural exchange.",
+  "topic": "globalisation"
+ },
+ {
+  "id": "V-GLOB-12",
+  "word": "tariff",
+  "meaning": "a tax on imported goods",
+  "collocations": [
+   "impose tariffs",
+   "lift tariffs"
+  ],
+  "example": "The government imposed tariffs on imported steel.",
+  "topic": "globalisation"
+ },
+ {
+  "id": "V-GLOB-13",
+  "word": "economic growth",
+  "meaning": "an increase in a country's output",
+  "collocations": [
+   "sustain economic growth",
+   "rapid economic growth"
+  ],
+  "example": "Foreign investment has fuelled rapid economic growth.",
+  "topic": "globalisation"
+ },
+ {
+  "id": "V-GLOB-14",
+  "word": "foreign investment",
+  "meaning": "money invested by foreign companies",
+  "collocations": [
+   "attract foreign investment"
+  ],
+  "example": "Tax incentives are used to attract foreign investment.",
+  "topic": "globalisation"
+ },
+ {
+  "id": "V-GLOB-15",
+  "word": "emerging economy",
+  "meaning": "a developing country with fast economic growth",
+  "collocations": [
+   "emerging economies such as India"
+  ],
+  "example": "Emerging economies are becoming major consumers of luxury goods.",
+  "topic": "globalisation"
+ },
+ {
+  "id": "V-GLOB-16",
+  "word": "supply chain",
+  "meaning": "the sequence of businesses involved in making and delivering a product",
+  "collocations": [
+   "global supply chains",
+   "supply chain disruption"
+  ],
+  "example": "The pandemic caused severe supply chain disruption.",
+  "topic": "globalisation"
+ },
+ {
+  "id": "V-GLOB-17",
+  "word": "westernisation",
+  "meaning": "the adoption of Western culture",
+  "collocations": [
+   "the westernisation of diets"
+  ],
+  "example": "The westernisation of diets has increased rates of obesity.",
+  "topic": "globalisation"
+ },
+ {
+  "id": "V-GLOB-18",
+  "word": "cosmopolitan",
+  "meaning": "containing people and influences from many countries",
+  "collocations": [
+   "a cosmopolitan city"
+  ],
+  "example": "Dubai is one of the most cosmopolitan cities in the world.",
+  "topic": "globalisation"
+ },
+ {
+  "id": "V-GLOB-19",
+  "word": "inequality",
+  "meaning": "unfair differences between groups",
+  "collocations": [
+   "income inequality",
+   "widen inequality"
+  ],
+  "example": "Globalisation has reduced poverty but widened inequality within countries.",
+  "topic": "globalisation"
+ },
+ {
+  "id": "V-GLOB-20",
+  "word": "indigenous",
+  "meaning": "originating in a particular place",
+  "collocations": [
+   "indigenous cultures",
+   "indigenous languages"
+  ],
+  "example": "Many indigenous languages are at risk of disappearing.",
+  "topic": "globalisation"
+ },
+ {
+  "id": "V-GLOB-21",
+  "word": "tourism industry",
+  "meaning": "businesses providing services for tourists",
+  "collocations": [
+   "a booming tourism industry"
+  ],
+  "example": "The tourism industry employs a million people in the country.",
+  "topic": "globalisation"
+ },
+ {
+  "id": "V-GLOB-22",
+  "word": "sweatshop",
+  "meaning": "a factory with very poor conditions and low pay",
+  "collocations": [
+   "sweatshop labour"
+  ],
+  "example": "Consumers are increasingly reluctant to buy goods made in sweatshops.",
+  "topic": "globalisation"
+ },
+ {
+  "id": "V-GLOB-23",
+  "word": "protectionism",
+  "meaning": "protecting home industries by taxing imports",
+  "collocations": [
+   "a rise in protectionism"
+  ],
+  "example": "A rise in protectionism threatens global trade.",
+  "topic": "globalisation"
+ },
+ {
+  "id": "V-GLOB-24",
+  "word": "diversity",
+  "meaning": "a range of different things or people",
+  "collocations": [
+   "cultural diversity",
+   "celebrate diversity"
+  ],
+  "example": "Cultural diversity enriches city life.",
+  "topic": "globalisation"
+ },
+ {
+  "id": "V-GLOB-25",
+  "word": "assimilate",
+  "meaning": "to become part of a different society",
+  "collocations": [
+   "assimilate into a new culture"
+  ],
+  "example": "Children usually assimilate into a new culture faster than their parents.",
+  "topic": "globalisation"
+ },
+ {
+  "id": "V-GLOB-26",
+  "word": "global brand",
+  "meaning": "a brand known all over the world",
+  "collocations": [
+   "the spread of global brands"
+  ],
+  "example": "Global brands have replaced many local shops on the high street.",
+  "topic": "globalisation"
+ },
+ {
+  "id": "V-GLOB-27",
+  "word": "lingua franca",
+  "meaning": "a language used for communication between people with different first languages",
+  "collocations": [
+   "English as a lingua franca"
+  ],
+  "example": "English has become the lingua franca of international business.",
+  "topic": "globalisation"
+ },
+ {
+  "id": "V-GLOB-28",
+  "word": "standard of living",
+  "meaning": "the level of wealth and comfort people have",
+  "collocations": [
+   "raise the standard of living"
+  ],
+  "example": "Trade has raised the standard of living for millions.",
+  "topic": "globalisation"
+ },
+ {
+  "id": "V-GLOB-29",
+  "word": "deregulation",
+  "meaning": "removing government controls",
+  "collocations": [
+   "financial deregulation"
+  ],
+  "example": "Deregulation of the airline industry led to cheaper flights.",
+  "topic": "globalisation"
+ },
+ {
+  "id": "V-GLOB-30",
+  "word": "cross-border",
+  "meaning": "involving more than one country",
+  "collocations": [
+   "cross-border trade",
+   "cross-border cooperation"
+  ],
+  "example": "Cross-border cooperation is essential to tackle pollution.",
+  "topic": "globalisation"
+ },
+ {
+  "id": "V-GLOB-31",
+  "word": "heritage",
+  "meaning": "traditions and buildings from the past",
+  "collocations": [
+   "cultural heritage",
+   "heritage sites"
+  ],
+  "example": "UNESCO protects heritage sites around the world.",
+  "topic": "globalisation"
+ },
+ {
+  "id": "V-GLOB-32",
+  "word": "economies of scale",
+  "meaning": "cost advantages from producing in large quantities",
+  "collocations": [
+   "benefit from economies of scale"
+  ],
+  "example": "Large supermarkets benefit from economies of scale.",
+  "topic": "globalisation"
+ }
+]

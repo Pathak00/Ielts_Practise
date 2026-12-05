@@ -1,0 +1,337 @@
+[
+ {
+  "id": "V-CRIM-01",
+  "word": "deterrent",
+  "meaning": "something that discourages people from doing something",
+  "collocations": [
+   "act as a deterrent",
+   "an effective deterrent"
+  ],
+  "example": "Some argue that the death penalty is not an effective deterrent.",
+  "topic": "crime"
+ },
+ {
+  "id": "V-CRIM-02",
+  "word": "rehabilitation",
+  "meaning": "helping offenders return to normal life",
+  "collocations": [
+   "rehabilitation programmes",
+   "focus on rehabilitation"
+  ],
+  "example": "Prisons should focus on rehabilitation rather than punishment alone.",
+  "topic": "crime"
+ },
+ {
+  "id": "V-CRIM-03",
+  "word": "reoffend",
+  "meaning": "to commit another crime after being punished",
+  "collocations": [
+   "likely to reoffend",
+   "reoffending rates"
+  ],
+  "example": "Education in prison significantly reduces the chance that inmates will reoffend.",
+  "topic": "crime"
+ },
+ {
+  "id": "V-CRIM-04",
+  "word": "juvenile delinquency",
+  "meaning": "crime committed by young people",
+  "collocations": [
+   "tackle juvenile delinquency"
+  ],
+  "example": "Youth clubs can help reduce juvenile delinquency.",
+  "topic": "crime"
+ },
+ {
+  "id": "V-CRIM-05",
+  "word": "custodial sentence",
+  "meaning": "a punishment that involves time in prison",
+  "collocations": [
+   "receive a custodial sentence"
+  ],
+  "example": "Non-violent offenders rarely receive custodial sentences.",
+  "topic": "crime"
+ },
+ {
+  "id": "V-CRIM-06",
+  "word": "community service",
+  "meaning": "unpaid work in the community as a punishment",
+  "collocations": [
+   "be sentenced to community service"
+  ],
+  "example": "Community service allows offenders to repay their debt to society.",
+  "topic": "crime"
+ },
+ {
+  "id": "V-CRIM-07",
+  "word": "law enforcement",
+  "meaning": "the work of making people obey the law",
+  "collocations": [
+   "law enforcement agencies",
+   "effective law enforcement"
+  ],
+  "example": "Law enforcement agencies are struggling to keep up with online fraud.",
+  "topic": "crime"
+ },
+ {
+  "id": "V-CRIM-08",
+  "word": "offender",
+  "meaning": "a person who has committed a crime",
+  "collocations": [
+   "young offenders",
+   "repeat offenders"
+  ],
+  "example": "Repeat offenders account for a large share of crime.",
+  "topic": "crime"
+ },
+ {
+  "id": "V-CRIM-09",
+  "word": "crime rate",
+  "meaning": "the number of crimes in a period or place",
+  "collocations": [
+   "a falling crime rate",
+   "reduce the crime rate"
+  ],
+  "example": "The crime rate has fallen since street lighting was improved.",
+  "topic": "crime"
+ },
+ {
+  "id": "V-CRIM-10",
+  "word": "petty crime",
+  "meaning": "minor crime such as shoplifting",
+  "collocations": [
+   "petty crime such as pickpocketing"
+  ],
+  "example": "Petty crime is common in crowded tourist areas.",
+  "topic": "crime"
+ },
+ {
+  "id": "V-CRIM-11",
+  "word": "white-collar crime",
+  "meaning": "crime by professionals, e.g. fraud",
+  "collocations": [
+   "investigate white-collar crime"
+  ],
+  "example": "White-collar crime often goes unpunished.",
+  "topic": "crime"
+ },
+ {
+  "id": "V-CRIM-12",
+  "word": "capital punishment",
+  "meaning": "the death penalty",
+  "collocations": [
+   "abolish capital punishment"
+  ],
+  "example": "More than two-thirds of countries have abolished capital punishment.",
+  "topic": "crime"
+ },
+ {
+  "id": "V-CRIM-13",
+  "word": "tough on crime",
+  "meaning": "supporting strict punishment",
+  "collocations": [
+   "be tough on crime"
+  ],
+  "example": "Politicians often promise to be tough on crime.",
+  "topic": "crime"
+ },
+ {
+  "id": "V-CRIM-14",
+  "word": "victim",
+  "meaning": "a person harmed by a crime",
+  "collocations": [
+   "crime victims",
+   "support for victims"
+  ],
+  "example": "Victims of burglary often feel unsafe in their own homes.",
+  "topic": "crime"
+ },
+ {
+  "id": "V-CRIM-15",
+  "word": "surveillance",
+  "meaning": "watching people to prevent crime",
+  "collocations": [
+   "CCTV surveillance",
+   "under surveillance"
+  ],
+  "example": "CCTV surveillance can help police identify suspects.",
+  "topic": "crime"
+ },
+ {
+  "id": "V-CRIM-16",
+  "word": "convict",
+  "meaning": "to find someone guilty of a crime",
+  "collocations": [
+   "be convicted of",
+   "a convicted criminal"
+  ],
+  "example": "He was convicted of fraud and sentenced to five years.",
+  "topic": "crime"
+ },
+ {
+  "id": "V-CRIM-17",
+  "word": "vandalism",
+  "meaning": "deliberate damage to public or private property",
+  "collocations": [
+   "acts of vandalism"
+  ],
+  "example": "Bus shelters are frequent targets of vandalism.",
+  "topic": "crime"
+ },
+ {
+  "id": "V-CRIM-18",
+  "word": "inmate",
+  "meaning": "a person kept in prison",
+  "collocations": [
+   "prison inmates"
+  ],
+  "example": "Inmates who learn a trade are less likely to reoffend.",
+  "topic": "crime"
+ },
+ {
+  "id": "V-CRIM-19",
+  "word": "root cause",
+  "meaning": "the fundamental reason for something",
+  "collocations": [
+   "address the root causes of crime"
+  ],
+  "example": "Poverty and lack of opportunity are root causes of crime.",
+  "topic": "crime"
+ },
+ {
+  "id": "V-CRIM-20",
+  "word": "lenient",
+  "meaning": "not as strict as expected",
+  "collocations": [
+   "lenient sentences"
+  ],
+  "example": "Critics argue that sentences for drunk driving are too lenient.",
+  "topic": "crime"
+ },
+ {
+  "id": "V-CRIM-21",
+  "word": "fine",
+  "meaning": "money paid as a punishment",
+  "collocations": [
+   "impose a fine",
+   "a heavy fine"
+  ],
+  "example": "Littering can result in a heavy fine.",
+  "topic": "crime"
+ },
+ {
+  "id": "V-CRIM-22",
+  "word": "cybercrime",
+  "meaning": "crime committed using the internet",
+  "collocations": [
+   "a surge in cybercrime"
+  ],
+  "example": "Banks warn of a surge in cybercrime targeting older customers.",
+  "topic": "crime"
+ },
+ {
+  "id": "V-CRIM-23",
+  "word": "law-abiding",
+  "meaning": "obeying the law",
+  "collocations": [
+   "law-abiding citizens"
+  ],
+  "example": "Most citizens are law-abiding and support the police.",
+  "topic": "crime"
+ },
+ {
+  "id": "V-CRIM-24",
+  "word": "probation",
+  "meaning": "a period when an offender is supervised instead of going to prison",
+  "collocations": [
+   "be on probation",
+   "a probation officer"
+  ],
+  "example": "He was released on probation after serving half his sentence.",
+  "topic": "crime"
+ },
+ {
+  "id": "V-CRIM-25",
+  "word": "smuggling",
+  "meaning": "moving goods illegally across borders",
+  "collocations": [
+   "drug smuggling",
+   "people smuggling"
+  ],
+  "example": "Border guards have intercepted record levels of drug smuggling.",
+  "topic": "crime"
+ },
+ {
+  "id": "V-CRIM-26",
+  "word": "gang",
+  "meaning": "an organised group of criminals",
+  "collocations": [
+   "gang violence",
+   "join a gang"
+  ],
+  "example": "Lack of jobs can push teenagers to join gangs.",
+  "topic": "crime"
+ },
+ {
+  "id": "V-CRIM-27",
+  "word": "evidence",
+  "meaning": "information used to prove something in court",
+  "collocations": [
+   "insufficient evidence",
+   "forensic evidence"
+  ],
+  "example": "The case collapsed due to insufficient evidence.",
+  "topic": "crime"
+ },
+ {
+  "id": "V-CRIM-28",
+  "word": "crime prevention",
+  "meaning": "actions taken to stop crime happening",
+  "collocations": [
+   "crime prevention measures"
+  ],
+  "example": "Better street lighting is a simple crime prevention measure.",
+  "topic": "crime"
+ },
+ {
+  "id": "V-CRIM-29",
+  "word": "violent crime",
+  "meaning": "crime involving force or injury",
+  "collocations": [
+   "a rise in violent crime"
+  ],
+  "example": "Violent crime has fallen in most major cities.",
+  "topic": "crime"
+ },
+ {
+  "id": "V-CRIM-30",
+  "word": "overcrowded prisons",
+  "meaning": "prisons holding more inmates than intended",
+  "collocations": [
+   "the problem of overcrowded prisons"
+  ],
+  "example": "Overcrowded prisons make rehabilitation almost impossible.",
+  "topic": "crime"
+ },
+ {
+  "id": "V-CRIM-31",
+  "word": "corruption",
+  "meaning": "dishonest behaviour by people in power",
+  "collocations": [
+   "tackle corruption",
+   "widespread corruption"
+  ],
+  "example": "Corruption undermines public trust in the police.",
+  "topic": "crime"
+ },
+ {
+  "id": "V-CRIM-32",
+  "word": "neighbourhood watch",
+  "meaning": "a scheme in which residents look out for crime",
+  "collocations": [
+   "set up a neighbourhood watch"
+  ],
+  "example": "A neighbourhood watch scheme has reduced burglaries in the area.",
+  "topic": "crime"
+ }
+]

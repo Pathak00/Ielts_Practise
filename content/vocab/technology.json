@@ -1,0 +1,351 @@
+[
+ {
+  "id": "V-TECH-01",
+  "word": "cutting-edge",
+  "meaning": "the most advanced at the moment",
+  "collocations": [
+   "cutting-edge technology",
+   "cutting-edge research"
+  ],
+  "example": "The hospital invested in cutting-edge equipment for cancer diagnosis.",
+  "topic": "technology"
+ },
+ {
+  "id": "V-TECH-02",
+  "word": "automation",
+  "meaning": "the use of machines and computers to do work previously done by people",
+  "collocations": [
+   "the rise of automation",
+   "automation of jobs"
+  ],
+  "example": "Automation has eliminated many repetitive jobs in manufacturing.",
+  "topic": "technology"
+ },
+ {
+  "id": "V-TECH-03",
+  "word": "artificial intelligence",
+  "meaning": "computer systems able to perform tasks that normally require human intelligence",
+  "collocations": [
+   "advances in artificial intelligence",
+   "AI-powered tools"
+  ],
+  "example": "Artificial intelligence is already being used to detect diseases from medical scans.",
+  "topic": "technology"
+ },
+ {
+  "id": "V-TECH-04",
+  "word": "digital divide",
+  "meaning": "the gap between people who have access to technology and those who do not",
+  "collocations": [
+   "bridge the digital divide",
+   "a widening digital divide"
+  ],
+  "example": "Rural broadband schemes aim to bridge the digital divide.",
+  "topic": "technology"
+ },
+ {
+  "id": "V-TECH-05",
+  "word": "obsolete",
+  "meaning": "no longer used because something newer exists",
+  "collocations": [
+   "become obsolete",
+   "render something obsolete"
+  ],
+  "example": "Smartphones have made many standalone devices, such as cameras, almost obsolete.",
+  "topic": "technology"
+ },
+ {
+  "id": "V-TECH-06",
+  "word": "breakthrough",
+  "meaning": "an important discovery or development",
+  "collocations": [
+   "a major breakthrough",
+   "a scientific breakthrough"
+  ],
+  "example": "The vaccine was hailed as a breakthrough in the fight against malaria.",
+  "topic": "technology"
+ },
+ {
+  "id": "V-TECH-07",
+  "word": "data privacy",
+  "meaning": "the protection of personal information",
+  "collocations": [
+   "concerns about data privacy",
+   "data privacy laws"
+  ],
+  "example": "Stricter data privacy laws force companies to explain how they use customer information.",
+  "topic": "technology"
+ },
+ {
+  "id": "V-TECH-08",
+  "word": "cybercrime",
+  "meaning": "crime committed using computers or the internet",
+  "collocations": [
+   "tackle cybercrime",
+   "a rise in cybercrime"
+  ],
+  "example": "Banks are investing heavily in security to combat cybercrime.",
+  "topic": "technology"
+ },
+ {
+  "id": "V-TECH-09",
+  "word": "screen time",
+  "meaning": "the time spent using devices with screens",
+  "collocations": [
+   "limit screen time",
+   "excessive screen time"
+  ],
+  "example": "Paediatricians recommend limiting screen time for children under five.",
+  "topic": "technology"
+ },
+ {
+  "id": "V-TECH-10",
+  "word": "user-friendly",
+  "meaning": "easy to use or understand",
+  "collocations": [
+   "a user-friendly interface",
+   "user-friendly design"
+  ],
+  "example": "The app's user-friendly design makes it popular with older people.",
+  "topic": "technology"
+ },
+ {
+  "id": "V-TECH-11",
+  "word": "innovation",
+  "meaning": "a new idea, method or product",
+  "collocations": [
+   "technological innovation",
+   "drive innovation",
+   "foster innovation"
+  ],
+  "example": "Government grants can foster innovation in small businesses.",
+  "topic": "technology"
+ },
+ {
+  "id": "V-TECH-12",
+  "word": "reliance on",
+  "meaning": "the state of depending on something",
+  "collocations": [
+   "growing reliance on technology",
+   "over-reliance on"
+  ],
+  "example": "Over-reliance on calculators may weaken basic numeracy skills.",
+  "topic": "technology"
+ },
+ {
+  "id": "V-TECH-13",
+  "word": "connectivity",
+  "meaning": "the ability to connect to the internet or other systems",
+  "collocations": [
+   "internet connectivity",
+   "improve connectivity"
+  ],
+  "example": "Poor connectivity in mountain areas makes online learning difficult.",
+  "topic": "technology"
+ },
+ {
+  "id": "V-TECH-14",
+  "word": "surveillance",
+  "meaning": "careful watching of people, especially by authorities",
+  "collocations": [
+   "mass surveillance",
+   "surveillance cameras"
+  ],
+  "example": "The spread of surveillance cameras raises questions about personal freedom.",
+  "topic": "technology"
+ },
+ {
+  "id": "V-TECH-15",
+  "word": "streamline",
+  "meaning": "to make a process simpler and more efficient",
+  "collocations": [
+   "streamline procedures",
+   "streamline operations"
+  ],
+  "example": "Online forms have streamlined the process of applying for a passport.",
+  "topic": "technology"
+ },
+ {
+  "id": "V-TECH-16",
+  "word": "misinformation",
+  "meaning": "false or inaccurate information",
+  "collocations": [
+   "spread misinformation",
+   "combat misinformation"
+  ],
+  "example": "Social media platforms are under pressure to combat misinformation.",
+  "topic": "technology"
+ },
+ {
+  "id": "V-TECH-17",
+  "word": "e-commerce",
+  "meaning": "buying and selling goods online",
+  "collocations": [
+   "the growth of e-commerce",
+   "e-commerce platforms"
+  ],
+  "example": "E-commerce has transformed the way small producers reach customers.",
+  "topic": "technology"
+ },
+ {
+  "id": "V-TECH-18",
+  "word": "addictive",
+  "meaning": "causing people to want more and be unable to stop",
+  "collocations": [
+   "highly addictive",
+   "addictive apps"
+  ],
+  "example": "Many games are deliberately designed to be addictive.",
+  "topic": "technology"
+ },
+ {
+  "id": "V-TECH-19",
+  "word": "tech-savvy",
+  "meaning": "knowing a lot about modern technology",
+  "collocations": [
+   "tech-savvy young people"
+  ],
+  "example": "Tech-savvy pensioners are now a fast-growing group of online shoppers.",
+  "topic": "technology"
+ },
+ {
+  "id": "V-TECH-20",
+  "word": "remote working",
+  "meaning": "working from home or another place away from the office",
+  "collocations": [
+   "the shift to remote working",
+   "remote-working arrangements"
+  ],
+  "example": "Remote working reduces commuting time but can leave employees isolated.",
+  "topic": "technology"
+ },
+ {
+  "id": "V-TECH-21",
+  "word": "gadget",
+  "meaning": "a small useful device",
+  "collocations": [
+   "the latest gadgets",
+   "electronic gadgets"
+  ],
+  "example": "Children today are surrounded by electronic gadgets from an early age.",
+  "topic": "technology"
+ },
+ {
+  "id": "V-TECH-22",
+  "word": "virtual",
+  "meaning": "existing on computers or online rather than physically",
+  "collocations": [
+   "virtual meetings",
+   "virtual reality"
+  ],
+  "example": "Virtual reality is increasingly used to train surgeons.",
+  "topic": "technology"
+ },
+ {
+  "id": "V-TECH-23",
+  "word": "cyberbullying",
+  "meaning": "bullying carried out online",
+  "collocations": [
+   "victims of cyberbullying",
+   "tackle cyberbullying"
+  ],
+  "example": "Schools now teach pupils how to respond to cyberbullying.",
+  "topic": "technology"
+ },
+ {
+  "id": "V-TECH-24",
+  "word": "infrastructure",
+  "meaning": "the basic systems and services a country needs, e.g. transport, power, internet",
+  "collocations": [
+   "digital infrastructure",
+   "invest in infrastructure"
+  ],
+  "example": "Investment in digital infrastructure is vital for economic growth.",
+  "topic": "technology"
+ },
+ {
+  "id": "V-TECH-25",
+  "word": "algorithm",
+  "meaning": "a set of rules a computer follows to solve a problem",
+  "collocations": [
+   "recommendation algorithms",
+   "algorithmic bias"
+  ],
+  "example": "Social media algorithms tend to show users content that confirms their views.",
+  "topic": "technology"
+ },
+ {
+  "id": "V-TECH-26",
+  "word": "displace",
+  "meaning": "to take the place of; to force out of a job or place",
+  "collocations": [
+   "displace workers",
+   "be displaced by machines"
+  ],
+  "example": "Self-service checkouts have displaced many cashiers.",
+  "topic": "technology"
+ },
+ {
+  "id": "V-TECH-27",
+  "word": "productivity",
+  "meaning": "the rate at which work is produced",
+  "collocations": [
+   "boost productivity",
+   "labour productivity"
+  ],
+  "example": "New software has boosted productivity in the accounts department.",
+  "topic": "technology"
+ },
+ {
+  "id": "V-TECH-28",
+  "word": "sedentary",
+  "meaning": "involving a lot of sitting and little exercise",
+  "collocations": [
+   "a sedentary lifestyle",
+   "sedentary jobs"
+  ],
+  "example": "Technology has encouraged a more sedentary lifestyle.",
+  "topic": "technology"
+ },
+ {
+  "id": "V-TECH-29",
+  "word": "encrypt",
+  "meaning": "to convert information into a code to protect it",
+  "collocations": [
+   "encrypted messages",
+   "encrypt data"
+  ],
+  "example": "Most messaging apps now encrypt conversations by default.",
+  "topic": "technology"
+ },
+ {
+  "id": "V-TECH-30",
+  "word": "hacker",
+  "meaning": "a person who gains unauthorised access to computer systems",
+  "collocations": [
+   "be targeted by hackers"
+  ],
+  "example": "Hackers stole the personal details of millions of customers.",
+  "topic": "technology"
+ },
+ {
+  "id": "V-TECH-31",
+  "word": "cloud storage",
+  "meaning": "storing data on remote servers accessed via the internet",
+  "collocations": [
+   "cloud storage services"
+  ],
+  "example": "Cloud storage means files can be accessed from any device.",
+  "topic": "technology"
+ },
+ {
+  "id": "V-TECH-32",
+  "word": "wearable technology",
+  "meaning": "electronic devices worn on the body, e.g. smartwatches",
+  "collocations": [
+   "wearable fitness trackers"
+  ],
+  "example": "Wearable technology allows patients' health to be monitored continuously.",
+  "topic": "technology"
+ }
+]

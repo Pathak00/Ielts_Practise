@@ -1,0 +1,245 @@
+{
+ "id": "R22",
+ "title": "Staircases of Rice",
+ "topic": "agriculture & engineering",
+ "paragraphs": [
+  {
+   "label": "A",
+   "text": "Across the mountains of Asia, from the Philippines to Nepal and southern China, hillsides have been carved into giant staircases of flat, flooded fields. These rice terraces are among the most impressive landscapes created by human beings, and some of them have been cultivated continuously for more than a thousand years. The Honghe Hani terraces in China's Yunnan province and the Ifugao terraces of the Philippine Cordilleras have both been listed as World Heritage Sites, recognised not only for their beauty but also as examples of sustainable land use that have supported dense populations in difficult terrain."
+  },
+  {
+   "label": "B",
+   "text": "Rice is unusual among cereal crops because it grows best in standing water. The water suppresses weeds, protects the plants from temperature extremes and supports bacteria that make nitrogen available to the crop. On flat river plains, flooding fields is relatively straightforward. On steep slopes, however, water runs quickly downhill, carrying soil with it. Terracing solves this problem by converting a slope into a series of level platforms, each surrounded by a low wall or bank that holds water in place. In effect, terraces turn mountains into a sequence of small, carefully controlled ponds."
+  },
+  {
+   "label": "C",
+   "text": "Building a terrace is a labour-intensive process. Farmers first dig into the hillside and move soil downhill to create a level surface. The outer edge of each platform is then reinforced with a retaining wall, made of stones in some regions and of compacted earth in others. The floor of the terrace must be made watertight, which is usually achieved by repeatedly trampling wet clay, sometimes using water buffalo, to form a dense layer known as the plough pan. This layer prevents water from draining away too quickly and also stops it from seeping into the slope below, where it could cause landslides."
+  },
+  {
+   "label": "D",
+   "text": "The key to a terrace system is the management of water. In the Hani terraces, water comes from forests at the top of the mountain, which capture moisture from clouds and rain and release it slowly through streams and springs. Channels carry this water to the highest terraces. From there, it flows down from one terrace to the next through small openings in the banks, so that every field receives a share. The Hani people traditionally used a system called 'wood-carving water distribution', in which a piece of wood with notches of different widths was placed in a channel to divide the flow among families in proportion to the size of their fields."
+  },
+  {
+   "label": "E",
+   "text": "This system depends on the forests above the fields. Many terrace communities have long protected these forests with strict customary rules, sometimes treating them as sacred and forbidding the cutting of trees. Below the terraces, villages are typically located on the middle slopes, between the forest and the fields, so that household waste and animal manure can be carried down to fertilise the crops. This arrangement of forest, village, terraces and river has been described as a vertical ecosystem in which each element supports the others."
+  },
+  {
+   "label": "F",
+   "text": "Terraces offer benefits beyond rice production. Fish and ducks are often raised in the flooded fields, providing protein and eating insects that would otherwise damage the crop. The terraces also act as a giant sponge, slowing the flow of rainwater during heavy storms and reducing the risk of floods and erosion in the valleys below. Studies in the Philippines have shown that well-maintained terraces can significantly reduce the amount of sediment carried into rivers."
+  },
+  {
+   "label": "G",
+   "text": "Today, however, many terrace landscapes are under threat. Young people increasingly leave mountain villages to seek work in cities, and there are not enough hands to carry out the constant maintenance that terraces require. When walls are not repaired, they collapse, and damage can spread quickly as water escapes onto the terraces below. In the Ifugao region, the World Heritage Site was placed on the List of World Heritage in Danger in 2001, partly because of abandonment and neglect. It was removed from the list in 2012 after restoration efforts, but the underlying problem of labour shortage remains."
+  },
+  {
+   "label": "H",
+   "text": "Some communities have turned to tourism as a source of income, encouraging visitors to stay in local guesthouses and pay fees that are used for maintenance. Others are seeking higher prices for traditional rice varieties, which are often more flavourful than modern ones but produce smaller harvests. Whether these strategies will be enough to preserve the terraces for future generations is uncertain, but their survival matters for reasons that go well beyond scenery. They represent centuries of accumulated knowledge about how to farm steep land without destroying it."
+  }
+ ],
+ "questionSets": [
+  {
+   "id": "R22-S1",
+   "type": "diagram_label",
+   "wordLimit": "ONE WORD ONLY",
+   "instructions": "Label the diagram below. Choose ONE WORD ONLY from the passage for each answer.",
+   "diagram": {
+    "title": "The vertical ecosystem of the Hani terraces",
+    "nodes": [
+     {
+      "x": 50,
+      "y": 0,
+      "label": "Mountain-top {1}: capture moisture"
+     },
+     {
+      "x": 50,
+      "y": 30,
+      "label": "{2} on middle slopes: manure carried downhill"
+     },
+     {
+      "x": 50,
+      "y": 60,
+      "label": "Terraces: water passes through openings in the {3}"
+     },
+     {
+      "x": 50,
+      "y": 92,
+      "label": "{4} in the valley"
+     }
+    ],
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ]
+    ]
+   },
+   "questions": [
+    {
+     "n": 1,
+     "prompt": "Label 1",
+     "answer": [
+      "forests"
+     ],
+     "evidence": "water comes from forests at the top of the mountain"
+    },
+    {
+     "n": 2,
+     "prompt": "Label 2",
+     "answer": [
+      "villages"
+     ],
+     "evidence": "villages are typically located on the middle slopes"
+    },
+    {
+     "n": 3,
+     "prompt": "Label 3",
+     "answer": [
+      "banks"
+     ],
+     "evidence": "through small openings in the banks"
+    },
+    {
+     "n": 4,
+     "prompt": "Label 4",
+     "answer": [
+      "river"
+     ],
+     "evidence": "This arrangement of forest, village, terraces and river"
+    }
+   ]
+  },
+  {
+   "id": "R22-S2",
+   "type": "sentence_completion",
+   "wordLimit": "NO MORE THAN TWO WORDS",
+   "instructions": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+   "questions": [
+    {
+     "n": 5,
+     "prompt": "The watertight floor of a terrace is called the ________.",
+     "answer": [
+      "plough pan"
+     ],
+     "evidence": "to form a dense layer known as the plough pan"
+    },
+    {
+     "n": 6,
+     "prompt": "In some areas, ________ are used to trample the clay.",
+     "answer": [
+      "water buffalo"
+     ],
+     "evidence": "sometimes using water buffalo"
+    },
+    {
+     "n": 7,
+     "prompt": "Hani farmers divided water using a notched piece of ________.",
+     "answer": [
+      "wood"
+     ],
+     "evidence": "a piece of wood with notches of different widths was placed in a channel"
+    },
+    {
+     "n": 8,
+     "prompt": "Some communities protect the forests by regarding them as ________.",
+     "answer": [
+      "sacred"
+     ],
+     "evidence": "sometimes treating them as sacred"
+    },
+    {
+     "n": 9,
+     "prompt": "Traditional rice varieties taste better but give smaller ________.",
+     "answer": [
+      "harvests"
+     ],
+     "evidence": "but produce smaller harvests"
+    }
+   ]
+  },
+  {
+   "id": "R22-S3",
+   "type": "matching_sentence_endings",
+   "instructions": "Complete each sentence with the correct ending, A–G, below.",
+   "options": [
+    {
+     "key": "A",
+     "text": "because it supports bacteria that provide nitrogen."
+    },
+    {
+     "key": "B",
+     "text": "because water could otherwise cause landslides."
+    },
+    {
+     "key": "C",
+     "text": "because they eat harmful insects."
+    },
+    {
+     "key": "D",
+     "text": "because there are too few workers to maintain them."
+    },
+    {
+     "key": "E",
+     "text": "because tourists damage the walls."
+    },
+    {
+     "key": "F",
+     "text": "because they slow rainwater during storms."
+    },
+    {
+     "key": "G",
+     "text": "because modern rice grows faster."
+    }
+   ],
+   "questions": [
+    {
+     "n": 10,
+     "prompt": "Standing water helps rice plants",
+     "answer": [
+      "A"
+     ],
+     "evidence": "supports bacteria that make nitrogen available to the crop"
+    },
+    {
+     "n": 11,
+     "prompt": "The terrace floor must stop water entering the slope below",
+     "answer": [
+      "B"
+     ],
+     "evidence": "where it could cause landslides"
+    },
+    {
+     "n": 12,
+     "prompt": "Ducks are useful in the fields",
+     "answer": [
+      "C"
+     ],
+     "evidence": "eating insects that would otherwise damage the crop"
+    },
+    {
+     "n": 13,
+     "prompt": "Terraces reduce the risk of flooding",
+     "answer": [
+      "F"
+     ],
+     "evidence": "slowing the flow of rainwater during heavy storms"
+    },
+    {
+     "n": 14,
+     "prompt": "Many terraces are now being damaged",
+     "answer": [
+      "D"
+     ],
+     "evidence": "there are not enough hands to carry out the constant maintenance that terraces require"
+    }
+   ]
+  }
+ ]
+}

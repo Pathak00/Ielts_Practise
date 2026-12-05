@@ -1,0 +1,178 @@
+{
+ "id": "R12",
+ "title": "Lakes That Burst Their Banks",
+ "topic": "natural hazards",
+ "paragraphs": [
+  {
+   "label": "A",
+   "text": "In August 1985, a wall of ice broke away from a glacier above the Dig Tsho lake in the Khumbu region of Nepal and fell into the water. The resulting wave overtopped the natural dam of rock and debris that held the lake in place, and within hours the dam had collapsed. A flood of water, mud and boulders rushed down the valley, destroying a nearly completed hydroelectric plant, fourteen bridges and around thirty houses. Remarkably, few people were killed, because the flood occurred on the day of a local festival when many residents were away from the river. The event brought international attention to a hazard that scientists call a glacial lake outburst flood, or GLOF."
+  },
+  {
+   "label": "B",
+   "text": "Glacial lakes form when glaciers retreat. As the ice melts, it leaves behind a hollow in the valley floor, often blocked at its lower end by a ridge of loose rock and sediment known as a moraine, which the glacier pushed in front of it when it was larger. Meltwater collects behind this natural barrier, and the lake can grow steadily as the glacier continues to shrink. Because moraines are made of unconsolidated material rather than solid rock, they are inherently unstable, and they can fail suddenly if the pressure of the water becomes too great or if they are eroded from within."
+  },
+  {
+   "label": "C",
+   "text": "Outburst floods are usually triggered by an external event. The most common is a mass of ice or rock falling into the lake, creating a wave that overtops and erodes the dam. Earthquakes can also weaken moraines, and heavy rainfall may raise the water level beyond what the dam can hold. In some cases, the ice buried within the moraine slowly melts, creating hidden channels through which water begins to seep, gradually widening until the structure gives way. Once a breach begins, it tends to enlarge rapidly, and a lake that has taken decades to fill can empty in a few hours."
+  },
+  {
+   "label": "D",
+   "text": "The number and size of glacial lakes have increased considerably as global temperatures have risen. A study published in 2020 using satellite images found that the total volume of glacial lakes worldwide had grown by about fifty per cent between 1990 and 2018. In the Hindu Kush Himalaya, the mountain region stretching from Afghanistan to Myanmar, scientists have identified more than 200 lakes that they regard as potentially dangerous. The risk is not limited to Asia: outburst floods have also caused major damage in the Andes, the Alps and Alaska."
+  },
+  {
+   "label": "E",
+   "text": "What makes these floods particularly dangerous is their reach. Because the water carries enormous quantities of sediment and rock, it has far greater destructive power than an ordinary river flood, and it can travel many tens of kilometres downstream. In 2023, an outburst flood from South Lhonak Lake in the Indian state of Sikkim destroyed a large dam more than sixty kilometres away and killed dozens of people. As more roads, villages and hydropower plants are built in mountain valleys, the number of people and amount of property exposed to this hazard continues to grow."
+  },
+  {
+   "label": "F",
+   "text": "Engineers have developed several ways of reducing the danger. The most direct is to lower the level of the lake. At Tsho Rolpa, one of the largest glacial lakes in Nepal, a channel with a gate was completed in 2000 that lowered the water level by three metres. More recently, a project at Imja Tsho, near Mount Everest, used siphon pipes and an excavated outlet to reduce the level by three and a half metres. Such projects are difficult and expensive: they must be carried out at altitudes above 4,500 metres, where machinery cannot easily be transported and workers struggle with the thin air."
+  },
+  {
+   "label": "G",
+   "text": "Where engineering solutions are not possible, early warning systems can save lives. Sensors placed near the lake detect a sudden rise in water level or the movement of the dam, and send signals to sirens in villages downstream. At Tsho Rolpa, an early warning system installed in the late 1990s connects the lake to settlements along the valley. Experts emphasise, however, that technology alone is not enough. Local people must know what the sirens mean and where to go, so regular evacuation drills and community education are essential parts of any warning system."
+  },
+  {
+   "label": "H",
+   "text": "Ultimately, the long-term risk from glacial lakes depends on the future of the glaciers themselves. If global warming continues at its current pace, many Himalayan glaciers will lose a large proportion of their ice by the end of the century, and new lakes will form while existing ones expand. Reducing that risk therefore requires not only local engineering and planning but also global action on greenhouse gas emissions. Mountain communities that have contributed almost nothing to climate change are among those facing its most immediate dangers."
+  }
+ ],
+ "questionSets": [
+  {
+   "id": "R12-S1",
+   "type": "matching_information",
+   "instructions": "The passage has 8 paragraphs, A–H. Which paragraph contains the following information? Write the correct letter, A–H. You may use any letter more than once.",
+   "questions": [
+    {
+     "n": 1,
+     "prompt": "a description of how a glacial lake is created",
+     "answer": [
+      "B"
+     ],
+     "evidence": "Glacial lakes form when glaciers retreat."
+    },
+    {
+     "n": 2,
+     "prompt": "an explanation of why the number of deaths in one flood was low",
+     "answer": [
+      "A"
+     ],
+     "evidence": "because the flood occurred on the day of a local festival when many residents were away from the river"
+    },
+    {
+     "n": 3,
+     "prompt": "a reference to the practical difficulties of working at high altitude",
+     "answer": [
+      "F"
+     ],
+     "evidence": "where machinery cannot easily be transported and workers struggle with the thin air"
+    },
+    {
+     "n": 4,
+     "prompt": "a claim that people living in the mountains bear little responsibility for the problem",
+     "answer": [
+      "H"
+     ],
+     "evidence": "Mountain communities that have contributed almost nothing to climate change"
+    },
+    {
+     "n": 5,
+     "prompt": "a statement that the danger extends far from the lake itself",
+     "answer": [
+      "E"
+     ],
+     "evidence": "it can travel many tens of kilometres downstream"
+    }
+   ]
+  },
+  {
+   "id": "R12-S2",
+   "type": "sentence_completion",
+   "wordLimit": "NO MORE THAN THREE WORDS",
+   "instructions": "Complete the sentences below. Choose NO MORE THAN THREE WORDS from the passage for each answer.",
+   "questions": [
+    {
+     "n": 6,
+     "prompt": "The barrier at the lower end of a glacial lake is called a ________.",
+     "answer": [
+      "moraine"
+     ],
+     "evidence": "a ridge of loose rock and sediment known as a moraine"
+    },
+    {
+     "n": 7,
+     "prompt": "Hidden channels may form inside the dam when buried ________ melts.",
+     "answer": [
+      "ice"
+     ],
+     "evidence": "the ice buried within the moraine slowly melts"
+    },
+    {
+     "n": 8,
+     "prompt": "Between 1990 and 2018, the total volume of glacial lakes rose by around ________.",
+     "answer": [
+      "fifty per cent",
+      "50 per cent",
+      "50%"
+     ],
+     "evidence": "had grown by about fifty per cent between 1990 and 2018"
+    },
+    {
+     "n": 9,
+     "prompt": "At Imja Tsho, engineers used ________ and a new outlet to lower the water.",
+     "answer": [
+      "siphon pipes"
+     ],
+     "evidence": "used siphon pipes and an excavated outlet to reduce the level by three and a half metres"
+    }
+   ]
+  },
+  {
+   "id": "R12-S3",
+   "type": "tfng",
+   "instructions": "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+   "questions": [
+    {
+     "n": 10,
+     "prompt": "The 1985 flood at Dig Tsho destroyed a hydroelectric plant that was already producing electricity.",
+     "answer": [
+      "FALSE"
+     ],
+     "evidence": "destroying a nearly completed hydroelectric plant"
+    },
+    {
+     "n": 11,
+     "prompt": "A lake that has filled over many years may drain in a very short time.",
+     "answer": [
+      "TRUE"
+     ],
+     "evidence": "a lake that has taken decades to fill can empty in a few hours"
+    },
+    {
+     "n": 12,
+     "prompt": "More than 200 potentially dangerous lakes have been identified in Nepal alone.",
+     "answer": [
+      "FALSE"
+     ],
+     "evidence": "In the Hindu Kush Himalaya, the mountain region stretching from Afghanistan to Myanmar, scientists have identified more than 200 lakes",
+     "explanation": "The 200 lakes are across the whole Hindu Kush Himalaya, not Nepal alone."
+    },
+    {
+     "n": 13,
+     "prompt": "The Tsho Rolpa channel cost more than any other engineering project in Nepal.",
+     "answer": [
+      "NOT GIVEN"
+     ],
+     "evidence": "a channel with a gate was completed in 2000 that lowered the water level by three metres"
+    },
+    {
+     "n": 14,
+     "prompt": "Experts believe that early warning sensors are sufficient to protect communities.",
+     "answer": [
+      "FALSE"
+     ],
+     "evidence": "Experts emphasise, however, that technology alone is not enough."
+    }
+   ]
+  }
+ ]
+}

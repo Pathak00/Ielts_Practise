@@ -1,0 +1,351 @@
+[
+ {
+  "id": "V-ENVI-01",
+  "word": "carbon emissions",
+  "meaning": "carbon dioxide released into the atmosphere",
+  "collocations": [
+   "cut carbon emissions",
+   "reduce emissions",
+   "emission targets"
+  ],
+  "example": "Countries agreed to cut carbon emissions by half by 2030.",
+  "topic": "environment"
+ },
+ {
+  "id": "V-ENVI-02",
+  "word": "renewable energy",
+  "meaning": "energy from sources that are naturally replaced, e.g. sun, wind, water",
+  "collocations": [
+   "invest in renewable energy",
+   "renewable sources"
+  ],
+  "example": "Nepal has huge potential for renewable energy from hydropower.",
+  "topic": "environment"
+ },
+ {
+  "id": "V-ENVI-03",
+  "word": "fossil fuels",
+  "meaning": "fuels such as coal, oil and gas formed from ancient organisms",
+  "collocations": [
+   "dependence on fossil fuels",
+   "burn fossil fuels",
+   "phase out fossil fuels"
+  ],
+  "example": "Burning fossil fuels is the main cause of global warming.",
+  "topic": "environment"
+ },
+ {
+  "id": "V-ENVI-04",
+  "word": "deforestation",
+  "meaning": "the large-scale cutting down of forests",
+  "collocations": [
+   "halt deforestation",
+   "widespread deforestation"
+  ],
+  "example": "Deforestation in the hills increases the risk of landslides.",
+  "topic": "environment"
+ },
+ {
+  "id": "V-ENVI-05",
+  "word": "biodiversity",
+  "meaning": "the variety of plant and animal life in an area",
+  "collocations": [
+   "loss of biodiversity",
+   "protect biodiversity"
+  ],
+  "example": "Coral reefs are among the richest areas of biodiversity on the planet.",
+  "topic": "environment"
+ },
+ {
+  "id": "V-ENVI-06",
+  "word": "endangered species",
+  "meaning": "animals or plants at risk of extinction",
+  "collocations": [
+   "protect endangered species",
+   "critically endangered"
+  ],
+  "example": "The snow leopard is an endangered species found in the Himalayas.",
+  "topic": "environment"
+ },
+ {
+  "id": "V-ENVI-07",
+  "word": "sustainable",
+  "meaning": "able to continue without damaging the environment",
+  "collocations": [
+   "sustainable development",
+   "environmentally sustainable"
+  ],
+  "example": "Sustainable farming methods preserve soil fertility for future generations.",
+  "topic": "environment"
+ },
+ {
+  "id": "V-ENVI-08",
+  "word": "carbon footprint",
+  "meaning": "the amount of carbon dioxide caused by a person's or organisation's activities",
+  "collocations": [
+   "reduce your carbon footprint"
+  ],
+  "example": "Eating less meat is one way to reduce your carbon footprint.",
+  "topic": "environment"
+ },
+ {
+  "id": "V-ENVI-09",
+  "word": "climate change",
+  "meaning": "long-term changes in global temperature and weather",
+  "collocations": [
+   "tackle climate change",
+   "the effects of climate change"
+  ],
+  "example": "Climate change is causing Himalayan glaciers to retreat.",
+  "topic": "environment"
+ },
+ {
+  "id": "V-ENVI-10",
+  "word": "greenhouse gases",
+  "meaning": "gases such as CO2 and methane that trap heat in the atmosphere",
+  "collocations": [
+   "emit greenhouse gases"
+  ],
+  "example": "Agriculture is a significant source of greenhouse gases, especially methane.",
+  "topic": "environment"
+ },
+ {
+  "id": "V-ENVI-11",
+  "word": "pollutant",
+  "meaning": "a substance that pollutes",
+  "collocations": [
+   "air pollutants",
+   "harmful pollutants"
+  ],
+  "example": "Vehicles release pollutants that damage the lungs.",
+  "topic": "environment"
+ },
+ {
+  "id": "V-ENVI-12",
+  "word": "landfill",
+  "meaning": "a place where waste is buried in the ground",
+  "collocations": [
+   "send waste to landfill",
+   "landfill sites"
+  ],
+  "example": "Most household plastic still ends up in landfill.",
+  "topic": "environment"
+ },
+ {
+  "id": "V-ENVI-13",
+  "word": "recycle",
+  "meaning": "to process used materials so they can be used again",
+  "collocations": [
+   "recycle waste",
+   "recycling schemes"
+  ],
+  "example": "The city provides separate bins to help residents recycle glass and paper.",
+  "topic": "environment"
+ },
+ {
+  "id": "V-ENVI-14",
+  "word": "conservation",
+  "meaning": "the protection of nature",
+  "collocations": [
+   "wildlife conservation",
+   "conservation efforts"
+  ],
+  "example": "Conservation efforts have helped the rhino population in Chitwan to recover.",
+  "topic": "environment"
+ },
+ {
+  "id": "V-ENVI-15",
+  "word": "habitat",
+  "meaning": "the natural home of an animal or plant",
+  "collocations": [
+   "destroy natural habitats",
+   "habitat loss"
+  ],
+  "example": "Habitat loss is the greatest threat to many species.",
+  "topic": "environment"
+ },
+ {
+  "id": "V-ENVI-16",
+  "word": "extinction",
+  "meaning": "the dying out of a species",
+  "collocations": [
+   "face extinction",
+   "on the brink of extinction"
+  ],
+  "example": "Several species of frog are on the brink of extinction.",
+  "topic": "environment"
+ },
+ {
+  "id": "V-ENVI-17",
+  "word": "ecosystem",
+  "meaning": "all the living things in an area and how they interact",
+  "collocations": [
+   "fragile ecosystems",
+   "disrupt an ecosystem"
+  ],
+  "example": "Introducing a new species can disrupt an entire ecosystem.",
+  "topic": "environment"
+ },
+ {
+  "id": "V-ENVI-18",
+  "word": "drought",
+  "meaning": "a long period without rain",
+  "collocations": [
+   "severe drought",
+   "prolonged drought"
+  ],
+  "example": "Prolonged drought has destroyed crops across the region.",
+  "topic": "environment"
+ },
+ {
+  "id": "V-ENVI-19",
+  "word": "emission standards",
+  "meaning": "legal limits on pollution released by vehicles or factories",
+  "collocations": [
+   "strict emission standards",
+   "tighten emission standards"
+  ],
+  "example": "Stricter emission standards forced manufacturers to produce cleaner cars.",
+  "topic": "environment"
+ },
+ {
+  "id": "V-ENVI-20",
+  "word": "single-use plastic",
+  "meaning": "plastic designed to be used once and thrown away",
+  "collocations": [
+   "ban single-use plastics"
+  ],
+  "example": "Several countries have banned single-use plastic bags.",
+  "topic": "environment"
+ },
+ {
+  "id": "V-ENVI-21",
+  "word": "eco-friendly",
+  "meaning": "not harmful to the environment",
+  "collocations": [
+   "eco-friendly products",
+   "eco-friendly packaging"
+  ],
+  "example": "Consumers are increasingly willing to pay more for eco-friendly products.",
+  "topic": "environment"
+ },
+ {
+  "id": "V-ENVI-22",
+  "word": "irreversible",
+  "meaning": "impossible to change back",
+  "collocations": [
+   "irreversible damage",
+   "irreversible consequences"
+  ],
+  "example": "Scientists warn that some damage to the climate may be irreversible.",
+  "topic": "environment"
+ },
+ {
+  "id": "V-ENVI-23",
+  "word": "mitigate",
+  "meaning": "to make something less severe",
+  "collocations": [
+   "mitigate the effects of",
+   "mitigation measures"
+  ],
+  "example": "Planting trees can help to mitigate flooding.",
+  "topic": "environment"
+ },
+ {
+  "id": "V-ENVI-24",
+  "word": "depletion",
+  "meaning": "the reduction of a resource",
+  "collocations": [
+   "ozone depletion",
+   "depletion of natural resources"
+  ],
+  "example": "The depletion of groundwater is a serious problem in many cities.",
+  "topic": "environment"
+ },
+ {
+  "id": "V-ENVI-25",
+  "word": "contaminate",
+  "meaning": "to make something impure or poisonous",
+  "collocations": [
+   "contaminated water",
+   "contaminate the soil"
+  ],
+  "example": "Factory waste has contaminated the river.",
+  "topic": "environment"
+ },
+ {
+  "id": "V-ENVI-26",
+  "word": "carbon tax",
+  "meaning": "a tax on the burning of fossil fuels",
+  "collocations": [
+   "introduce a carbon tax"
+  ],
+  "example": "A carbon tax would encourage businesses to cut emissions.",
+  "topic": "environment"
+ },
+ {
+  "id": "V-ENVI-27",
+  "word": "global warming",
+  "meaning": "the rise in the Earth's average temperature",
+  "collocations": [
+   "combat global warming",
+   "contribute to global warming"
+  ],
+  "example": "Global warming is causing sea levels to rise.",
+  "topic": "environment"
+ },
+ {
+  "id": "V-ENVI-28",
+  "word": "natural resources",
+  "meaning": "materials such as water, minerals and forests that exist in nature",
+  "collocations": [
+   "exploit natural resources",
+   "scarce natural resources"
+  ],
+  "example": "Over-exploitation of natural resources threatens future generations.",
+  "topic": "environment"
+ },
+ {
+  "id": "V-ENVI-29",
+  "word": "environmentally conscious",
+  "meaning": "aware of and concerned about the environment",
+  "collocations": [
+   "environmentally conscious consumers"
+  ],
+  "example": "Younger consumers tend to be more environmentally conscious.",
+  "topic": "environment"
+ },
+ {
+  "id": "V-ENVI-30",
+  "word": "wildlife",
+  "meaning": "wild animals and plants",
+  "collocations": [
+   "protect wildlife",
+   "wildlife reserves"
+  ],
+  "example": "Tourists visit the national park to see its wildlife.",
+  "topic": "environment"
+ },
+ {
+  "id": "V-ENVI-31",
+  "word": "air quality",
+  "meaning": "how clean or polluted the air is",
+  "collocations": [
+   "poor air quality",
+   "monitor air quality"
+  ],
+  "example": "Air quality in Kathmandu often becomes hazardous in winter.",
+  "topic": "environment"
+ },
+ {
+  "id": "V-ENVI-32",
+  "word": "offset",
+  "meaning": "to balance one effect with an opposite one",
+  "collocations": [
+   "offset carbon emissions",
+   "carbon offsetting"
+  ],
+  "example": "Some airlines let passengers pay to offset the emissions from their flights.",
+  "topic": "environment"
+ }
+]

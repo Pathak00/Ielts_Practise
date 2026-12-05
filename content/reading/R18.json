@@ -1,0 +1,182 @@
+{
+ "id": "R18",
+ "title": "From Tokens to Texts: The Birth of Writing",
+ "topic": "archaeology",
+ "paragraphs": [
+  {
+   "label": "A",
+   "text": "Writing is often described as one of humanity's greatest inventions, and its appearance is commonly used to mark the boundary between prehistory and history. Yet unlike many other inventions, writing was not created by a single individual or at a single moment. It appears to have been invented independently at least three times, in Mesopotamia, in China and in Mesoamerica, and possibly also in Egypt. Its earliest form, which emerged in southern Mesopotamia, in what is now Iraq, around 3200 BCE, was developed not to record stories or religious beliefs but to keep track of goods. Understanding how this happened requires us to look back far beyond the first written documents, to a time when people had already begun to store food and trade it with their neighbours."
+  },
+  {
+   "label": "B",
+   "text": "The origins of Mesopotamian writing have been traced back thousands of years before the first texts by the archaeologist Denise Schmandt-Besserat. In the 1970s, she noticed that many sites across the Middle East contained small clay objects of various shapes, such as cones, spheres, discs and cylinders, which earlier archaeologists had dismissed as toys or ornaments. Schmandt-Besserat proposed that these tokens were in fact counters, each representing a particular quantity of a commodity: a cone might stand for a small measure of grain, while a cylinder represented an animal. The earliest tokens date from around 7500 BCE, shortly after the beginnings of agriculture, when people first needed to manage stored surpluses."
+  },
+  {
+   "label": "C",
+   "text": "According to Schmandt-Besserat's theory, the next step came when tokens were sealed inside hollow clay balls, known as envelopes, to record agreements between traders. Because the tokens could not be seen once the envelope was closed, people began pressing them into the soft surface of the envelope before sealing it, so that the contents could be checked without breaking it. Eventually, it was realised that the impressions on the surface made the tokens inside unnecessary. Flat clay tablets bearing signs replaced the envelopes, and the signs themselves came to be drawn with a pointed tool rather than impressed. Not all scholars accept every detail of this sequence, but it is widely agreed that early writing grew out of accounting."
+  },
+  {
+   "label": "D",
+   "text": "The first tablets from the city of Uruk contain lists of goods, rations and workers, recorded using signs for numbers and for objects. They contain no verbs and no grammar; they are records rather than sentences. Over the following centuries, the signs became increasingly simplified and were made by pressing the end of a cut reed into clay, producing the wedge-shaped marks that give the script its modern name, cuneiform, from the Latin word for wedge. A crucial development was the use of signs to represent sounds rather than things. This 'rebus principle' allowed scribes to write personal names and, eventually, to record spoken language in full."
+  },
+  {
+   "label": "E",
+   "text": "Chinese writing has a quite different history. The earliest substantial texts are inscriptions on so-called oracle bones, dating from around 1200 BCE during the Shang dynasty. Kings and their advisers asked questions about the future, about harvests, weather, warfare or illness, and the questions were carved onto turtle shells or the shoulder bones of cattle. The bones were then heated until they cracked, and the pattern of cracks was interpreted as an answer. The script on these bones is already highly developed, which suggests that writing in China had a longer history, possibly on materials such as bamboo that have not survived."
+  },
+  {
+   "label": "F",
+   "text": "In Mesoamerica, writing developed later still. The Maya script, used from around 300 BCE, combined signs representing whole words with signs for syllables, and it was used to record dates, royal histories and astronomical observations on stone monuments, pottery and folding books made from bark. For centuries, the script could not be read. A major breakthrough came in the 1950s, when the Russian scholar Yuri Knorozov argued that many Maya signs represented syllables. His ideas were initially rejected by leading Western experts, but they were eventually accepted, and today most Maya texts can be read."
+  },
+  {
+   "label": "G",
+   "text": "Writing transformed the societies that adopted it. It allowed rulers to collect taxes, issue laws and administer large territories, and it allowed knowledge to be stored and passed on across generations without relying on human memory. Yet for most of history, literacy was restricted to a small group of specialists. In Mesopotamia, scribes trained for many years in schools known as 'tablet houses', learning hundreds of signs. It was only with the development of alphabets, which use a small number of signs to represent individual sounds, that reading and writing gradually became accessible to a much larger proportion of the population."
+  }
+ ],
+ "questionSets": [
+  {
+   "id": "R18-S1",
+   "type": "matching_features",
+   "instructions": "Look at the following statements (Questions 1–5) and the list of writing systems below. Match each statement with the correct writing system, A, B or C. You may use any letter more than once.",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mesopotamian cuneiform"
+    },
+    {
+     "key": "B",
+     "text": "Chinese writing"
+    },
+    {
+     "key": "C",
+     "text": "Maya writing"
+    }
+   ],
+   "questions": [
+    {
+     "n": 1,
+     "prompt": "Its oldest known examples were used to seek information about future events.",
+     "answer": [
+      "B"
+     ],
+     "evidence": "Kings and their advisers asked questions about the future"
+    },
+    {
+     "n": 2,
+     "prompt": "It was deciphered after an idea at first rejected by experts.",
+     "answer": [
+      "C"
+     ],
+     "evidence": "His ideas were initially rejected by leading Western experts"
+    },
+    {
+     "n": 3,
+     "prompt": "Its name comes from the shape of its marks.",
+     "answer": [
+      "A"
+     ],
+     "evidence": "producing the wedge-shaped marks that give the script its modern name, cuneiform"
+    },
+    {
+     "n": 4,
+     "prompt": "Its early texts contained no verbs.",
+     "answer": [
+      "A"
+     ],
+     "evidence": "They contain no verbs and no grammar"
+    },
+    {
+     "n": 5,
+     "prompt": "It may have existed earlier on materials that have since decayed.",
+     "answer": [
+      "B"
+     ],
+     "evidence": "possibly on materials such as bamboo that have not survived"
+    }
+   ]
+  },
+  {
+   "id": "R18-S2",
+   "type": "sentence_completion",
+   "wordLimit": "NO MORE THAN TWO WORDS",
+   "instructions": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+   "questions": [
+    {
+     "n": 6,
+     "prompt": "Before Schmandt-Besserat's work, clay tokens were thought to be toys or ________.",
+     "answer": [
+      "ornaments"
+     ],
+     "evidence": "which earlier archaeologists had dismissed as toys or ornaments"
+    },
+    {
+     "n": 7,
+     "prompt": "The first tokens appeared soon after the start of ________.",
+     "answer": [
+      "agriculture"
+     ],
+     "evidence": "shortly after the beginnings of agriculture"
+    },
+    {
+     "n": 8,
+     "prompt": "Hollow clay balls containing tokens are called ________.",
+     "answer": [
+      "envelopes"
+     ],
+     "evidence": "known as envelopes"
+    },
+    {
+     "n": 9,
+     "prompt": "Using signs to represent sounds is known as the ________.",
+     "answer": [
+      "rebus principle"
+     ],
+     "evidence": "This 'rebus principle' allowed scribes to write personal names"
+    }
+   ]
+  },
+  {
+   "id": "R18-S3",
+   "type": "summary_completion",
+   "wordLimit": "NO MORE THAN TWO WORDS",
+   "instructions": "Complete the summary below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+   "summary": {
+    "title": "Writing and society",
+    "text": "Writing enabled rulers to collect {10}, make laws and govern large areas, and it meant that knowledge no longer depended on human {11}. However, only a small number of people could read and write. In Mesopotamia, scribes studied for years in so-called '{12}'. Literacy spread more widely only after the invention of {13}."
+   },
+   "questions": [
+    {
+     "n": 10,
+     "prompt": "Gap 10",
+     "answer": [
+      "taxes"
+     ],
+     "evidence": "It allowed rulers to collect taxes, issue laws and administer large territories"
+    },
+    {
+     "n": 11,
+     "prompt": "Gap 11",
+     "answer": [
+      "memory"
+     ],
+     "evidence": "without relying on human memory"
+    },
+    {
+     "n": 12,
+     "prompt": "Gap 12",
+     "answer": [
+      "tablet houses"
+     ],
+     "evidence": "scribes trained for many years in schools known as 'tablet houses'"
+    },
+    {
+     "n": 13,
+     "prompt": "Gap 13",
+     "answer": [
+      "alphabets"
+     ],
+     "evidence": "It was only with the development of alphabets"
+    }
+   ]
+  }
+ ]
+}

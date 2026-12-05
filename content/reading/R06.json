@@ -1,0 +1,301 @@
+{
+ "id": "R06",
+ "title": "Turning Seawater into Drinking Water",
+ "topic": "technology & environment",
+ "paragraphs": [
+  {
+   "label": "A",
+   "text": "Around ninety-seven per cent of the water on Earth is in the oceans, yet it is too salty to drink or to use for irrigation. For centuries, sailors dreamed of a simple way to remove the salt, and small-scale distillation was used on ships from at least the sixteenth century. Today, desalination is a major industry. More than 20,000 plants operate in over 150 countries, producing water for around 300 million people. In some countries in the Middle East, desalinated water now supplies the majority of household needs, and the technology is spreading rapidly to dry regions of Australia, North Africa and the western United States. Population growth, the expansion of cities and changing rainfall patterns have all increased demand, and governments that once regarded desalination as a last resort now see it as a way of securing supplies that do not depend on the weather. Unlike a reservoir, a desalination plant can keep producing water during even the longest drought."
+  },
+  {
+   "label": "B",
+   "text": "The oldest large-scale method, thermal desalination, imitates the natural water cycle. Seawater is heated until it evaporates, leaving the salt behind, and the steam is then cooled so that it condenses as fresh water. Modern thermal plants use a technique called multi-stage flash distillation, in which heated seawater passes through a series of chambers kept at progressively lower pressures. Because water boils at a lower temperature when the pressure is reduced, part of it 'flashes' into steam in each chamber. Thermal plants are reliable, but they consume huge amounts of energy, which is why they are mainly found in oil-rich states where fuel is cheap."
+  },
+  {
+   "label": "C",
+   "text": "Since the 1980s, a membrane technology known as reverse osmosis has become dominant, and it now accounts for roughly seventy per cent of global capacity. The process begins at the intake, where seawater is drawn through screens that keep out fish and floating debris. The water is then pre-treated: chemicals are added to make small particles clump together, and the water passes through sand filters that remove them. Without this stage, the delicate membranes further along the system would quickly become clogged. Next, high-pressure pumps force the water against semi-permeable membranes, which allow water molecules through but block dissolved salts. The fresh water that emerges is finally treated with minerals such as calcium, because completely pure water tastes flat and can corrode pipes."
+  },
+  {
+   "label": "D",
+   "text": "The great advantage of reverse osmosis is its efficiency. A modern plant uses around three to four kilowatt-hours of electricity to produce one cubic metre of fresh water, less than a quarter of the energy required by early membrane plants. Much of this improvement comes from devices called energy recovery units, which capture the pressure of the salty waste stream and use it to help pressurise the incoming seawater. Engineers have also developed membranes that are more resistant to damage and can operate for seven years or more before they need replacing. Larger plants have also helped to reduce costs, since many expenses, such as building the intake and outfall pipes, do not rise in proportion to output. The largest plants in the world can now produce more than a million cubic metres of water every day, enough for several million people."
+  },
+  {
+   "label": "E",
+   "text": "Even so, desalinated water remains expensive compared with water taken from rivers or underground sources. Building a large plant can cost more than a billion dollars, and electricity typically represents between a third and a half of operating costs. Critics argue that in many places, repairing leaking pipes or recycling wastewater would provide new supplies more cheaply. In some cities, as much as forty per cent of treated water is lost through leaks before it reaches consumers."
+  },
+  {
+   "label": "F",
+   "text": "The environmental effects of desalination are also a concern. For every litre of fresh water produced, a typical plant generates about one and a half litres of brine, a highly concentrated salt solution that also contains the chemicals used in pre-treatment. When this brine is released into the sea, it is denser than ordinary seawater and tends to sink, forming a layer on the seabed that can harm organisms such as seagrass and shellfish. Careful design can reduce the damage: discharge pipes fitted with diffusers spread the brine over a wide area so that it mixes quickly with the surrounding water."
+  },
+  {
+   "label": "G",
+   "text": "Researchers are now trying to make desalination cleaner and cheaper. Several plants in Australia and Saudi Arabia are powered partly by solar or wind energy, which reduces their carbon emissions. Others are experimenting with extracting valuable minerals, such as magnesium and lithium, from the brine, turning a waste product into a source of income. Whether desalination becomes a sustainable answer to water shortages may depend less on the technology itself than on how carefully plants are located, powered and regulated."
+  }
+ ],
+ "questionSets": [
+  {
+   "id": "R06-S1",
+   "type": "diagram_label",
+   "wordLimit": "ONE WORD ONLY",
+   "instructions": "Label the diagram below. Choose ONE WORD ONLY from the passage for each answer.",
+   "diagram": {
+    "title": "Reverse osmosis desalination",
+    "nodes": [
+     {
+      "x": 0,
+      "y": 5,
+      "label": "Intake: {1} keep out fish and debris"
+     },
+     {
+      "x": 50,
+      "y": 5,
+      "label": "Pre-treatment: chemicals and sand {2}"
+     },
+     {
+      "x": 100,
+      "y": 5,
+      "label": "High-pressure {3}"
+     },
+     {
+      "x": 100,
+      "y": 80,
+      "label": "Semi-permeable {4} block salts"
+     },
+     {
+      "x": 50,
+      "y": 80,
+      "label": "{5} added (e.g. calcium)"
+     },
+     {
+      "x": 0,
+      "y": 80,
+      "label": "Fresh water to consumers"
+     }
+    ],
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ]
+    ]
+   },
+   "questions": [
+    {
+     "n": 1,
+     "prompt": "Label 1",
+     "answer": [
+      "screens"
+     ],
+     "evidence": "seawater is drawn through screens that keep out fish and floating debris"
+    },
+    {
+     "n": 2,
+     "prompt": "Label 2",
+     "answer": [
+      "filters"
+     ],
+     "evidence": "the water passes through sand filters that remove them"
+    },
+    {
+     "n": 3,
+     "prompt": "Label 3",
+     "answer": [
+      "pumps"
+     ],
+     "evidence": "Next, high-pressure pumps force the water against semi-permeable membranes"
+    },
+    {
+     "n": 4,
+     "prompt": "Label 4",
+     "answer": [
+      "membranes"
+     ],
+     "evidence": "which allow water molecules through but block dissolved salts"
+    },
+    {
+     "n": 5,
+     "prompt": "Label 5",
+     "answer": [
+      "minerals"
+     ],
+     "evidence": "The fresh water that emerges is finally treated with minerals such as calcium"
+    }
+   ]
+  },
+  {
+   "id": "R06-S2",
+   "type": "tfng",
+   "instructions": "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+   "questions": [
+    {
+     "n": 6,
+     "prompt": "Desalination was used on ships before the seventeenth century.",
+     "answer": [
+      "TRUE"
+     ],
+     "evidence": "small-scale distillation was used on ships from at least the sixteenth century"
+    },
+    {
+     "n": 7,
+     "prompt": "Thermal desalination plants are mostly located in countries where fuel is inexpensive.",
+     "answer": [
+      "TRUE"
+     ],
+     "evidence": "they are mainly found in oil-rich states where fuel is cheap"
+    },
+    {
+     "n": 8,
+     "prompt": "Reverse osmosis membranes must usually be replaced every two years.",
+     "answer": [
+      "FALSE"
+     ],
+     "evidence": "can operate for seven years or more before they need replacing"
+    },
+    {
+     "n": 9,
+     "prompt": "Most of the cost of running a desalination plant is spent on staff salaries.",
+     "answer": [
+      "NOT GIVEN"
+     ],
+     "evidence": "electricity typically represents between a third and a half of operating costs",
+     "explanation": "Electricity is a third to a half; staff costs are never mentioned."
+    },
+    {
+     "n": 10,
+     "prompt": "Brine released from desalination plants usually floats on the surface of the sea.",
+     "answer": [
+      "FALSE"
+     ],
+     "evidence": "it is denser than ordinary seawater and tends to sink"
+    }
+   ]
+  },
+  {
+   "id": "R06-S3",
+   "type": "mcq_single",
+   "instructions": "Choose the correct letter, A, B, C or D.",
+   "questions": [
+    {
+     "n": 11,
+     "prompt": "Multi-stage flash distillation works because",
+     "answer": [
+      "A"
+     ],
+     "evidence": "Because water boils at a lower temperature when the pressure is reduced, part of it 'flashes' into steam in each chamber.",
+     "options": [
+      {
+       "key": "A",
+       "text": "water boils more easily at lower pressure."
+      },
+      {
+       "key": "B",
+       "text": "salt is removed by membranes in each chamber."
+      },
+      {
+       "key": "C",
+       "text": "the water is cooled between each chamber."
+      },
+      {
+       "key": "D",
+       "text": "chemicals make the salt sink to the bottom."
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "prompt": "Energy recovery units improve efficiency because",
+     "answer": [
+      "B"
+     ],
+     "evidence": "which capture the pressure of the salty waste stream and use it to help pressurise the incoming seawater",
+     "options": [
+      {
+       "key": "A",
+       "text": "they are smaller than early membranes."
+      },
+      {
+       "key": "B",
+       "text": "they reuse pressure from the waste stream."
+      },
+      {
+       "key": "C",
+       "text": "they generate electricity from solar power."
+      },
+      {
+       "key": "D",
+       "text": "they remove chemicals from the brine."
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "prompt": "Critics of desalination point out that",
+     "answer": [
+      "B"
+     ],
+     "evidence": "repairing leaking pipes or recycling wastewater would provide new supplies more cheaply",
+     "options": [
+      {
+       "key": "A",
+       "text": "desalination produces water of poor quality."
+      },
+      {
+       "key": "B",
+       "text": "other ways of increasing supply may cost less."
+      },
+      {
+       "key": "C",
+       "text": "desalination plants are too difficult to build."
+      },
+      {
+       "key": "D",
+       "text": "leaking pipes are caused by desalinated water."
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "prompt": "What is the writer's conclusion in the final paragraph?",
+     "answer": [
+      "C"
+     ],
+     "evidence": "may depend less on the technology itself than on how carefully plants are located, powered and regulated",
+     "options": [
+      {
+       "key": "A",
+       "text": "Desalination will soon replace all other water sources."
+      },
+      {
+       "key": "B",
+       "text": "The future of desalination depends mainly on new membranes."
+      },
+      {
+       "key": "C",
+       "text": "Decisions about location, energy and rules will be crucial."
+      },
+      {
+       "key": "D",
+       "text": "Brine should no longer be released into the sea."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,411 @@
+[
+ {
+  "id": "V-LINK-01",
+  "word": "furthermore",
+  "meaning": "in addition (formal)",
+  "collocations": [
+   "Furthermore,"
+  ],
+  "example": "Furthermore, public transport reduces air pollution.",
+  "topic": "linking"
+ },
+ {
+  "id": "V-LINK-02",
+  "word": "moreover",
+  "meaning": "in addition, used to add a stronger point",
+  "collocations": [
+   "Moreover,"
+  ],
+  "example": "Moreover, renewable energy creates local jobs.",
+  "topic": "linking"
+ },
+ {
+  "id": "V-LINK-03",
+  "word": "in addition to",
+  "meaning": "as well as",
+  "collocations": [
+   "in addition to + noun/-ing"
+  ],
+  "example": "In addition to lowering costs, automation improves safety.",
+  "topic": "linking"
+ },
+ {
+  "id": "V-LINK-04",
+  "word": "not only ... but also",
+  "meaning": "used to add two related points",
+  "collocations": [
+   "not only X but also Y"
+  ],
+  "example": "Exercise not only improves fitness but also reduces stress.",
+  "topic": "linking"
+ },
+ {
+  "id": "V-LINK-05",
+  "word": "however",
+  "meaning": "used to introduce a contrast",
+  "collocations": [
+   "However,",
+   ", however,"
+  ],
+  "example": "However, this view overlooks the cost to taxpayers.",
+  "topic": "linking"
+ },
+ {
+  "id": "V-LINK-06",
+  "word": "nevertheless",
+  "meaning": "despite what has just been said",
+  "collocations": [
+   "Nevertheless,"
+  ],
+  "example": "The plan is expensive. Nevertheless, it is worth pursuing.",
+  "topic": "linking"
+ },
+ {
+  "id": "V-LINK-07",
+  "word": "although",
+  "meaning": "despite the fact that",
+  "collocations": [
+   "Although X, Y"
+  ],
+  "example": "Although tourism brings income, it can damage fragile environments.",
+  "topic": "linking"
+ },
+ {
+  "id": "V-LINK-08",
+  "word": "despite",
+  "meaning": "without being affected by (+ noun/-ing)",
+  "collocations": [
+   "despite + noun",
+   "despite the fact that"
+  ],
+  "example": "Despite rising wages, many families struggle to afford housing.",
+  "topic": "linking"
+ },
+ {
+  "id": "V-LINK-09",
+  "word": "whereas",
+  "meaning": "in contrast to the fact that",
+  "collocations": [
+   "X, whereas Y"
+  ],
+  "example": "Some prefer cities, whereas others value the quiet of rural life.",
+  "topic": "linking"
+ },
+ {
+  "id": "V-LINK-10",
+  "word": "on the other hand",
+  "meaning": "used to give the opposite point",
+  "collocations": [
+   "On the other hand,"
+  ],
+  "example": "On the other hand, working from home can be isolating.",
+  "topic": "linking"
+ },
+ {
+  "id": "V-LINK-11",
+  "word": "that said",
+  "meaning": "despite this",
+  "collocations": [
+   "That said,"
+  ],
+  "example": "That said, the policy does have some benefits.",
+  "topic": "linking"
+ },
+ {
+  "id": "V-LINK-12",
+  "word": "admittedly",
+  "meaning": "used to concede a point",
+  "collocations": [
+   "Admittedly,"
+  ],
+  "example": "Admittedly, online courses are cheaper than traditional ones.",
+  "topic": "linking"
+ },
+ {
+  "id": "V-LINK-13",
+  "word": "consequently",
+  "meaning": "as a result",
+  "collocations": [
+   "Consequently,"
+  ],
+  "example": "Consequently, many rural schools have closed.",
+  "topic": "linking"
+ },
+ {
+  "id": "V-LINK-14",
+  "word": "as a result of",
+  "meaning": "because of",
+  "collocations": [
+   "as a result of + noun"
+  ],
+  "example": "As a result of rising fuel prices, more people cycle to work.",
+  "topic": "linking"
+ },
+ {
+  "id": "V-LINK-15",
+  "word": "therefore",
+  "meaning": "for that reason",
+  "collocations": [
+   "therefore,",
+   "It is therefore"
+  ],
+  "example": "It is therefore essential that governments act now.",
+  "topic": "linking"
+ },
+ {
+  "id": "V-LINK-16",
+  "word": "thus",
+  "meaning": "in this way; as a result (formal)",
+  "collocations": [
+   "thus"
+  ],
+  "example": "Prices fell, thus making the product more affordable.",
+  "topic": "linking"
+ },
+ {
+  "id": "V-LINK-17",
+  "word": "lead to",
+  "meaning": "to cause",
+  "collocations": [
+   "lead to + noun",
+   "result in"
+  ],
+  "example": "Overcrowding can lead to the spread of disease.",
+  "topic": "linking"
+ },
+ {
+  "id": "V-LINK-18",
+  "word": "due to",
+  "meaning": "because of (+ noun)",
+  "collocations": [
+   "due to + noun",
+   "owing to"
+  ],
+  "example": "The delay was due to a shortage of materials.",
+  "topic": "linking"
+ },
+ {
+  "id": "V-LINK-19",
+  "word": "for instance",
+  "meaning": "for example",
+  "collocations": [
+   "For instance,"
+  ],
+  "example": "For instance, Singapore has strict littering laws.",
+  "topic": "linking"
+ },
+ {
+  "id": "V-LINK-20",
+  "word": "such as",
+  "meaning": "used to introduce examples",
+  "collocations": [
+   "such as + noun"
+  ],
+  "example": "Leafy greens such as lettuce grow well indoors.",
+  "topic": "linking"
+ },
+ {
+  "id": "V-LINK-21",
+  "word": "a case in point",
+  "meaning": "a relevant example",
+  "collocations": [
+   "X is a case in point"
+  ],
+  "example": "Kathmandu's traffic is a case in point.",
+  "topic": "linking"
+ },
+ {
+  "id": "V-LINK-22",
+  "word": "in particular",
+  "meaning": "especially",
+  "collocations": [
+   "in particular"
+  ],
+  "example": "Young people, in particular, rely on social media for news.",
+  "topic": "linking"
+ },
+ {
+  "id": "V-LINK-23",
+  "word": "in other words",
+  "meaning": "used to explain more simply",
+  "collocations": [
+   "In other words,"
+  ],
+  "example": "In other words, the policy benefits the rich more than the poor.",
+  "topic": "linking"
+ },
+ {
+  "id": "V-LINK-24",
+  "word": "to put it simply",
+  "meaning": "to explain in a simple way",
+  "collocations": [
+   "To put it simply,"
+  ],
+  "example": "To put it simply, prevention is cheaper than cure.",
+  "topic": "linking"
+ },
+ {
+  "id": "V-LINK-25",
+  "word": "in conclusion",
+  "meaning": "used to begin a final summary",
+  "collocations": [
+   "In conclusion,"
+  ],
+  "example": "In conclusion, the benefits clearly outweigh the drawbacks.",
+  "topic": "linking"
+ },
+ {
+  "id": "V-LINK-26",
+  "word": "to sum up",
+  "meaning": "to summarise",
+  "collocations": [
+   "To sum up,"
+  ],
+  "example": "To sum up, both approaches have merit.",
+  "topic": "linking"
+ },
+ {
+  "id": "V-LINK-27",
+  "word": "overall",
+  "meaning": "considering everything",
+  "collocations": [
+   "Overall,"
+  ],
+  "example": "Overall, I believe the advantages are more significant.",
+  "topic": "linking"
+ },
+ {
+  "id": "V-LINK-28",
+  "word": "in my view",
+  "meaning": "in my opinion",
+  "collocations": [
+   "In my view,",
+   "From my perspective,"
+  ],
+  "example": "In my view, free healthcare is a basic right.",
+  "topic": "linking"
+ },
+ {
+  "id": "V-LINK-29",
+  "word": "it could be argued that",
+  "meaning": "used to present a view cautiously",
+  "collocations": [
+   "It could be argued that"
+  ],
+  "example": "It could be argued that exams measure memory rather than understanding.",
+  "topic": "linking"
+ },
+ {
+  "id": "V-LINK-30",
+  "word": "while it is true that",
+  "meaning": "used to concede before contrasting",
+  "collocations": [
+   "While it is true that X, Y"
+  ],
+  "example": "While it is true that cars are convenient, they cause pollution.",
+  "topic": "linking"
+ },
+ {
+  "id": "V-LINK-31",
+  "word": "on the contrary",
+  "meaning": "used to say the opposite is true",
+  "collocations": [
+   "On the contrary,"
+  ],
+  "example": "The policy did not reduce crime; on the contrary, it increased it.",
+  "topic": "linking"
+ },
+ {
+  "id": "V-LINK-32",
+  "word": "similarly",
+  "meaning": "in a similar way",
+  "collocations": [
+   "Similarly,",
+   "Likewise,"
+  ],
+  "example": "Similarly, teachers benefit from smaller classes.",
+  "topic": "linking"
+ },
+ {
+  "id": "V-LINK-33",
+  "word": "in terms of",
+  "meaning": "regarding; with respect to",
+  "collocations": [
+   "in terms of + noun"
+  ],
+  "example": "In terms of cost, public transport is far cheaper.",
+  "topic": "linking"
+ },
+ {
+  "id": "V-LINK-34",
+  "word": "with regard to",
+  "meaning": "concerning",
+  "collocations": [
+   "with regard to + noun"
+  ],
+  "example": "With regard to the environment, the project has several drawbacks.",
+  "topic": "linking"
+ },
+ {
+  "id": "V-LINK-35",
+  "word": "provided that",
+  "meaning": "only if",
+  "collocations": [
+   "provided that + clause"
+  ],
+  "example": "Online learning works well provided that students are self-disciplined.",
+  "topic": "linking"
+ },
+ {
+  "id": "V-LINK-36",
+  "word": "unless",
+  "meaning": "except if",
+  "collocations": [
+   "unless + clause"
+  ],
+  "example": "Unless action is taken, the problem will worsen.",
+  "topic": "linking"
+ },
+ {
+  "id": "V-LINK-37",
+  "word": "in order to",
+  "meaning": "with the purpose of",
+  "collocations": [
+   "in order to + verb",
+   "so as to"
+  ],
+  "example": "Governments should raise taxes on sugar in order to reduce obesity.",
+  "topic": "linking"
+ },
+ {
+  "id": "V-LINK-38",
+  "word": "firstly",
+  "meaning": "used to introduce the first point",
+  "collocations": [
+   "Firstly,",
+   "First of all,"
+  ],
+  "example": "Firstly, tourism creates employment.",
+  "topic": "linking"
+ },
+ {
+  "id": "V-LINK-39",
+  "word": "subsequently",
+  "meaning": "after that",
+  "collocations": [
+   "Subsequently,"
+  ],
+  "example": "The beans are dried and subsequently roasted.",
+  "topic": "linking"
+ },
+ {
+  "id": "V-LINK-40",
+  "word": "as long as",
+  "meaning": "on condition that",
+  "collocations": [
+   "as long as + clause"
+  ],
+  "example": "Social media is harmless as long as it is used in moderation.",
+  "topic": "linking"
+ }
+]

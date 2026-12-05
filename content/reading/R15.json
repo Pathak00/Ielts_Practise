@@ -1,0 +1,201 @@
+{
+ "id": "R15",
+ "title": "Sleep Across the Animal Kingdom",
+ "topic": "biology",
+ "paragraphs": [
+  {
+   "label": "A",
+   "text": "Sleep is one of the most widespread behaviours in the animal kingdom, yet it remains one of the most puzzling. A sleeping animal is less aware of its surroundings and therefore more vulnerable to predators, and it cannot feed, find a mate or care for its young. If sleep did not provide some essential benefit, evolution would surely have eliminated it. The fact that it has been found in almost every animal that scientists have studied carefully, from fruit flies to elephants, suggests that its functions are both ancient and fundamental."
+  },
+  {
+   "label": "B",
+   "text": "The amount of sleep animals need varies enormously. Some bats sleep for around twenty hours a day, while giraffes in the wild may sleep for less than five, often in short periods of only a few minutes. In general, large plant-eating mammals sleep less than small ones and less than meat-eaters. One explanation is that herbivores must spend many hours eating low-energy food such as grass, leaving little time for rest, and that large animals, which cannot easily hide, are at greater risk when they lie down. Predators such as lions, by contrast, obtain a great deal of energy from a single meal and have few enemies, so they can afford to sleep for long periods."
+  },
+  {
+   "label": "C",
+   "text": "Some animals have developed remarkable ways of combining sleep with activity. Dolphins and other marine mammals must remain partly alert in order to surface regularly to breathe. They do this through unihemispheric sleep, in which one half of the brain sleeps while the other remains awake. Recordings of electrical activity in the brains of dolphins show that the two halves take turns, and that the eye connected to the waking half usually stays open. Some birds can also sleep in this way, and ducks resting at the edge of a group have been observed keeping the eye facing outwards open, apparently to watch for predators."
+  },
+  {
+   "label": "D",
+   "text": "Birds that migrate long distances face a particular problem, because they may fly for days without landing. For a long time, scientists wondered whether these birds slept at all during their journeys. In 2016, researchers led by Niels Rattenborg attached small devices that recorded brain activity to frigatebirds, large seabirds that can stay in the air for weeks. They found that the birds did sleep while flying, sometimes with one half of the brain and sometimes with both, but only for a total of about forty minutes a day, compared with more than twelve hours when they were on land. How the birds cope with so little sleep remains unknown."
+  },
+  {
+   "label": "E",
+   "text": "Even very simple animals appear to sleep. Fruit flies have periods of inactivity during which they are harder to wake, and if they are prevented from resting, they sleep longer afterwards to make up for it, just as humans do. Jellyfish, which have no brain at all but only a simple network of nerves, have been shown to enter a sleep-like state at night, pulsing more slowly and responding less quickly to food. These discoveries suggest that sleep may have evolved before complex brains, and that its original function may have been connected to the needs of individual nerve cells. If this is correct, the question of why animals sleep may ultimately be answered by studying the simplest creatures rather than the most complex."
+  },
+  {
+   "label": "F",
+   "text": "Scientists have proposed several explanations for why sleep is necessary. One theory holds that sleep allows the brain to clear away waste products that build up during waking hours. Research in mice has shown that the space between brain cells increases during sleep, allowing fluid to flow through more easily and remove harmful proteins. Another theory emphasises memory: during sleep, the brain appears to strengthen important connections between nerve cells and weaken unimportant ones, helping animals to retain what they have learned. A third view is that sleep saves energy by reducing activity at times when food is hard to find. Supporters of this idea point out that small animals, which lose heat quickly, tend to sleep more than large ones."
+  },
+  {
+   "label": "G",
+   "text": "These theories are not mutually exclusive, and sleep may well serve different purposes in different species. What is certain is that losing sleep has serious consequences. Rats that were completely deprived of sleep in laboratory experiments during the 1980s died within a few weeks, and in humans, long-term lack of sleep is associated with heart disease, diabetes and depression. Studying the wide variety of sleep patterns across the animal kingdom may eventually help scientists to understand what happens when this basic biological process goes wrong in people."
+  }
+ ],
+ "questionSets": [
+  {
+   "id": "R15-S1",
+   "type": "tfng",
+   "instructions": "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+   "questions": [
+    {
+     "n": 1,
+     "prompt": "Scientists have found sleep in most of the animals they have examined closely.",
+     "answer": [
+      "TRUE"
+     ],
+     "evidence": "it has been found in almost every animal that scientists have studied carefully"
+    },
+    {
+     "n": 2,
+     "prompt": "Giraffes in zoos sleep longer than giraffes in the wild.",
+     "answer": [
+      "NOT GIVEN"
+     ],
+     "evidence": "giraffes in the wild may sleep for less than five"
+    },
+    {
+     "n": 3,
+     "prompt": "Lions sleep for long periods because they have few predators.",
+     "answer": [
+      "TRUE"
+     ],
+     "evidence": "have few enemies, so they can afford to sleep for long periods"
+    },
+    {
+     "n": 4,
+     "prompt": "Frigatebirds sleep for more than twelve hours a day while flying.",
+     "answer": [
+      "FALSE"
+     ],
+     "evidence": "but only for a total of about forty minutes a day"
+    },
+    {
+     "n": 5,
+     "prompt": "Jellyfish have a simple brain that controls their sleep.",
+     "answer": [
+      "FALSE"
+     ],
+     "evidence": "which have no brain at all but only a simple network of nerves"
+    }
+   ]
+  },
+  {
+   "id": "R15-S2",
+   "type": "matching_sentence_endings",
+   "instructions": "Complete each sentence with the correct ending, A–G, below.",
+   "options": [
+    {
+     "key": "A",
+     "text": "because they spend so long eating food that provides little energy."
+    },
+    {
+     "key": "B",
+     "text": "so that they can continue to come up for air."
+    },
+    {
+     "key": "C",
+     "text": "in order to watch for danger."
+    },
+    {
+     "key": "D",
+     "text": "to recover the rest they have lost."
+    },
+    {
+     "key": "E",
+     "text": "because the spaces between cells become larger."
+    },
+    {
+     "key": "F",
+     "text": "because they eat only once a week."
+    },
+    {
+     "key": "G",
+     "text": "so that they can fly faster."
+    }
+   ],
+   "questions": [
+    {
+     "n": 6,
+     "prompt": "Large herbivores sleep relatively little",
+     "answer": [
+      "A"
+     ],
+     "evidence": "herbivores must spend many hours eating low-energy food such as grass, leaving little time for rest"
+    },
+    {
+     "n": 7,
+     "prompt": "Dolphins sleep with one half of the brain at a time",
+     "answer": [
+      "B"
+     ],
+     "evidence": "must remain partly alert in order to surface regularly to breathe"
+    },
+    {
+     "n": 8,
+     "prompt": "Ducks at the edge of a group keep one eye open",
+     "answer": [
+      "C"
+     ],
+     "evidence": "apparently to watch for predators"
+    },
+    {
+     "n": 9,
+     "prompt": "Fruit flies kept awake sleep longer afterwards",
+     "answer": [
+      "D"
+     ],
+     "evidence": "they sleep longer afterwards to make up for it"
+    },
+    {
+     "n": 10,
+     "prompt": "Fluid moves more easily through the brain during sleep",
+     "answer": [
+      "E"
+     ],
+     "evidence": "the space between brain cells increases during sleep, allowing fluid to flow through more easily"
+    }
+   ]
+  },
+  {
+   "id": "R15-S3",
+   "type": "sentence_completion",
+   "wordLimit": "NO MORE THAN TWO WORDS",
+   "instructions": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+   "questions": [
+    {
+     "n": 11,
+     "prompt": "Sleeping with half of the brain awake is known as ________ sleep.",
+     "answer": [
+      "unihemispheric"
+     ],
+     "evidence": "They do this through unihemispheric sleep"
+    },
+    {
+     "n": 12,
+     "prompt": "Researchers used devices that recorded ________ to study frigatebirds.",
+     "answer": [
+      "brain activity"
+     ],
+     "evidence": "attached small devices that recorded brain activity to frigatebirds"
+    },
+    {
+     "n": 13,
+     "prompt": "One theory says that, by strengthening useful connections, sleep helps animals to ________ what they have learned.",
+     "answer": [
+      "retain"
+     ],
+     "evidence": "helping animals to retain what they have learned"
+    },
+    {
+     "n": 14,
+     "prompt": "Another theory suggests sleep reduces activity when ________ is scarce.",
+     "answer": [
+      "food"
+     ],
+     "evidence": "by reducing activity at times when food is hard to find"
+    }
+   ]
+  }
+ ]
+}

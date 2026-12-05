@@ -1,0 +1,344 @@
+[
+ {
+  "id": "V-WORK-01",
+  "word": "job security",
+  "meaning": "the likelihood of keeping your job",
+  "collocations": [
+   "offer job security",
+   "lack of job security"
+  ],
+  "example": "Permanent contracts offer far greater job security than freelance work.",
+  "topic": "work"
+ },
+ {
+  "id": "V-WORK-02",
+  "word": "work-life balance",
+  "meaning": "the balance between time spent working and personal life",
+  "collocations": [
+   "achieve a healthy work-life balance"
+  ],
+  "example": "Flexible hours help employees achieve a better work-life balance.",
+  "topic": "work"
+ },
+ {
+  "id": "V-WORK-03",
+  "word": "job satisfaction",
+  "meaning": "the feeling of enjoying your work",
+  "collocations": [
+   "high job satisfaction",
+   "a source of job satisfaction"
+  ],
+  "example": "Studies show that job satisfaction matters more to young workers than salary alone.",
+  "topic": "work"
+ },
+ {
+  "id": "V-WORK-04",
+  "word": "unemployment rate",
+  "meaning": "the percentage of people without work who are seeking it",
+  "collocations": [
+   "a rising unemployment rate",
+   "youth unemployment"
+  ],
+  "example": "The youth unemployment rate remains stubbornly high.",
+  "topic": "work"
+ },
+ {
+  "id": "V-WORK-05",
+  "word": "career prospects",
+  "meaning": "chances of success and promotion in a job",
+  "collocations": [
+   "good career prospects",
+   "improve career prospects"
+  ],
+  "example": "A second language can greatly improve your career prospects.",
+  "topic": "work"
+ },
+ {
+  "id": "V-WORK-06",
+  "word": "flexible working hours",
+  "meaning": "a system that lets employees choose when they work",
+  "collocations": [
+   "offer flexible working hours"
+  ],
+  "example": "Flexible working hours are especially valuable for parents.",
+  "topic": "work"
+ },
+ {
+  "id": "V-WORK-07",
+  "word": "labour market",
+  "meaning": "the supply of and demand for workers",
+  "collocations": [
+   "enter the labour market",
+   "a competitive labour market"
+  ],
+  "example": "Graduates are entering a highly competitive labour market.",
+  "topic": "work"
+ },
+ {
+  "id": "V-WORK-08",
+  "word": "promotion",
+  "meaning": "a move to a higher position at work",
+  "collocations": [
+   "be up for promotion",
+   "gain a promotion"
+  ],
+  "example": "She gained a promotion after only two years.",
+  "topic": "work"
+ },
+ {
+  "id": "V-WORK-09",
+  "word": "workforce",
+  "meaning": "all the people who work in a company or country",
+  "collocations": [
+   "a skilled workforce",
+   "enter the workforce"
+  ],
+  "example": "Women now make up almost half of the workforce.",
+  "topic": "work"
+ },
+ {
+  "id": "V-WORK-10",
+  "word": "entrepreneur",
+  "meaning": "a person who starts a business",
+  "collocations": [
+   "young entrepreneurs",
+   "support entrepreneurs"
+  ],
+  "example": "Government loans have helped many young entrepreneurs start businesses.",
+  "topic": "work"
+ },
+ {
+  "id": "V-WORK-11",
+  "word": "redundancy",
+  "meaning": "losing your job because it is no longer needed",
+  "collocations": [
+   "face redundancy",
+   "redundancy pay"
+  ],
+  "example": "Hundreds of workers face redundancy as the factory closes.",
+  "topic": "work"
+ },
+ {
+  "id": "V-WORK-12",
+  "word": "minimum wage",
+  "meaning": "the lowest wage an employer may legally pay",
+  "collocations": [
+   "raise the minimum wage",
+   "earn the minimum wage"
+  ],
+  "example": "Raising the minimum wage could reduce poverty among low-paid workers.",
+  "topic": "work"
+ },
+ {
+  "id": "V-WORK-13",
+  "word": "productivity",
+  "meaning": "the rate at which goods or work are produced",
+  "collocations": [
+   "increase productivity",
+   "boost productivity"
+  ],
+  "example": "Regular breaks have been shown to increase productivity.",
+  "topic": "work"
+ },
+ {
+  "id": "V-WORK-14",
+  "word": "motivation",
+  "meaning": "enthusiasm and desire to do something",
+  "collocations": [
+   "lack motivation",
+   "a key motivation"
+  ],
+  "example": "Recognition from managers is a powerful source of motivation.",
+  "topic": "work"
+ },
+ {
+  "id": "V-WORK-15",
+  "word": "teamwork",
+  "meaning": "working together as a group",
+  "collocations": [
+   "effective teamwork",
+   "rely on teamwork"
+  ],
+  "example": "Most modern jobs depend on effective teamwork.",
+  "topic": "work"
+ },
+ {
+  "id": "V-WORK-16",
+  "word": "freelance",
+  "meaning": "working for different companies rather than one employer",
+  "collocations": [
+   "work freelance",
+   "freelance work"
+  ],
+  "example": "Many designers now prefer to work freelance.",
+  "topic": "work"
+ },
+ {
+  "id": "V-WORK-17",
+  "word": "commute",
+  "meaning": "to travel regularly between home and work",
+  "collocations": [
+   "a long commute",
+   "daily commute"
+  ],
+  "example": "A long daily commute can leave workers exhausted.",
+  "topic": "work"
+ },
+ {
+  "id": "V-WORK-18",
+  "word": "gig economy",
+  "meaning": "a labour market of short-term jobs and freelance work",
+  "collocations": [
+   "the rise of the gig economy"
+  ],
+  "example": "Delivery riders in the gig economy often lack sick pay.",
+  "topic": "work"
+ },
+ {
+  "id": "V-WORK-19",
+  "word": "skilled worker",
+  "meaning": "a worker with special training",
+  "collocations": [
+   "a shortage of skilled workers"
+  ],
+  "example": "There is a shortage of skilled workers in construction.",
+  "topic": "work"
+ },
+ {
+  "id": "V-WORK-20",
+  "word": "transferable skills",
+  "meaning": "skills useful in many different jobs",
+  "collocations": [
+   "develop transferable skills"
+  ],
+  "example": "Communication and problem-solving are highly transferable skills.",
+  "topic": "work"
+ },
+ {
+  "id": "V-WORK-21",
+  "word": "overtime",
+  "meaning": "extra hours worked beyond normal hours",
+  "collocations": [
+   "work overtime",
+   "overtime pay"
+  ],
+  "example": "Nurses often work unpaid overtime.",
+  "topic": "work"
+ },
+ {
+  "id": "V-WORK-22",
+  "word": "occupation",
+  "meaning": "a job or profession",
+  "collocations": [
+   "a demanding occupation",
+   "occupational hazards"
+  ],
+  "example": "Teaching is a demanding occupation.",
+  "topic": "work"
+ },
+ {
+  "id": "V-WORK-23",
+  "word": "workload",
+  "meaning": "the amount of work a person has to do",
+  "collocations": [
+   "a heavy workload",
+   "manage your workload"
+  ],
+  "example": "Heavy workloads are a major cause of stress among teachers.",
+  "topic": "work"
+ },
+ {
+  "id": "V-WORK-24",
+  "word": "remuneration",
+  "meaning": "payment for work",
+  "collocations": [
+   "attractive remuneration packages"
+  ],
+  "example": "Companies offer attractive remuneration packages to attract talent.",
+  "topic": "work"
+ },
+ {
+  "id": "V-WORK-25",
+  "word": "in-house training",
+  "meaning": "training provided by the employer within the company",
+  "collocations": [
+   "provide in-house training"
+  ],
+  "example": "The firm provides in-house training for all new staff.",
+  "topic": "work"
+ },
+ {
+  "id": "V-WORK-26",
+  "word": "retirement age",
+  "meaning": "the age at which people stop working",
+  "collocations": [
+   "raise the retirement age"
+  ],
+  "example": "Several countries have raised the retirement age to sixty-seven.",
+  "topic": "work"
+ },
+ {
+  "id": "V-WORK-27",
+  "word": "brain drain",
+  "meaning": "the emigration of highly skilled people",
+  "collocations": [
+   "suffer from brain drain",
+   "reverse the brain drain"
+  ],
+  "example": "Nepal suffers from a brain drain of doctors and engineers.",
+  "topic": "work"
+ },
+ {
+  "id": "V-WORK-28",
+  "word": "self-employed",
+  "meaning": "working for yourself rather than an employer",
+  "collocations": [
+   "become self-employed"
+  ],
+  "example": "Being self-employed gives people more freedom but less security.",
+  "topic": "work"
+ },
+ {
+  "id": "V-WORK-29",
+  "word": "work ethic",
+  "meaning": "a belief in the value of hard work",
+  "collocations": [
+   "a strong work ethic"
+  ],
+  "example": "Employers value graduates with a strong work ethic.",
+  "topic": "work"
+ },
+ {
+  "id": "V-WORK-30",
+  "word": "discrimination",
+  "meaning": "unfair treatment because of gender, race, age, etc.",
+  "collocations": [
+   "workplace discrimination",
+   "age discrimination"
+  ],
+  "example": "Laws against workplace discrimination protect older employees.",
+  "topic": "work"
+ },
+ {
+  "id": "V-WORK-31",
+  "word": "incentive",
+  "meaning": "something that encourages people to do something",
+  "collocations": [
+   "financial incentives",
+   "provide an incentive"
+  ],
+  "example": "Bonuses provide an incentive for staff to meet targets.",
+  "topic": "work"
+ },
+ {
+  "id": "V-WORK-32",
+  "word": "burnout",
+  "meaning": "physical or mental collapse caused by overwork",
+  "collocations": [
+   "suffer from burnout",
+   "risk of burnout"
+  ],
+  "example": "Long hours and constant emails increase the risk of burnout.",
+  "topic": "work"
+ }
+]

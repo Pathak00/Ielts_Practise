@@ -1,219 +1,1497 @@
 [
-  {
-    "id": "T1-01",
-    "type": "line",
-    "title": "Average daily water consumption per person in four cities, 1990–2020",
-    "prompt": "The graph below shows the average daily water consumption per person in four cities between 1990 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
-    "data": {
-      "kind": "line",
-      "unit": "litres per person per day",
-      "xLabels": ["1990", "1995", "2000", "2005", "2010", "2015", "2020"],
-      "series": [
-        { "name": "Northport", "values": [310, 325, 340, 330, 300, 270, 245] },
-        { "name": "Eastvale", "values": [180, 195, 215, 240, 260, 275, 290] },
-        { "name": "Southbridge", "values": [150, 152, 149, 151, 155, 150, 153] },
-        { "name": "Westmere", "values": [90, 105, 125, 150, 180, 205, 230] }
-      ]
+ {
+  "id": "T1-01",
+  "type": "line",
+  "title": "Average daily water consumption per person in four cities, 1990–2020",
+  "prompt": "The graph below shows the average daily water consumption per person in four cities between 1990 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "data": {
+   "kind": "line",
+   "unit": "litres per person per day",
+   "xLabels": [
+    "1990",
+    "1995",
+    "2000",
+    "2005",
+    "2010",
+    "2015",
+    "2020"
+   ],
+   "series": [
+    {
+     "name": "Northport",
+     "values": [
+      310,
+      325,
+      340,
+      330,
+      300,
+      270,
+      245
+     ]
     },
-    "overview": "Overall, water use per person fell in Northport after 2000, whereas it rose steadily in Eastvale and Westmere and remained almost unchanged in Southbridge. Although Northport had by far the highest consumption at the start of the period, Eastvale had overtaken it by 2020, and Westmere showed the most dramatic increase.",
-    "keyFeatures": [
-      "Northport: rose from 310 to a peak of 340 litres (2000), then declined to 245 by 2020.",
-      "Eastvale: steady growth from 180 to 290 litres, overtaking Northport around 2012 to finish highest.",
-      "Westmere: lowest at the start (90) but rose most sharply, more than doubling to 230.",
-      "Southbridge: stable at roughly 150 litres throughout."
-    ]
-  },
-  {
-    "id": "T1-02",
-    "type": "bar",
-    "title": "Percentage of households with internet access by region, 2010 and 2022",
-    "prompt": "The bar chart below shows the percentage of households with internet access in five regions of a country in 2010 and 2022. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
-    "data": {
-      "kind": "bar",
-      "unit": "% of households",
-      "categories": ["Capital", "Central", "Eastern", "Hill", "Mountain"],
-      "series": [
-        { "name": "2010", "values": [48, 30, 22, 12, 4] },
-        { "name": "2022", "values": [92, 81, 74, 63, 41] }
-      ]
+    {
+     "name": "Eastvale",
+     "values": [
+      180,
+      195,
+      215,
+      240,
+      260,
+      275,
+      290
+     ]
     },
-    "overview": "Overall, internet access increased substantially in every region over the twelve years, and the Capital remained the best-connected area in both years. The gap between regions narrowed in relative terms, although the Mountain region still lagged well behind the others in 2022.",
-    "keyFeatures": [
-      "Capital: 48% → 92%, highest in both years.",
-      "Central and Eastern: from 30% and 22% to 81% and 74% respectively.",
-      "Hill: 12% → 63%, a fivefold increase.",
-      "Mountain: lowest — just 4% in 2010, ten times higher at 41% in 2022 but still the only region below half."
-    ]
-  },
-  {
-    "id": "T1-03",
-    "type": "pie",
-    "title": "Sources of electricity generation in a country, 2000 and 2020",
-    "prompt": "The pie charts below show the sources of electricity generation in a country in 2000 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
-    "data": {
-      "kind": "pie",
-      "charts": [
-        {
-          "title": "2000",
-          "slices": [
-            { "label": "Coal", "value": 52 },
-            { "label": "Natural gas", "value": 21 },
-            { "label": "Nuclear", "value": 15 },
-            { "label": "Hydro", "value": 10 },
-            { "label": "Wind & solar", "value": 2 }
-          ]
-        },
-        {
-          "title": "2020",
-          "slices": [
-            { "label": "Coal", "value": 18 },
-            { "label": "Natural gas", "value": 34 },
-            { "label": "Nuclear", "value": 14 },
-            { "label": "Hydro", "value": 11 },
-            { "label": "Wind & solar", "value": 23 }
-          ]
-        }
-      ]
+    {
+     "name": "Southbridge",
+     "values": [
+      150,
+      152,
+      149,
+      151,
+      155,
+      150,
+      153
+     ]
     },
-    "overview": "Overall, the country shifted away from coal over the two decades, with natural gas becoming the leading source and wind and solar power growing from a negligible share to almost a quarter of generation. The contributions of nuclear and hydro power changed very little.",
-    "keyFeatures": [
-      "Coal: dominant in 2000 at 52%, fell to 18% in 2020.",
-      "Natural gas: 21% → 34%, largest source in 2020.",
-      "Wind & solar: 2% → 23%, the biggest relative increase.",
-      "Nuclear (15% → 14%) and hydro (10% → 11%) almost unchanged."
-    ]
+    {
+     "name": "Westmere",
+     "values": [
+      90,
+      105,
+      125,
+      150,
+      180,
+      205,
+      230
+     ]
+    }
+   ]
   },
-  {
-    "id": "T1-04",
-    "type": "table",
-    "title": "Visitors to five museums in a city (thousands), 2015, 2019 and 2023",
-    "prompt": "The table below shows the number of visitors (in thousands) to five museums in a city in 2015, 2019 and 2023. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
-    "data": {
-      "kind": "table",
-      "columns": ["Museum", "2015", "2019", "2023"],
-      "rows": [
-        ["National History Museum", "820", "910", "760"],
-        ["Science Centre", "450", "620", "780"],
-        ["Art Gallery", "390", "410", "300"],
-        ["Railway Museum", "120", "135", "140"],
-        ["Textile Museum", "60", "45", "25"]
-      ]
+  "overview": "Overall, water use per person fell in Northport after 2000, whereas it rose steadily in Eastvale and Westmere and remained almost unchanged in Southbridge. Although Northport had by far the highest consumption at the start of the period, Eastvale had overtaken it by 2020, and Westmere showed the most dramatic increase.",
+  "keyFeatures": [
+   "Northport: rose from 310 to a peak of 340 litres (2000), then declined to 245 by 2020.",
+   "Eastvale: steady growth from 180 to 290 litres, overtaking Northport around 2012 to finish highest.",
+   "Westmere: lowest at the start (90) but rose most sharply, more than doubling to 230.",
+   "Southbridge: stable at roughly 150 litres throughout."
+  ]
+ },
+ {
+  "id": "T1-02",
+  "type": "bar",
+  "title": "Percentage of households with internet access by region, 2010 and 2022",
+  "prompt": "The bar chart below shows the percentage of households with internet access in five regions of a country in 2010 and 2022. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "data": {
+   "kind": "bar",
+   "unit": "% of households",
+   "categories": [
+    "Capital",
+    "Central",
+    "Eastern",
+    "Hill",
+    "Mountain"
+   ],
+   "series": [
+    {
+     "name": "2010",
+     "values": [
+      48,
+      30,
+      22,
+      12,
+      4
+     ]
     },
-    "overview": "Overall, the Science Centre was the only museum to grow strongly throughout the period, becoming the most visited by 2023. The National History Museum and the Art Gallery both peaked in 2019 before falling, while the smallest museum, the Textile Museum, lost visitors consistently.",
-    "keyFeatures": [
-      "National History Museum: most popular in 2015 and 2019 (820k → 910k), fell to 760k in 2023.",
-      "Science Centre: 450k → 620k → 780k, overtaking the National History Museum in 2023.",
-      "Art Gallery: 390k → 410k, then dropped to 300k.",
-      "Railway Museum rose slightly (120k → 140k); Textile Museum more than halved (60k → 25k)."
-    ]
+    {
+     "name": "2022",
+     "values": [
+      92,
+      81,
+      74,
+      63,
+      41
+     ]
+    }
+   ]
   },
-  {
-    "id": "T1-05",
-    "type": "mixed",
-    "title": "Commuting in Rivertown: main mode of transport (2023) and average commute time, 2003–2023",
-    "prompt": "The pie chart shows the main mode of transport used by commuters in Rivertown in 2023, and the line graph shows the average commuting time in minutes from 2003 to 2023. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
-    "data": {
-      "kind": "mixed",
-      "parts": [
-        {
-          "kind": "pie",
-          "charts": [
-            {
-              "title": "Main mode of transport, 2023",
-              "slices": [
-                { "label": "Private car", "value": 46 },
-                { "label": "Bus", "value": 24 },
-                { "label": "Motorbike", "value": 15 },
-                { "label": "Walking", "value": 9 },
-                { "label": "Bicycle", "value": 6 }
-              ]
-            }
-          ]
-        },
-        {
-          "kind": "line",
-          "unit": "minutes",
-          "xLabels": ["2003", "2008", "2013", "2018", "2023"],
-          "series": [{ "name": "Average one-way commute", "values": [22, 26, 31, 38, 41] }]
-        }
-      ]
-    },
-    "overview": "Overall, the private car was by far the most common way to commute in 2023, and the average journey to work became steadily longer over the twenty-year period, nearly doubling in length.",
-    "keyFeatures": [
-      "Private car 46% — almost half of commuters; bus second at 24%.",
-      "Motorbike 15%; walking 9% and bicycle 6% the least common.",
-      "Commute time rose every five years: 22 → 26 → 31 → 38 → 41 minutes.",
-      "Largest increase between 2013 and 2018 (+7 minutes); growth slowed after 2018."
-    ]
-  },
-  {
-    "id": "T1-06",
-    "type": "process",
-    "title": "How instant coffee is produced",
-    "prompt": "The diagram below shows the process by which instant coffee is produced. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
-    "data": {
-      "kind": "process",
-      "cyclic": false,
-      "steps": [
-        { "label": "Harvesting", "detail": "ripe coffee cherries picked" },
-        { "label": "Processing", "detail": "beans removed and dried in the sun" },
-        { "label": "Roasting", "detail": "beans roasted at ~220°C" },
-        { "label": "Grinding", "detail": "roasted beans ground to powder" },
-        { "label": "Brewing", "detail": "mixed with hot water in large tanks" },
-        { "label": "Concentrating", "detail": "liquid filtered and concentrated" },
-        { "label": "Freeze-drying", "detail": "frozen to -40°C, ice removed" },
-        { "label": "Packaging", "detail": "granules sealed in jars" }
-      ]
-    },
-    "overview": "Overall, instant coffee is made in eight stages, beginning with the harvesting of coffee cherries and ending with the packaging of coffee granules. The process can be divided into an agricultural phase, in which the beans are prepared, and an industrial phase, in which coffee is brewed and converted into a dry, soluble form.",
-    "keyFeatures": [
-      "Stages 1–2 (farm): cherries are harvested, then beans are removed and sun-dried.",
-      "Stages 3–4: beans are roasted at around 220°C and ground into powder.",
-      "Stages 5–6: the powder is mixed with hot water in tanks, and the liquid is filtered and concentrated.",
-      "Stages 7–8: the concentrate is frozen to −40°C so that ice can be removed, and the resulting granules are sealed in jars."
-    ]
-  },
-  {
-    "id": "T1-07",
-    "type": "map",
-    "title": "Changes to Hillside village, 2000 and today",
-    "prompt": "The maps below show the village of Hillside in 2000 and today. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
-    "data": {
-      "kind": "map",
-      "before": {
-        "title": "Hillside, 2000",
-        "features": [
-          { "label": "Main Road", "kind": "road", "x": 0, "y": 45, "w": 100, "h": 8 },
-          { "label": "Farmland", "kind": "field", "x": 5, "y": 5, "w": 40, "h": 35 },
-          { "label": "Forest", "kind": "trees", "x": 55, "y": 5, "w": 40, "h": 35 },
-          { "label": "Houses", "kind": "building", "x": 5, "y": 60, "w": 25, "h": 15 },
-          { "label": "School", "kind": "building", "x": 40, "y": 60, "w": 15, "h": 12 },
-          { "label": "Shop", "kind": "building", "x": 62, "y": 60, "w": 10, "h": 10 },
-          { "label": "River", "kind": "water", "x": 0, "y": 85, "w": 100, "h": 8 }
-        ]
+  "overview": "Overall, internet access increased substantially in every region over the twelve years, and the Capital remained the best-connected area in both years. The gap between regions narrowed in relative terms, although the Mountain region still lagged well behind the others in 2022.",
+  "keyFeatures": [
+   "Capital: 48% → 92%, highest in both years.",
+   "Central and Eastern: from 30% and 22% to 81% and 74% respectively.",
+   "Hill: 12% → 63%, a fivefold increase.",
+   "Mountain: lowest — just 4% in 2010, ten times higher at 41% in 2022 but still the only region below half."
+  ]
+ },
+ {
+  "id": "T1-03",
+  "type": "pie",
+  "title": "Sources of electricity generation in a country, 2000 and 2020",
+  "prompt": "The pie charts below show the sources of electricity generation in a country in 2000 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "data": {
+   "kind": "pie",
+   "charts": [
+    {
+     "title": "2000",
+     "slices": [
+      {
+       "label": "Coal",
+       "value": 52
       },
-      "after": {
-        "title": "Hillside, today",
-        "features": [
-          { "label": "Main Road", "kind": "road", "x": 0, "y": 45, "w": 100, "h": 8 },
-          { "label": "Housing estate", "kind": "building", "x": 5, "y": 5, "w": 40, "h": 35 },
-          { "label": "Forest", "kind": "trees", "x": 70, "y": 5, "w": 25, "h": 35 },
-          { "label": "Sports centre", "kind": "sports", "x": 50, "y": 8, "w": 17, "h": 20 },
-          { "label": "Houses", "kind": "building", "x": 5, "y": 60, "w": 25, "h": 15 },
-          { "label": "School (extended)", "kind": "building", "x": 35, "y": 58, "w": 22, "h": 16 },
-          { "label": "Supermarket", "kind": "building", "x": 62, "y": 58, "w": 16, "h": 14 },
-          { "label": "Car park", "kind": "car_park", "x": 80, "y": 58, "w": 15, "h": 14 },
-          { "label": "Riverside park", "kind": "park", "x": 0, "y": 78, "w": 100, "h": 6 },
-          { "label": "River", "kind": "water", "x": 0, "y": 85, "w": 100, "h": 8 }
-        ]
+      {
+       "label": "Natural gas",
+       "value": 21
+      },
+      {
+       "label": "Nuclear",
+       "value": 15
+      },
+      {
+       "label": "Hydro",
+       "value": 10
+      },
+      {
+       "label": "Wind & solar",
+       "value": 2
       }
+     ]
     },
-    "overview": "Overall, Hillside has been transformed from a small rural village into a more developed residential area. The most noticeable changes are the replacement of farmland with housing and the addition of new leisure and shopping facilities, while the main road, the original houses and the river remain unchanged.",
-    "keyFeatures": [
-      "North-west: farmland replaced by a large housing estate.",
-      "North-east: part of the forest cleared to build a sports centre; the forest is now about half its former size.",
-      "South of the road: school extended; shop replaced by a larger supermarket with a car park to the east.",
-      "A riverside park has been created along the northern bank of the river."
+    {
+     "title": "2020",
+     "slices": [
+      {
+       "label": "Coal",
+       "value": 18
+      },
+      {
+       "label": "Natural gas",
+       "value": 34
+      },
+      {
+       "label": "Nuclear",
+       "value": 14
+      },
+      {
+       "label": "Hydro",
+       "value": 11
+      },
+      {
+       "label": "Wind & solar",
+       "value": 23
+      }
+     ]
+    }
+   ]
+  },
+  "overview": "Overall, the country shifted away from coal over the two decades, with natural gas becoming the leading source and wind and solar power growing from a negligible share to almost a quarter of generation. The contributions of nuclear and hydro power changed very little.",
+  "keyFeatures": [
+   "Coal: dominant in 2000 at 52%, fell to 18% in 2020.",
+   "Natural gas: 21% → 34%, largest source in 2020.",
+   "Wind & solar: 2% → 23%, the biggest relative increase.",
+   "Nuclear (15% → 14%) and hydro (10% → 11%) almost unchanged."
+  ]
+ },
+ {
+  "id": "T1-04",
+  "type": "table",
+  "title": "Visitors to five museums in a city (thousands), 2015, 2019 and 2023",
+  "prompt": "The table below shows the number of visitors (in thousands) to five museums in a city in 2015, 2019 and 2023. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "data": {
+   "kind": "table",
+   "columns": [
+    "Museum",
+    "2015",
+    "2019",
+    "2023"
+   ],
+   "rows": [
+    [
+     "National History Museum",
+     "820",
+     "910",
+     "760"
+    ],
+    [
+     "Science Centre",
+     "450",
+     "620",
+     "780"
+    ],
+    [
+     "Art Gallery",
+     "390",
+     "410",
+     "300"
+    ],
+    [
+     "Railway Museum",
+     "120",
+     "135",
+     "140"
+    ],
+    [
+     "Textile Museum",
+     "60",
+     "45",
+     "25"
     ]
-  }
+   ]
+  },
+  "overview": "Overall, the Science Centre was the only museum to grow strongly throughout the period, becoming the most visited by 2023. The National History Museum and the Art Gallery both peaked in 2019 before falling, while the smallest museum, the Textile Museum, lost visitors consistently.",
+  "keyFeatures": [
+   "National History Museum: most popular in 2015 and 2019 (820k → 910k), fell to 760k in 2023.",
+   "Science Centre: 450k → 620k → 780k, overtaking the National History Museum in 2023.",
+   "Art Gallery: 390k → 410k, then dropped to 300k.",
+   "Railway Museum rose slightly (120k → 140k); Textile Museum more than halved (60k → 25k)."
+  ]
+ },
+ {
+  "id": "T1-05",
+  "type": "mixed",
+  "title": "Commuting in Rivertown: main mode of transport (2023) and average commute time, 2003–2023",
+  "prompt": "The pie chart shows the main mode of transport used by commuters in Rivertown in 2023, and the line graph shows the average commuting time in minutes from 2003 to 2023. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "data": {
+   "kind": "mixed",
+   "parts": [
+    {
+     "kind": "pie",
+     "charts": [
+      {
+       "title": "Main mode of transport, 2023",
+       "slices": [
+        {
+         "label": "Private car",
+         "value": 46
+        },
+        {
+         "label": "Bus",
+         "value": 24
+        },
+        {
+         "label": "Motorbike",
+         "value": 15
+        },
+        {
+         "label": "Walking",
+         "value": 9
+        },
+        {
+         "label": "Bicycle",
+         "value": 6
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "line",
+     "unit": "minutes",
+     "xLabels": [
+      "2003",
+      "2008",
+      "2013",
+      "2018",
+      "2023"
+     ],
+     "series": [
+      {
+       "name": "Average one-way commute",
+       "values": [
+        22,
+        26,
+        31,
+        38,
+        41
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "overview": "Overall, the private car was by far the most common way to commute in 2023, and the average journey to work became steadily longer over the twenty-year period, nearly doubling in length.",
+  "keyFeatures": [
+   "Private car 46% — almost half of commuters; bus second at 24%.",
+   "Motorbike 15%; walking 9% and bicycle 6% the least common.",
+   "Commute time rose every five years: 22 → 26 → 31 → 38 → 41 minutes.",
+   "Largest increase between 2013 and 2018 (+7 minutes); growth slowed after 2018."
+  ]
+ },
+ {
+  "id": "T1-06",
+  "type": "process",
+  "title": "How instant coffee is produced",
+  "prompt": "The diagram below shows the process by which instant coffee is produced. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "data": {
+   "kind": "process",
+   "cyclic": false,
+   "steps": [
+    {
+     "label": "Harvesting",
+     "detail": "ripe coffee cherries picked"
+    },
+    {
+     "label": "Processing",
+     "detail": "beans removed and dried in the sun"
+    },
+    {
+     "label": "Roasting",
+     "detail": "beans roasted at ~220°C"
+    },
+    {
+     "label": "Grinding",
+     "detail": "roasted beans ground to powder"
+    },
+    {
+     "label": "Brewing",
+     "detail": "mixed with hot water in large tanks"
+    },
+    {
+     "label": "Concentrating",
+     "detail": "liquid filtered and concentrated"
+    },
+    {
+     "label": "Freeze-drying",
+     "detail": "frozen to -40°C, ice removed"
+    },
+    {
+     "label": "Packaging",
+     "detail": "granules sealed in jars"
+    }
+   ]
+  },
+  "overview": "Overall, instant coffee is made in eight stages, beginning with the harvesting of coffee cherries and ending with the packaging of coffee granules. The process can be divided into an agricultural phase, in which the beans are prepared, and an industrial phase, in which coffee is brewed and converted into a dry, soluble form.",
+  "keyFeatures": [
+   "Stages 1–2 (farm): cherries are harvested, then beans are removed and sun-dried.",
+   "Stages 3–4: beans are roasted at around 220°C and ground into powder.",
+   "Stages 5–6: the powder is mixed with hot water in tanks, and the liquid is filtered and concentrated.",
+   "Stages 7–8: the concentrate is frozen to −40°C so that ice can be removed, and the resulting granules are sealed in jars."
+  ]
+ },
+ {
+  "id": "T1-07",
+  "type": "map",
+  "title": "Changes to Hillside village, 2000 and today",
+  "prompt": "The maps below show the village of Hillside in 2000 and today. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "data": {
+   "kind": "map",
+   "before": {
+    "title": "Hillside, 2000",
+    "features": [
+     {
+      "label": "Main Road",
+      "kind": "road",
+      "x": 0,
+      "y": 45,
+      "w": 100,
+      "h": 8
+     },
+     {
+      "label": "Farmland",
+      "kind": "field",
+      "x": 5,
+      "y": 5,
+      "w": 40,
+      "h": 35
+     },
+     {
+      "label": "Forest",
+      "kind": "trees",
+      "x": 55,
+      "y": 5,
+      "w": 40,
+      "h": 35
+     },
+     {
+      "label": "Houses",
+      "kind": "building",
+      "x": 5,
+      "y": 60,
+      "w": 25,
+      "h": 15
+     },
+     {
+      "label": "School",
+      "kind": "building",
+      "x": 40,
+      "y": 60,
+      "w": 15,
+      "h": 12
+     },
+     {
+      "label": "Shop",
+      "kind": "building",
+      "x": 62,
+      "y": 60,
+      "w": 10,
+      "h": 10
+     },
+     {
+      "label": "River",
+      "kind": "water",
+      "x": 0,
+      "y": 85,
+      "w": 100,
+      "h": 8
+     }
+    ]
+   },
+   "after": {
+    "title": "Hillside, today",
+    "features": [
+     {
+      "label": "Main Road",
+      "kind": "road",
+      "x": 0,
+      "y": 45,
+      "w": 100,
+      "h": 8
+     },
+     {
+      "label": "Housing estate",
+      "kind": "building",
+      "x": 5,
+      "y": 5,
+      "w": 40,
+      "h": 35
+     },
+     {
+      "label": "Forest",
+      "kind": "trees",
+      "x": 70,
+      "y": 5,
+      "w": 25,
+      "h": 35
+     },
+     {
+      "label": "Sports centre",
+      "kind": "sports",
+      "x": 50,
+      "y": 8,
+      "w": 17,
+      "h": 20
+     },
+     {
+      "label": "Houses",
+      "kind": "building",
+      "x": 5,
+      "y": 60,
+      "w": 25,
+      "h": 15
+     },
+     {
+      "label": "School (extended)",
+      "kind": "building",
+      "x": 35,
+      "y": 58,
+      "w": 22,
+      "h": 16
+     },
+     {
+      "label": "Supermarket",
+      "kind": "building",
+      "x": 62,
+      "y": 58,
+      "w": 16,
+      "h": 14
+     },
+     {
+      "label": "Car park",
+      "kind": "car_park",
+      "x": 80,
+      "y": 58,
+      "w": 15,
+      "h": 14
+     },
+     {
+      "label": "Riverside park",
+      "kind": "park",
+      "x": 0,
+      "y": 78,
+      "w": 100,
+      "h": 6
+     },
+     {
+      "label": "River",
+      "kind": "water",
+      "x": 0,
+      "y": 85,
+      "w": 100,
+      "h": 8
+     }
+    ]
+   }
+  },
+  "overview": "Overall, Hillside has been transformed from a small rural village into a more developed residential area. The most noticeable changes are the replacement of farmland with housing and the addition of new leisure and shopping facilities, while the main road, the original houses and the river remain unchanged.",
+  "keyFeatures": [
+   "North-west: farmland replaced by a large housing estate.",
+   "North-east: part of the forest cleared to build a sports centre; the forest is now about half its former size.",
+   "South of the road: school extended; shop replaced by a larger supermarket with a car park to the east.",
+   "A riverside park has been created along the northern bank of the river."
+  ]
+ },
+ {
+  "id": "T1-08",
+  "type": "line",
+  "title": "Percentage of adults using the internet daily in three age groups, 2006–2024",
+  "prompt": "The graph below shows the percentage of adults in one country who used the internet every day, by age group, between 2006 and 2024. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "data": {
+   "kind": "line",
+   "unit": "% of adults",
+   "xLabels": [
+    "2006",
+    "2009",
+    "2012",
+    "2015",
+    "2018",
+    "2021",
+    "2024"
+   ],
+   "series": [
+    {
+     "name": "16–34",
+     "values": [
+      52,
+      66,
+      80,
+      89,
+      94,
+      97,
+      98
+     ]
+    },
+    {
+     "name": "35–54",
+     "values": [
+      31,
+      42,
+      57,
+      70,
+      81,
+      88,
+      91
+     ]
+    },
+    {
+     "name": "55+",
+     "values": [
+      8,
+      12,
+      19,
+      30,
+      44,
+      61,
+      72
+     ]
+    }
+   ]
+  },
+  "overview": "Overall, daily internet use rose substantially in all three age groups. The youngest adults were the most frequent users throughout, while the over-55s, although starting from a very low base, showed the largest increase and narrowed the gap considerably.",
+  "keyFeatures": [
+   "16–34: rose from 52% to almost universal use (98%), with growth slowing after 2015.",
+   "35–54: tripled from 31% to 91%.",
+   "55+: lowest throughout but increased ninefold, from 8% to 72%, with the fastest growth after 2015.",
+   "Gap between youngest and oldest fell from 44 to 26 percentage points."
+  ]
+ },
+ {
+  "id": "T1-09",
+  "type": "line",
+  "title": "Average price of a kilogram of three foods in a city, 2014–2024",
+  "prompt": "The line graph shows the average price of three foods in a city from 2014 to 2024. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "data": {
+   "kind": "line",
+   "unit": "price per kg ($)",
+   "xLabels": [
+    "2014",
+    "2016",
+    "2018",
+    "2020",
+    "2022",
+    "2024"
+   ],
+   "series": [
+    {
+     "name": "Beef",
+     "values": [
+      9.5,
+      10.2,
+      10.8,
+      12.9,
+      14.6,
+      15.1
+     ]
+    },
+    {
+     "name": "Rice",
+     "values": [
+      1.8,
+      1.9,
+      1.9,
+      2.4,
+      2.2,
+      2.3
+     ]
+    },
+    {
+     "name": "Tomatoes",
+     "values": [
+      2.6,
+      3.4,
+      2.2,
+      3.1,
+      2.4,
+      3.6
+     ]
+    }
+   ]
+  },
+  "overview": "Overall, beef was by far the most expensive food and its price rose steadily, while the price of rice remained low and relatively stable. Tomato prices, in contrast, fluctuated markedly throughout the period.",
+  "keyFeatures": [
+   "Beef rose from $9.50 to $15.10, with the sharpest increase between 2018 and 2022.",
+   "Rice stayed around $1.80–1.90 until 2018, jumped to $2.40 in 2020, then settled at about $2.30.",
+   "Tomatoes fluctuated between $2.20 and $3.60, ending at their highest point.",
+   "Tomatoes were more expensive than rice in every year shown."
+  ]
+ },
+ {
+  "id": "T1-10",
+  "type": "bar",
+  "title": "Weekly hours spent on leisure activities by men and women",
+  "prompt": "The bar chart compares the average number of hours per week that men and women in one country spent on five leisure activities in 2023. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "data": {
+   "kind": "bar",
+   "unit": "hours per week",
+   "categories": [
+    "Watching TV/streaming",
+    "Social media",
+    "Sport & exercise",
+    "Reading",
+    "Socialising"
+   ],
+   "series": [
+    {
+     "name": "Men",
+     "values": [
+      12.5,
+      6.0,
+      4.5,
+      2.0,
+      5.5
+     ]
+    },
+    {
+     "name": "Women",
+     "values": [
+      10.0,
+      8.5,
+      2.5,
+      3.5,
+      6.5
+     ]
+    }
+   ]
+  },
+  "overview": "Overall, watching television or streaming was the most time-consuming leisure activity for both sexes, while reading occupied the least time. Men spent more time on screens and sport, whereas women spent more time on social media, reading and socialising.",
+  "keyFeatures": [
+   "TV/streaming: men 12.5 h vs women 10 h — highest for both.",
+   "Social media: women 8.5 h, men 6 h.",
+   "Sport: men almost twice as much as women (4.5 vs 2.5 h).",
+   "Reading lowest: 2 h men, 3.5 h women; socialising slightly higher for women (6.5 vs 5.5)."
+  ]
+ },
+ {
+  "id": "T1-11",
+  "type": "bar",
+  "title": "Proportion of graduates employed within six months, by subject, 2013 and 2023",
+  "prompt": "The chart shows the percentage of university graduates in five subjects who found employment within six months of graduating in 2013 and 2023. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "data": {
+   "kind": "bar",
+   "unit": "% employed",
+   "horizontal": true,
+   "categories": [
+    "Medicine",
+    "Engineering",
+    "Computing",
+    "Business",
+    "Arts & humanities"
+   ],
+   "series": [
+    {
+     "name": "2013",
+     "values": [
+      96,
+      84,
+      78,
+      72,
+      58
+     ]
+    },
+    {
+     "name": "2023",
+     "values": [
+      97,
+      88,
+      91,
+      70,
+      52
+     ]
+    }
+   ]
+  },
+  "overview": "Overall, medicine graduates had the highest employment rate in both years, while arts and humanities graduates had the lowest. The most notable change was the sharp rise in computing, whereas business and the arts saw slight declines.",
+  "keyFeatures": [
+   "Medicine almost unchanged at 96–97%.",
+   "Computing rose 13 points (78% to 91%), overtaking engineering.",
+   "Engineering increased modestly from 84% to 88%.",
+   "Business fell slightly (72% to 70%); arts & humanities fell from 58% to 52%."
+  ]
+ },
+ {
+  "id": "T1-12",
+  "type": "pie",
+  "title": "How households in one country spent their income, 1990 and 2020",
+  "prompt": "The pie charts show the proportion of household income spent on different items in one country in 1990 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "data": {
+   "kind": "pie",
+   "charts": [
+    {
+     "title": "1990",
+     "slices": [
+      {
+       "label": "Food",
+       "value": 34
+      },
+      {
+       "label": "Housing",
+       "value": 22
+      },
+      {
+       "label": "Transport",
+       "value": 12
+      },
+      {
+       "label": "Education",
+       "value": 8
+      },
+      {
+       "label": "Leisure",
+       "value": 9
+      },
+      {
+       "label": "Other",
+       "value": 15
+      }
+     ]
+    },
+    {
+     "title": "2020",
+     "slices": [
+      {
+       "label": "Food",
+       "value": 18
+      },
+      {
+       "label": "Housing",
+       "value": 35
+      },
+      {
+       "label": "Transport",
+       "value": 14
+      },
+      {
+       "label": "Education",
+       "value": 11
+      },
+      {
+       "label": "Leisure",
+       "value": 13
+      },
+      {
+       "label": "Other",
+       "value": 9
+      }
+     ]
+    }
+   ]
+  },
+  "overview": "Overall, the largest share of spending moved from food to housing over the thirty-year period. Spending on transport, education and leisure all increased slightly, while the proportion spent on food and other items fell.",
+  "keyFeatures": [
+   "Food almost halved, from 34% (largest item) to 18%.",
+   "Housing rose from 22% to 35%, becoming the largest category.",
+   "Education rose from 8% to 11%; leisure from 9% to 13%; transport from 12% to 14%.",
+   "Other items fell from 15% to 9%."
+  ]
+ },
+ {
+  "id": "T1-13",
+  "type": "pie",
+  "title": "Reasons for international students choosing a university in Country X",
+  "prompt": "The pie charts below show the main reasons given by undergraduate and postgraduate international students for choosing to study in Country X. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "data": {
+   "kind": "pie",
+   "charts": [
+    {
+     "title": "Undergraduates",
+     "slices": [
+      {
+       "label": "University reputation",
+       "value": 28
+      },
+      {
+       "label": "Cost",
+       "value": 25
+      },
+      {
+       "label": "Lifestyle",
+       "value": 20
+      },
+      {
+       "label": "Job prospects",
+       "value": 17
+      },
+      {
+       "label": "Family/friends there",
+       "value": 10
+      }
+     ]
+    },
+    {
+     "title": "Postgraduates",
+     "slices": [
+      {
+       "label": "University reputation",
+       "value": 41
+      },
+      {
+       "label": "Cost",
+       "value": 14
+      },
+      {
+       "label": "Lifestyle",
+       "value": 7
+      },
+      {
+       "label": "Job prospects",
+       "value": 30
+      },
+      {
+       "label": "Family/friends there",
+       "value": 8
+      }
+     ]
+    }
+   ]
+  },
+  "overview": "Overall, university reputation was the most common reason for both groups, but it was considerably more important to postgraduates. Undergraduates gave more weight to cost and lifestyle, whereas postgraduates were far more concerned with job prospects.",
+  "keyFeatures": [
+   "Reputation: 28% undergraduates vs 41% postgraduates.",
+   "Job prospects: 17% vs 30% — second for postgraduates.",
+   "Cost and lifestyle together 45% for undergraduates but only 21% for postgraduates.",
+   "Family/friends least important for both (10% and 8%)."
+  ]
+ },
+ {
+  "id": "T1-14",
+  "type": "table",
+  "title": "Population and car ownership in five cities, 2024",
+  "prompt": "The table gives information about the population, car ownership and use of public transport in five cities in 2024. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "data": {
+   "kind": "table",
+   "columns": [
+    "City",
+    "Population (millions)",
+    "Cars per 1,000 people",
+    "Daily public-transport trips (millions)"
+   ],
+   "rows": [
+    [
+     "Arden",
+     "8.9",
+     "310",
+     "6.2"
+    ],
+    [
+     "Bellport",
+     "3.1",
+     "520",
+     "0.9"
+    ],
+    [
+     "Corvale",
+     "12.4",
+     "190",
+     "11.8"
+    ],
+    [
+     "Dunmore",
+     "1.6",
+     "610",
+     "0.3"
+    ],
+    [
+     "Elbridge",
+     "5.3",
+     "405",
+     "2.7"
+    ]
+   ]
+  },
+  "overview": "Overall, there was an inverse relationship between car ownership and public transport use: the cities with the most cars per person had the fewest public-transport trips. Corvale, the largest city, relied most on public transport, while Dunmore, the smallest, had the highest car ownership.",
+  "keyFeatures": [
+   "Corvale: largest population (12.4m), fewest cars (190), most trips (11.8m).",
+   "Dunmore: smallest (1.6m), most cars (610), just 0.3m trips.",
+   "Arden: second-largest, 310 cars, 6.2m trips.",
+   "Bellport and Elbridge in between; Bellport has high car ownership (520) for its size."
+  ]
+ },
+ {
+  "id": "T1-15",
+  "type": "table",
+  "title": "Energy consumption and renewable share in four countries, 2010 and 2022",
+  "prompt": "The table shows total energy consumption and the percentage from renewable sources in four countries in 2010 and 2022. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "data": {
+   "kind": "table",
+   "columns": [
+    "Country",
+    "Consumption 2010 (TWh)",
+    "Consumption 2022 (TWh)",
+    "Renewables 2010 (%)",
+    "Renewables 2022 (%)"
+   ],
+   "rows": [
+    [
+     "Norland",
+     "420",
+     "395",
+     "38",
+     "61"
+    ],
+    [
+     "Sorvia",
+     "1,250",
+     "1,610",
+     "9",
+     "17"
+    ],
+    [
+     "Tessaly",
+     "310",
+     "330",
+     "14",
+     "42"
+    ],
+    [
+     "Varnia",
+     "880",
+     "870",
+     "6",
+     "8"
+    ]
+   ]
+  },
+  "overview": "Overall, the share of energy from renewable sources increased in all four countries, although the pace of change varied greatly. Sorvia was by far the largest consumer and the only country whose consumption grew significantly, while Norland had the highest renewable share in both years.",
+  "keyFeatures": [
+   "Norland: consumption fell slightly (420 to 395 TWh); renewables rose from 38% to 61%.",
+   "Tessaly: biggest renewable jump, tripling from 14% to 42%.",
+   "Sorvia: consumption up almost 30% to 1,610 TWh; renewables nearly doubled to 17%.",
+   "Varnia: almost no change in consumption or renewables (6% to 8%)."
+  ]
+ },
+ {
+  "id": "T1-16",
+  "type": "mixed",
+  "title": "Tourist arrivals and tourist spending in a country, 2014–2024",
+  "prompt": "The line graph shows the number of international tourist arrivals in a country between 2014 and 2024, and the pie chart shows how tourists spent their money in 2024. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "data": {
+   "kind": "mixed",
+   "parts": [
+    {
+     "kind": "line",
+     "unit": "arrivals (thousands)",
+     "xLabels": [
+      "2014",
+      "2016",
+      "2018",
+      "2020",
+      "2022",
+      "2024"
+     ],
+     "series": [
+      {
+       "name": "Tourist arrivals",
+       "values": [
+        790,
+        750,
+        1170,
+        230,
+        610,
+        1150
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "pie",
+     "charts": [
+      {
+       "title": "Tourist spending, 2024",
+       "slices": [
+        {
+         "label": "Accommodation",
+         "value": 31
+        },
+        {
+         "label": "Food & drink",
+         "value": 22
+        },
+        {
+         "label": "Trekking & tours",
+         "value": 19
+        },
+        {
+         "label": "Shopping",
+         "value": 14
+        },
+        {
+         "label": "Transport",
+         "value": 9
+        },
+        {
+         "label": "Other",
+         "value": 5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "overview": "Overall, tourist numbers grew strongly up to 2018, collapsed in 2020 and had almost fully recovered by 2024. In 2024, accommodation accounted for the largest share of tourist spending, followed by food and drink.",
+  "keyFeatures": [
+   "Arrivals dipped from 790,000 to 750,000 (2016), then rose to 1.17 million in 2018.",
+   "Fell sharply to 230,000 in 2020, then recovered to 1.15 million by 2024.",
+   "Accommodation 31%, food & drink 22%, trekking & tours 19%.",
+   "Shopping 14%, transport 9%, other 5%."
+  ]
+ },
+ {
+  "id": "T1-17",
+  "type": "mixed",
+  "title": "Students' main study location and average weekly study hours",
+  "prompt": "The bar chart shows where university students in one country did most of their independent study in 2024, and the table shows their average weekly study hours by year of study. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "data": {
+   "kind": "mixed",
+   "parts": [
+    {
+     "kind": "bar",
+     "unit": "% of students",
+     "categories": [
+      "Home",
+      "University library",
+      "Café",
+      "Other campus space"
+     ],
+     "series": [
+      {
+       "name": "2024",
+       "values": [
+        46,
+        28,
+        9,
+        17
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "table",
+     "columns": [
+      "Year of study",
+      "Hours per week"
+     ],
+     "rows": [
+      [
+       "First year",
+       "11"
+      ],
+      [
+       "Second year",
+       "14"
+      ],
+      [
+       "Third year",
+       "19"
+      ],
+      [
+       "Fourth year",
+       "23"
+      ]
+     ]
+    }
+   ]
+  },
+  "overview": "Overall, home was the most common place for independent study, and the amount of time students studied increased steadily with each year of their degree.",
+  "keyFeatures": [
+   "Home 46% — almost half of students.",
+   "Library 28%; other campus spaces 17%; cafés only 9%.",
+   "Study time more than doubled from 11 hours in first year to 23 in fourth year.",
+   "Largest increase between second and third year (5 hours)."
+  ]
+ },
+ {
+  "id": "T1-18",
+  "type": "process",
+  "title": "The life cycle of the salmon",
+  "prompt": "The diagram shows the life cycle of a species of salmon. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "data": {
+   "kind": "process",
+   "cyclic": true,
+   "steps": [
+    {
+     "label": "Eggs",
+     "detail": "laid in gravel of upper river"
+    },
+    {
+     "label": "Fry",
+     "detail": "hatch; stay in slow-moving reedy water"
+    },
+    {
+     "label": "Smolt",
+     "detail": "12–15 cm; move to lower river"
+    },
+    {
+     "label": "Ocean",
+     "detail": "adult salmon, 70–76 cm, 5 years at sea"
+    },
+    {
+     "label": "Return",
+     "detail": "swim upriver to spawn"
+    }
+   ]
+  },
+  "overview": "Overall, the salmon's life cycle consists of five main stages, and it takes place in three different environments: the upper river, the lower river and the open sea, before the adult fish return to where they were born to lay eggs.",
+  "keyFeatures": [
+   "Eggs laid among gravel in the upper river where the current is fast.",
+   "Fry hatch and move to calmer, reedy water.",
+   "Smolt grow to 12–15 cm and migrate to the lower river.",
+   "Adults live five years at sea, reaching 70–76 cm, then return upriver to spawn — the cycle repeats."
+  ]
+ },
+ {
+  "id": "T1-19",
+  "type": "process",
+  "title": "How bricks are manufactured",
+  "prompt": "The diagram illustrates the process by which bricks are manufactured for the building industry. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "data": {
+   "kind": "process",
+   "cyclic": false,
+   "steps": [
+    {
+     "label": "Digging",
+     "detail": "clay dug from ground by large digger"
+    },
+    {
+     "label": "Sorting",
+     "detail": "clay placed on metal grid; roller breaks it up"
+    },
+    {
+     "label": "Mixing",
+     "detail": "sand and water added"
+    },
+    {
+     "label": "Moulding",
+     "detail": "placed in mould or cut by wire"
+    },
+    {
+     "label": "Drying",
+     "detail": "in drying oven for 24–48 hours"
+    },
+    {
+     "label": "Firing",
+     "detail": "heated in kiln at 200–1300°C"
+    },
+    {
+     "label": "Cooling",
+     "detail": "cooling chamber 48–72 hours"
+    },
+    {
+     "label": "Packaging & delivery",
+     "detail": "packed and delivered by lorry"
+    }
+   ]
+  },
+  "overview": "Overall, brick production is a linear, eight-stage process that begins with the extraction of clay and ends with delivery. The most time-consuming stages are drying and cooling, and the process relies on heating the bricks at very high temperatures.",
+  "keyFeatures": [
+   "Clay is dug and sorted through a grid and roller.",
+   "Mixed with sand and water, then shaped by mould or wire cutter.",
+   "Dried 24–48 hours, then fired in a kiln at 200–1300°C.",
+   "Cooled for 48–72 hours, then packaged and delivered."
+  ]
+ },
+ {
+  "id": "T1-20",
+  "type": "map",
+  "title": "Changes to a town centre between 2005 and today",
+  "prompt": "The maps show the centre of a town in 2005 and today. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "data": {
+   "kind": "map",
+   "before": {
+    "title": "Town centre, 2005",
+    "features": [
+     {
+      "label": "High Street",
+      "kind": "road",
+      "x": 0,
+      "y": 44,
+      "w": 100,
+      "h": 10
+     },
+     {
+      "label": "Car park",
+      "kind": "car_park",
+      "x": 5,
+      "y": 5,
+      "w": 35,
+      "h": 32
+     },
+     {
+      "label": "Bank",
+      "kind": "building",
+      "x": 50,
+      "y": 8,
+      "w": 18,
+      "h": 16
+     },
+     {
+      "label": "Cinema",
+      "kind": "building",
+      "x": 75,
+      "y": 5,
+      "w": 20,
+      "h": 30
+     },
+     {
+      "label": "Shops",
+      "kind": "building",
+      "x": 5,
+      "y": 62,
+      "w": 40,
+      "h": 14
+     },
+     {
+      "label": "Factory",
+      "kind": "building",
+      "x": 55,
+      "y": 60,
+      "w": 40,
+      "h": 32
+     }
+    ]
+   },
+   "after": {
+    "title": "Town centre, today",
+    "features": [
+     {
+      "label": "Pedestrian zone",
+      "kind": "park",
+      "x": 0,
+      "y": 44,
+      "w": 100,
+      "h": 10
+     },
+     {
+      "label": "Library",
+      "kind": "building",
+      "x": 5,
+      "y": 5,
+      "w": 18,
+      "h": 32
+     },
+     {
+      "label": "Park",
+      "kind": "park",
+      "x": 25,
+      "y": 5,
+      "w": 18,
+      "h": 32
+     },
+     {
+      "label": "Café",
+      "kind": "building",
+      "x": 50,
+      "y": 8,
+      "w": 18,
+      "h": 16
+     },
+     {
+      "label": "Cinema",
+      "kind": "building",
+      "x": 75,
+      "y": 5,
+      "w": 20,
+      "h": 30
+     },
+     {
+      "label": "Shops",
+      "kind": "building",
+      "x": 5,
+      "y": 62,
+      "w": 40,
+      "h": 14
+     },
+     {
+      "label": "Apartments",
+      "kind": "building",
+      "x": 55,
+      "y": 60,
+      "w": 40,
+      "h": 32
+     }
+    ]
+   }
+  },
+  "overview": "Overall, the town centre has been transformed from an area dominated by cars and industry into a more pedestrian-friendly, residential and leisure space, although the cinema and shops have remained.",
+  "keyFeatures": [
+   "High Street became a pedestrian zone.",
+   "Car park replaced by a library and a park.",
+   "Bank converted into a café.",
+   "Factory demolished and replaced by apartments; cinema and shops unchanged."
+  ]
+ },
+ {
+  "id": "T1-21",
+  "type": "map",
+  "title": "Development of a coastal village, 1990 and today",
+  "prompt": "The maps show a coastal village in 1990 and today. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "data": {
+   "kind": "map",
+   "before": {
+    "title": "Village, 1990",
+    "features": [
+     {
+      "label": "Sea",
+      "kind": "water",
+      "x": 0,
+      "y": 82,
+      "w": 100,
+      "h": 18
+     },
+     {
+      "label": "Coast Road",
+      "kind": "road",
+      "x": 0,
+      "y": 40,
+      "w": 100,
+      "h": 8
+     },
+     {
+      "label": "Fishing huts",
+      "kind": "building",
+      "x": 10,
+      "y": 60,
+      "w": 25,
+      "h": 12
+     },
+     {
+      "label": "Farmland",
+      "kind": "field",
+      "x": 5,
+      "y": 5,
+      "w": 55,
+      "h": 30
+     },
+     {
+      "label": "Woods",
+      "kind": "trees",
+      "x": 65,
+      "y": 5,
+      "w": 30,
+      "h": 30
+     },
+     {
+      "label": "Houses",
+      "kind": "building",
+      "x": 60,
+      "y": 56,
+      "w": 30,
+      "h": 18
+     }
+    ]
+   },
+   "after": {
+    "title": "Village, today",
+    "features": [
+     {
+      "label": "Sea",
+      "kind": "water",
+      "x": 0,
+      "y": 82,
+      "w": 100,
+      "h": 18
+     },
+     {
+      "label": "Coast Road",
+      "kind": "road",
+      "x": 0,
+      "y": 40,
+      "w": 100,
+      "h": 8
+     },
+     {
+      "label": "Hotel",
+      "kind": "building",
+      "x": 10,
+      "y": 56,
+      "w": 25,
+      "h": 18
+     },
+     {
+      "label": "Golf course",
+      "kind": "sports",
+      "x": 5,
+      "y": 5,
+      "w": 55,
+      "h": 30
+     },
+     {
+      "label": "Woods",
+      "kind": "trees",
+      "x": 75,
+      "y": 5,
+      "w": 20,
+      "h": 30
+     },
+     {
+      "label": "Car park",
+      "kind": "car_park",
+      "x": 62,
+      "y": 5,
+      "w": 12,
+      "h": 30
+     },
+     {
+      "label": "Houses",
+      "kind": "building",
+      "x": 60,
+      "y": 56,
+      "w": 30,
+      "h": 18
+     },
+     {
+      "label": "Pier",
+      "kind": "road",
+      "x": 40,
+      "y": 60,
+      "w": 6,
+      "h": 25
+     }
+    ]
+   }
+  },
+  "overview": "Overall, the village has changed from a quiet fishing and farming community into a tourist destination, with leisure facilities replacing traditional economic activities.",
+  "keyFeatures": [
+   "Fishing huts replaced by a hotel.",
+   "Farmland converted into a golf course.",
+   "Part of the woods cleared for a car park.",
+   "A pier built into the sea; the houses and coast road remain unchanged."
+  ]
+ }
 ]

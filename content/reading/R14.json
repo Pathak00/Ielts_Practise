@@ -1,0 +1,221 @@
+{
+ "id": "R14",
+ "title": "The Box That Changed the World",
+ "topic": "economics & transport",
+ "paragraphs": [
+  {
+   "label": "A",
+   "text": "Almost everything we buy, from smartphones to bananas, has at some point travelled inside a steel box. Around ninety per cent of the world's manufactured goods are transported by sea, most of them in standardised shipping containers. These containers are so common that they have become almost invisible, yet economists increasingly argue that their introduction did more to drive the globalisation of trade in the second half of the twentieth century than any trade agreement. Some studies suggest that containerisation increased trade between industrialised countries by several hundred per cent over two decades. To understand why such a simple object had such dramatic effects, it is necessary to look at how goods were moved before it existed."
+  },
+  {
+   "label": "B",
+   "text": "Before containers, cargo was shipped in a method known as break-bulk. Goods were packed in sacks, barrels, crates and bundles of every shape and size, and each item had to be loaded and unloaded individually by teams of dockworkers. A typical cargo ship might carry 200,000 separate items, and loading it could take a week or more. Ships often spent as much time in port as at sea. Theft was common, damage was frequent, and the cost of handling goods at ports frequently exceeded the cost of the ocean voyage itself."
+  },
+  {
+   "label": "C",
+   "text": "The person usually credited with changing this system is Malcom McLean, an American trucking businessman. Frustrated by the delays his lorries faced at ports, McLean realised that it would be far more efficient to lift the entire body of a truck onto a ship, without unloading its contents. In April 1956, a converted oil tanker called the Ideal X sailed from Newark, New Jersey, to Houston, Texas, carrying fifty-eight metal containers. McLean calculated that the cost of loading had fallen from almost six dollars per ton to less than sixteen cents."
+  },
+  {
+   "label": "D",
+   "text": "Containers did not spread immediately. Shipping companies, ports and railways each used boxes of different sizes, which meant that a container from one company could not easily be handled by another's equipment. Between 1961 and 1965, the International Organization for Standardization agreed a set of common dimensions, including the twenty-foot and forty-foot lengths that remain in use today. It also standardised the corner fittings by which containers are lifted and locked together. Once these standards were in place, a single box could travel by ship, train and truck without its contents ever being touched."
+  },
+  {
+   "label": "E",
+   "text": "Not everyone welcomed the change. Dockworkers, whose jobs had depended on handling individual items, saw their numbers fall dramatically. In the port of London, the number of dock jobs dropped from tens of thousands in the 1960s to only a few thousand two decades later, and similar declines occurred in New York, Liverpool and elsewhere. Traditional port areas close to city centres also declined, because container terminals needed vast areas of flat land and deep water for larger ships. Many old docks were abandoned and later redeveloped as offices and housing. Dockworkers' unions in several countries organised long strikes in an attempt to slow the change, but they could not prevent it."
+  },
+  {
+   "label": "F",
+   "text": "At the same time, the economic benefits were enormous. Because transport costs fell so sharply, it became profitable for companies to manufacture goods in one country, assemble them in another and sell them in a third. This made possible the complex global supply chains on which modern industry depends. Containerisation also encouraged the growth of huge new ports in Asia. Shanghai, Singapore and Ningbo are now among the busiest ports in the world, each handling tens of millions of containers every year."
+  },
+  {
+   "label": "G",
+   "text": "Ships have grown steadily larger. The Ideal X carried fifty-eight containers; today's biggest vessels carry more than 24,000 twenty-foot equivalent units, or TEU, the standard measure of container capacity. Larger ships reduce the cost of transporting each container, but they also create new risks. In March 2021, the Ever Given, one of the largest container ships in the world, ran aground in the Suez Canal, blocking one of the world's most important trade routes for six days and delaying hundreds of ships. The incident revealed how vulnerable global supply chains had become to a single point of failure."
+  },
+  {
+   "label": "H",
+   "text": "The industry now faces the challenge of reducing its environmental impact. Shipping produces roughly three per cent of global greenhouse gas emissions, and the heavy fuel oil used by most large vessels also releases sulphur and other pollutants. The International Maritime Organization has set a goal of net-zero emissions from shipping by around 2050. Achieving this will require new fuels such as ammonia or methanol, together with more efficient ship designs, and it may change the economics of the box that made global trade possible."
+  }
+ ],
+ "questionSets": [
+  {
+   "id": "R14-S1",
+   "type": "matching_headings",
+   "instructions": "The passage has 8 paragraphs, A–H. Choose the correct heading for each paragraph from the list of headings below. Write the correct number, i–ix.",
+   "options": [
+    {
+     "key": "i",
+     "text": "An agreement that allowed boxes to move between systems"
+    },
+    {
+     "key": "ii",
+     "text": "Losers from the new technology"
+    },
+    {
+     "key": "iii",
+     "text": "A slow and costly system"
+    },
+    {
+     "key": "iv",
+     "text": "A transport innovation with an enormous economic impact"
+    },
+    {
+     "key": "v",
+     "text": "Larger vessels bring both savings and dangers"
+    },
+    {
+     "key": "vi",
+     "text": "The role of governments in funding new ports"
+    },
+    {
+     "key": "vii",
+     "text": "An idea that came from road transport"
+    },
+    {
+     "key": "viii",
+     "text": "How cheaper transport reorganised manufacturing"
+    },
+    {
+     "key": "ix",
+     "text": "Ships that carry passengers as well as goods"
+    }
+   ],
+   "questions": [
+    {
+     "n": 1,
+     "prompt": "Paragraph A",
+     "answer": [
+      "iv"
+     ],
+     "evidence": "did more to drive the globalisation of trade in the second half of the twentieth century than any trade agreement"
+    },
+    {
+     "n": 2,
+     "prompt": "Paragraph B",
+     "answer": [
+      "iii"
+     ],
+     "evidence": "the cost of handling goods at ports frequently exceeded the cost of the ocean voyage itself"
+    },
+    {
+     "n": 3,
+     "prompt": "Paragraph C",
+     "answer": [
+      "vii"
+     ],
+     "evidence": "it would be far more efficient to lift the entire body of a truck onto a ship"
+    },
+    {
+     "n": 4,
+     "prompt": "Paragraph D",
+     "answer": [
+      "i"
+     ],
+     "evidence": "a single box could travel by ship, train and truck without its contents ever being touched"
+    },
+    {
+     "n": 5,
+     "prompt": "Paragraph E",
+     "answer": [
+      "ii"
+     ],
+     "evidence": "Dockworkers, whose jobs had depended on handling individual items, saw their numbers fall dramatically."
+    },
+    {
+     "n": 6,
+     "prompt": "Paragraph F",
+     "answer": [
+      "viii"
+     ],
+     "evidence": "it became profitable for companies to manufacture goods in one country, assemble them in another and sell them in a third"
+    },
+    {
+     "n": 7,
+     "prompt": "Paragraph G",
+     "answer": [
+      "v"
+     ],
+     "evidence": "Larger ships reduce the cost of transporting each container, but they also create new risks."
+    }
+   ]
+  },
+  {
+   "id": "R14-S2",
+   "type": "summary_completion",
+   "wordLimit": "ONE WORD ONLY",
+   "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+   "summary": {
+    "title": "Environmental challenges",
+    "text": "Shipping is responsible for around three per cent of global greenhouse gas emissions, and the {8} fuel oil used by large ships also releases sulphur. The industry aims to reach net-zero emissions by about 2050, which will require new fuels such as ammonia or {9}, as well as more efficient {10}."
+   },
+   "questions": [
+    {
+     "n": 8,
+     "prompt": "Gap 8",
+     "answer": [
+      "heavy"
+     ],
+     "evidence": "the heavy fuel oil used by most large vessels also releases sulphur and other pollutants"
+    },
+    {
+     "n": 9,
+     "prompt": "Gap 9",
+     "answer": [
+      "methanol"
+     ],
+     "evidence": "new fuels such as ammonia or methanol"
+    },
+    {
+     "n": 10,
+     "prompt": "Gap 10",
+     "answer": [
+      "designs"
+     ],
+     "evidence": "together with more efficient ship designs"
+    }
+   ]
+  },
+  {
+   "id": "R14-S3",
+   "type": "short_answer",
+   "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+   "instructions": "Answer the questions below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage for each answer.",
+   "questions": [
+    {
+     "n": 11,
+     "prompt": "How many containers did the Ideal X carry on its first voyage?",
+     "answer": [
+      "58",
+      "fifty-eight"
+     ],
+     "evidence": "carrying fifty-eight metal containers"
+    },
+    {
+     "n": 12,
+     "prompt": "What parts of containers were standardised so they could be lifted and locked together?",
+     "answer": [
+      "corner fittings"
+     ],
+     "evidence": "It also standardised the corner fittings by which containers are lifted and locked together."
+    },
+    {
+     "n": 13,
+     "prompt": "What two things did container terminals need that old city docks lacked? (flat land and ...)",
+     "answer": [
+      "deep water"
+     ],
+     "evidence": "container terminals needed vast areas of flat land and deep water for larger ships"
+    },
+    {
+     "n": 14,
+     "prompt": "For how many days did the Ever Given block the Suez Canal?",
+     "answer": [
+      "six",
+      "6",
+      "six days"
+     ],
+     "evidence": "blocking one of the world's most important trade routes for six days"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,251 @@
+{
+ "id": "R07",
+ "title": "The Long Road to the Modern Bicycle",
+ "topic": "history of technology",
+ "paragraphs": [
+  {
+   "label": "A",
+   "text": "Few inventions have been as widely adopted as the bicycle. There are thought to be more than a billion in the world today, roughly twice the number of cars, and in countries such as the Netherlands and China they remain a central part of daily transport. Bicycles are used to carry goods to market, to deliver post and food, and increasingly to commute in congested cities where they are often faster than cars. Their basic mechanics, however, are so familiar that few riders stop to think about where the design came from. Yet the machine took almost seventy years to reach its familiar form, and its development involved many inventors, some of whom have been almost forgotten. The story of the bicycle is not one of a single moment of genius but of gradual improvement, false starts and occasional dead ends."
+  },
+  {
+   "label": "B",
+   "text": "The first recognisable ancestor of the bicycle appeared in 1817, when Karl von Drais, a German civil servant, demonstrated his 'running machine' in the city of Mannheim. It had two wheels in line, a wooden frame and a handlebar for steering, but no pedals: riders pushed themselves along with their feet. Drais was partly motivated by a crisis in transport. A volcanic eruption in Indonesia in 1815 had caused crop failures across Europe, and many horses had died or been slaughtered because there was no food to feed them. The machine briefly became fashionable among wealthy young men, but it was banned from pavements in several cities after collisions with pedestrians, and interest soon faded."
+  },
+  {
+   "label": "C",
+   "text": "Pedals were attached to the front wheel in France in the 1860s, and the resulting machine, known as the velocipede, enjoyed a brief craze. Historians still argue about who deserves credit. Pierre Michaux, a Paris blacksmith, built and sold the machines in large numbers, but Pierre Lallement, who had worked in Michaux's workshop, later claimed that he had invented the pedal design first, and he obtained an American patent in 1866. Velocipedes had iron-rimmed wooden wheels, and on the cobbled streets of the time the ride was so uncomfortable that they earned the nickname 'boneshakers'."
+  },
+  {
+   "label": "D",
+   "text": "Because the pedals turned the front wheel directly, the only way to increase speed was to make that wheel bigger. The result was the high-wheeler, or 'penny-farthing', of the 1870s, whose front wheel could be up to one and a half metres in diameter. James Starley, an engineer from Coventry in England, made important contributions to its design, including wire-spoked wheels that were lighter and stronger than wooden ones. The high-wheeler was fast, but it was also dangerous. The rider sat high above the ground, and any obstacle could throw him forward over the handlebars, an accident so common that it had its own name: 'taking a header'. Riding was therefore largely restricted to athletic young men."
+  },
+  {
+   "label": "E",
+   "text": "The decisive breakthrough came in 1885, when Starley's nephew, John Kemp Starley, introduced the Rover. It had two wheels of similar size and, crucially, a chain that transferred power from the pedals to the rear wheel. Through gearing, a small wheel could now travel as fast as a giant one. Because the rider sat lower and further back, the Rover was far safer, and it became known as the 'safety bicycle'. Its basic layout, a diamond-shaped frame with the rider between two equal wheels, has remained largely unchanged ever since."
+  },
+  {
+   "label": "F",
+   "text": "One further invention completed the transformation. In 1888, John Boyd Dunlop, a Scottish vet living in Belfast, developed an air-filled rubber tyre to make his son's tricycle more comfortable. Pneumatic tyres absorbed the shocks of rough roads and allowed riders to travel faster with less effort. Within a few years, solid tyres had almost disappeared from bicycles, and Dunlop's idea would later prove essential for the motor car. Ironically, Dunlop himself made little money from the invention, because it emerged that another Scottish inventor, Robert William Thomson, had patented a similar tyre more than forty years earlier, although it had never been produced commercially."
+  },
+  {
+   "label": "G",
+   "text": "The safety bicycle triggered a boom in the 1890s. For the first time, cheap personal transport was available to ordinary workers, who could now live further from their factories. The bicycle also had a striking social impact on women. It gave them a new freedom of movement and contributed to changes in fashion, as heavy skirts gave way to more practical clothing. The American campaigner Susan B. Anthony declared that the bicycle had 'done more to emancipate women than anything else in the world'. Within a single generation, a curious toy for the rich had become an everyday tool for millions."
+  }
+ ],
+ "questionSets": [
+  {
+   "id": "R07-S1",
+   "type": "matching_headings",
+   "instructions": "The passage has 7 paragraphs, A–G. Choose the correct heading for each paragraph from the list of headings below. Write the correct number, i–ix.",
+   "options": [
+    {
+     "key": "i",
+     "text": "A machine limited to a particular group of riders"
+    },
+    {
+     "key": "ii",
+     "text": "A design whose basic form has hardly changed"
+    },
+    {
+     "key": "iii",
+     "text": "An invention prompted by a shortage of animals"
+    },
+    {
+     "key": "iv",
+     "text": "Disagreement over who should be recognised"
+    },
+    {
+     "key": "v",
+     "text": "Government support for early cyclists"
+    },
+    {
+     "key": "vi",
+     "text": "A gradual development involving many people"
+    },
+    {
+     "key": "vii",
+     "text": "An improvement originally intended for a child"
+    },
+    {
+     "key": "viii",
+     "text": "Wider effects on work and on women's lives"
+    },
+    {
+     "key": "ix",
+     "text": "Why early bicycles were expensive"
+    }
+   ],
+   "questions": [
+    {
+     "n": 1,
+     "prompt": "Paragraph A",
+     "answer": [
+      "vi"
+     ],
+     "evidence": "The story of the bicycle is not one of a single moment of genius but of gradual improvement, false starts and occasional dead ends."
+    },
+    {
+     "n": 2,
+     "prompt": "Paragraph B",
+     "answer": [
+      "iii"
+     ],
+     "evidence": "many horses had died or been slaughtered because there was no food to feed them"
+    },
+    {
+     "n": 3,
+     "prompt": "Paragraph C",
+     "answer": [
+      "iv"
+     ],
+     "evidence": "Historians still argue about who deserves credit."
+    },
+    {
+     "n": 4,
+     "prompt": "Paragraph D",
+     "answer": [
+      "i"
+     ],
+     "evidence": "Riding was therefore largely restricted to athletic young men."
+    },
+    {
+     "n": 5,
+     "prompt": "Paragraph E",
+     "answer": [
+      "ii"
+     ],
+     "evidence": "has remained largely unchanged ever since"
+    },
+    {
+     "n": 6,
+     "prompt": "Paragraph F",
+     "answer": [
+      "vii"
+     ],
+     "evidence": "developed an air-filled rubber tyre to make his son's tricycle more comfortable"
+    },
+    {
+     "n": 7,
+     "prompt": "Paragraph G",
+     "answer": [
+      "viii"
+     ],
+     "evidence": "who could now live further from their factories"
+    }
+   ]
+  },
+  {
+   "id": "R07-S2",
+   "type": "matching_features",
+   "instructions": "Look at the following statements (Questions 8–12) and the list of people below. Match each statement with the correct person, A, B, C, D, E or F. You may use any letter more than once.",
+   "options": [
+    {
+     "key": "A",
+     "text": "Karl von Drais"
+    },
+    {
+     "key": "B",
+     "text": "Pierre Michaux"
+    },
+    {
+     "key": "C",
+     "text": "Pierre Lallement"
+    },
+    {
+     "key": "D",
+     "text": "James Starley"
+    },
+    {
+     "key": "E",
+     "text": "John Kemp Starley"
+    },
+    {
+     "key": "F",
+     "text": "John Boyd Dunlop"
+    }
+   ],
+   "questions": [
+    {
+     "n": 8,
+     "prompt": "produced pedal-driven machines in large quantities",
+     "answer": [
+      "B"
+     ],
+     "evidence": "built and sold the machines in large numbers"
+    },
+    {
+     "n": 9,
+     "prompt": "introduced a lighter and stronger type of wheel",
+     "answer": [
+      "D"
+     ],
+     "evidence": "including wire-spoked wheels that were lighter and stronger than wooden ones"
+    },
+    {
+     "n": 10,
+     "prompt": "legally registered a design in another country",
+     "answer": [
+      "C"
+     ],
+     "evidence": "he obtained an American patent in 1866"
+    },
+    {
+     "n": 11,
+     "prompt": "created a machine with no means of pushing with the feet on pedals",
+     "answer": [
+      "A"
+     ],
+     "evidence": "but no pedals: riders pushed themselves along with their feet"
+    },
+    {
+     "n": 12,
+     "prompt": "used a chain to drive the back wheel",
+     "answer": [
+      "E"
+     ],
+     "evidence": "a chain that transferred power from the pedals to the rear wheel"
+    }
+   ]
+  },
+  {
+   "id": "R07-S3",
+   "type": "sentence_completion",
+   "wordLimit": "NO MORE THAN THREE WORDS",
+   "instructions": "Complete the sentences below. Choose NO MORE THAN THREE WORDS from the passage for each answer.",
+   "questions": [
+    {
+     "n": 13,
+     "prompt": "Drais's machine was prohibited from city ________ after accidents involving people walking.",
+     "answer": [
+      "pavements"
+     ],
+     "evidence": "it was banned from pavements in several cities after collisions with pedestrians"
+    },
+    {
+     "n": 14,
+     "prompt": "Velocipedes were given the name '________' because riding them was so uncomfortable.",
+     "answer": [
+      "boneshakers"
+     ],
+     "evidence": "they earned the nickname 'boneshakers'"
+    },
+    {
+     "n": 15,
+     "prompt": "Being thrown over the handlebars of a high-wheeler was known as '________'.",
+     "answer": [
+      "taking a header"
+     ],
+     "evidence": "an accident so common that it had its own name: 'taking a header'"
+    },
+    {
+     "n": 16,
+     "prompt": "Pneumatic tyres later turned out to be vital for the ________.",
+     "answer": [
+      "motor car"
+     ],
+     "evidence": "Dunlop's idea would later prove essential for the motor car"
+    }
+   ]
+  }
+ ]
+}

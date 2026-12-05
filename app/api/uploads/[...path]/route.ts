@@ -7,6 +7,7 @@ export async function GET(_req: Request, ctx: { params: Promise<{ path: string[]
   const base = path.join(DATA_DIR, "uploads");
   const file = path.resolve(base, ...parts);
   if (!file.startsWith(base) || !fs.existsSync(file)) return new Response("Not found", { status: 404 });
-  const ext = path.extname(file).slice(1);
-  return new Response(fs.readFileSync(file), { headers: { "Content-Type": `image/${ext === "jpg" ? "jpeg" : ext}` } });
+  const ext = path.extname(file).slice(1).toLowerCase();
+  const types: Record<string, string> = { jpg: "image/jpeg", jpeg: "image/jpeg", png: "image/png", webp: "image/webp", gif: "image/gif", webm: "audio/webm", ogg: "audio/ogg", m4a: "audio/mp4" };
+  return new Response(fs.readFileSync(file), { headers: { "Content-Type": types[ext] ?? "application/octet-stream" } });
 }

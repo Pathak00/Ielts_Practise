@@ -1,0 +1,300 @@
+{
+ "id": "R10",
+ "title": "Paper from the Himalayan Forest",
+ "topic": "crafts & sustainability",
+ "paragraphs": [
+  {
+   "label": "A",
+   "text": "For more than a thousand years, official documents in Nepal were written on a remarkable handmade paper produced from the bark of a shrub known locally as lokta. Some of the oldest surviving manuscripts in the Kathmandu Valley, including religious texts and land records, are written on this paper, and many remain in good condition despite centuries of exposure to damp monsoon air. The paper's durability is partly explained by the fact that lokta fibres are long and strong, and partly by the natural resistance of the bark to insects, which tend to avoid it. Conservators working with old manuscripts have found that lokta sheets several hundred years old are often in better condition than European paper from the nineteenth century, much of which was made with acidic chemicals that cause it to turn yellow and crumble."
+  },
+  {
+   "label": "B",
+   "text": "Lokta belongs to the genus Daphne and grows wild on forested slopes at altitudes of between 1,600 and 4,000 metres. What makes it particularly suitable for sustainable production is its ability to regenerate. When the stems are cut close to the ground, the plant does not die; instead, new shoots grow from the remaining root system and reach a harvestable size within five to seven years. Traditionally, harvesters cut only mature stems and leave younger ones untouched, so that the same patch of forest can be used repeatedly over many generations."
+  },
+  {
+   "label": "C",
+   "text": "Making the paper is still largely done by hand, in a series of stages that has changed little over the centuries. After harvesting, the outer dark bark is scraped away and the inner bark is soaked in water for several hours to soften it. It is then boiled in a solution of water and wood ash, which acts as a mild alkali and breaks down the substances that bind the fibres together. Once it has cooled, the softened bark is beaten with a wooden mallet on a flat stone until it becomes a smooth pulp. This beating stage is the most labour-intensive part of the process and can take several hours for a single batch."
+  },
+  {
+   "label": "D",
+   "text": "The pulp is next mixed with water in a shallow tank or directly in a frame that floats on the surface of a pond or stream. The papermaker spreads the pulp evenly across a fine cloth screen stretched over the frame, using their hands to ensure an even thickness. The frame is then lifted out of the water and placed upright in the sun to dry, a process that may take from a few hours to a whole day depending on the weather. Finally, the dried sheet is peeled carefully from the screen. Because each sheet is formed individually, no two are exactly alike, and the slightly irregular texture is regarded by many buyers as part of the paper's appeal."
+  },
+  {
+   "label": "E",
+   "text": "During the twentieth century, the industry almost disappeared. Cheap machine-made paper imported from India replaced lokta for most official purposes, and by the 1970s only a small number of families in remote districts continued the craft. Its revival began in 1980, when a development project supported by the United Nations Children's Fund began buying lokta paper to produce greeting cards for sale abroad. The project trained new papermakers, introduced natural dyes and helped producers to reach international markets. Today, lokta paper products, from notebooks and lampshades to wrapping paper, are sold in more than thirty countries."
+  },
+  {
+   "label": "F",
+   "text": "This success has created new challenges. Rising demand has led to over-harvesting in some areas, where harvesters cut stems before they are mature or remove entire plants. Community forest user groups now play a central role in managing the resource. They set limits on how much bark may be harvested, rotate collection between different areas so that each has time to recover, and charge fees that are used for forest protection and village projects. Research suggests that in forests managed in this way, lokta populations have remained stable even as production has increased."
+  },
+  {
+   "label": "G",
+   "text": "The industry also has important social effects. Papermaking provides cash income in mountain villages where few other jobs exist, and much of the work, particularly in the finishing and decorating of paper products, is carried out by women. Nevertheless, most of the value is added not in the villages but in the workshops of Kathmandu, where the paper is printed, cut and packaged for export. Some development experts argue that more of this processing should be moved closer to where the bark is harvested, so that rural producers receive a larger share of the final price. Others point out that this would require reliable electricity, roads and training, none of which can be provided quickly in remote mountain districts."
+  }
+ ],
+ "questionSets": [
+  {
+   "id": "R10-S1",
+   "type": "diagram_label",
+   "wordLimit": "ONE WORD ONLY",
+   "instructions": "Label the diagram below. Choose ONE WORD ONLY from the passage for each answer.",
+   "diagram": {
+    "title": "Making lokta paper",
+    "nodes": [
+     {
+      "x": 0,
+      "y": 5,
+      "label": "Inner bark {1} in water to soften"
+     },
+     {
+      "x": 50,
+      "y": 5,
+      "label": "Boiled with water and wood {2}"
+     },
+     {
+      "x": 100,
+      "y": 5,
+      "label": "Beaten with a {3} into pulp"
+     },
+     {
+      "x": 100,
+      "y": 80,
+      "label": "Pulp spread on cloth {4} over a frame"
+     },
+     {
+      "x": 50,
+      "y": 80,
+      "label": "Frame dried upright in the {5}"
+     },
+     {
+      "x": 0,
+      "y": 80,
+      "label": "Sheet peeled off"
+     }
+    ],
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ]
+    ]
+   },
+   "questions": [
+    {
+     "n": 1,
+     "prompt": "Label 1",
+     "answer": [
+      "soaked"
+     ],
+     "evidence": "the inner bark is soaked in water for several hours to soften it"
+    },
+    {
+     "n": 2,
+     "prompt": "Label 2",
+     "answer": [
+      "ash"
+     ],
+     "evidence": "It is then boiled in a solution of water and wood ash"
+    },
+    {
+     "n": 3,
+     "prompt": "Label 3",
+     "answer": [
+      "mallet"
+     ],
+     "evidence": "the softened bark is beaten with a wooden mallet on a flat stone"
+    },
+    {
+     "n": 4,
+     "prompt": "Label 4",
+     "answer": [
+      "screen"
+     ],
+     "evidence": "spreads the pulp evenly across a fine cloth screen stretched over the frame"
+    },
+    {
+     "n": 5,
+     "prompt": "Label 5",
+     "answer": [
+      "sun"
+     ],
+     "evidence": "placed upright in the sun to dry"
+    }
+   ]
+  },
+  {
+   "id": "R10-S2",
+   "type": "matching_headings",
+   "instructions": "The passage has 7 paragraphs, A–G. Choose the correct heading for each paragraph from the list of headings below. Write the correct number, i–viii.",
+   "options": [
+    {
+     "key": "i",
+     "text": "A plant that grows back after cutting"
+    },
+    {
+     "key": "ii",
+     "text": "Local organisations protecting a resource"
+    },
+    {
+     "key": "iii",
+     "text": "Reasons for the paper's long life"
+    },
+    {
+     "key": "iv",
+     "text": "Where the profits are made"
+    },
+    {
+     "key": "v",
+     "text": "A decline and an international revival"
+    },
+    {
+     "key": "vi",
+     "text": "Competition from paper made in China"
+    },
+    {
+     "key": "vii",
+     "text": "The final steps in forming each sheet"
+    },
+    {
+     "key": "viii",
+     "text": "Preparing the raw material"
+    }
+   ],
+   "questions": [
+    {
+     "n": 6,
+     "prompt": "Paragraph A",
+     "answer": [
+      "iii"
+     ],
+     "evidence": "The paper's durability is partly explained by the fact that lokta fibres are long and strong"
+    },
+    {
+     "n": 7,
+     "prompt": "Paragraph B",
+     "answer": [
+      "i"
+     ],
+     "evidence": "new shoots grow from the remaining root system and reach a harvestable size within five to seven years"
+    },
+    {
+     "n": 8,
+     "prompt": "Paragraph C",
+     "answer": [
+      "viii"
+     ],
+     "evidence": "the outer dark bark is scraped away and the inner bark is soaked in water for several hours to soften it"
+    },
+    {
+     "n": 9,
+     "prompt": "Paragraph D",
+     "answer": [
+      "vii"
+     ],
+     "evidence": "Finally, the dried sheet is peeled carefully from the screen."
+    },
+    {
+     "n": 10,
+     "prompt": "Paragraph E",
+     "answer": [
+      "v"
+     ],
+     "evidence": "During the twentieth century, the industry almost disappeared."
+    },
+    {
+     "n": 11,
+     "prompt": "Paragraph F",
+     "answer": [
+      "ii"
+     ],
+     "evidence": "Community forest user groups now play a central role in managing the resource."
+    }
+   ]
+  },
+  {
+   "id": "R10-S3",
+   "type": "mcq_multi",
+   "instructions": "Choose TWO letters, A–E, for each question.",
+   "questions": [
+    {
+     "n": 12,
+     "prompt": "Questions 12–13. Which TWO practices are mentioned as helping to keep lokta harvesting sustainable?",
+     "answer": [
+      "A",
+      "C"
+     ],
+     "evidence": "rotate collection between different areas so that each has time to recover",
+     "options": [
+      {
+       "key": "A",
+       "text": "they cut only mature stems"
+      },
+      {
+       "key": "B",
+       "text": "they burn old plants to encourage growth"
+      },
+      {
+       "key": "C",
+       "text": "they rotate collection between areas"
+      },
+      {
+       "key": "D",
+       "text": "they plant lokta in village gardens"
+      },
+      {
+       "key": "E",
+       "text": "they sell harvesting rights to companies"
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "prompt": "Questions 14–15. Which TWO statements about the lokta industry today are made in the passage?",
+     "answer": [
+      "C",
+      "D"
+     ],
+     "evidence": "Nevertheless, most of the value is added not in the villages but in the workshops of Kathmandu",
+     "options": [
+      {
+       "key": "A",
+       "text": "it is the most time-consuming stage of production"
+      },
+      {
+       "key": "B",
+       "text": "it is mostly carried out by men"
+      },
+      {
+       "key": "C",
+       "text": "women do much of the finishing work"
+      },
+      {
+       "key": "D",
+       "text": "most value is added in Kathmandu"
+      },
+      {
+       "key": "E",
+       "text": "rural producers already receive most of the price"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

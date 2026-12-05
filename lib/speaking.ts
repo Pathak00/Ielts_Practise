@@ -1,0 +1,53 @@
+import "server-only";
+import { getAttempt, updateAttempt, addMistakes, addVocabUpgrades } from "./data";
+import { speakingBand } from "./scoring";
+import type { SpeakingMark } from "./marking-schemas";
+import type { SpeakingInfo } from "./prompts";
+
+export interface SpeakingPartEntry {
+  part: 1 | 2 | 3;
+  title: string;
+  questions: string[];
+  transcript: string;
+  durationSec: number;
+  audio?: string;
+}
+
+export interface SpeakingDetails {
+  parts: SpeakingPartEntry[];
+  stats: SpeakingInfo["stats"] & { words: number };
+  mark?: SpeakingMark;
+  markedBy?: "api" | "paste";
+  [k: string]: unknown;
+}
+
+export function getSpeakingAttempt(id: number) {
+  const a = getAttempt(id);
+  if (!a || a.section !== "speaking") throw new Error("Speaking attempt not found");
+  return { attempt: a, details: a.details as unknown as SpeakingDetails };
+}
+
+export function speakingInfo(d: SpeakingDetails): SpeakingInfo {
+  return { parts: d.parts.map((p) => ({ part: p.part, questions: p.questions, transcript: p.transcript, durationSec: p.durationSec })), stats: d.stats };
+}
+
+export function applySpeakingMark(id: number, mark: SpeakingMark, by: "api" | "paste") {
+  const { attempt, details } = getSpeakingAttempt(id);
+  const clamp = (b: number) => Math.max(0, Math.min(9, b));
+  for (const k of ["fc", "lr", "gra", "pron"] as const) mark.criteria[k].band = clamp(mark.criteria[k].band);
+  const first = !details.mark;
+  details.mark = mark;
+  details.markedBy = by;
+  const band = speakingBand({ fc: mark.criteria.fc.band, lr: mark.criteria.lr.band, gra: mark.criteria.gra.band, pron: mark.criteria.pron.band });
+  updateAttempt(id, { details: details as unknown as Record<string, unknown>, band, estimate: true });
+  if (first) {
+    addMistakes(
+      "speaking",
+      mark.grammarErrors.slice(0, 8).map((e) => ({ qType: "grammar", myAnswer: e.original, correctAnswer: e.correction, reason: "grammar" })),
+      attempt.title ?? "Speaking",
+      id,
+    );
+    addVocabUpgrades(mark.vocabUpgrades.slice(0, 3), "upgrade");
+  }
+  return band;
+}

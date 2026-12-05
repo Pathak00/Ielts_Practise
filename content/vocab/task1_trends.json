@@ -1,0 +1,433 @@
+[
+ {
+  "id": "V-T1TR-01",
+  "word": "rise steadily",
+  "meaning": "to increase gradually and consistently",
+  "collocations": [
+   "rose steadily from X to Y",
+   "a steady rise"
+  ],
+  "example": "The number of visitors rose steadily from 2 million in 2010 to 3.5 million in 2020.",
+  "topic": "task1_trends"
+ },
+ {
+  "id": "V-T1TR-02",
+  "word": "surge",
+  "meaning": "to increase suddenly and sharply",
+  "collocations": [
+   "surged to",
+   "a surge in"
+  ],
+  "example": "Online sales surged to a record high in 2021.",
+  "topic": "task1_trends"
+ },
+ {
+  "id": "V-T1TR-03",
+  "word": "soar",
+  "meaning": "to rise very quickly to a high level",
+  "collocations": [
+   "soared to",
+   "prices soared"
+  ],
+  "example": "House prices soared by 40% in just three years.",
+  "topic": "task1_trends"
+ },
+ {
+  "id": "V-T1TR-04",
+  "word": "plummet",
+  "meaning": "to fall very quickly and suddenly",
+  "collocations": [
+   "plummeted to",
+   "a plummet in"
+  ],
+  "example": "Coal use plummeted from 52% to 18% of electricity generation.",
+  "topic": "task1_trends"
+ },
+ {
+  "id": "V-T1TR-05",
+  "word": "plunge",
+  "meaning": "to fall suddenly and steeply",
+  "collocations": [
+   "plunged by",
+   "a sharp plunge"
+  ],
+  "example": "Car sales plunged by a third during the crisis.",
+  "topic": "task1_trends"
+ },
+ {
+  "id": "V-T1TR-06",
+  "word": "decline gradually",
+  "meaning": "to decrease slowly",
+  "collocations": [
+   "declined gradually",
+   "a gradual decline"
+  ],
+  "example": "Newspaper readership declined gradually over the decade.",
+  "topic": "task1_trends"
+ },
+ {
+  "id": "V-T1TR-07",
+  "word": "dip",
+  "meaning": "a small, usually temporary, fall",
+  "collocations": [
+   "dipped slightly",
+   "a slight dip"
+  ],
+  "example": "Consumption dipped slightly in 2005 before recovering.",
+  "topic": "task1_trends"
+ },
+ {
+  "id": "V-T1TR-08",
+  "word": "fluctuate",
+  "meaning": "to rise and fall irregularly",
+  "collocations": [
+   "fluctuated between X and Y",
+   "fluctuations"
+  ],
+  "example": "Oil prices fluctuated between 60 and 80 dollars a barrel.",
+  "topic": "task1_trends"
+ },
+ {
+  "id": "V-T1TR-09",
+  "word": "level off",
+  "meaning": "to stop rising or falling and remain stable",
+  "collocations": [
+   "levelled off at",
+   "plateau"
+  ],
+  "example": "Growth levelled off at around 5% after 2015.",
+  "topic": "task1_trends"
+ },
+ {
+  "id": "V-T1TR-10",
+  "word": "remain stable",
+  "meaning": "to stay at about the same level",
+  "collocations": [
+   "remained stable at",
+   "stabilise"
+  ],
+  "example": "Unemployment remained stable at 4% throughout the period.",
+  "topic": "task1_trends"
+ },
+ {
+  "id": "V-T1TR-11",
+  "word": "peak",
+  "meaning": "to reach the highest point",
+  "collocations": [
+   "peaked at X in",
+   "reach a peak"
+  ],
+  "example": "Water consumption peaked at 340 litres in 2000.",
+  "topic": "task1_trends"
+ },
+ {
+  "id": "V-T1TR-12",
+  "word": "hit a low",
+  "meaning": "to reach the lowest point",
+  "collocations": [
+   "hit a low of",
+   "bottom out"
+  ],
+  "example": "Sales hit a low of 1,200 units in March.",
+  "topic": "task1_trends"
+ },
+ {
+  "id": "V-T1TR-13",
+  "word": "recover",
+  "meaning": "to return to a previous level after a fall",
+  "collocations": [
+   "recovered to",
+   "a recovery in"
+  ],
+  "example": "Tourist numbers recovered to pre-pandemic levels by 2023.",
+  "topic": "task1_trends"
+ },
+ {
+  "id": "V-T1TR-14",
+  "word": "double",
+  "meaning": "to become twice as large",
+  "collocations": [
+   "doubled from X to Y",
+   "a twofold increase"
+  ],
+  "example": "The proportion of households online doubled within five years.",
+  "topic": "task1_trends"
+ },
+ {
+  "id": "V-T1TR-15",
+  "word": "triple",
+  "meaning": "to become three times as large",
+  "collocations": [
+   "tripled",
+   "threefold"
+  ],
+  "example": "Spending on renewable energy tripled between 2010 and 2020.",
+  "topic": "task1_trends"
+ },
+ {
+  "id": "V-T1TR-16",
+  "word": "halve",
+  "meaning": "to reduce by half",
+  "collocations": [
+   "halved",
+   "fell by half"
+  ],
+  "example": "The number of smokers halved over twenty years.",
+  "topic": "task1_trends"
+ },
+ {
+  "id": "V-T1TR-17",
+  "word": "account for",
+  "meaning": "to make up a particular proportion",
+  "collocations": [
+   "accounted for X%",
+   "the largest share"
+  ],
+  "example": "Natural gas accounted for just over a third of electricity generation.",
+  "topic": "task1_trends"
+ },
+ {
+  "id": "V-T1TR-18",
+  "word": "the majority of",
+  "meaning": "more than half of",
+  "collocations": [
+   "the vast majority of",
+   "a slim majority"
+  ],
+  "example": "The majority of commuters travelled by private car.",
+  "topic": "task1_trends"
+ },
+ {
+  "id": "V-T1TR-19",
+  "word": "a fraction of",
+  "meaning": "a small part of",
+  "collocations": [
+   "only a fraction of"
+  ],
+  "example": "Wind power provided only a fraction of the country's energy in 2000.",
+  "topic": "task1_trends"
+ },
+ {
+  "id": "V-T1TR-20",
+  "word": "proportion",
+  "meaning": "a part considered in relation to the whole",
+  "collocations": [
+   "a higher proportion of",
+   "in proportion to"
+  ],
+  "example": "A higher proportion of women than men studied part-time.",
+  "topic": "task1_trends"
+ },
+ {
+  "id": "V-T1TR-21",
+  "word": "in contrast",
+  "meaning": "used to show a difference",
+  "collocations": [
+   "in contrast,",
+   "by contrast"
+  ],
+  "example": "In contrast, the figure for Southbridge remained almost unchanged.",
+  "topic": "task1_trends"
+ },
+ {
+  "id": "V-T1TR-22",
+  "word": "whereas",
+  "meaning": "while on the other hand",
+  "collocations": [
+   "X rose, whereas Y fell"
+  ],
+  "example": "Car use increased, whereas cycling declined.",
+  "topic": "task1_trends"
+ },
+ {
+  "id": "V-T1TR-23",
+  "word": "respectively",
+  "meaning": "in the order mentioned",
+  "collocations": [
+   "X and Y respectively"
+  ],
+  "example": "Sales in 2010 and 2020 were 45 and 80 million respectively.",
+  "topic": "task1_trends"
+ },
+ {
+  "id": "V-T1TR-24",
+  "word": "approximately",
+  "meaning": "close to but not exactly",
+  "collocations": [
+   "approximately X",
+   "roughly",
+   "just under/over"
+  ],
+  "example": "Approximately one in four students lived at home.",
+  "topic": "task1_trends"
+ },
+ {
+  "id": "V-T1TR-25",
+  "word": "marginally",
+  "meaning": "by a very small amount",
+  "collocations": [
+   "marginally higher than",
+   "marginally"
+  ],
+  "example": "Hydro power rose marginally from 10% to 11%.",
+  "topic": "task1_trends"
+ },
+ {
+  "id": "V-T1TR-26",
+  "word": "considerably",
+  "meaning": "by a large amount",
+  "collocations": [
+   "considerably higher",
+   "considerably more"
+  ],
+  "example": "Spending in the capital was considerably higher than elsewhere.",
+  "topic": "task1_trends"
+ },
+ {
+  "id": "V-T1TR-27",
+  "word": "twice as many as",
+  "meaning": "double the number of",
+  "collocations": [
+   "twice as many X as Y",
+   "twice as high"
+  ],
+  "example": "There were twice as many male as female engineering students.",
+  "topic": "task1_trends"
+ },
+ {
+  "id": "V-T1TR-28",
+  "word": "overtake",
+  "meaning": "to become larger than something that was previously larger",
+  "collocations": [
+   "overtook X in",
+   "surpass"
+  ],
+  "example": "Eastvale overtook Northport as the highest consumer around 2012.",
+  "topic": "task1_trends"
+ },
+ {
+  "id": "V-T1TR-29",
+  "word": "overall",
+  "meaning": "used to introduce a general summary",
+  "collocations": [
+   "Overall, it is clear that"
+  ],
+  "example": "Overall, it is clear that renewable sources grew at the expense of coal.",
+  "topic": "task1_trends"
+ },
+ {
+  "id": "V-T1TR-30",
+  "word": "a downward trend",
+  "meaning": "a pattern of falling numbers",
+  "collocations": [
+   "show a downward trend"
+  ],
+  "example": "Birth rates show a downward trend in most developed countries.",
+  "topic": "task1_trends"
+ },
+ {
+  "id": "V-T1TR-31",
+  "word": "an upward trend",
+  "meaning": "a pattern of rising numbers",
+  "collocations": [
+   "a clear upward trend"
+  ],
+  "example": "Internet use followed a clear upward trend in every region.",
+  "topic": "task1_trends"
+ },
+ {
+  "id": "V-T1TR-32",
+  "word": "the figure for",
+  "meaning": "the number relating to a category",
+  "collocations": [
+   "the figure for X stood at"
+  ],
+  "example": "The figure for Westmere stood at just 90 litres in 1990.",
+  "topic": "task1_trends"
+ },
+ {
+  "id": "V-T1TR-33",
+  "word": "stand at",
+  "meaning": "to be at a particular level",
+  "collocations": [
+   "stood at X"
+  ],
+  "example": "In 2023, the unemployment rate stood at 4.2%.",
+  "topic": "task1_trends"
+ },
+ {
+  "id": "V-T1TR-34",
+  "word": "projected to",
+  "meaning": "expected in the future",
+  "collocations": [
+   "is projected to reach",
+   "projections"
+  ],
+  "example": "The population is projected to reach 40 million by 2050.",
+  "topic": "task1_trends"
+ },
+ {
+  "id": "V-T1TR-35",
+  "word": "is followed by",
+  "meaning": "comes next in a process",
+  "collocations": [
+   "this is followed by",
+   "subsequently"
+  ],
+  "example": "Harvesting is followed by drying the beans in the sun.",
+  "topic": "task1_trends"
+ },
+ {
+  "id": "V-T1TR-36",
+  "word": "once",
+  "meaning": "after (in a process)",
+  "collocations": [
+   "once X has been done"
+  ],
+  "example": "Once the beans have been roasted, they are ground into powder.",
+  "topic": "task1_trends"
+ },
+ {
+  "id": "V-T1TR-37",
+  "word": "was replaced by",
+  "meaning": "was removed and something new put in its place",
+  "collocations": [
+   "was converted into",
+   "made way for"
+  ],
+  "example": "The farmland was replaced by a housing estate.",
+  "topic": "task1_trends"
+ },
+ {
+  "id": "V-T1TR-38",
+  "word": "was extended",
+  "meaning": "was made larger",
+  "collocations": [
+   "was enlarged",
+   "was expanded"
+  ],
+  "example": "The school was extended to the east.",
+  "topic": "task1_trends"
+ },
+ {
+  "id": "V-T1TR-39",
+  "word": "was demolished",
+  "meaning": "was knocked down",
+  "collocations": [
+   "was demolished to make way for"
+  ],
+  "example": "The old shop was demolished to make way for a supermarket.",
+  "topic": "task1_trends"
+ },
+ {
+  "id": "V-T1TR-40",
+  "word": "the least popular",
+  "meaning": "the smallest in number or preference",
+  "collocations": [
+   "by far the least popular",
+   "the lowest"
+  ],
+  "example": "Cycling was by far the least popular mode of transport.",
+  "topic": "task1_trends"
+ }
+]

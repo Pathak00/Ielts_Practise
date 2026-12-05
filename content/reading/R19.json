@@ -1,0 +1,225 @@
+{
+ "id": "R19",
+ "title": "Harnessing the Tides",
+ "topic": "renewable energy",
+ "paragraphs": [
+  {
+   "label": "A",
+   "text": "Twice a day, almost everywhere along the world's coastlines, the sea rises and falls under the gravitational pull of the moon and, to a lesser extent, the sun. The movement of this vast quantity of water represents an enormous store of energy, and unlike the wind or sunshine, it is entirely predictable. Tide tables can be calculated decades in advance, allowing engineers to know precisely how much electricity a tidal power station will produce at any hour. This reliability is one of the main reasons why tidal energy continues to attract interest, despite the considerable challenges involved in capturing it."
+  },
+  {
+   "label": "B",
+   "text": "People have used tidal energy for centuries. Tide mills, which trapped water in a pond at high tide and released it through a waterwheel as the tide fell, were operating in Europe by the twelfth century, and some continued grinding grain until the early twentieth century. The first large-scale tidal power station, at La Rance in Brittany, France, opened in 1966. With a capacity of 240 megawatts, it remained the largest in the world for forty-five years, until it was overtaken in 2011 by the Sihwa Lake station in South Korea, which has a slightly greater capacity."
+  },
+  {
+   "label": "C",
+   "text": "La Rance is an example of a tidal barrage, the most established method of generating tidal power. A barrage is a dam built across the mouth of an estuary. As the tide rises, water flows into the estuary through gates called sluices. When the tide reaches its highest point, the sluices are closed, trapping the water behind the barrage. As the sea level outside falls, a difference in height develops between the water in the estuary and the open sea, known as the head. Once the head is large enough, the water is released through turbines built into the barrage, which drive generators to produce electricity. Some barrages also generate power as the tide comes in."
+  },
+  {
+   "label": "D",
+   "text": "Barrages can generate large amounts of electricity, but they are extremely expensive to build and have significant environmental effects. By changing the flow of water in an estuary, a barrage alters the movement of sediment, the saltiness of the water and the areas of mud exposed at low tide, which are important feeding grounds for wading birds. Proposals for a barrage across the Severn estuary in Britain, which has one of the largest tidal ranges in the world, have been discussed for more than a century but have repeatedly been rejected, partly because of these environmental concerns and partly because of the estimated cost of more than thirty billion pounds."
+  },
+  {
+   "label": "E",
+   "text": "An alternative approach uses tidal stream turbines, which work in a similar way to underwater wind turbines. Instead of trapping water, they are placed in channels where tidal currents flow quickly, and the moving water turns their blades directly. Because water is about 800 times denser than air, a tidal turbine can generate as much power as a much larger wind turbine. The MeyGen project, in the Pentland Firth between mainland Scotland and the Orkney Islands, has operated several turbines on the seabed since 2016 and has supplied electricity to thousands of homes."
+  },
+  {
+   "label": "F",
+   "text": "Tidal stream turbines have a much smaller environmental impact than barrages, but they face difficult engineering problems. The sites with the strongest currents are often in remote locations with rough seas, which makes installation and maintenance dangerous and costly. Seawater is highly corrosive, and marine organisms such as barnacles attach themselves to equipment, reducing efficiency. Researchers have also studied whether turbine blades pose a risk to seals and fish, although monitoring so far has recorded very few collisions."
+  },
+  {
+   "label": "G",
+   "text": "A third concept, the tidal lagoon, attempts to combine the advantages of the other two. A lagoon is an artificial enclosure built out from the coast, rather than across an entire estuary, and it generates power in the same way as a barrage. Because it does not block an estuary completely, its environmental effects may be smaller. A lagoon was proposed for Swansea Bay in Wales in the 2010s, but the government declined to provide financial support, concluding that it would be more expensive than other low-carbon sources such as offshore wind."
+  },
+  {
+   "label": "H",
+   "text": "Cost remains the central obstacle. Tidal power currently produces a tiny fraction of the world's electricity, and its price per unit is several times higher than that of solar or onshore wind. Supporters argue that costs will fall as the technology matures, just as they did for wind and solar power, and that the predictability of the tides makes them a valuable complement to more variable renewable sources."
+  }
+ ],
+ "questionSets": [
+  {
+   "id": "R19-S1",
+   "type": "diagram_label",
+   "wordLimit": "ONE WORD ONLY",
+   "instructions": "Label the diagram below. Choose ONE WORD ONLY from the passage for each answer.",
+   "diagram": {
+    "title": "How a tidal barrage works",
+    "nodes": [
+     {
+      "x": 0,
+      "y": 5,
+      "label": "Rising tide: water enters through {1}"
+     },
+     {
+      "x": 50,
+      "y": 5,
+      "label": "High tide: gates closed, water {2}"
+     },
+     {
+      "x": 100,
+      "y": 5,
+      "label": "Sea falls: height difference called the {3}"
+     },
+     {
+      "x": 100,
+      "y": 80,
+      "label": "Water released through {4}"
+     },
+     {
+      "x": 50,
+      "y": 80,
+      "label": "{5} produce electricity"
+     }
+    ],
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ]
+    ]
+   },
+   "questions": [
+    {
+     "n": 1,
+     "prompt": "Label 1",
+     "answer": [
+      "sluices"
+     ],
+     "evidence": "water flows into the estuary through gates called sluices"
+    },
+    {
+     "n": 2,
+     "prompt": "Label 2",
+     "answer": [
+      "trapped"
+     ],
+     "evidence": "the sluices are closed, trapping the water behind the barrage"
+    },
+    {
+     "n": 3,
+     "prompt": "Label 3",
+     "answer": [
+      "head"
+     ],
+     "evidence": "known as the head"
+    },
+    {
+     "n": 4,
+     "prompt": "Label 4",
+     "answer": [
+      "turbines"
+     ],
+     "evidence": "the water is released through turbines built into the barrage"
+    },
+    {
+     "n": 5,
+     "prompt": "Label 5",
+     "answer": [
+      "generators"
+     ],
+     "evidence": "which drive generators to produce electricity"
+    }
+   ]
+  },
+  {
+   "id": "R19-S2",
+   "type": "tfng",
+   "instructions": "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+   "questions": [
+    {
+     "n": 6,
+     "prompt": "The output of tidal power stations can be predicted many years ahead.",
+     "answer": [
+      "TRUE"
+     ],
+     "evidence": "Tide tables can be calculated decades in advance"
+    },
+    {
+     "n": 7,
+     "prompt": "Some tide mills were still in use in the twentieth century.",
+     "answer": [
+      "TRUE"
+     ],
+     "evidence": "some continued grinding grain until the early twentieth century"
+    },
+    {
+     "n": 8,
+     "prompt": "The Sihwa Lake station cost less to build than La Rance.",
+     "answer": [
+      "NOT GIVEN"
+     ],
+     "evidence": "which has a slightly greater capacity"
+    },
+    {
+     "n": 9,
+     "prompt": "The Severn barrage was rejected only because of its cost.",
+     "answer": [
+      "FALSE"
+     ],
+     "evidence": "partly because of these environmental concerns and partly because of the estimated cost"
+    },
+    {
+     "n": 10,
+     "prompt": "Monitoring has shown that turbines frequently injure seals.",
+     "answer": [
+      "FALSE"
+     ],
+     "evidence": "monitoring so far has recorded very few collisions"
+    }
+   ]
+  },
+  {
+   "id": "R19-S3",
+   "type": "short_answer",
+   "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+   "instructions": "Answer the questions below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage for each answer.",
+   "questions": [
+    {
+     "n": 11,
+     "prompt": "How many times denser than air is water?",
+     "answer": [
+      "800",
+      "about 800"
+     ],
+     "evidence": "Because water is about 800 times denser than air"
+    },
+    {
+     "n": 12,
+     "prompt": "What animals attach themselves to underwater equipment?",
+     "answer": [
+      "barnacles"
+     ],
+     "evidence": "marine organisms such as barnacles attach themselves to equipment"
+    },
+    {
+     "n": 13,
+     "prompt": "Which low-carbon source did the government consider cheaper than the Swansea lagoon?",
+     "answer": [
+      "offshore wind"
+     ],
+     "evidence": "more expensive than other low-carbon sources such as offshore wind"
+    },
+    {
+     "n": 14,
+     "prompt": "In which year did the MeyGen turbines begin operating?",
+     "answer": [
+      "2016"
+     ],
+     "evidence": "has operated several turbines on the seabed since 2016"
+    }
+   ]
+  }
+ ]
+}

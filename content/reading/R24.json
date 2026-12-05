@@ -1,0 +1,232 @@
+{
+ "id": "R24",
+ "title": "Mapping the Last Frontier on Earth",
+ "topic": "oceanography",
+ "paragraphs": [
+  {
+   "label": "A",
+   "text": "It is often said that we have better maps of the surface of Mars than of the floor of our own oceans. The claim is broadly true. The entire surface of Mars has been mapped at a resolution of around a hundred metres, whereas until recently only about a fifth of the seabed had been mapped in comparable detail. The reason is simple: radio waves and light, which satellites use to map land surfaces, cannot penetrate more than a short distance into seawater. To see the ocean floor, scientists must rely on sound, and the history of ocean mapping is largely the history of listening to echoes."
+  },
+  {
+   "label": "B",
+   "text": "Early attempts to measure the depth of the sea were slow and laborious. Sailors lowered a weighted rope over the side of a ship until it touched the bottom, then measured the length of rope that had been released. In deep water, a single measurement could take several hours, and currents often carried the rope sideways, producing inaccurate results. During the expedition of HMS Challenger between 1872 and 1876, which is often regarded as the beginning of modern oceanography, the crew made fewer than 500 deep-sea soundings in more than three years at sea."
+  },
+  {
+   "label": "C",
+   "text": "The invention of the echo sounder in the early twentieth century transformed the process. An echo sounder sends a pulse of sound downwards from a ship and measures the time it takes for the echo to return from the seabed. Since the speed of sound in water is known, the depth can be calculated almost instantly. After the First World War, echo sounders were fitted to many ships, and in the 1920s a German expedition aboard the research vessel Meteor used one to make tens of thousands of measurements across the South Atlantic, revealing a rugged mountain range running down the middle of the ocean."
+  },
+  {
+   "label": "D",
+   "text": "In the 1950s, the geologist Marie Tharp, working with Bruce Heezen at Columbia University, used echo-sounding data to draw detailed maps of the Atlantic floor. Tharp noticed a deep valley running along the centre of the mid-ocean ridge, which she interpreted as a place where the Earth's crust was being pulled apart. Heezen initially dismissed her idea, but the evidence she assembled eventually became an important part of the case for plate tectonics, the theory that the Earth's surface is divided into large plates that move slowly over time. Because women were not allowed on research ships at the time, Tharp produced her maps without ever visiting the ocean herself."
+  },
+  {
+   "label": "E",
+   "text": "Modern ships use multibeam sonar, which sends out a fan of sound beams and can map a strip of seabed several kilometres wide in a single pass. This produces highly detailed images, but the process remains slow and expensive, because ships travel at only around twenty kilometres an hour and the ocean covers more than seventy per cent of the Earth's surface. It has been estimated that mapping the entire ocean floor with a single ship would take around 350 years."
+  },
+  {
+   "label": "F",
+   "text": "Satellites provide a partial alternative. Although they cannot see the seabed directly, they can measure tiny variations in the height of the sea surface. Large underwater mountains exert a slightly stronger gravitational pull, which causes water to pile up above them, raising the surface by a few metres. By measuring these bumps, scientists can estimate the shape of the seabed below. Satellite maps cover the entire ocean, but their resolution is limited to several kilometres, meaning that smaller features, including many seamounts, may be missed entirely."
+  },
+  {
+   "label": "G",
+   "text": "In 2017, an international project called Seabed 2030 was launched with the aim of producing a complete, high-resolution map of the ocean floor by the end of the decade. Rather than relying solely on dedicated survey ships, the project collects data from many sources, including fishing boats, cargo ships, private yachts and autonomous underwater vehicles. Existing data held by governments and companies is also being shared. By 2024, the proportion of the seabed mapped in detail had risen to around a quarter."
+  },
+  {
+   "label": "H",
+   "text": "Better maps have many practical uses. They help ships navigate safely and assist in planning the routes of undersea cables, which carry most of the world's internet traffic. They improve models of ocean currents and tides, which are important for predicting climate and the spread of tsunamis. They also reveal habitats such as deep-sea coral reefs. Some scientists warn, however, that detailed maps could also make it easier for companies to locate valuable mineral deposits, increasing pressure to mine the deep ocean before its ecosystems are properly understood."
+  }
+ ],
+ "questionSets": [
+  {
+   "id": "R24-S1",
+   "type": "matching_headings",
+   "instructions": "The passage has 8 paragraphs, A–H. Choose the correct heading for each paragraph from the list of headings below. Write the correct number, i–ix.",
+   "options": [
+    {
+     "key": "i",
+     "text": "Why the ocean floor is so poorly known"
+    },
+    {
+     "key": "ii",
+     "text": "An early method and its limitations"
+    },
+    {
+     "key": "iii",
+     "text": "A technology that measured depth quickly"
+    },
+    {
+     "key": "iv",
+     "text": "A discovery that supported a major scientific theory"
+    },
+    {
+     "key": "v",
+     "text": "A detailed but time-consuming technique"
+    },
+    {
+     "key": "vi",
+     "text": "Measuring the sea from space"
+    },
+    {
+     "key": "vii",
+     "text": "A global effort involving many contributors"
+    },
+    {
+     "key": "viii",
+     "text": "The dangers of deep-sea exploration"
+    },
+    {
+     "key": "ix",
+     "text": "Benefits and a possible risk"
+    }
+   ],
+   "questions": [
+    {
+     "n": 1,
+     "prompt": "Paragraph A",
+     "answer": [
+      "i"
+     ],
+     "evidence": "To see the ocean floor, scientists must rely on sound, and the history of ocean mapping is largely the history of listening to echoes."
+    },
+    {
+     "n": 2,
+     "prompt": "Paragraph B",
+     "answer": [
+      "ii"
+     ],
+     "evidence": "Early attempts to measure the depth of the sea were slow and laborious."
+    },
+    {
+     "n": 3,
+     "prompt": "Paragraph C",
+     "answer": [
+      "iii"
+     ],
+     "evidence": "the depth can be calculated almost instantly"
+    },
+    {
+     "n": 4,
+     "prompt": "Paragraph D",
+     "answer": [
+      "iv"
+     ],
+     "evidence": "became an important part of the case for plate tectonics"
+    },
+    {
+     "n": 5,
+     "prompt": "Paragraph E",
+     "answer": [
+      "v"
+     ],
+     "evidence": "but the process remains slow and expensive"
+    },
+    {
+     "n": 6,
+     "prompt": "Paragraph F",
+     "answer": [
+      "vi"
+     ],
+     "evidence": "Satellites provide a partial alternative."
+    },
+    {
+     "n": 7,
+     "prompt": "Paragraph G",
+     "answer": [
+      "vii"
+     ],
+     "evidence": "the project collects data from many sources"
+    },
+    {
+     "n": 8,
+     "prompt": "Paragraph H",
+     "answer": [
+      "ix"
+     ],
+     "evidence": "Better maps have many practical uses."
+    }
+   ]
+  },
+  {
+   "id": "R24-S2",
+   "type": "tfng",
+   "instructions": "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+   "questions": [
+    {
+     "n": 9,
+     "prompt": "Light can travel deep enough into seawater for satellites to map the seabed.",
+     "answer": [
+      "FALSE"
+     ],
+     "evidence": "cannot penetrate more than a short distance into seawater"
+    },
+    {
+     "n": 10,
+     "prompt": "The Challenger expedition made more soundings than any previous expedition.",
+     "answer": [
+      "NOT GIVEN"
+     ],
+     "evidence": "the crew made fewer than 500 deep-sea soundings in more than three years at sea"
+    },
+    {
+     "n": 11,
+     "prompt": "Heezen immediately accepted Tharp's interpretation of the valley.",
+     "answer": [
+      "FALSE"
+     ],
+     "evidence": "Heezen initially dismissed her idea"
+    },
+    {
+     "n": 12,
+     "prompt": "Satellite measurements can detect every seamount on the ocean floor.",
+     "answer": [
+      "FALSE"
+     ],
+     "evidence": "smaller features, including many seamounts, may be missed entirely"
+    }
+   ]
+  },
+  {
+   "id": "R24-S3",
+   "type": "short_answer",
+   "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+   "instructions": "Answer the questions below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage for each answer.",
+   "questions": [
+    {
+     "n": 13,
+     "prompt": "What did the Meteor expedition discover in the South Atlantic?",
+     "answer": [
+      "mountain range",
+      "rugged mountain range"
+     ],
+     "evidence": "revealing a rugged mountain range running down the middle of the ocean"
+    },
+    {
+     "n": 14,
+     "prompt": "Which group of people was not allowed on research ships in the 1950s?",
+     "answer": [
+      "women"
+     ],
+     "evidence": "Because women were not allowed on research ships at the time"
+    },
+    {
+     "n": 15,
+     "prompt": "Approximately how long would one ship take to map the whole ocean floor?",
+     "answer": [
+      "350 years",
+      "around 350 years"
+     ],
+     "evidence": "would take around 350 years"
+    },
+    {
+     "n": 16,
+     "prompt": "What carries most of the world's internet traffic?",
+     "answer": [
+      "undersea cables",
+      "cables"
+     ],
+     "evidence": "undersea cables, which carry most of the world's internet traffic"
+    }
+   ]
+  }
+ ]
+}

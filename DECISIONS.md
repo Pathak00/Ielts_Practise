@@ -34,3 +34,19 @@ Choices made while building, so you can see (and change) them.
 ## UI
 - Bottom tab bar on phones, top nav on desktop. Clipboard copy falls back to `execCommand` because the Clipboard API is blocked on plain-http LAN addresses (phone use).
 - Charts are hand-written SVG (no chart library) so Task 1 visuals render identically everywhere and the bundle stays small.
+
+## Speaking (M3)
+- Recording uses **MediaRecorder** (audio kept in `data/uploads/<attempt>/`) and live transcription uses the browser's **Web Speech API** (`webkitSpeechRecognition`, en-GB, auto-restarted when it stops). No server-side speech-to-text, so no extra API cost; on browsers without it (Firefox, some iOS) audio still records and the transcript is typed afterwards.
+- Microphones only work in a **secure context**: `localhost` on the PC, or `npm run dev:https` (self-signed certificate) on the phone over LAN. A banner explains this when the mic is unavailable.
+- Part 1/3 record the whole part as one take; "Next question" marks a split point so the transcript is stored as `[Q1] … [Q2] …`. Part 2 = 1:00 prep with notes, then 2:00 talk that stops automatically.
+- Examiner mode reads intros/questions with `speechSynthesis` (en-GB voice when available). The full mock uses the Part 2 cue card's own Part 3 questions.
+- Stats (wpm, fillers, repeated words) are computed locally from the transcript; only the transcript is sent for marking. Pronunciation is always shown with "not reliably assessable from text".
+
+## Vocab & dictation (M3)
+- SM-2 with four buttons (Again 1 / Hard 3 / Good 4 / Easy 5); "Again" re-queues the card for the same session. Up to 15 new cards per day, 60 reviews max per session. The bank is (re)seeded into SQLite whenever the files under `content/vocab/` change, so adding words needs no migration.
+- The dictation drill uses the browser voice and strict spelling. Results are saved as a Listening **drill** (never band-predictive); wrong items go to the mistake log with reason "spelling".
+
+## Content bank (M3)
+- All content is original. Reading passages are authored with `scripts/reading-build.py` from the sources in `scripts/reading-src/`; the script numbers questions and writes standard IELTS instructions. `npm run validate-content -- --strict` checks the totals (25 passages, ≥ 6 sets per official type, 30 T2, 21 T1, 30 P1, 40 cue cards, 200 dictation, 400 vocab) and that every evidence sentence occurs in its passage.
+- Dictation items are generated deterministically by `scripts/gen-dictation.py` (names spelled letter by letter, UK-style phone numbers, prices, dates, times, postcodes, commonly misspelled words).
+- Task 1 items include an overview and key features (used by the marking prompt and shown after marking) rather than a full model answer; Task 2 items include a plan and a ~280–300-word Band 8-style model.

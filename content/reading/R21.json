@@ -1,0 +1,175 @@
+{
+ "id": "R21",
+ "title": "The Invisible Plastic Problem",
+ "topic": "pollution",
+ "paragraphs": [
+  {
+   "label": "A",
+   "text": "Since mass production of plastics began in the 1950s, more than eight billion tonnes have been manufactured, and much of it is still with us. Plastic does not decompose in the way that wood or paper does. Instead, exposed to sunlight, waves and changes in temperature, it gradually breaks into smaller and smaller pieces. Particles less than five millimetres in length are known as microplastics, a term first used by the marine biologist Richard Thompson in 2004. In the two decades since, microplastics have been found almost everywhere scientists have looked, from the deepest ocean trenches to the snow near the summit of Mount Everest. They have even been found inside the bodies of animals living in places where almost no humans have ever been."
+  },
+  {
+   "label": "B",
+   "text": "Microplastics come from two main sources. Primary microplastics are manufactured at a small size: examples include the tiny beads once commonly added to face washes and toothpastes, and the pellets from which larger plastic products are made. Secondary microplastics, which account for the majority, are produced when larger items break down. Surprisingly, two of the most important sources are everyday activities that most people would not associate with pollution. When synthetic clothing such as polyester is washed, it sheds thousands of tiny fibres that pass through water treatment plants. And as car tyres wear down on roads, they release particles that are washed into rivers or carried by the wind."
+  },
+  {
+   "label": "C",
+   "text": "Once in the environment, microplastics travel remarkable distances. Rivers carry them to the sea, where ocean currents can transport them across entire basins. Studies have also shown that microplastics are carried through the atmosphere. Researchers who collected samples in a remote area of the French Pyrenees found that, on average, hundreds of plastic particles fell on each square metre every day, even though the nearest city was more than a hundred kilometres away. Arctic sea ice has been found to contain some of the highest concentrations of microplastics ever recorded, possibly because particles become trapped as the ice freezes."
+  },
+  {
+   "label": "D",
+   "text": "Marine animals of all sizes consume microplastics, often mistaking them for food. Plankton, the tiny organisms at the base of the ocean food chain, have been observed swallowing plastic particles in laboratory experiments. Because plankton are eaten by small fish, which are in turn eaten by larger fish, microplastics can pass up the food chain. Mussels and oysters, which filter large quantities of seawater, are particularly likely to contain microplastics, and since these shellfish are eaten whole, people who consume them also ingest the particles."
+  },
+  {
+   "label": "E",
+   "text": "Humans are exposed in other ways too. Microplastics have been detected in drinking water, both from taps and in bottles, as well as in salt, honey and beer. Indoors, fibres from carpets, furniture and clothing float in the air and are inhaled. In recent years, studies have reported microplastics in human blood, lungs and placentas. One widely reported estimate suggested that a person might consume around five grams of plastic per week, roughly the weight of a credit card, although other researchers have argued that this figure is far too high and that actual intake is many times lower."
+  },
+  {
+   "label": "F",
+   "text": "What these particles do to the body is still uncertain. Laboratory studies in which animals were exposed to high doses have found evidence of inflammation and damage to cells, and some plastics contain chemicals that can interfere with hormones. However, the concentrations used in many experiments were much higher than those found in the environment, and measuring microplastics accurately is technically difficult, partly because samples are easily contaminated by plastic from the laboratory itself. A report by the World Health Organization in 2019 concluded that there was not yet enough evidence to determine whether microplastics in drinking water pose a risk to human health, and called for further research into both exposure and effects."
+  },
+  {
+   "label": "G",
+   "text": "Some steps to reduce microplastic pollution have already been taken. Several countries, including the United States, the United Kingdom and Canada, have banned the use of microbeads in rinse-off cosmetics. France has introduced a law requiring new washing machines to be fitted with filters that capture fibres. Researchers are developing tyres that release fewer particles and road surfaces that trap them. Yet these measures address only part of the problem, and international negotiations on a global treaty to limit plastic pollution have proved slow and difficult. As long as global plastic production continues to grow, scientists warn, the quantity of microplastics in the environment will continue to increase for decades, because plastic already in the environment will keep breaking down."
+  }
+ ],
+ "questionSets": [
+  {
+   "id": "R21-S1",
+   "type": "summary_completion",
+   "wordLimit": "NO MORE THAN TWO WORDS",
+   "instructions": "Complete the summary below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+   "summary": {
+    "title": "Where microplastics come from",
+    "text": "Some microplastics are made at a small size, such as the beads formerly used in face washes and the {1} used to manufacture plastic products. However, most microplastics are formed when larger items break down. Washing clothes made of materials like {2} releases fibres, while worn car {3} produce particles that reach rivers."
+   },
+   "questions": [
+    {
+     "n": 1,
+     "prompt": "Gap 1",
+     "answer": [
+      "pellets"
+     ],
+     "evidence": "the pellets from which larger plastic products are made"
+    },
+    {
+     "n": 2,
+     "prompt": "Gap 2",
+     "answer": [
+      "polyester"
+     ],
+     "evidence": "When synthetic clothing such as polyester is washed"
+    },
+    {
+     "n": 3,
+     "prompt": "Gap 3",
+     "answer": [
+      "tyres"
+     ],
+     "evidence": "as car tyres wear down on roads"
+    }
+   ]
+  },
+  {
+   "id": "R21-S2",
+   "type": "matching_information",
+   "instructions": "The passage has 7 paragraphs, A–G. Which paragraph contains the following information? Write the correct letter, A–G. You may use any letter more than once.",
+   "questions": [
+    {
+     "n": 4,
+     "prompt": "a reason why some shellfish are likely to transfer microplastics to people",
+     "answer": [
+      "D"
+     ],
+     "evidence": "since these shellfish are eaten whole, people who consume them also ingest the particles"
+    },
+    {
+     "n": 5,
+     "prompt": "evidence that microplastics are carried by the wind to isolated places",
+     "answer": [
+      "C"
+     ],
+     "evidence": "even though the nearest city was more than a hundred kilometres away"
+    },
+    {
+     "n": 6,
+     "prompt": "a difficulty in measuring microplastics accurately",
+     "answer": [
+      "F"
+     ],
+     "evidence": "samples are easily contaminated by plastic from the laboratory itself"
+    },
+    {
+     "n": 7,
+     "prompt": "the origin of the term 'microplastics'",
+     "answer": [
+      "A"
+     ],
+     "evidence": "a term first used by the marine biologist Richard Thompson in 2004"
+    },
+    {
+     "n": 8,
+     "prompt": "a disagreement about how much plastic people consume",
+     "answer": [
+      "E"
+     ],
+     "evidence": "other researchers have argued that this figure is far too high"
+    },
+    {
+     "n": 9,
+     "prompt": "a legal requirement for a household appliance",
+     "answer": [
+      "G"
+     ],
+     "evidence": "requiring new washing machines to be fitted with filters that capture fibres"
+    }
+   ]
+  },
+  {
+   "id": "R21-S3",
+   "type": "tfng",
+   "instructions": "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+   "questions": [
+    {
+     "n": 10,
+     "prompt": "Microplastics are defined as pieces of plastic smaller than five millimetres.",
+     "answer": [
+      "TRUE"
+     ],
+     "evidence": "Particles less than five millimetres in length are known as microplastics"
+    },
+    {
+     "n": 11,
+     "prompt": "Primary microplastics make up most of the microplastics in the environment.",
+     "answer": [
+      "FALSE"
+     ],
+     "evidence": "Secondary microplastics, which account for the majority"
+    },
+    {
+     "n": 12,
+     "prompt": "Arctic sea ice contains less plastic than ocean water near cities.",
+     "answer": [
+      "NOT GIVEN"
+     ],
+     "evidence": "Arctic sea ice has been found to contain some of the highest concentrations of microplastics ever recorded"
+    },
+    {
+     "n": 13,
+     "prompt": "The World Health Organization concluded that microplastics in water are harmful to humans.",
+     "answer": [
+      "FALSE"
+     ],
+     "evidence": "concluded that there was not yet enough evidence to determine whether microplastics in drinking water pose a risk to human health"
+    },
+    {
+     "n": 14,
+     "prompt": "Plastic that is already in the environment will continue to break down into smaller pieces.",
+     "answer": [
+      "TRUE"
+     ],
+     "evidence": "because plastic already in the environment will keep breaking down"
+    }
+   ]
+  }
+ ]
+}

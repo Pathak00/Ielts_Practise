@@ -1,0 +1,356 @@
+[
+ {
+  "id": "V-EDUC-01",
+  "word": "curriculum",
+  "meaning": "the subjects and content taught in a school or course",
+  "collocations": [
+   "a broad curriculum",
+   "the national curriculum",
+   "revise the curriculum"
+  ],
+  "example": "Many educators argue that the school curriculum should include practical life skills such as financial planning.",
+  "topic": "education"
+ },
+ {
+  "id": "V-EDUC-02",
+  "word": "rote learning",
+  "meaning": "memorising information by repetition without understanding",
+  "collocations": [
+   "rely on rote learning",
+   "move away from rote learning"
+  ],
+  "example": "Critics claim that rote learning produces students who can pass exams but cannot think independently.",
+  "topic": "education"
+ },
+ {
+  "id": "V-EDUC-03",
+  "word": "critical thinking",
+  "meaning": "the ability to analyse and evaluate information objectively",
+  "collocations": [
+   "develop critical thinking",
+   "foster critical thinking skills"
+  ],
+  "example": "Debates and research projects help students to develop critical thinking.",
+  "topic": "education"
+ },
+ {
+  "id": "V-EDUC-04",
+  "word": "tuition fees",
+  "meaning": "money paid for teaching at a college or university",
+  "collocations": [
+   "raise tuition fees",
+   "abolish tuition fees",
+   "cover tuition fees"
+  ],
+  "example": "The government decided to cap tuition fees to make higher education more accessible.",
+  "topic": "education"
+ },
+ {
+  "id": "V-EDUC-05",
+  "word": "vocational training",
+  "meaning": "education that prepares people for a particular job or trade",
+  "collocations": [
+   "provide vocational training",
+   "vocational courses"
+  ],
+  "example": "Vocational training can offer young people a faster route into skilled employment than a degree.",
+  "topic": "education"
+ },
+ {
+  "id": "V-EDUC-06",
+  "word": "literacy rate",
+  "meaning": "the percentage of people who can read and write",
+  "collocations": [
+   "raise the literacy rate",
+   "adult literacy rate"
+  ],
+  "example": "Nepal's literacy rate has risen considerably over the past three decades.",
+  "topic": "education"
+ },
+ {
+  "id": "V-EDUC-07",
+  "word": "compulsory education",
+  "meaning": "schooling that the law requires children to attend",
+  "collocations": [
+   "extend compulsory education",
+   "years of compulsory education"
+  ],
+  "example": "In many countries, compulsory education lasts until the age of sixteen.",
+  "topic": "education"
+ },
+ {
+  "id": "V-EDUC-08",
+  "word": "academic performance",
+  "meaning": "how well a student does in their studies",
+  "collocations": [
+   "improve academic performance",
+   "affect academic performance"
+  ],
+  "example": "Lack of sleep has a measurable effect on academic performance.",
+  "topic": "education"
+ },
+ {
+  "id": "V-EDUC-09",
+  "word": "distance learning",
+  "meaning": "studying remotely, usually online, without attending classes in person",
+  "collocations": [
+   "enrol in a distance-learning course",
+   "the growth of distance learning"
+  ],
+  "example": "Distance learning allows working adults to gain qualifications without giving up their jobs.",
+  "topic": "education"
+ },
+ {
+  "id": "V-EDUC-10",
+  "word": "extracurricular activities",
+  "meaning": "activities outside the normal curriculum, such as sport or clubs",
+  "collocations": [
+   "take part in extracurricular activities",
+   "a range of extracurricular activities"
+  ],
+  "example": "Extracurricular activities help children develop teamwork and leadership skills.",
+  "topic": "education"
+ },
+ {
+  "id": "V-EDUC-11",
+  "word": "peer pressure",
+  "meaning": "influence from people of your own age to behave in a certain way",
+  "collocations": [
+   "succumb to peer pressure",
+   "resist peer pressure"
+  ],
+  "example": "Teenagers often start smoking as a result of peer pressure.",
+  "topic": "education"
+ },
+ {
+  "id": "V-EDUC-12",
+  "word": "mixed-ability classes",
+  "meaning": "classes containing students of different levels",
+  "collocations": [
+   "teach mixed-ability classes"
+  ],
+  "example": "Teachers of mixed-ability classes must adapt tasks so that every student is challenged.",
+  "topic": "education"
+ },
+ {
+  "id": "V-EDUC-13",
+  "word": "standardised tests",
+  "meaning": "exams that are the same for all candidates and marked in the same way",
+  "collocations": [
+   "rely heavily on standardised tests",
+   "standardised testing"
+  ],
+  "example": "Some argue that standardised tests measure memory rather than genuine understanding.",
+  "topic": "education"
+ },
+ {
+  "id": "V-EDUC-14",
+  "word": "lifelong learning",
+  "meaning": "continuing to learn throughout one's life",
+  "collocations": [
+   "promote lifelong learning",
+   "a culture of lifelong learning"
+  ],
+  "example": "Rapid technological change makes lifelong learning essential for most workers.",
+  "topic": "education"
+ },
+ {
+  "id": "V-EDUC-15",
+  "word": "tertiary education",
+  "meaning": "education at university or college level",
+  "collocations": [
+   "access to tertiary education",
+   "tertiary institutions"
+  ],
+  "example": "Participation in tertiary education has expanded rapidly in developing countries.",
+  "topic": "education"
+ },
+ {
+  "id": "V-EDUC-16",
+  "word": "scholarship",
+  "meaning": "money given to a student to pay for their education, usually based on merit",
+  "collocations": [
+   "be awarded a scholarship",
+   "a full scholarship",
+   "scholarship scheme"
+  ],
+  "example": "She won a full scholarship to study engineering abroad.",
+  "topic": "education"
+ },
+ {
+  "id": "V-EDUC-17",
+  "word": "drop out",
+  "meaning": "to leave school or a course before finishing it",
+  "collocations": [
+   "drop out of school",
+   "the dropout rate"
+  ],
+  "example": "Financial pressure forces many students to drop out of university.",
+  "topic": "education"
+ },
+ {
+  "id": "V-EDUC-18",
+  "word": "hands-on experience",
+  "meaning": "practical experience of doing something",
+  "collocations": [
+   "gain hands-on experience",
+   "provide hands-on learning"
+  ],
+  "example": "Internships give students hands-on experience of the workplace.",
+  "topic": "education"
+ },
+ {
+  "id": "V-EDUC-19",
+  "word": "discipline",
+  "meaning": "the practice of making people obey rules; (also) a subject of study",
+  "collocations": [
+   "maintain discipline",
+   "strict discipline",
+   "an academic discipline"
+  ],
+  "example": "Maintaining discipline is harder in overcrowded classrooms.",
+  "topic": "education"
+ },
+ {
+  "id": "V-EDUC-20",
+  "word": "syllabus",
+  "meaning": "the list of topics covered in a particular course",
+  "collocations": [
+   "cover the syllabus",
+   "an exam syllabus"
+  ],
+  "example": "Teachers often feel pressured to rush through the syllabus before exams.",
+  "topic": "education"
+ },
+ {
+  "id": "V-EDUC-21",
+  "word": "cognitive development",
+  "meaning": "the growth of a child's ability to think and understand",
+  "collocations": [
+   "promote cognitive development",
+   "early cognitive development"
+  ],
+  "example": "Reading to young children aids their cognitive development.",
+  "topic": "education"
+ },
+ {
+  "id": "V-EDUC-22",
+  "word": "equal opportunities",
+  "meaning": "the same chances for everyone regardless of background",
+  "collocations": [
+   "ensure equal opportunities",
+   "equal access to education"
+  ],
+  "example": "Free school meals help to ensure equal opportunities for children from poor families.",
+  "topic": "education"
+ },
+ {
+  "id": "V-EDUC-23",
+  "word": "well-rounded",
+  "meaning": "having a wide range of skills and experience",
+  "collocations": [
+   "a well-rounded education",
+   "well-rounded individuals"
+  ],
+  "example": "Schools should aim to produce well-rounded individuals, not just high scorers.",
+  "topic": "education"
+ },
+ {
+  "id": "V-EDUC-24",
+  "word": "academic qualifications",
+  "meaning": "certificates or degrees earned through study",
+  "collocations": [
+   "obtain academic qualifications",
+   "formal qualifications"
+  ],
+  "example": "Employers increasingly value practical skills as much as academic qualifications.",
+  "topic": "education"
+ },
+ {
+  "id": "V-EDUC-25",
+  "word": "plagiarism",
+  "meaning": "copying someone else's work and presenting it as your own",
+  "collocations": [
+   "commit plagiarism",
+   "detect plagiarism"
+  ],
+  "example": "Universities use software to detect plagiarism in students' essays.",
+  "topic": "education"
+ },
+ {
+  "id": "V-EDUC-26",
+  "word": "attainment gap",
+  "meaning": "the difference in results between groups of students",
+  "collocations": [
+   "close the attainment gap",
+   "a widening attainment gap"
+  ],
+  "example": "Targeted tutoring has helped to close the attainment gap between rich and poor pupils.",
+  "topic": "education"
+ },
+ {
+  "id": "V-EDUC-27",
+  "word": "pedagogy",
+  "meaning": "the method and practice of teaching",
+  "collocations": [
+   "modern pedagogy",
+   "student-centred pedagogy"
+  ],
+  "example": "Student-centred pedagogy encourages learners to take responsibility for their own progress.",
+  "topic": "education"
+ },
+ {
+  "id": "V-EDUC-28",
+  "word": "enrolment",
+  "meaning": "the act of officially joining a school or course",
+  "collocations": [
+   "school enrolment",
+   "enrolment rates"
+  ],
+  "example": "Enrolment in primary schools has risen sharply since fees were abolished.",
+  "topic": "education"
+ },
+ {
+  "id": "V-EDUC-29",
+  "word": "interactive",
+  "meaning": "involving communication or activity between people or between a person and a computer",
+  "collocations": [
+   "interactive lessons",
+   "interactive whiteboards"
+  ],
+  "example": "Interactive lessons keep students more engaged than lectures.",
+  "topic": "education"
+ },
+ {
+  "id": "V-EDUC-30",
+  "word": "self-discipline",
+  "meaning": "the ability to make yourself do things you should do",
+  "collocations": [
+   "require self-discipline",
+   "lack self-discipline"
+  ],
+  "example": "Online courses demand a high degree of self-discipline.",
+  "topic": "education"
+ },
+ {
+  "id": "V-EDUC-31",
+  "word": "mentor",
+  "meaning": "an experienced person who advises a less experienced one",
+  "collocations": [
+   "act as a mentor",
+   "a mentoring scheme"
+  ],
+  "example": "Each new teacher is assigned a mentor for the first year.",
+  "topic": "education"
+ },
+ {
+  "id": "V-EDUC-32",
+  "word": "gap year",
+  "meaning": "a year between school and university spent travelling or working",
+  "collocations": [
+   "take a gap year"
+  ],
+  "example": "Taking a gap year can help young people mature before university.",
+  "topic": "education"
+ }
+]

@@ -1,0 +1,201 @@
+{
+ "id": "R25",
+ "title": "The Mystery of Bird Migration",
+ "topic": "animal behaviour",
+ "paragraphs": [
+  {
+   "label": "A",
+   "text": "Every year, billions of birds undertake journeys of extraordinary length. The Arctic tern breeds in the far north and spends the northern winter in Antarctica, travelling around 70,000 kilometres in a year, the longest regular migration of any animal. The bar-tailed godwit flies non-stop from Alaska to New Zealand, a distance of more than 11,000 kilometres, without stopping to eat, drink or rest. Even small songbirds weighing less than twenty grams regularly cross deserts and seas. For centuries, these journeys puzzled observers, and some of the explanations proposed were remarkably imaginative."
+  },
+  {
+   "label": "B",
+   "text": "In ancient Greece, the philosopher Aristotle suggested that some birds did not leave at all in winter but changed into other species, or hid in holes and slept until spring. The belief that swallows spent the winter at the bottom of ponds persisted in parts of Europe until the eighteenth century. Direct evidence of long-distance migration came in 1822, when a white stork was shot in Germany with an African spear stuck in its neck. The bird had evidently been wounded in Africa and survived the flight back to Europe. Several more of these 'arrow storks' were found in later years, providing clear proof that the birds travelled between continents."
+  },
+  {
+   "label": "C",
+   "text": "Scientists began to study migration systematically in the late nineteenth century, when the Danish teacher Hans Christian Mortensen began fitting birds with numbered metal rings. When a ringed bird was found elsewhere, its location could be reported, revealing where it had travelled. Bird ringing remains an important tool today, but it has a major limitation: only a tiny proportion of ringed birds are ever recovered. In recent decades, miniature tracking devices have revolutionised the field. Some weigh less than half a gram and can record the position of a bird throughout its journey, allowing scientists to follow individual birds across the globe."
+  },
+  {
+   "label": "D",
+   "text": "Why do birds migrate? The main reason is food. In spring and summer, the far north offers long days and an abundance of insects, allowing birds to raise more young than they could in the tropics, where competition is intense. As winter approaches and food becomes scarce, they return to warmer regions. Migration is therefore a trade-off: the journey is dangerous and exhausting, but the rewards of breeding in a rich environment outweigh the risks. Many birds die during migration, particularly young ones making their first journey."
+  },
+  {
+   "label": "E",
+   "text": "Preparing for a long journey requires dramatic physical changes. Before departure, many birds eat so much that they almost double their body weight, storing energy as fat. The bar-tailed godwit goes further, shrinking organs that it will not need during the flight, such as its digestive system, to reduce weight. During migration, some birds can sleep while flying, resting one half of the brain at a time. Others fly mainly at night, when the air is cooler and calmer and predators are less active, and spend the day resting and feeding."
+  },
+  {
+   "label": "F",
+   "text": "How birds find their way remains partly mysterious. Like bees, they can use the position of the sun, adjusting for its movement during the day. Birds that migrate at night use the stars: in experiments in a planetarium in the 1960s, the scientist Stephen Emlen showed that young indigo buntings learn to recognise the point in the sky around which the stars rotate, which indicates north. Birds can also sense the Earth's magnetic field. One leading theory suggests that a protein in the bird's eye called cryptochrome reacts to magnetism, perhaps allowing the bird to 'see' the field as a pattern overlaid on its vision."
+  },
+  {
+   "label": "G",
+   "text": "Experience also matters. In a famous experiment, the Dutch researcher A. C. Perdeck captured thousands of starlings migrating through the Netherlands and transported them to Switzerland before releasing them. Adult birds corrected their course and flew towards their normal wintering grounds, but young birds continued in their original direction and ended up in Spain and the south of France. This showed that young birds rely on an inherited direction, while older birds have learned a map that allows them to correct their course."
+  },
+  {
+   "label": "H",
+   "text": "Today, migratory birds face growing threats. Wetlands where they stop to rest and feed are being drained for agriculture and development, and changes in climate are altering the timing of food supplies, so that birds may arrive at their breeding grounds too late to find enough insects for their young. Because migratory birds depend on habitats in many countries, protecting them requires international cooperation along the entire route. A bird protected in one country may still be lost if a single vital stopover site elsewhere disappears."
+  }
+ ],
+ "questionSets": [
+  {
+   "id": "R25-S1",
+   "type": "matching_sentence_endings",
+   "instructions": "Complete each sentence with the correct ending, A–G, below.",
+   "options": [
+    {
+     "key": "A",
+     "text": "because it had been injured in another continent."
+    },
+    {
+     "key": "B",
+     "text": "because very few are ever found again."
+    },
+    {
+     "key": "C",
+     "text": "because there is more food for raising young."
+    },
+    {
+     "key": "D",
+     "text": "in order to make its body lighter."
+    },
+    {
+     "key": "E",
+     "text": "because the sky indicated where north was."
+    },
+    {
+     "key": "F",
+     "text": "because they followed older birds."
+    },
+    {
+     "key": "G",
+     "text": "because they flew in their inherited direction."
+    }
+   ],
+   "questions": [
+    {
+     "n": 1,
+     "prompt": "The stork shot in 1822 provided evidence of migration",
+     "answer": [
+      "A"
+     ],
+     "evidence": "The bird had evidently been wounded in Africa and survived the flight back to Europe."
+    },
+    {
+     "n": 2,
+     "prompt": "Bird ringing has a significant drawback",
+     "answer": [
+      "B"
+     ],
+     "evidence": "only a tiny proportion of ringed birds are ever recovered"
+    },
+    {
+     "n": 3,
+     "prompt": "Birds fly north in spring",
+     "answer": [
+      "C"
+     ],
+     "evidence": "allowing birds to raise more young than they could in the tropics"
+    },
+    {
+     "n": 4,
+     "prompt": "The bar-tailed godwit reduces the size of some organs",
+     "answer": [
+      "D"
+     ],
+     "evidence": "shrinking organs that it will not need during the flight, such as its digestive system, to reduce weight"
+    },
+    {
+     "n": 5,
+     "prompt": "Young starlings ended up in Spain",
+     "answer": [
+      "G"
+     ],
+     "evidence": "young birds continued in their original direction"
+    }
+   ]
+  },
+  {
+   "id": "R25-S2",
+   "type": "sentence_completion",
+   "wordLimit": "NO MORE THAN TWO WORDS",
+   "instructions": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+   "questions": [
+    {
+     "n": 6,
+     "prompt": "Some people once believed that swallows spent the winter at the bottom of ________.",
+     "answer": [
+      "ponds"
+     ],
+     "evidence": "the belief that swallows spent the winter at the bottom of ponds"
+    },
+    {
+     "n": 7,
+     "prompt": "Mortensen attached numbered metal ________ to birds.",
+     "answer": [
+      "rings"
+     ],
+     "evidence": "began fitting birds with numbered metal rings"
+    },
+    {
+     "n": 8,
+     "prompt": "Before migrating, many birds store energy in the form of ________.",
+     "answer": [
+      "fat"
+     ],
+     "evidence": "storing energy as fat"
+    },
+    {
+     "n": 9,
+     "prompt": "A protein called ________ may allow birds to detect magnetism.",
+     "answer": [
+      "cryptochrome"
+     ],
+     "evidence": "a protein in the bird's eye called cryptochrome reacts to magnetism"
+    }
+   ]
+  },
+  {
+   "id": "R25-S3",
+   "type": "short_answer",
+   "wordLimit": "NO MORE THAN THREE WORDS",
+   "instructions": "Answer the questions below. Choose NO MORE THAN THREE WORDS from the passage for each answer.",
+   "questions": [
+    {
+     "n": 10,
+     "prompt": "Which bird makes the longest regular migration of any animal?",
+     "answer": [
+      "Arctic tern",
+      "the Arctic tern"
+     ],
+     "evidence": "The Arctic tern breeds in the far north"
+    },
+    {
+     "n": 11,
+     "prompt": "Where did Emlen carry out his experiments with indigo buntings?",
+     "answer": [
+      "planetarium",
+      "a planetarium",
+      "in a planetarium"
+     ],
+     "evidence": "in experiments in a planetarium in the 1960s"
+    },
+    {
+     "n": 12,
+     "prompt": "Which type of habitat used by resting birds is being drained?",
+     "answer": [
+      "wetlands"
+     ],
+     "evidence": "Wetlands where they stop to rest and feed are being drained"
+    },
+    {
+     "n": 13,
+     "prompt": "What does protecting migratory birds require along their whole route?",
+     "answer": [
+      "international cooperation"
+     ],
+     "evidence": "protecting them requires international cooperation along the entire route"
+    }
+   ]
+  }
+ ]
+}

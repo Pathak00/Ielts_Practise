@@ -1,0 +1,262 @@
+{
+ "id": "R17",
+ "title": "Is It Time for a Four-Day Week?",
+ "topic": "work & society",
+ "paragraphs": [
+  {
+   "label": "A",
+   "text": "For most of the twentieth century, working hours in industrialised countries fell steadily. In the 1870s, a factory worker in Britain or the United States might work sixty hours a week or more; by the 1960s, a forty-hour, five-day week had become standard. The economist John Maynard Keynes predicted in 1930 that by the early twenty-first century his grandchildren would work only fifteen hours a week, because rising productivity would allow everyone's needs to be met with far less effort. That prediction has not come true. In many countries, average working hours have barely changed in fifty years, and in some professions they have increased. It is my view that this stagnation deserves to be questioned."
+  },
+  {
+   "label": "B",
+   "text": "Interest in a shorter working week has grown sharply in recent years. The largest trial so far took place in the United Kingdom in 2022, when sixty-one companies, employing around 2,900 people, agreed to reduce working hours by twenty per cent for six months without any reduction in pay. The organisers reported that revenue at the participating companies stayed broadly the same during the trial, while employees reported lower levels of stress and burnout. At the end of the trial, fifty-six of the companies decided to continue with the four-day week, and eighteen made the change permanent."
+  },
+  {
+   "label": "C",
+   "text": "Supporters argue that these results show that much of the time spent at work is not truly productive. Long meetings, unnecessary emails and constant interruptions take up a large part of the working day, and when staff know they have only four days to complete their tasks, they find ways to eliminate these inefficiencies. There is also evidence that tired workers make more mistakes. In my opinion, this argument is persuasive, at least for office-based jobs in which output is not directly tied to the number of hours worked."
+  },
+  {
+   "label": "D",
+   "text": "The benefits may extend beyond the workplace. An additional free day gives employees more time for family, exercise, education and voluntary work, and some studies suggest it could improve gender equality by allowing parents to share childcare more evenly. Fewer commuting days could also reduce traffic and carbon emissions. A study in the American state of Utah, where many government offices moved to a four-day week in 2008 to save energy, found that the state's offices reduced their energy use, although the scheme was later abandoned for other reasons."
+  },
+  {
+   "label": "E",
+   "text": "Nevertheless, it would be a mistake to assume that the four-day week can be introduced everywhere. The companies that took part in the British trial chose to do so, and they were mostly small organisations in sectors such as marketing, technology and professional services. It is far from clear that the same results could be achieved in hospitals, schools, shops or factories, where work must be done at particular times and output depends closely on the hours staff are present. A hospital cannot simply close on Fridays; it would need to employ additional staff, which would increase costs considerably."
+  },
+  {
+   "label": "F",
+   "text": "Critics also question how the trials were measured. Much of the evidence comes from surveys in which employees reported how they felt, and workers who have been given an extra day off are naturally likely to report positive experiences. Objective measures of productivity were not available for many of the participating companies. I would not go so far as to dismiss the results, but I believe that more rigorous research, including trials in a wider range of industries, is needed before governments consider changing employment laws."
+  },
+  {
+   "label": "G",
+   "text": "There are also different ways of designing a shorter week, and they are not equally attractive. In some models, employees work the same total hours compressed into four longer days, which may leave them more exhausted rather than less. In others, the reduction in hours is real, but different staff take different days off, so that the business remains open five days a week. The model tested in Britain, in which hours fell while pay remained the same, is by far the most generous to workers, and it is also the most demanding for employers."
+  },
+  {
+   "label": "H",
+   "text": "What seems certain is that the debate will not go away. Advances in technology, including artificial intelligence, may increase productivity further, and the question of how the benefits should be shared will become more pressing. Keynes may have been wrong about the timing, but he was right to ask why greater wealth has not brought more free time. A four-day week may not suit every job, but for many employees it is no longer an unrealistic dream. The real question is which kinds of work can change, and how quickly."
+  }
+ ],
+ "questionSets": [
+  {
+   "id": "R17-S1",
+   "type": "ynng",
+   "instructions": "Do the following statements agree with the claims of the writer? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
+   "questions": [
+    {
+     "n": 1,
+     "prompt": "The lack of change in working hours in recent decades should be challenged.",
+     "answer": [
+      "YES"
+     ],
+     "evidence": "It is my view that this stagnation deserves to be questioned."
+    },
+    {
+     "n": 2,
+     "prompt": "The argument that much working time is unproductive is convincing for some types of job.",
+     "answer": [
+      "YES"
+     ],
+     "evidence": "In my opinion, this argument is persuasive, at least for office-based jobs"
+    },
+    {
+     "n": 3,
+     "prompt": "Hospitals could easily adopt a four-day week without extra expense.",
+     "answer": [
+      "NO"
+     ],
+     "evidence": "it would need to employ additional staff, which would increase costs considerably"
+    },
+    {
+     "n": 4,
+     "prompt": "The results of the British trial should be ignored.",
+     "answer": [
+      "NO"
+     ],
+     "evidence": "I would not go so far as to dismiss the results"
+    },
+    {
+     "n": 5,
+     "prompt": "Compressed four-day weeks are more popular with employees than reduced hours.",
+     "answer": [
+      "NOT GIVEN"
+     ],
+     "evidence": "which may leave them more exhausted rather than less"
+    }
+   ]
+  },
+  {
+   "id": "R17-S2",
+   "type": "matching_headings",
+   "instructions": "The passage has 8 paragraphs, A–H. Choose the correct heading for each paragraph from the list of headings below. Write the correct number, i–viii.",
+   "options": [
+    {
+     "key": "i",
+     "text": "A forecast that proved inaccurate"
+    },
+    {
+     "key": "ii",
+     "text": "Results of a large experiment"
+    },
+    {
+     "key": "iii",
+     "text": "Benefits for society as a whole"
+    },
+    {
+     "key": "iv",
+     "text": "Jobs where a shorter week may not work"
+    },
+    {
+     "key": "v",
+     "text": "Doubts about the quality of the evidence"
+    },
+    {
+     "key": "vi",
+     "text": "Alternative ways of organising the shortened week"
+    },
+    {
+     "key": "vii",
+     "text": "Why some companies refused to participate"
+    },
+    {
+     "key": "viii",
+     "text": "An issue likely to become more important"
+    }
+   ],
+   "questions": [
+    {
+     "n": 6,
+     "prompt": "Paragraph A",
+     "answer": [
+      "i"
+     ],
+     "evidence": "That prediction has not come true."
+    },
+    {
+     "n": 7,
+     "prompt": "Paragraph B",
+     "answer": [
+      "ii"
+     ],
+     "evidence": "The largest trial so far took place in the United Kingdom in 2022"
+    },
+    {
+     "n": 8,
+     "prompt": "Paragraph D",
+     "answer": [
+      "iii"
+     ],
+     "evidence": "The benefits may extend beyond the workplace."
+    },
+    {
+     "n": 9,
+     "prompt": "Paragraph E",
+     "answer": [
+      "iv"
+     ],
+     "evidence": "It is far from clear that the same results could be achieved in hospitals, schools, shops or factories"
+    },
+    {
+     "n": 10,
+     "prompt": "Paragraph F",
+     "answer": [
+      "v"
+     ],
+     "evidence": "Critics also question how the trials were measured."
+    },
+    {
+     "n": 11,
+     "prompt": "Paragraph G",
+     "answer": [
+      "vi"
+     ],
+     "evidence": "There are also different ways of designing a shorter week"
+    }
+   ]
+  },
+  {
+   "id": "R17-S3",
+   "type": "mcq_single",
+   "instructions": "Choose the correct letter, A, B, C or D.",
+   "questions": [
+    {
+     "n": 12,
+     "prompt": "According to paragraph B, during the UK trial",
+     "answer": [
+      "B"
+     ],
+     "evidence": "employees reported lower levels of stress and burnout",
+     "options": [
+      {
+       "key": "A",
+       "text": "all of the companies made the change permanent."
+      },
+      {
+       "key": "B",
+       "text": "employees reported feeling less stressed."
+      },
+      {
+       "key": "C",
+       "text": "revenue increased by twenty per cent."
+      },
+      {
+       "key": "D",
+       "text": "most companies returned to a five-day week."
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "prompt": "Why did government offices in Utah adopt a four-day week?",
+     "answer": [
+      "C"
+     ],
+     "evidence": "moved to a four-day week in 2008 to save energy",
+     "options": [
+      {
+       "key": "A",
+       "text": "to improve gender equality."
+      },
+      {
+       "key": "B",
+       "text": "to reduce traffic."
+      },
+      {
+       "key": "C",
+       "text": "to save energy."
+      },
+      {
+       "key": "D",
+       "text": "to increase productivity."
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "prompt": "Which statement best summarises the writer's view in the final paragraph?",
+     "answer": [
+      "B"
+     ],
+     "evidence": "he was right to ask why greater wealth has not brought more free time",
+     "options": [
+      {
+       "key": "A",
+       "text": "The four-day week will soon become standard everywhere."
+      },
+      {
+       "key": "B",
+       "text": "Keynes's question about free time is still relevant."
+      },
+      {
+       "key": "C",
+       "text": "Artificial intelligence will make work unnecessary."
+      },
+      {
+       "key": "D",
+       "text": "Governments should change employment laws immediately."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

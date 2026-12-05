@@ -1,0 +1,256 @@
+{
+ "id": "R13",
+ "title": "The Power of Believing",
+ "topic": "medicine & psychology",
+ "paragraphs": [
+  {
+   "label": "A",
+   "text": "In medical research, a placebo is a treatment with no active ingredient, such as a sugar pill or an injection of salt water, that is given to some participants in a clinical trial so that its results can be compared with those of a real drug. If patients taking the drug improve more than those taking the placebo, researchers conclude that the drug works. For many years, the improvement seen in the placebo group was regarded simply as background noise. Over the past few decades, however, scientists have come to see the placebo effect as a genuine and measurable phenomenon that reveals how strongly the mind can influence the body. Understanding it better could help doctors to make real treatments more effective, and it could also improve the design of clinical trials, which are expensive and can fail simply because patients in the placebo group improve unexpectedly."
+  },
+  {
+   "label": "B",
+   "text": "The idea that belief can affect health is ancient, but the modern study of the placebo effect is often traced to Henry Beecher, an American anaesthetist who served as a doctor during the Second World War. According to a widely repeated story, when supplies of morphine ran out, a nurse injected wounded soldiers with salt water while telling them it was a powerful painkiller, and many reported that their pain was relieved. In 1955, Beecher published an influential paper entitled 'The Powerful Placebo', in which he claimed that around a third of patients responded to placebos. Although his methods were later criticised, his paper encouraged the use of placebo-controlled trials, which became the standard for testing new medicines."
+  },
+  {
+   "label": "C",
+   "text": "Placebo effects are strongest for conditions that involve subjective symptoms, such as pain, nausea, fatigue and depression. They appear to have little or no effect on the underlying causes of disease: a placebo will not shrink a tumour or cure an infection. This distinction is important, because it shows that placebos work by changing how patients experience their symptoms rather than by altering the disease itself. The neuroscientist Fabrizio Benedetti has demonstrated that placebo pain relief involves the release of the brain's own natural painkillers, called endorphins. When patients were given a drug that blocked the action of endorphins, the placebo effect largely disappeared."
+  },
+  {
+   "label": "D",
+   "text": "The context in which a treatment is given makes a surprising difference. Studies have found that two placebo pills are more effective than one, that injections produce stronger effects than pills, and that capsules described as expensive relieve pain better than identical capsules described as cheap. Even colour matters: in several studies, blue pills were more effective as sleeping tablets, while red ones worked better as stimulants. The behaviour of the doctor also plays a role. In a study led by Ted Kaptchuk at Harvard, patients with a painful bowel condition who received placebo treatment from a warm, attentive practitioner improved significantly more than those treated by a doctor who was brief and impersonal."
+  },
+  {
+   "label": "E",
+   "text": "Perhaps the most surprising finding is that placebos can work even when patients know they are taking them. In 2010, Kaptchuk's team gave patients 'open-label' placebos, explaining honestly that the pills contained no medicine but that placebos had been shown to produce improvements through mind-body processes. After three weeks, these patients reported considerably greater relief than a group who received no treatment at all. Similar results have since been reported for back pain and fatigue, although the studies have been small, and some researchers remain sceptical. They point out that patients who know they are in a trial may report improvements in order to please the researchers, a well-known source of bias."
+  },
+  {
+   "label": "F",
+   "text": "The placebo effect has a less welcome twin, known as the nocebo effect. If patients expect a treatment to cause side effects, they are more likely to experience them. In trials of cholesterol-lowering drugs, for example, many patients who reported muscle pain while taking the medicine experienced similar levels of pain when they were unknowingly given a placebo. Researchers such as Luana Colloca have argued that the way doctors describe possible side effects can therefore influence how often they occur, and that careful communication could reduce unnecessary suffering."
+  },
+  {
+   "label": "G",
+   "text": "These findings raise difficult ethical questions. Deliberately giving patients fake medicine without their knowledge is generally considered dishonest and is forbidden in most countries. Open-label placebos may offer a way around this problem, but it is not yet clear how widely they could be used. What the research does make clear is that the relationship between patient and doctor, and the expectations it creates, are not merely a pleasant addition to medical treatment. They can be an important part of the treatment itself."
+  }
+ ],
+ "questionSets": [
+  {
+   "id": "R13-S1",
+   "type": "matching_features",
+   "instructions": "Look at the following statements (Questions 1–5) and the list of researchers below. Match each statement with the correct researcher, A, B, C or D. You may use any letter more than once.",
+   "options": [
+    {
+     "key": "A",
+     "text": "Henry Beecher"
+    },
+    {
+     "key": "B",
+     "text": "Fabrizio Benedetti"
+    },
+    {
+     "key": "C",
+     "text": "Ted Kaptchuk"
+    },
+    {
+     "key": "D",
+     "text": "Luana Colloca"
+    }
+   ],
+   "questions": [
+    {
+     "n": 1,
+     "prompt": "showed that the body's own chemicals are involved in placebo pain relief",
+     "answer": [
+      "B"
+     ],
+     "evidence": "placebo pain relief involves the release of the brain's own natural painkillers, called endorphins"
+    },
+    {
+     "n": 2,
+     "prompt": "suggested that how doctors talk about side effects may affect their frequency",
+     "answer": [
+      "D"
+     ],
+     "evidence": "the way doctors describe possible side effects can therefore influence how often they occur"
+    },
+    {
+     "n": 3,
+     "prompt": "estimated the proportion of patients who respond to placebos",
+     "answer": [
+      "A"
+     ],
+     "evidence": "he claimed that around a third of patients responded to placebos"
+    },
+    {
+     "n": 4,
+     "prompt": "found that patients improved even after being told their pills contained no medicine",
+     "answer": [
+      "C"
+     ],
+     "evidence": "explaining honestly that the pills contained no medicine"
+    },
+    {
+     "n": 5,
+     "prompt": "compared the results of friendly and unfriendly treatment",
+     "answer": [
+      "C"
+     ],
+     "evidence": "who received placebo treatment from a warm, attentive practitioner improved significantly more"
+    }
+   ]
+  },
+  {
+   "id": "R13-S2",
+   "type": "matching_sentence_endings",
+   "instructions": "Complete each sentence with the correct ending, A–G, below.",
+   "options": [
+    {
+     "key": "A",
+     "text": "because they change how symptoms are experienced."
+    },
+    {
+     "key": "B",
+     "text": "when the action of endorphins was blocked."
+    },
+    {
+     "key": "C",
+     "text": "when they were described as costly."
+    },
+    {
+     "key": "D",
+     "text": "because they were given by injection."
+    },
+    {
+     "key": "E",
+     "text": "even when they were taking a placebo."
+    },
+    {
+     "key": "F",
+     "text": "because they are illegal in most countries."
+    },
+    {
+     "key": "G",
+     "text": "when patients were given larger doses of morphine."
+    }
+   ],
+   "questions": [
+    {
+     "n": 6,
+     "prompt": "Placebos are unlikely to cure infections",
+     "answer": [
+      "A"
+     ],
+     "evidence": "placebos work by changing how patients experience their symptoms rather than by altering the disease itself"
+    },
+    {
+     "n": 7,
+     "prompt": "The placebo effect mostly vanished",
+     "answer": [
+      "B"
+     ],
+     "evidence": "When patients were given a drug that blocked the action of endorphins, the placebo effect largely disappeared."
+    },
+    {
+     "n": 8,
+     "prompt": "Capsules were more effective at relieving pain",
+     "answer": [
+      "C"
+     ],
+     "evidence": "capsules described as expensive relieve pain better than identical capsules described as cheap"
+    },
+    {
+     "n": 9,
+     "prompt": "Some patients in cholesterol drug trials reported muscle pain",
+     "answer": [
+      "E"
+     ],
+     "evidence": "experienced similar levels of pain when they were unknowingly given a placebo"
+    }
+   ]
+  },
+  {
+   "id": "R13-S3",
+   "type": "mcq_single",
+   "instructions": "Choose the correct letter, A, B, C or D.",
+   "questions": [
+    {
+     "n": 10,
+     "prompt": "According to the passage, Beecher's 1955 paper",
+     "answer": [
+      "C"
+     ],
+     "evidence": "his paper encouraged the use of placebo-controlled trials, which became the standard for testing new medicines",
+     "options": [
+      {
+       "key": "A",
+       "text": "proved that placebos are more effective than morphine."
+      },
+      {
+       "key": "B",
+       "text": "was based on carefully controlled experiments."
+      },
+      {
+       "key": "C",
+       "text": "helped to make placebo-controlled trials normal practice."
+      },
+      {
+       "key": "D",
+       "text": "was rejected by most doctors when it appeared."
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "prompt": "What does the passage say about the colour of pills?",
+     "answer": [
+      "B"
+     ],
+     "evidence": "blue pills were more effective as sleeping tablets, while red ones worked better as stimulants",
+     "options": [
+      {
+       "key": "A",
+       "text": "Colour has no influence on how well a pill works."
+      },
+      {
+       "key": "B",
+       "text": "Blue pills worked better for helping people sleep."
+      },
+      {
+       "key": "C",
+       "text": "Red pills were the most effective painkillers."
+      },
+      {
+       "key": "D",
+       "text": "Patients preferred pills of their favourite colour."
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "prompt": "What is suggested about open-label placebos?",
+     "answer": [
+      "C"
+     ],
+     "evidence": "although the studies have been small, and some researchers remain sceptical",
+     "options": [
+      {
+       "key": "A",
+       "text": "They have been proven in many large studies."
+      },
+      {
+       "key": "B",
+       "text": "They work only for bowel conditions."
+      },
+      {
+       "key": "C",
+       "text": "Some evidence supports them, but more research is needed."
+      },
+      {
+       "key": "D",
+       "text": "They are more effective than real medicine."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -8,13 +8,14 @@ import { review } from "./srs";
 export const NEW_PER_DAY = 15;
 export const MAX_REVIEWS = 60;
 
-let seeded = false;
-/** Copy bank items into the DB (idempotent). New cards start with due = null. */
+let seededKey = "";
+/** Copy bank items into the DB (idempotent; re-runs whenever the bank files change). New cards start with due = null. */
 export function seedVocab() {
-  if (seeded) return;
+  const bank = getVocabBank();
+  const key = `${bank.length}:${bank.at(-1)?.id ?? ""}`;
+  if (seededKey === key) return;
   const db = getDb();
   const now = new Date().toISOString();
-  const bank = getVocabBank();
   db.$client.transaction(() => {
     for (const v of bank)
       db.insert(schema.vocab)
@@ -22,7 +23,7 @@ export function seedVocab() {
         .onConflictDoNothing()
         .run();
   })();
-  seeded = true;
+  seededKey = key;
 }
 
 function introducedToday(): number {
@@ -58,6 +59,7 @@ export function dueCount(): number {
 }
 
 export function reviewCard(id: string, quality: number) {
+  seedVocab();
   const db = getDb();
   const card = db.select().from(schema.vocab).where(eq(schema.vocab.id, id)).get();
   if (!card) throw new Error("Card not found");

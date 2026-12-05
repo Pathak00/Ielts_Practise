@@ -1,0 +1,173 @@
+{
+ "id": "R23",
+ "title": "Should Museums Put Everything Online?",
+ "topic": "culture & technology",
+ "paragraphs": [
+  {
+   "label": "A",
+   "text": "Most of the objects owned by large museums are never seen by the public. The British Museum, for example, holds around eight million items, but only about one per cent are on display at any one time; the rest are kept in storerooms, available only to researchers who make special arrangements. Over the past two decades, museums around the world have begun to photograph, scan and catalogue their collections and to publish the results online. I believe this is one of the most important changes in the history of museums, and on balance a very positive one, but it raises questions that the museum world has not yet fully answered. These concern not only money and technology but also who has the right to see, use and own the objects that museums hold."
+  },
+  {
+   "label": "B",
+   "text": "The benefits of digitisation are considerable. Online collections allow anyone with an internet connection to examine objects that they might never be able to visit in person. A student in Kathmandu can study a Japanese woodblock print held in New York, or a manuscript from Ethiopia held in London, without the cost of international travel. High-resolution images often reveal details that cannot be seen even by visitors standing in front of the object, such as faint brushstrokes or tiny inscriptions. The Rijksmuseum in Amsterdam, which made hundreds of thousands of high-resolution images freely available in 2013, reported that they were downloaded and reused in ways the museum had never anticipated, from school projects to designs for clothing, furniture and even tattoos."
+  },
+  {
+   "label": "C",
+   "text": "Digitisation also serves the needs of research and conservation. Three-dimensional scans can record the exact condition of a fragile object, providing a baseline against which future damage can be measured. When objects are destroyed, as happened to the National Museum of Brazil in a fire in 2018, digital records may be all that remains. The anthropologist Chip Colwell has observed that the fire destroyed millions of items, and that only a fraction had been documented in detail. In my view, this tragedy should persuade every museum that thorough digital records are not a luxury but a necessity."
+  },
+  {
+   "label": "D",
+   "text": "Some critics argue, however, that online images could reduce the number of people who visit museums in person. If you can see the Mona Lisa in perfect detail on your phone, why queue for hours in Paris? The evidence so far does not support this fear. Several museums have reported that visitor numbers remained stable or even rose after they published their collections online, and the curator Nina Simon has argued that digital access tends to create curiosity rather than replace experience. I am inclined to agree: a photograph, however detailed, cannot reproduce the scale, texture and presence of a real object."
+  },
+  {
+   "label": "E",
+   "text": "A more serious objection concerns cost. Digitising a collection properly is extremely expensive. Each object must be handled carefully, photographed under controlled lighting and described with accurate information, and digital files must be stored and migrated to new formats as technology changes. For smaller museums with limited budgets, these costs may be impossible to meet without outside funding, and money spent on digitisation is money not spent on exhibitions, education or conservation. In my opinion, it would be unrealistic to expect every museum to put its entire collection online in the near future."
+  },
+  {
+   "label": "F",
+   "text": "There are also ethical questions that deserve careful attention. Many museum collections include objects taken from other countries during periods of colonial rule, sometimes by force. Making images of such objects freely available can be seen as a step towards transparency, allowing communities to discover where their heritage is held. However, some indigenous groups have objected to the online display of sacred objects or human remains, which according to their traditions should not be viewed by outsiders. The museum director Tristram Hunt has argued that digital access must not become a substitute for discussions about returning objects to their places of origin. I believe he is right; putting a photograph online does not resolve the question of who should own the object itself."
+  },
+  {
+   "label": "G",
+   "text": "None of these difficulties is a reason to abandon digitisation. Rather, they suggest that museums need to make careful choices: prioritising the objects that are most fragile or most in demand, consulting the communities whose heritage they hold, and cooperating to share the costs of technology. The goal should be not simply to put everything online, but to make collections genuinely useful and accessible to the people who have the strongest connection to them, wherever in the world they happen to live."
+  }
+ ],
+ "questionSets": [
+  {
+   "id": "R23-S1",
+   "type": "ynng",
+   "instructions": "Do the following statements agree with the claims of the writer? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
+   "questions": [
+    {
+     "n": 1,
+     "prompt": "Digitisation has been, overall, a positive development for museums.",
+     "answer": [
+      "YES"
+     ],
+     "evidence": "on balance a very positive one"
+    },
+    {
+     "n": 2,
+     "prompt": "Detailed digital records of collections are an unnecessary expense.",
+     "answer": [
+      "NO"
+     ],
+     "evidence": "thorough digital records are not a luxury but a necessity"
+    },
+    {
+     "n": 3,
+     "prompt": "A photograph can provide the same experience as seeing an object in person.",
+     "answer": [
+      "NO"
+     ],
+     "evidence": "a photograph, however detailed, cannot reproduce the scale, texture and presence of a real object"
+    },
+    {
+     "n": 4,
+     "prompt": "Small museums should be required by law to digitise their collections.",
+     "answer": [
+      "NOT GIVEN"
+     ],
+     "evidence": "In my opinion, it would be unrealistic to expect every museum to put its entire collection online in the near future."
+    },
+    {
+     "n": 5,
+     "prompt": "Putting images of an object online does not settle the issue of its ownership.",
+     "answer": [
+      "YES"
+     ],
+     "evidence": "putting a photograph online does not resolve the question of who should own the object itself"
+    }
+   ]
+  },
+  {
+   "id": "R23-S2",
+   "type": "matching_features",
+   "instructions": "Look at the following statements (Questions 6–8) and the list of people below. Match each statement with the correct person, A, B or C. You may use any letter more than once.",
+   "options": [
+    {
+     "key": "A",
+     "text": "Chip Colwell"
+    },
+    {
+     "key": "B",
+     "text": "Nina Simon"
+    },
+    {
+     "key": "C",
+     "text": "Tristram Hunt"
+    }
+   ],
+   "questions": [
+    {
+     "n": 6,
+     "prompt": "Online access should not replace debate about returning objects.",
+     "answer": [
+      "C"
+     ],
+     "evidence": "digital access must not become a substitute for discussions about returning objects to their places of origin"
+    },
+    {
+     "n": 7,
+     "prompt": "Seeing collections online makes people want to see more.",
+     "answer": [
+      "B"
+     ],
+     "evidence": "digital access tends to create curiosity rather than replace experience"
+    },
+    {
+     "n": 8,
+     "prompt": "Few of the items lost in a disaster had been carefully recorded.",
+     "answer": [
+      "A"
+     ],
+     "evidence": "only a fraction had been documented in detail"
+    }
+   ]
+  },
+  {
+   "id": "R23-S3",
+   "type": "summary_completion",
+   "wordLimit": "NO MORE THAN TWO WORDS",
+   "instructions": "Complete the summary below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+   "summary": {
+    "title": "The costs of digitisation",
+    "text": "Digitising a collection is very expensive. Every object must be handled with care and photographed under controlled {9}, and accurate descriptions must be written. Digital files also need to be stored and moved to new {10} over time. Museums with small {11} may need outside funding, and spending on digitisation reduces the money available for exhibitions, education and {12}."
+   },
+   "questions": [
+    {
+     "n": 9,
+     "prompt": "Gap 9",
+     "answer": [
+      "lighting"
+     ],
+     "evidence": "photographed under controlled lighting"
+    },
+    {
+     "n": 10,
+     "prompt": "Gap 10",
+     "answer": [
+      "formats"
+     ],
+     "evidence": "migrated to new formats as technology changes"
+    },
+    {
+     "n": 11,
+     "prompt": "Gap 11",
+     "answer": [
+      "budgets"
+     ],
+     "evidence": "For smaller museums with limited budgets"
+    },
+    {
+     "n": 12,
+     "prompt": "Gap 12",
+     "answer": [
+      "conservation"
+     ],
+     "evidence": "money not spent on exhibitions, education or conservation"
+    }
+   ]
+  }
+ ]
+}
