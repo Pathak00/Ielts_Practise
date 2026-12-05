@@ -1,7 +1,8 @@
 import { NextResponse } from "next/server";
 import fs from "fs";
 import path from "path";
-import { transcribeHandwriting, NoApiKeyError, type ImageInput } from "@/lib/anthropic";
+import { transcribeHandwriting, NoApiKeyError } from "@/lib/marker";
+import type { ImageInput } from "@/lib/anthropic";
 import { getWritingAttempt } from "@/lib/writing";
 import { updateAttempt } from "@/lib/data";
 import { DATA_DIR } from "@/lib/db";

@@ -4,7 +4,7 @@ import { useRouter } from "next/navigation";
 import type { Settings } from "@/lib/settings";
 import { postJson, ErrorBox } from "@/components/ui";
 
-export default function SettingsForm({ initial }: { initial: Settings }) {
+export default function SettingsForm({ initial, ollamaModels }: { initial: Settings; ollamaModels: { name: string; sizeGB: number; vision: boolean }[] | null }) {
   const [s, setS] = useState(initial);
   const [saved, setSaved] = useState(false);
   const [err, setErr] = useState<string | null>(null);
@@ -61,12 +61,41 @@ export default function SettingsForm({ initial }: { initial: Settings }) {
         <label className="label">Night session (Nepal time)</label>
         <input type="time" className="input" value={s.nightSessionTime} onChange={(e) => set("nightSessionTime", e.target.value)} />
       </div>
-      <div>
-        <label className="label">Marking model</label>
-        <select className="input" value={s.model} onChange={(e) => set("model", e.target.value as Settings["model"])}>
-          <option value="claude-opus-5-5">Claude Opus 5.5 (best)</option>
-          <option value="claude-sonnet-5-5">Claude Sonnet 5.5 (cheaper)</option>
-        </select>
+      <div className="space-y-3 rounded-xl bg-slate-50 p-4 sm:col-span-2">
+        <div>
+          <label className="label">Who marks my Writing & Speaking</label>
+          <select className="input" value={s.engine} onChange={(e) => set("engine", e.target.value as Settings["engine"])}>
+            <option value="auto">Automatic: Claude if an API key is set, otherwise local AI, otherwise copy & paste</option>
+            <option value="claude">Claude API (best, needs an API key, paid per use)</option>
+            <option value="ollama">Local AI with Ollama (free, offline, rougher marks)</option>
+            <option value="copy">Copy & paste into claude.ai (free account works)</option>
+          </select>
+        </div>
+        <div className="grid gap-3 sm:grid-cols-2">
+          <div>
+            <label className="label">Claude model (API)</label>
+            <select className="input" value={s.model} onChange={(e) => set("model", e.target.value as Settings["model"])}>
+              <option value="claude-opus-5-5">Claude Opus 5.5 (best)</option>
+              <option value="claude-sonnet-5-5">Claude Sonnet 5.5 (cheaper)</option>
+            </select>
+          </div>
+          <div>
+            <label className="label">Local model (Ollama)</label>
+            {ollamaModels && ollamaModels.length > 0 ? (
+              <select className="input" value={s.ollamaModel} onChange={(e) => set("ollamaModel", e.target.value)}>
+                {!ollamaModels.some((m) => m.name === s.ollamaModel) && <option value={s.ollamaModel}>{s.ollamaModel} (not installed)</option>}
+                {ollamaModels.map((m) => (
+                  <option key={m.name} value={m.name}>
+                    {m.name} · {m.sizeGB} GB{m.vision ? " · reads photos" : ""}{m.name.startsWith("gemma3:4b") ? " · recommended" : ""}
+                  </option>
+                ))}
+              </select>
+            ) : (
+              <input className="input" value={s.ollamaModel} onChange={(e) => set("ollamaModel", e.target.value)} />
+            )}
+            <p className="mt-1 text-xs text-slate-500">{ollamaModels ? "Tested: gemma3:4b ranks essays correctly; 3B models don't." : "Ollama is not running, so installed models can't be listed."}</p>
+          </div>
+        </div>
       </div>
       <div>
         <label className="label">Reading minutes per passage</label>

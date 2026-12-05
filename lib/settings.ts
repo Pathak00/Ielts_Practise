@@ -10,6 +10,9 @@ export interface Settings {
   nightSessionTime: string;
   model: "claude-opus-5-5" | "claude-sonnet-5-5";
   readingMinutesPerPassage: number;
+  /** Who marks Writing/Speaking. auto = Claude API if a key is set, else local Ollama if running, else copy-prompt. */
+  engine: "auto" | "claude" | "ollama" | "copy";
+  ollamaModel: string;
 }
 
 export const DEFAULT_SETTINGS: Settings = {
@@ -21,6 +24,8 @@ export const DEFAULT_SETTINGS: Settings = {
   nightSessionTime: "21:00",
   model: (process.env.IELTS_MODEL as Settings["model"]) || "claude-opus-5-5",
   readingMinutesPerPassage: 20,
+  engine: "auto",
+  ollamaModel: process.env.OLLAMA_MODEL || "gemma3:4b",
 };
 
 export function getSettings(): Settings {

@@ -5,6 +5,12 @@ import { countWords } from "@/lib/prompts";
 
 const NAMES = (task: 1 | 2) => ({ ta: task === 1 ? "Task Achievement" : "Task Response", cc: "Coherence & Cohesion", lr: "Lexical Resource", gra: "Grammatical Range & Accuracy" });
 
+export function markerLabel(by?: string) {
+  if (by === "paste") return "via claude.ai";
+  if (by?.startsWith("ollama:")) return `by local AI (${by.slice(7)}), rough estimate ±1 band`;
+  return "by Claude";
+}
+
 export default function WritingMarkView({
   task,
   mark,
@@ -31,7 +37,7 @@ export default function WritingMarkView({
         <Band value={Math.round(taskBand * 2) / 2} />
         <div className="text-sm">
           <b>Task {task} band: {formatBand(taskBand)}</b> <span className="tag-estimate">estimate</span>
-          <div className="text-xs text-slate-500">mean of 4 criteria · marked {markedBy === "paste" ? "via claude.ai" : "in-app"} · {countWords(answer)} words (marker counted {mark.wordCount})</div>
+          <div className="text-xs text-slate-500">mean of 4 criteria · marked {markerLabel(markedBy)} · {countWords(answer)} words (marker counted {mark.wordCount})</div>
         </div>
       </div>
       <div className="grid gap-2 sm:grid-cols-2">

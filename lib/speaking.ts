@@ -17,7 +17,8 @@ export interface SpeakingDetails {
   parts: SpeakingPartEntry[];
   stats: SpeakingInfo["stats"] & { words: number };
   mark?: SpeakingMark;
-  markedBy?: "api" | "paste";
+  /** "api" (Claude API), "paste" (claude.ai reply) or "ollama:<model>" (local). */
+  markedBy?: string;
   [k: string]: unknown;
 }
 
@@ -31,7 +32,7 @@ export function speakingInfo(d: SpeakingDetails): SpeakingInfo {
   return { parts: d.parts.map((p) => ({ part: p.part, questions: p.questions, transcript: p.transcript, durationSec: p.durationSec })), stats: d.stats };
 }
 
-export function applySpeakingMark(id: number, mark: SpeakingMark, by: "api" | "paste") {
+export function applySpeakingMark(id: number, mark: SpeakingMark, by: string) {
   const { attempt, details } = getSpeakingAttempt(id);
   const clamp = (b: number) => Math.max(0, Math.min(9, b));
   for (const k of ["fc", "lr", "gra", "pron"] as const) mark.criteria[k].band = clamp(mark.criteria[k].band);

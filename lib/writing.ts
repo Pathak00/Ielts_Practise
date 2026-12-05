@@ -15,7 +15,8 @@ export interface WritingTaskEntry {
   photos?: string[];
   mark?: WritingMark;
   taskBand?: number;
-  markedBy?: "api" | "paste";
+  /** "api" (Claude API), "paste" (claude.ai reply) or "ollama:<model>" (local). */
+  markedBy?: string;
 }
 
 export interface WritingDetails {
@@ -43,7 +44,7 @@ export function getWritingAttempt(id: number) {
 }
 
 /** Store a mark for one task and recompute the Writing band; side effects: mistakes + vocab deck. */
-export function applyWritingMark(id: number, idx: number, mark: WritingMark, by: "api" | "paste") {
+export function applyWritingMark(id: number, idx: number, mark: WritingMark, by: string) {
   const { attempt, details } = getWritingAttempt(id);
   const t = details.tasks[idx];
   if (!t) throw new Error("Task index out of range");

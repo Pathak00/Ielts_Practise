@@ -77,3 +77,12 @@ Choices made while building, so you can see (and change) them.
 - **Today = one next action.** An "Up next" hero picks the first unticked item of the current session. Plan items carry plain-language titles and notes, and link straight into the activity. Ticks are stored in localStorage per date (no DB change): they are a personal checklist, while the tracker still uses real attempts.
 - **Plain language.** Content IDs and internal jargon are hidden from list views ("Drill — not score-predictive" becomes a short explanatory note; the honest labels stay on result screens). The colour palette moved to indigo/violet, with larger touch targets (min 40–48 px) and shared `PageHeader` / `ActionCard` / `More` components (`components/page.tsx`).
 - The API-key banner was removed from Today. Marking screens already offer the copy-prompt fallback, and Settings shows the key status.
+
+## Local marking with Ollama (user request: keep marking working after the Claude subscription ends)
+- `lib/marker.ts` chooses the engine per request: Settings `engine` = auto | claude | ollama | copy. Auto means Claude API with a key → Ollama if `/api/tags` answers and the chosen model is installed → copy-prompt. Routes call the dispatcher, and `markedBy` records `api`, `paste` or `ollama:<model>`; the UI labels local marks "rough estimate ±1 band".
+- `lib/ollama.ts` uses the same prompts and rubrics as Claude. It requests structured output with Ollama's `format` set to the Zod schema's JSON Schema, at temperature 0.2 with num_ctx 8192 (16384 for photos). Small models need guard rails, so criterion bands are rounded to whole bands from 1 to 9, the word count is recomputed in code, and Task Achievement/Response is capped at 5 when the answer is under 80 % of the minimum length.
+- Calibration (`npm run ollama-check`, 3 Task 2 essays of known level, GTX 1650):
+  - gemma3:4b scored 6.75 / 6.0 / 3.5 against expected ≈8 / 6–6.5 / 4.5–5. The order is right but it scores about 0.5–1 band low.
+  - qwen2.5:3b scored 6.75 / 6.75 / 4.5, so it can't separate strong from average and isn't recommended.
+  - No fixed offset is applied: three essays are too few to calibrate on. Users are told to compare against Claude while they still have it.
+- Handwriting transcription uses a vision-capable local model (gemma3:4b). This is untested on real handwriting, so the corrected-text step stays mandatory and typing the answer remains the fallback.

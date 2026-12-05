@@ -6,7 +6,7 @@ import { CopyButton, ErrorBox, postJson, Band } from "@/components/ui";
 
 const NAMES = { fc: "Fluency & Coherence", lr: "Lexical Resource", gra: "Grammatical Range & Accuracy", pron: "Pronunciation" } as const;
 
-export default function SpeakingWorkbench({ attemptId, details, apiKey, promptTemplate }: { attemptId: number; details: SpeakingDetails; apiKey: boolean; promptTemplate: string }) {
+export default function SpeakingWorkbench({ attemptId, details, apiKey, engine, promptTemplate }: { attemptId: number; details: SpeakingDetails; apiKey: boolean; engine: { label: string; wait: string; vision: boolean; note?: string }; promptTemplate: string }) {
   const router = useRouter();
   const [texts, setTexts] = useState(details.parts.map((p) => p.transcript));
   const [stats, setStats] = useState(details.stats);
@@ -22,7 +22,7 @@ export default function SpeakingWorkbench({ attemptId, details, apiKey, promptTe
   }
   async function markApi() {
     setErr(null);
-    setBusy("Marking with Claude… (30–90 s)");
+    setBusy(`Marking with ${engine.label}… (${engine.wait}). Keep this page open.`);
     try {
       await save();
       await postJson("/api/speaking/mark", { attemptId });
@@ -101,7 +101,7 @@ export default function SpeakingWorkbench({ attemptId, details, apiKey, promptTe
           {busy && <div className="animate-pulse rounded-lg bg-indigo-50 p-3 text-sm text-indigo-800">⏳ {busy}</div>}
           <ErrorBox error={err} />
           <div className="flex flex-wrap gap-2">
-            {apiKey && <button className="btn-primary" disabled={!!busy} onClick={markApi}>✨ Mark with Claude</button>}
+            {apiKey && <button className="btn-primary" disabled={!!busy} onClick={markApi}>✨ Mark with {engine.label}</button>}
             <CopyButton text={() => texts.reduce((t, x, i) => t.replace(`{{T${i}}}`, x || "[no speech recorded]"), promptTemplate)} className={apiKey ? "btn-secondary" : "btn-primary"} />
           </div>
           <details open={!apiKey} className="rounded-lg border border-slate-200 p-3">

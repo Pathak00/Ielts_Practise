@@ -2,7 +2,7 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import { getWritingAttempt, taskInfo } from "@/lib/writing";
 import { loadRubric } from "@/lib/anthropic";
-import { hasApiKey } from "@/lib/settings";
+import { resolveEngine } from "@/lib/marker";
 import { getTask1, getTask2 } from "@/lib/content";
 import { writingCopyPrompt } from "@/lib/prompts";
 import { fmtDateTime } from "@/lib/time";
@@ -13,6 +13,7 @@ import AttemptWorkbench from "./AttemptWorkbench";
 export const dynamic = "force-dynamic";
 
 export default async function AttemptPage({ params, searchParams }: { params: Promise<{ id: string }>; searchParams: Promise<{ mock?: string }> }) {
+  const engine = await resolveEngine();
   const { id } = await params;
   const { mock } = await searchParams;
   let data;
@@ -55,7 +56,7 @@ export default async function AttemptPage({ params, searchParams }: { params: Pr
         </div>
       </div>
       {mock && <Link href={`/mock/${mock}`} className="btn-primary">← Back to mock results</Link>}
-      <AttemptWorkbench attemptId={attempt.id} mode={details.mode} tasks={tasks} apiKey={hasApiKey()} />
+      <AttemptWorkbench attemptId={attempt.id} mode={details.mode} tasks={tasks} apiKey={engine.kind !== "copy"} engine={{ label: engine.label, wait: engine.wait, vision: engine.vision, note: engine.note }} />
     </div>
   );
 }

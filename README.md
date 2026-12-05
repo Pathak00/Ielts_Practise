@@ -46,6 +46,34 @@ Without a key, everything still works:
 2. Paste it into claude.ai (attach your handwriting photos if you have them).
 3. Paste Claude's whole reply into **Paste Claude's reply**. The app reads the JSON block at the end and saves the marks.
 
+### Free marking with a local AI (Ollama), with no subscription or API key
+If [Ollama](https://ollama.com) is running, the app marks Writing and Speaking on your own PC: free, offline and private.
+
+```bash
+ollama pull gemma3:4b      # 3.4 GB; it can also read photos of handwriting
+npm run ollama-check       # optional: marks three essays of known level to show how well it calibrates
+```
+
+Settings → **Who marks my Writing & Speaking** chooses the marker:
+- **Automatic** (default): Claude API if a key is set, otherwise Ollama if it's running, otherwise copy & paste.
+- Or pick **Claude API**, **Local AI** or **Copy & paste** yourself.
+
+The local model is set in Settings, or with `OLLAMA_MODEL`. Ollama's address is `OLLAMA_URL` (default `http://localhost:11434`).
+
+How good is it? Tested on a GTX 1650 (4 GB):
+
+| Model | Band-8 essay | Band-6 essay | Band-4.5 essay | Time |
+|---|---|---|---|---|
+| gemma3:4b | 6.75 | 6.0 | 3.5 | 1.5–3.5 min |
+| qwen2.5:3b | 6.75 | 6.75 | 4.5 | 15–100 s |
+
+- **gemma3:4b** ranks essays in the right order and finds real errors, but it marks about **0.5–1 band too low**. Use it to track progress and get corrections, not as your true band.
+- **3B models** can't tell a good essay from an average one, so don't use them.
+- **Bigger models** (e.g. `gemma3:12b`) should be more accurate, but on a 4 GB GPU they run mostly on the CPU and take many minutes.
+- **Calibration tip:** while you still have Claude, mark a few essays with both and note the difference.
+
+Local results are labelled "marked by local AI, rough estimate ±1 band".
+
 ### Production mode (faster, uses less memory)
 ```bash
 npm run build

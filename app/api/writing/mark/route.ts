@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { markWriting, NoApiKeyError } from "@/lib/anthropic";
+import { markWriting, NoApiKeyError } from "@/lib/marker";
 import { applyWritingMark, getWritingAttempt, taskInfo } from "@/lib/writing";
 
 export const maxDuration = 600;
@@ -13,10 +13,10 @@ export async function POST(req: Request) {
       indexes.map(async (i) => {
         const t = details.tasks[i];
         if (!t.answer.trim()) throw new Error(`Task ${t.task} has no answer text yet.`);
-        return { i, mark: await markWriting(taskInfo(t.task, t.contentId), t.answer, details.mode === "hand") };
+        return { i, ...(await markWriting(taskInfo(t.task, t.contentId), t.answer, details.mode === "hand")) };
       }),
     );
-    for (const { i, mark } of marks) applyWritingMark(attemptId, i, mark, "api");
+    for (const { i, mark, tag } of marks) applyWritingMark(attemptId, i, mark, tag);
     return NextResponse.json({ ok: true });
   } catch (e) {
     if (e instanceof NoApiKeyError) return NextResponse.json({ noApiKey: true, error: e.message }, { status: 400 });

@@ -2,7 +2,8 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import { getSpeakingAttempt, speakingInfo } from "@/lib/speaking";
 import { loadRubric } from "@/lib/anthropic";
-import { hasApiKey } from "@/lib/settings";
+import { resolveEngine } from "@/lib/marker";
+import { markerLabel } from "@/components/WritingMarkView";
 import { speakingCopyPrompt } from "@/lib/prompts";
 import { fmtDateTime } from "@/lib/time";
 import { Band } from "@/components/ui";
@@ -11,6 +12,7 @@ import SpeakingWorkbench from "./SpeakingWorkbench";
 export const dynamic = "force-dynamic";
 
 export default async function SpeakingAttemptPage({ params, searchParams }: { params: Promise<{ id: string }>; searchParams: Promise<{ mock?: string }> }) {
+  const engine = await resolveEngine();
   const { id } = await params;
   const { mock } = await searchParams;
   let data;
@@ -32,11 +34,11 @@ export default async function SpeakingAttemptPage({ params, searchParams }: { pa
         </div>
         <div className="flex items-center gap-3">
           <Band value={attempt.band} size="lg" />
-          <div className="text-sm"><div className="font-semibold">Speaking band</div><span className="tag-estimate">estimate</span></div>
+          <div className="text-sm"><div className="font-semibold">Speaking band</div><span className="tag-estimate">estimate</span>{details.markedBy && <div className="text-xs text-slate-500">marked {markerLabel(details.markedBy)}</div>}</div>
         </div>
       </div>
       {mock && <Link href={`/mock/${mock}`} className="btn-primary">← Back to mock results</Link>}
-      <SpeakingWorkbench attemptId={attempt.id} details={details} apiKey={hasApiKey()} promptTemplate={template} />
+      <SpeakingWorkbench attemptId={attempt.id} details={details} apiKey={engine.kind !== "copy"} engine={{ label: engine.label, wait: engine.wait, vision: engine.vision, note: engine.note }} promptTemplate={template} />
     </div>
   );
 }

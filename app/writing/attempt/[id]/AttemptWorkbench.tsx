@@ -19,17 +19,19 @@ async function downscale(file: File, max = 2000): Promise<Blob> {
   return new Promise((res) => canvas.toBlob((b) => res(b!), "image/jpeg", 0.85));
 }
 
-export default function AttemptWorkbench({ attemptId, mode, tasks, apiKey }: { attemptId: number; mode: "hand" | "typed"; tasks: TaskView[]; apiKey: boolean }) {
+export type EngineView = { label: string; wait: string; vision: boolean; note?: string };
+
+export default function AttemptWorkbench({ attemptId, mode, tasks, apiKey, engine }: { attemptId: number; mode: "hand" | "typed"; tasks: TaskView[]; apiKey: boolean; engine: EngineView }) {
   return (
     <div className="space-y-6">
       {tasks.map((t, i) => (
-        <TaskPanel key={i} idx={i} attemptId={attemptId} mode={mode} t={t} apiKey={apiKey} />
+        <TaskPanel key={i} idx={i} attemptId={attemptId} mode={mode} t={t} apiKey={apiKey} engine={engine} />
       ))}
     </div>
   );
 }
 
-function TaskPanel({ idx, attemptId, mode, t, apiKey }: { idx: number; attemptId: number; mode: "hand" | "typed"; t: TaskView; apiKey: boolean }) {
+function TaskPanel({ idx, attemptId, mode, t, apiKey, engine }: { idx: number; attemptId: number; mode: "hand" | "typed"; t: TaskView; apiKey: boolean; engine: EngineView }) {
   const router = useRouter();
   const [answer, setAnswer] = useState(t.answer);
   const [photos, setPhotos] = useState<string[]>(t.photos ?? []);
@@ -44,7 +46,7 @@ function TaskPanel({ idx, attemptId, mode, t, apiKey }: { idx: number; attemptId
   async function upload(files: FileList | null) {
     if (!files?.length) return;
     setErr(null);
-    setBusy(apiKey ? "Uploading and reading your handwriting… (30–90 s)" : "Uploading…");
+    setBusy(apiKey && engine.vision ? `Uploading and reading your handwriting with ${engine.label}… (${engine.wait})` : "Uploading…");
     try {
       const fd = new FormData();
       fd.set("attemptId", String(attemptId));
@@ -71,7 +73,7 @@ function TaskPanel({ idx, attemptId, mode, t, apiKey }: { idx: number; attemptId
 
   async function mark() {
     setErr(null);
-    setBusy("Marking with Claude… (usually 30–120 s)");
+    setBusy(`Marking with ${engine.label}… (${engine.wait}). Keep this page open.`);
     try {
       await save();
       await postJson("/api/writing/mark", { attemptId, idx });
@@ -124,8 +126,8 @@ function TaskPanel({ idx, attemptId, mode, t, apiKey }: { idx: number; attemptId
                   ))}
                 </div>
               )}
-              {!apiKey && photos.length > 0 && (
-                <p className="text-xs text-slate-600">No API key: type your answer below from your sheet, <i>or</i> copy the photo prompt and attach the photos in claude.ai.</p>
+              {!(apiKey && engine.vision) && photos.length > 0 && (
+                <p className="text-xs text-slate-600">{apiKey ? `${engine.label} can't read photos.` : "No automatic marker is set up."} Type your answer below from your sheet, <i>or</i> copy the photo prompt and attach the photos in claude.ai.</p>
               )}
             </div>
           )}
@@ -138,7 +140,7 @@ function TaskPanel({ idx, attemptId, mode, t, apiKey }: { idx: number; attemptId
           {busy && <div className="animate-pulse rounded-lg bg-indigo-50 p-3 text-sm text-indigo-800">⏳ {busy}</div>}
           <ErrorBox error={err} />
           <div className="flex flex-wrap gap-2">
-            {apiKey && <button className="btn-primary" disabled={!!busy || !answer.trim()} onClick={mark}>✨ Mark with Claude</button>}
+            {apiKey && <button className="btn-primary" disabled={!!busy || !answer.trim()} onClick={mark}>✨ Mark with {engine.label}</button>}
             <CopyButton text={() => (answer.trim() ? t.copyPromptTemplate.replace("{{ANSWER}}", answer) : t.copyPromptPhotos)} label={answer.trim() ? "Copy marking prompt" : "Copy prompt (attach photos in claude.ai)"} className={apiKey ? "btn-secondary" : "btn-primary"} />
           </div>
           <details className="rounded-lg border border-slate-200 p-3" open={!apiKey}>
