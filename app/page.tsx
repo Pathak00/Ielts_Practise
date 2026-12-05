@@ -1,161 +1,168 @@
 import Link from "next/link";
-import { getSettings, hasApiKey } from "@/lib/settings";
+import { getSettings } from "@/lib/settings";
 import { latestBands, streakInfo, weakestTypes, slotNow } from "@/lib/data";
-import { planFor, PHASE_LABEL, type PlanItem } from "@/lib/schedule";
-import { todayKTM, daysBetween, fmtDate } from "@/lib/time";
-import { targetSentence, formatBand, SECTIONS } from "@/lib/scoring";
+import { planFor, PHASE_LABEL } from "@/lib/schedule";
+import { todayKTM, nowKTM, fmtDate } from "@/lib/time";
+import { formatBand, neededForTarget, overallBand, SECTIONS } from "@/lib/scoring";
 import { READING_TYPE_LABELS } from "@/lib/content-schemas";
 import { typeLabel } from "@/lib/official";
 import { inProgressMock } from "@/lib/mock";
 import { Band } from "@/components/ui";
 import { dueCount } from "@/lib/vocab";
+import TodayPlan from "./TodayPlan";
 
 export const dynamic = "force-dynamic";
 
-function PlanList({ items }: { items: PlanItem[] }) {
-  if (!items.length) return <p className="muted">Nothing scheduled.</p>;
-  return (
-    <ul className="space-y-2">
-      {items.map((it, i) => (
-        <li key={i}>
-          <Link href={it.href} className={`flex items-center justify-between gap-3 rounded-lg border p-3 hover:bg-slate-50 ${it.adaptive ? "border-amber-300 bg-amber-50" : "border-slate-200"}`}>
-            <div>
-              <div className="font-medium">{it.title}</div>
-              {it.note && <div className="text-xs text-slate-500">{it.note}</div>}
-            </div>
-            <span className="shrink-0 rounded bg-slate-100 px-2 py-0.5 text-xs font-semibold text-slate-600">{it.minutes} min</span>
-          </Link>
-        </li>
-      ))}
-    </ul>
-  );
+const SECTION_ICON = { listening: "🎧", reading: "📖", writing: "✍️", speaking: "🎤" } as const;
+
+function greeting() {
+  const h = nowKTM().hour;
+  return h < 12 ? "Good morning" : h < 17 ? "Good afternoon" : "Good evening";
 }
 
 export default function Dashboard() {
   const s = getSettings();
   const today = todayKTM();
-  const left = daysBetween(today, s.examDate);
   const { bands, known, predicted } = latestBands();
   const st = streakInfo();
   const weak = weakestTypes(3);
   const plan = planFor(today, s.examDate, weak);
-  const slot = slotNow();
   const vocabDue = dueCount();
   const openMock = inProgressMock();
+  const missing = SECTIONS.filter((sec) => known[sec] === undefined);
+  const overall = missing.length === 0 ? overallBand(known as Record<(typeof SECTIONS)[number], number>) : null;
+  const needed = neededForTarget(known, s.targetBand);
+  const gap = overall !== null ? Math.max(0, s.targetBand - overall) : null;
+  const progressPct = overall !== null ? Math.min(100, (overall / s.targetBand) * 100) : 0;
+  const topWeak = weak.find((w) => w.pct < 70) ?? weak[0];
 
   return (
-    <div className="space-y-4">
+    <div className="space-y-6">
+      <header className="space-y-1">
+        <div className="eyebrow">
+          {plan.weekday}, {fmtDate(today)} · {PHASE_LABEL[plan.phase]}
+        </div>
+        <h1 className="h1">{greeting()} 👋</h1>
+        <p className="max-w-2xl text-[15px] text-slate-600">{plan.headline}</p>
+      </header>
+
       {openMock && (
-        <Link href={`/mock/${openMock.id}`} className="flex items-center justify-between rounded-xl border border-amber-300 bg-amber-50 px-4 py-2 text-sm text-amber-900">
-          <span>⏱ You have a <b>{openMock.type}</b> mock in progress.</span>
+        <Link href={`/mock/${openMock.id}`} className="flex items-center justify-between gap-3 rounded-2xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-900 hover:bg-amber-100">
+          <span>
+            ⏱ You have an unfinished <b>{openMock.type} mock test</b>.
+          </span>
           <span className="font-semibold">Continue →</span>
         </Link>
       )}
-      <div className="flex flex-wrap items-end justify-between gap-3">
-        <div>
-          <h1 className="h1">
-            {plan.weekday}, {fmtDate(today)}
-          </h1>
-          <p className="muted">
-            Phase: <b>{PHASE_LABEL[plan.phase]}</b> · {plan.headline}
-          </p>
-        </div>
-        <div className="card flex items-center gap-3 py-2">
-          <div className="text-3xl font-bold text-blue-700">{left >= 0 ? left : 0}</div>
-          <div className="text-xs leading-tight text-slate-600">
-            days to exam
-            <br />
-            {fmtDate(s.examDate)} · IELTS {s.module === "academic" ? "Academic" : "General"}
-          </div>
-        </div>
-      </div>
 
-      {!hasApiKey() && (
-        <div className="rounded-lg border border-blue-200 bg-blue-50 p-3 text-sm text-blue-900">
-          No API key configured — marking screens use <b>Copy marking prompt</b> for claude.ai. Add <code>ANTHROPIC_API_KEY</code> to <code>.env.local</code> for in-app marking.
-        </div>
-      )}
-
-      <div className="grid gap-4 md:grid-cols-2">
-        {(["day", "night"] as const).map((k) => (
-          <section key={k} className={`card ${slot === k ? "ring-2 ring-blue-500" : ""}`}>
-            <div className="mb-2 flex items-center justify-between">
-              <h2 className="h2">{k === "day" ? `☀️ ${s.daySessionTime} session` : `🌙 After ${s.nightSessionTime}`}</h2>
-              {slot === k && <span className="tag bg-blue-600 text-white">Now</span>}
-            </div>
-            <PlanList items={plan[k]} />
-          </section>
-        ))}
-      </div>
+      <TodayPlan
+        date={today}
+        slot={slotNow()}
+        day={plan.day}
+        night={plan.night}
+        dayLabel={`Afternoon · ${s.daySessionTime}`}
+        nightLabel={`Evening · ${s.nightSessionTime}`}
+      />
 
       <section className="card">
-        <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
-          <h2 className="h2">Latest bands</h2>
+        <div className="flex flex-wrap items-start justify-between gap-4">
+          <div>
+            <h2 className="h2">Where you stand</h2>
+            <p className="muted">Your latest score in each part of the test.</p>
+          </div>
           <Link href="/official" className="btn-secondary">
-            + Enter official test score
+            + Add an official test score
           </Link>
         </div>
-        <div className="grid grid-cols-2 gap-3 sm:grid-cols-5">
-          {SECTIONS.map((sec) => (
-            <div key={sec} className="flex items-center gap-2">
-              <Band value={bands[sec]?.band} />
-              <div className="text-sm">
-                <div className="font-medium capitalize">{sec}</div>
-                <div className="text-xs text-slate-500">
-                  {bands[sec] ? (
-                    <>
-                      {fmtDate(bands[sec]!.date.slice(0, 10))} · {sec === "writing" || sec === "speaking" ? "estimate" : bands[sec]!.kind}
-                    </>
-                  ) : (
-                    "no data"
-                  )}
-                </div>
-              </div>
-            </div>
-          ))}
-          <div className="flex items-center gap-2 rounded-lg bg-slate-50 p-2">
+
+        <div className="mt-5 grid gap-5 md:grid-cols-[220px_1fr]">
+          <div className="flex items-center gap-4 rounded-2xl bg-slate-50 p-4">
             <Band value={predicted} size="lg" />
-            <div className="text-sm">
-              <div className="font-semibold">Predicted overall</div>
-              <div className="text-xs text-slate-500">target {formatBand(s.targetBand)}</div>
+            <div>
+              <div className="text-sm font-semibold">Overall band</div>
+              <div className="text-xs text-slate-500">Goal: {formatBand(s.targetBand)}</div>
             </div>
           </div>
+          <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+            {SECTIONS.map((sec) => {
+              const b = bands[sec];
+              const isEst = sec === "writing" || sec === "speaking";
+              return (
+                <div key={sec} className="rounded-2xl border border-slate-200 p-3">
+                  <div className="flex items-center justify-between">
+                    <span className="text-sm font-medium capitalize">
+                      {SECTION_ICON[sec]} {sec}
+                    </span>
+                  </div>
+                  <div className="mt-2 text-2xl font-bold">{b ? formatBand(b.band) : "–"}</div>
+                  <div className="text-xs text-slate-500">{b ? `${isEst ? "estimate" : b.kind === "official" ? "official test" : "mock test"} · ${fmtDate(b.date.slice(0, 10))}` : "no score yet"}</div>
+                </div>
+              );
+            })}
+          </div>
         </div>
-        <p className="mt-3 rounded-lg bg-slate-50 p-2 text-sm">🎯 {targetSentence(known, s.targetBand)}</p>
+
+        <div className="mt-5">
+          {overall !== null ? (
+            <>
+              <div className="mb-1 flex justify-between text-sm">
+                <span className="font-medium">{gap === 0 ? "🎯 You're at your goal. Keep it steady!" : `🎯 ${formatBand(gap!)} band to go to reach ${formatBand(s.targetBand)}`}</span>
+                <span className="text-slate-500">
+                  {formatBand(overall)} / {formatBand(s.targetBand)}
+                </span>
+              </div>
+              <div className="h-2.5 rounded-full bg-slate-100">
+                <div className="h-2.5 rounded-full bg-gradient-to-r from-indigo-500 to-violet-500" style={{ width: `${progressPct}%` }} />
+              </div>
+            </>
+          ) : (
+            <p className="rounded-xl bg-slate-50 p-3 text-sm text-slate-700">
+              🎯{" "}
+              {missing.length === 4
+                ? "No scores yet. Start with today's plan and your scores will appear here."
+                : needed.needed !== null
+                  ? `To reach ${formatBand(s.targetBand)} you need about ${formatBand(needed.needed)} in ${missing.join(" and ")}. Do a test in ${missing.length > 1 ? "those parts" : "that part"} to see your overall band.`
+                  : `Add scores for ${missing.join(" and ")} to see your overall band.`}
+            </p>
+          )}
+        </div>
       </section>
 
-      <div className="grid gap-4 md:grid-cols-3">
+      <div className="grid gap-4 sm:grid-cols-3">
         <section className="card">
-          <h2 className="h2 mb-2">Streak</h2>
-          <div className="text-3xl font-bold">🔥 {st.streak} day{st.streak === 1 ? "" : "s"}</div>
-          <p className="muted">
-            {st.sessionsThisWeek} session{st.sessionsThisWeek === 1 ? "" : "s"} this week{st.practisedToday ? " · practised today ✓" : ""}
-          </p>
+          <div className="text-sm font-medium text-slate-500">Study streak</div>
+          <div className="mt-1 text-3xl font-bold">
+            🔥 {st.streak} day{st.streak === 1 ? "" : "s"}
+          </div>
+          <p className="muted mt-1">{st.practisedToday ? "You've practised today ✓" : "Practise today to keep it going."}</p>
         </section>
-        <section className="card">
-          <h2 className="h2 mb-2">Weakest 3 question types</h2>
-          {weak.length === 0 ? (
-            <p className="muted">Not enough data yet — do some Reading/Listening first.</p>
-          ) : (
-            <ul className="space-y-1 text-sm">
-              {weak.map((w) => (
-                <li key={w.section + w.qType} className="flex justify-between">
-                  <span>
-                    <span className="capitalize text-slate-500">{w.section[0].toUpperCase()}</span> · {typeLabel(w.section, w.qType, READING_TYPE_LABELS)}
-                  </span>
-                  <b className={w.pct < 70 ? "text-red-600" : ""}>{Math.round(w.pct)}%</b>
-                </li>
-              ))}
-            </ul>
-          )}
-        </section>
-        <section className="card">
-          <h2 className="h2 mb-2">Vocabulary</h2>
-          <div className="text-3xl font-bold">{vocabDue}</div>
-          <p className="muted mb-2">cards due today</p>
-          <Link href="/vocab" className="btn-primary">
+        <section className="card flex flex-col">
+          <div className="text-sm font-medium text-slate-500">Vocabulary</div>
+          <div className="mt-1 text-3xl font-bold">
+            {vocabDue} <span className="text-base font-medium text-slate-500">cards due</span>
+          </div>
+          <Link href="/vocab" className="btn-primary mt-auto self-start">
             Review now
           </Link>
+        </section>
+        <section className="card flex flex-col">
+          <div className="text-sm font-medium text-slate-500">Your weakest area</div>
+          {topWeak ? (
+            <>
+              <div className="mt-1 font-semibold">{typeLabel(topWeak.section, topWeak.qType, READING_TYPE_LABELS)}</div>
+              <p className="muted">
+                {topWeak.section === "reading" ? "Reading" : "Listening"} · {Math.round(topWeak.pct)}% correct
+              </p>
+              <Link
+                href={topWeak.section === "reading" ? `/reading?type=${topWeak.qType}` : "/tracker/mistakes?section=listening"}
+                className="btn-secondary mt-auto self-start"
+              >
+                Practise it
+              </Link>
+            </>
+          ) : (
+            <p className="muted mt-1">Do some Reading or Listening and we&apos;ll find it for you.</p>
+          )}
         </section>
       </div>
     </div>

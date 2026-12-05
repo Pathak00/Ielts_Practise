@@ -6,6 +6,7 @@ import { SECTIONS } from "@/lib/scoring";
 import { fmtDate } from "@/lib/time";
 import { typeLabel } from "@/lib/official";
 import { READING_TYPE_LABELS } from "@/lib/content-schemas";
+import { PageHeader } from "@/components/page";
 
 export const dynamic = "force-dynamic";
 
@@ -50,14 +51,16 @@ export default function TrackerPage() {
 
   return (
     <div className="space-y-4">
-      <div className="flex flex-wrap items-center justify-between gap-2">
-        <h1 className="h1">Performance tracker</h1>
-        <div className="flex flex-wrap gap-2">
-          <Link className="btn-secondary" href="/tracker/mistakes">Mistake log</Link>
-          <a className="btn-secondary" href="/api/export?format=csv">Export CSV</a>
-          <a className="btn-secondary" href="/api/export?format=json">Export JSON</a>
-        </div>
-      </div>
+      <PageHeader
+        title="My progress"
+        subtitle="How your scores, accuracy and study time are changing."
+        actions={
+          <>
+            <Link className="btn-primary" href="/tracker/mistakes">📕 Review my mistakes</Link>
+            <a className="btn-secondary" href="/api/export?format=csv">Export CSV</a>
+          </>
+        }
+      />
 
       <div className="grid grid-cols-3 gap-3 text-center">
         <div className="card py-2"><div className="text-2xl font-bold">{streak.streak}🔥</div><div className="text-xs text-slate-500">day streak</div></div>

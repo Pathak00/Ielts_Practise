@@ -1,0 +1,16 @@
+import { redirect } from "next/navigation";
+import { getTask1, getTask2 } from "@/lib/content";
+import { pickFresh } from "@/lib/data";
+
+export const dynamic = "force-dynamic";
+
+/** One-tap start: picks the least-recently-used prompt(s) and opens the timed exam screen. */
+export default async function WritingStart({ searchParams }: { searchParams: Promise<{ task?: string; mode?: string }> }) {
+  const sp = await searchParams;
+  const mode = sp.mode === "typed" ? "typed" : "hand";
+  const q = new URLSearchParams();
+  if (sp.task === "1" || sp.task === "both") q.set("t1", pickFresh(getTask1())!.id);
+  if (sp.task !== "1") q.set("t2", pickFresh(getTask2())!.id);
+  q.set("mode", mode);
+  redirect(`/writing/exam?${q}`);
+}

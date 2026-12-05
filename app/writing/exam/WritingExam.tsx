@@ -52,7 +52,7 @@ export default function WritingExam({ t1, t2, mode, mockId }: { t1?: Task1; t2?:
       </div>
       <ErrorBox error={err} />
       {mode === "hand" && !started && (
-        <div className="rounded-lg border border-blue-200 bg-blue-50 p-3 text-sm">
+        <div className="rounded-lg border border-indigo-200 bg-indigo-50 p-3 text-sm">
           ✍️ <b>Handwriting mode.</b> Get lined paper and a pencil. Start the timer and write your answer{both ? "s" : ""} on paper. Write your word count at the end. When done, tap the button and photograph your sheets (1–3 photos per task).
         </div>
       )}

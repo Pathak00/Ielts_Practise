@@ -71,3 +71,9 @@ Choices made while building, so you can see (and change) them.
 
 ## Phone use (M5)
 - `npm run dev` and `npm start` bind to 0.0.0.0:3000. The microphone needs a secure context on the phone, so the README gives three options: a Chrome flag for the LAN origin, `npm run dev:https` (or mkcert with the LAN IP), or doing Speaking on the PC at localhost.
+
+## UI redesign (after M5, at the user's request: "make a proper, user-friendly UI")
+- **Fewer choices per screen.** Navigation is grouped (Today / Practise / Test yourself / Settings): a sidebar on desktop and 5 bottom tabs on mobile, with a new `/practice` hub. Each skill page leads with 2–3 large action cards that start immediately: `/writing/start`, `/reading?go=1`, `/speaking?part=1|2`. Full lists are folded into "Or choose a specific …" sections.
+- **Today = one next action.** An "Up next" hero picks the first unticked item of the current session. Plan items carry plain-language titles and notes, and link straight into the activity. Ticks are stored in localStorage per date (no DB change): they are a personal checklist, while the tracker still uses real attempts.
+- **Plain language.** Content IDs and internal jargon are hidden from list views ("Drill — not score-predictive" becomes a short explanatory note; the honest labels stay on result screens). The colour palette moved to indigo/violet, with larger touch targets (min 40–48 px) and shared `PageHeader` / `ActionCard` / `More` components (`components/page.tsx`).
+- The API-key banner was removed from Today. Marking screens already offer the copy-prompt fallback, and Settings shows the key status.

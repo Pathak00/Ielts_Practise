@@ -78,7 +78,7 @@ export function TimerDisplay({ left, total }: { left: number; total: number }) {
 
 export function Band({ value, size = "md" }: { value: number | null | undefined; size?: "sm" | "md" | "lg" }) {
   const v = value ?? null;
-  const color = v === null ? "bg-slate-100 text-slate-400" : v >= 7.5 ? "bg-emerald-600 text-white" : v >= 6.5 ? "bg-blue-600 text-white" : v >= 5.5 ? "bg-amber-500 text-white" : "bg-red-500 text-white";
+  const color = v === null ? "bg-slate-100 text-slate-400" : v >= 7.5 ? "bg-emerald-600 text-white" : v >= 6.5 ? "bg-indigo-600 text-white" : v >= 5.5 ? "bg-amber-500 text-white" : "bg-red-500 text-white";
   const sz = size === "lg" ? "h-16 w-16 text-2xl" : size === "sm" ? "h-8 w-8 text-sm" : "h-11 w-11 text-lg";
   return <div className={`flex shrink-0 items-center justify-center rounded-full font-bold ${color} ${sz}`}>{v === null ? "–" : Number.isInteger(v * 2) ? v.toFixed(1) : v.toFixed(2)}</div>;
 }

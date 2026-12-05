@@ -8,7 +8,7 @@ interface Card { id: string; word: string; meaning: string; collocations: string
 const BTN = [
   { q: 1, label: "Again", cls: "bg-red-600" },
   { q: 3, label: "Hard", cls: "bg-amber-500" },
-  { q: 4, label: "Good", cls: "bg-blue-600" },
+  { q: 4, label: "Good", cls: "bg-indigo-600" },
   { q: 5, label: "Easy", cls: "bg-emerald-600" },
 ];
 

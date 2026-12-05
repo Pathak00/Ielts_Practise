@@ -79,7 +79,7 @@ export default function SpeakingWorkbench({ attemptId, details, apiKey, promptTe
               </div>
             ))}
           </div>
-          <div className="rounded-lg border-l-4 border-blue-500 bg-blue-50 p-3 text-sm"><b>Focus:</b> {mark.overallComment}</div>
+          <div className="rounded-lg border-l-4 border-indigo-500 bg-indigo-50 p-3 text-sm"><b>Focus:</b> {mark.overallComment}</div>
           <p className="text-xs text-amber-800">🗣️ {mark.pronunciationNote}</p>
           <div className="grid gap-4 md:grid-cols-2">
             <div>
@@ -98,7 +98,7 @@ export default function SpeakingWorkbench({ attemptId, details, apiKey, promptTe
         </section>
       ) : (
         <section className="card space-y-3">
-          {busy && <div className="animate-pulse rounded-lg bg-blue-50 p-3 text-sm text-blue-800">⏳ {busy}</div>}
+          {busy && <div className="animate-pulse rounded-lg bg-indigo-50 p-3 text-sm text-indigo-800">⏳ {busy}</div>}
           <ErrorBox error={err} />
           <div className="flex flex-wrap gap-2">
             {apiKey && <button className="btn-primary" disabled={!!busy} onClick={markApi}>✨ Mark with Claude</button>}

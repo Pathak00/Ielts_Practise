@@ -49,21 +49,21 @@ export default async function MistakesPage({ searchParams }: { searchParams: Pro
         <div className="flex flex-wrap items-center gap-1">
           <span className="label mb-0 mr-1">Section</span>
           {["", "listening", "reading", "writing", "speaking"].map((s) => (
-            <Link key={s} href={q({ section: s || undefined, type: undefined })} className={`tag ${(sp.section ?? "") === s ? "bg-blue-600 text-white" : "bg-slate-100"}`}>{s || "All"}</Link>
+            <Link key={s} href={q({ section: s || undefined, type: undefined })} className={`tag ${(sp.section ?? "") === s ? "bg-indigo-600 text-white" : "bg-slate-100"}`}>{s || "All"}</Link>
           ))}
         </div>
         {reasons.length > 0 && (
           <div className="flex flex-wrap items-center gap-1">
             <span className="label mb-0 mr-1">Reason</span>
-            <Link href={q({ reason: undefined })} className={`tag ${!sp.reason ? "bg-blue-600 text-white" : "bg-slate-100"}`}>All</Link>
-            {reasons.map((r) => <Link key={r} href={q({ reason: r })} className={`tag ${sp.reason === r ? "bg-blue-600 text-white" : "bg-slate-100"}`}>{r}</Link>)}
+            <Link href={q({ reason: undefined })} className={`tag ${!sp.reason ? "bg-indigo-600 text-white" : "bg-slate-100"}`}>All</Link>
+            {reasons.map((r) => <Link key={r} href={q({ reason: r })} className={`tag ${sp.reason === r ? "bg-indigo-600 text-white" : "bg-slate-100"}`}>{r}</Link>)}
           </div>
         )}
         {types.length > 0 && (
           <div className="flex flex-wrap items-center gap-1">
             <span className="label mb-0 mr-1">Type</span>
-            <Link href={q({ type: undefined })} className={`tag ${!sp.type ? "bg-blue-600 text-white" : "bg-slate-100"}`}>All</Link>
-            {types.slice(0, 20).map((t) => <Link key={t} href={q({ type: t })} className={`tag ${sp.type === t ? "bg-blue-600 text-white" : "bg-slate-100"}`}>{label(sp.section ?? "reading", t)}</Link>)}
+            <Link href={q({ type: undefined })} className={`tag ${!sp.type ? "bg-indigo-600 text-white" : "bg-slate-100"}`}>All</Link>
+            {types.slice(0, 20).map((t) => <Link key={t} href={q({ type: t })} className={`tag ${sp.type === t ? "bg-indigo-600 text-white" : "bg-slate-100"}`}>{label(sp.section ?? "reading", t)}</Link>)}
           </div>
         )}
       </div>

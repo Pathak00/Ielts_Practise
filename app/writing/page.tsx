@@ -2,99 +2,95 @@ import Link from "next/link";
 import { getTask1, getTask2 } from "@/lib/content";
 import { usedContentIds } from "@/lib/data";
 import { T2_TYPES, T2_TYPE_LABELS, T1_TYPES } from "@/lib/content-schemas";
+import { PageHeader, ActionCard, More } from "@/components/page";
 
 export const dynamic = "force-dynamic";
 
-const T1_LABEL: Record<string, string> = { line: "Line graph", bar: "Bar chart", pie: "Pie chart", table: "Table", mixed: "Mixed", process: "Process", map: "Maps" };
+const T1_LABEL: Record<string, string> = { line: "Line graph", bar: "Bar chart", pie: "Pie chart", table: "Table", mixed: "Two charts", process: "Process", map: "Maps" };
 
-export default async function WritingPage({ searchParams }: { searchParams: Promise<{ task?: string; type?: string }> }) {
+export default async function WritingPage({ searchParams }: { searchParams: Promise<{ task?: string; type?: string; mode?: string }> }) {
   const sp = await searchParams;
-  const task = sp.task === "1" ? "1" : sp.task === "both" ? "both" : "2";
+  const mode = sp.mode === "typed" ? "typed" : "hand";
+  const task = sp.task === "1" ? "1" : "2";
   const used = usedContentIds();
   const t1 = getTask1();
   const t2 = getTask2();
-  const fresh = <T extends { id: string }>(xs: T[]) => [...xs].sort((a, b) => (used.get(a.id) ?? "").localeCompare(used.get(b.id) ?? ""))[0];
-  const f1 = fresh(t1);
-  const f2 = fresh(t2);
   const t1f = sp.type && task === "1" ? t1.filter((t) => t.type === sp.type) : t1;
   const t2f = sp.type && task === "2" ? t2.filter((t) => t.type === sp.type) : t2;
+  const q = (o: Record<string, string | undefined>) => {
+    const p = new URLSearchParams();
+    const merged = { task, type: sp.type, mode, ...o };
+    for (const [k, v] of Object.entries(merged)) if (v && !(k === "mode" && v === "hand") && !(k === "task" && v === "2")) p.set(k, v);
+    const s = p.toString();
+    return `/writing${s ? `?${s}` : ""}`;
+  };
 
   return (
-    <div className="space-y-4">
-      <div className="flex flex-wrap items-center justify-between gap-2">
-        <h1 className="h1">Writing</h1>
-        <div className="flex gap-2">
-          <Link href="/writing/history" className="btn-secondary">History & feedback</Link>
-          <Link href="/writing/structures" className="btn-secondary">Structures</Link>
+    <div className="space-y-6">
+      <PageHeader
+        title="Writing"
+        subtitle="In your exam you write by hand, so practise on paper. Start the timer, write, then take photos of your pages to get them marked."
+        actions={
+          <>
+            <Link href="/writing/history" className="btn-secondary">📄 My essays & feedback</Link>
+            <Link href="/writing/structures" className="btn-secondary">🧱 How to structure</Link>
+          </>
+        }
+      />
+
+      <div className="flex flex-wrap items-center gap-2 text-sm">
+        <span className="text-slate-500">I&apos;ll write</span>
+        <div className="inline-flex rounded-full bg-slate-200/70 p-1">
+          <Link href={q({ mode: "hand" })} className={`rounded-full px-3 py-1 font-medium ${mode === "hand" ? "bg-white shadow-sm" : "text-slate-600"}`}>✍️ on paper</Link>
+          <Link href={q({ mode: "typed" })} className={`rounded-full px-3 py-1 font-medium ${mode === "typed" ? "bg-white shadow-sm" : "text-slate-600"}`}>⌨️ by typing</Link>
         </div>
+        {mode === "hand" && <span className="text-xs text-slate-500">Recommended: it&apos;s how your exam works</span>}
       </div>
-      <p className="muted">Your real test is <b>handwritten on paper</b>, so handwriting mode is the default: write on paper under the timer, then photograph your sheets.</p>
 
-      <div className="card space-y-3">
-        <h2 className="h2">Quick start (least-recently-used prompts)</h2>
-        <div className="flex flex-wrap gap-2">
-          {f2 && <Link className="btn-primary" href={`/writing/exam?t2=${f2.id}&mode=hand`}>✍️ Task 2 · 40 min</Link>}
-          {f1 && <Link className="btn-primary" href={`/writing/exam?t1=${f1.id}&mode=hand`}>✍️ Task 1 · 20 min</Link>}
-          {f1 && f2 && <Link className="btn-primary" href={`/writing/exam?t1=${f1.id}&t2=${f2.id}&mode=hand`}>✍️ Both tasks · 60 min</Link>}
-          {f2 && <Link className="btn-secondary" href={`/writing/exam?t2=${f2.id}&mode=typed`}>⌨️ Task 2 typed</Link>}
+      <div className="grid gap-4 md:grid-cols-3">
+        <ActionCard href={`/writing/start?task=2&mode=${mode}`} icon="📝" title="Task 2 essay" meta="40 min · 250+ words" highlight cta="Start a new essay">
+          Give your opinion on a topic. Worth twice as much as Task 1.
+        </ActionCard>
+        <ActionCard href={`/writing/start?task=1&mode=${mode}`} icon="📊" title="Task 1 report" meta="20 min · 150+ words" cta="Start a new report">
+          Describe a chart, table, process or map.
+        </ActionCard>
+        <ActionCard href={`/writing/start?task=both&mode=${mode}`} icon="⏱️" title="Full Writing test" meta="60 min · both tasks" cta="Start the full test">
+          Both tasks back to back, exactly like the exam.
+        </ActionCard>
+      </div>
+      <p className="muted -mt-2">Each button picks a question you haven&apos;t done recently.</p>
+
+      <More title="Or choose a specific question" hint={`${t2.length} essay questions · ${t1.length} charts`} open={!!sp.type || sp.task === "1"}>
+        <div className="mb-4 flex gap-1 border-b border-slate-200">
+          {[["2", "Task 2 essays"], ["1", "Task 1 charts"]].map(([k, l]) => (
+            <Link key={k} href={q({ task: k, type: undefined })} className={`-mb-px border-b-2 px-3 py-2 text-sm font-semibold ${task === k ? "border-indigo-600 text-indigo-700" : "border-transparent text-slate-500"}`}>{l}</Link>
+          ))}
         </div>
-      </div>
-
-      <div className="flex gap-2 border-b border-slate-200">
-        {[["2", "Task 2 prompts"], ["1", "Task 1 visuals"]].map(([k, l]) => (
-          <Link key={k} href={`/writing?task=${k}`} className={`-mb-px border-b-2 px-3 py-2 text-sm font-medium ${task === k || (task === "both" && k === "2") ? "border-blue-600 text-blue-700" : "border-transparent text-slate-500"}`}>{l}</Link>
-        ))}
-      </div>
-
-      {task !== "1" ? (
-        <>
-          <div className="flex flex-wrap gap-1.5">
-            <Link href="/writing?task=2" className={`tag ${!sp.type ? "bg-blue-600 text-white" : "bg-slate-100"}`}>All</Link>
-            {T2_TYPES.map((t) => (
-              <Link key={t} href={`/writing?task=2&type=${t}`} className={`tag ${sp.type === t ? "bg-blue-600 text-white" : "bg-slate-100"}`}>{T2_TYPE_LABELS[t]}</Link>
-            ))}
-          </div>
-          <ul className="grid gap-3 md:grid-cols-2">
-            {t2f.map((t) => (
-              <li key={t.id} className="card flex flex-col gap-2">
-                <div className="flex items-center gap-2 text-xs text-slate-500">
-                  <b>{t.id}</b> · {T2_TYPE_LABELS[t.type]} · {t.topic}
-                  {used.has(t.id) && <span className="tag-approx">done</span>}
+        <div className="mb-4 flex flex-wrap gap-2">
+          <Link href={q({ type: undefined })} className={!sp.type ? "chip-active" : "chip"}>All</Link>
+          {(task === "2" ? T2_TYPES : T1_TYPES).map((t) => (
+            <Link key={t} href={q({ type: t })} className={sp.type === t ? "chip-active" : "chip"}>
+              {task === "2" ? T2_TYPE_LABELS[t as (typeof T2_TYPES)[number]] : T1_LABEL[t]}
+            </Link>
+          ))}
+        </div>
+        <ul className="divide-y divide-slate-100">
+          {(task === "2" ? t2f : t1f).map((t) => (
+            <li key={t.id}>
+              <Link href={`/writing/exam?${task === "2" ? "t2" : "t1"}=${t.id}&mode=${mode}`} className="group flex items-center gap-3 py-3">
+                <div className="min-w-0 flex-1">
+                  <div className="mb-0.5 flex flex-wrap items-center gap-2 text-xs text-slate-500">
+                    <span className="font-medium text-indigo-700">{"prompt" in t && task === "2" ? T2_TYPE_LABELS[(t as (typeof t2)[number]).type] : T1_LABEL[(t as (typeof t1)[number]).type]}</span>
+                    {used.has(t.id) && <span className="tag-done">✓ done</span>}
+                  </div>
+                  <p className="line-clamp-2 text-sm text-slate-800 group-hover:text-indigo-700">{task === "2" ? (t as (typeof t2)[number]).prompt : (t as (typeof t1)[number]).title}</p>
                 </div>
-                <p className="line-clamp-4 text-sm">{t.prompt}</p>
-                <div className="mt-auto flex gap-2">
-                  <Link className="btn-primary" href={`/writing/exam?t2=${t.id}&mode=hand`}>Handwritten</Link>
-                  <Link className="btn-secondary" href={`/writing/exam?t2=${t.id}&mode=typed`}>Typed</Link>
-                </div>
-              </li>
-            ))}
-          </ul>
-        </>
-      ) : (
-        <>
-          <div className="flex flex-wrap gap-1.5">
-            <Link href="/writing?task=1" className={`tag ${!sp.type ? "bg-blue-600 text-white" : "bg-slate-100"}`}>All</Link>
-            {T1_TYPES.map((t) => (
-              <Link key={t} href={`/writing?task=1&type=${t}`} className={`tag ${sp.type === t ? "bg-blue-600 text-white" : "bg-slate-100"}`}>{T1_LABEL[t]}</Link>
-            ))}
-          </div>
-          <ul className="grid gap-3 md:grid-cols-2">
-            {t1f.map((t) => (
-              <li key={t.id} className="card flex flex-col gap-2">
-                <div className="flex items-center gap-2 text-xs text-slate-500">
-                  <b>{t.id}</b> · {T1_LABEL[t.type]}
-                  {used.has(t.id) && <span className="tag-approx">done</span>}
-                </div>
-                <p className="text-sm font-medium">{t.title}</p>
-                <div className="mt-auto flex gap-2">
-                  <Link className="btn-primary" href={`/writing/exam?t1=${t.id}&mode=hand`}>Handwritten</Link>
-                  <Link className="btn-secondary" href={`/writing/exam?t1=${t.id}&mode=typed`}>Typed</Link>
-                </div>
-              </li>
-            ))}
-          </ul>
-        </>
-      )}
+                <span className="shrink-0 text-sm font-semibold text-indigo-700">Start →</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </More>
     </div>
   );
 }

@@ -94,6 +94,11 @@ Live transcription uses the browser's speech recognition, so it needs **Chrome o
 
 ## 3. Daily use
 
+**Navigation.** On a computer there is a sidebar; on a phone, tabs at the bottom: **Today · Practise · Mock · Progress · Settings**.
+- **Today** shows one **Up next** card with a Start button, plus a checklist for the afternoon and evening sessions. Tick items off as you finish them; the ticks are saved on that device.
+- Every practice page opens with two or three large **Start** cards that pick a question you haven't done recently. The full question lists are under **"Or choose a specific …"**.
+
+
 | Where | What |
 |---|---|
 | **Today** (home) | Countdown, today's plan for the day/night session (phase-aware weekly rotation plus automatic extra drills for question types under 70 %), latest bands, predicted overall, target gap, streak, weakest 3 types |

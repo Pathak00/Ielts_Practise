@@ -5,6 +5,7 @@ import { READING_TYPE_LABELS } from "@/lib/content-schemas";
 import { fmtDateTime } from "@/lib/time";
 import { Band } from "@/components/ui";
 import OfficialEntry from "./OfficialEntry";
+import { PageHeader } from "@/components/page";
 
 export const dynamic = "force-dynamic";
 
@@ -16,7 +17,7 @@ export default async function OfficialPage({ searchParams }: { searchParams: Pro
   const recent = [...attemptsList("listening", 10), ...attemptsList("reading", 10)].filter((a) => a.kind !== "drill").sort((a, b) => b.createdAt.localeCompare(a.createdAt)).slice(0, 8);
   return (
     <div className="space-y-4">
-      <h1 className="h1">Official test entry</h1>
+      <PageHeader title="Mark an official test" back={{ href: "/practice", label: "Practise" }} subtitle="Enter the answers you wrote and the official answer key. You get your raw score, your band and the question types you lose marks on." />
       <p className="muted">
         Do the test at the official source (links open in a new tab), then enter your answers and the answer key here. Only official tests feed the Listening/Reading band prediction.
       </p>

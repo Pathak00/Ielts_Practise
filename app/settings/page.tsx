@@ -3,13 +3,14 @@ import { DB_PATH } from "@/lib/db";
 import SettingsForm from "./SettingsForm";
 import { skillHistoryBlock } from "@/lib/skill-history";
 import { CopyButton } from "@/components/ui";
+import { PageHeader } from "@/components/page";
 
 export const dynamic = "force-dynamic";
 
 export default function SettingsPage() {
   return (
     <div className="mx-auto max-w-2xl space-y-4">
-      <h1 className="h1">Settings</h1>
+      <PageHeader title="Settings" subtitle="Your exam date, goal and study times, plus backups and exports." />
       <SettingsForm initial={getSettings()} />
       <section className="card space-y-2 text-sm">
         <h2 className="h2">Status</h2>

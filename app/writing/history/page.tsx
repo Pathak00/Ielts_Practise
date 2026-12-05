@@ -3,6 +3,7 @@ import { attemptsList } from "@/lib/data";
 import type { WritingDetails } from "@/lib/writing";
 import { fmtDateTime } from "@/lib/time";
 import { Band } from "@/components/ui";
+import { PageHeader } from "@/components/page";
 
 export const dynamic = "force-dynamic";
 
@@ -10,7 +11,7 @@ export default function WritingHistory() {
   const rows = attemptsList("writing");
   return (
     <div className="space-y-4">
-      <h1 className="h1">Writing history</h1>
+      <PageHeader title="My essays & feedback" back={{ href: "/writing", label: "Writing" }} subtitle="Every essay you have written, with its marks." />
       <p className="muted">For a rewrite session: open your latest marked attempt, read the top errors and the Band 8 paragraph, then rewrite the whole essay by hand applying them.</p>
       {rows.length === 0 && <p className="muted">No attempts yet.</p>}
       <ul className="space-y-2">

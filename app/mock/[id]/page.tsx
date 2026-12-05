@@ -46,7 +46,7 @@ export default async function MockDetail({ params }: { params: Promise<{ id: str
 
       <ol className="space-y-2">
         {steps.map((s, i) => (
-          <li key={s.key} className={`card flex flex-wrap items-center gap-3 ${next?.key === s.key ? "ring-2 ring-blue-500" : ""}`}>
+          <li key={s.key} className={`card flex flex-wrap items-center gap-3 ${next?.key === s.key ? "ring-2 ring-indigo-500" : ""}`}>
             <span className={`flex h-8 w-8 items-center justify-center rounded-full text-sm font-bold ${s.done ? "bg-emerald-100 text-emerald-800" : "bg-slate-100"}`}>{s.done ? "✓" : i + 1}</span>
             <div className="min-w-0 flex-1">
               <div className="font-semibold">{s.label} <span className="text-xs font-normal text-slate-500">· {s.minutes} min</span></div>

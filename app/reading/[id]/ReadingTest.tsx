@@ -205,7 +205,7 @@ export default function ReadingTest({ passage, minutes, reasons, mockId, onDone 
       {/* mobile tabs */}
       <div className="flex border-b border-slate-200 bg-white md:hidden">
         {(["passage", "questions"] as const).map((t) => (
-          <button key={t} className={`flex-1 py-2 text-sm font-medium capitalize ${tab === t ? "border-b-2 border-blue-600 text-blue-700" : "text-slate-500"}`} onClick={() => setTab(t)}>
+          <button key={t} className={`flex-1 py-2 text-sm font-medium capitalize ${tab === t ? "border-b-2 border-indigo-600 text-indigo-700" : "text-slate-500"}`} onClick={() => setTab(t)}>
             {t}
           </button>
         ))}
@@ -261,7 +261,7 @@ export default function ReadingTest({ passage, minutes, reasons, mockId, onDone 
               }}
               className={`relative h-8 min-w-8 rounded border text-xs font-semibold ${
                 ok === true ? "border-emerald-500 bg-emerald-500 text-white" : ok === false ? "border-red-500 bg-red-500 text-white" : answered(n, base) ? "border-slate-700 bg-slate-700 text-white" : "border-slate-300 bg-white"
-              } ${current === base ? "ring-2 ring-blue-500" : ""}`}
+              } ${current === base ? "ring-2 ring-indigo-500" : ""}`}
             >
               {n}
               {flags.has(base) && <span className="absolute -right-1 -top-1 text-[10px]">🚩</span>}
@@ -358,7 +358,7 @@ function QuestionSetView(props: {
       ) : (
         <ol className="space-y-3">
           {set.questions.map((q) => (
-            <li key={q.n} id={`q-${q.n}`} className={`rounded-lg border bg-white p-3 ${props.current === q.n ? "border-blue-400" : "border-slate-200"}`} onClick={() => props.setCurrent(q.n)}>
+            <li key={q.n} id={`q-${q.n}`} className={`rounded-lg border bg-white p-3 ${props.current === q.n ? "border-indigo-400" : "border-slate-200"}`} onClick={() => props.setCurrent(q.n)}>
               <div className="mb-2 flex items-start justify-between gap-2">
                 <div className="text-sm"><b className="mr-2">{q.selectCount ? `${q.n}–${q.n + q.selectCount - 1}` : q.n}</b>{set.type === "sentence_completion" ? q.prompt.split("________").map((part, i, arr) => <span key={i}>{part}{i < arr.length - 1 && textInput(q.n)}</span>) : q.prompt}</div>
                 <FlagBtn {...props} n={q.n} />

@@ -46,7 +46,7 @@ export default function Dictation({ items, categories }: { items: DictationItem[
             <label className="label">Category</label>
             <div className="flex flex-wrap gap-1.5">
               {["mixed", ...categories].map((c) => (
-                <button key={c} className={`tag ${cat === c ? "bg-blue-600 text-white" : "bg-slate-100"}`} onClick={() => setCat(c)}>{c === "mixed" ? "Mixed" : LABEL[c]} ({c === "mixed" ? items.length : items.filter((x) => x.category === c).length})</button>
+                <button key={c} className={`tag ${cat === c ? "bg-indigo-600 text-white" : "bg-slate-100"}`} onClick={() => setCat(c)}>{c === "mixed" ? "Mixed" : LABEL[c]} ({c === "mixed" ? items.length : items.filter((x) => x.category === c).length})</button>
               ))}
             </div>
           </div>

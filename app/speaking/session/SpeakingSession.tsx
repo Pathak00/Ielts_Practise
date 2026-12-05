@@ -147,7 +147,7 @@ export default function SpeakingSession({ parts, title, mockId }: { parts: Sessi
       )}
       <div className="flex gap-1 text-xs">
         {parts.map((p, i) => (
-          <span key={i} className={`tag ${i < pi || (i === pi && stage === "saving") ? "bg-emerald-100 text-emerald-800" : i === pi ? "bg-blue-600 text-white" : "bg-slate-100"}`}>Part {p.part}</span>
+          <span key={i} className={`tag ${i < pi || (i === pi && stage === "saving") ? "bg-emerald-100 text-emerald-800" : i === pi ? "bg-indigo-600 text-white" : "bg-slate-100"}`}>Part {p.part}</span>
         ))}
       </div>
       <ErrorBox error={err ?? rec.error} />
@@ -176,10 +176,10 @@ export default function SpeakingSession({ parts, title, mockId }: { parts: Sessi
           )}
 
           {part.part !== 2 && stage === "answer" && (
-            <div className="rounded-xl bg-blue-50 p-4">
-              <div className="text-xs text-blue-700">Question {qi + 1} of {part.questions.length}</div>
+            <div className="rounded-xl bg-indigo-50 p-4">
+              <div className="text-xs text-indigo-700">Question {qi + 1} of {part.questions.length}</div>
               <p className="text-lg font-medium">{part.questions[qi]}</p>
-              {examiner && <button className="mt-1 text-xs text-blue-700 hover:underline" onClick={() => speak(part.questions[qi])}>🔁 repeat question</button>}
+              {examiner && <button className="mt-1 text-xs text-indigo-700 hover:underline" onClick={() => speak(part.questions[qi])}>🔁 repeat question</button>}
             </div>
           )}
 

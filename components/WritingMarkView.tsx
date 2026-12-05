@@ -45,7 +45,7 @@ export default function WritingMarkView({
           </div>
         ))}
       </div>
-      <div className="rounded-lg border-l-4 border-blue-500 bg-blue-50 p-3 text-sm"><b>Most important fix:</b> {mark.overallComment}</div>
+      <div className="rounded-lg border-l-4 border-indigo-500 bg-indigo-50 p-3 text-sm"><b>Most important fix:</b> {mark.overallComment}</div>
       <div>
         <h3 className="mb-2 font-semibold">Top errors</h3>
         <ol className="space-y-2 text-sm">

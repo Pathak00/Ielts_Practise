@@ -48,33 +48,33 @@ export interface WeakType {
   pct: number;
 }
 
-const W_HAND = { title: "Writing Task 2 — handwritten (timed)", minutes: 40, href: "/writing?task=2" };
-const W_T1 = { title: "Writing Task 1 — handwritten (timed)", minutes: 20, href: "/writing?task=1" };
+const W_HAND = { title: "Writing Task 2: an essay on paper", minutes: 40, href: "/writing/start?task=2", note: "Timed like the real test. Photograph your sheets afterwards to get marked." };
+const W_T1 = { title: "Writing Task 1: describe a chart on paper", minutes: 20, href: "/writing/start?task=1", note: "At least 150 words, with a clear overview." };
 const L_2PARTS = {
-  title: "Listening: 2 parts from an official test",
+  title: "Listening: 2 parts of an official test",
   minutes: 20,
   href: "/listening",
-  note: "Use Cambridge/IELTS Ready audio; enter answers here",
+  note: "Play the official audio, then type your answers here to mark them.",
 };
-const S_FULL = { title: "Speaking Parts 1–3 (recorded)", minutes: 25, href: "/speaking" };
-const VOCAB = { title: "Vocabulary review queue", minutes: 15, href: "/vocab" };
-const R_PASSAGE = { title: "Reading: 1 timed passage (20 min) + review", minutes: 35, href: "/reading" };
-const R_TYPE = { title: "Reading: question-type drill", minutes: 25, href: "/reading" };
-const REWRITE = { title: "Rewrite from your last Writing feedback", minutes: 20, href: "/writing/history" };
-const S_P2 = { title: "Speaking Part 2 cue cards (×3, recorded)", minutes: 20, href: "/speaking?part=2" };
-const L_FULL = { title: "Full Listening test (official) + review", minutes: 40, href: "/listening", note: "Official test — score-predictive" };
-const R_FULL = { title: "Full Reading test (official, 60 min)", minutes: 60, href: "/official?section=reading", note: "Official test — score-predictive" };
-const MISTAKES = { title: "Review mistake log", minutes: 20, href: "/tracker/mistakes" };
+const S_FULL = { title: "Speaking: practice test, Parts 1–3", minutes: 25, href: "/speaking/mock", note: "Answer out loud. The app asks the questions and records you." };
+const VOCAB = { title: "Vocabulary: review today's cards", minutes: 15, href: "/vocab" };
+const R_PASSAGE = { title: "Reading: one timed passage", minutes: 35, href: "/reading?go=1", note: "20 minutes, then check every answer against the passage." };
+const R_TYPE = { title: "Reading: practise one question type", minutes: 25, href: "/reading#types", note: "Pick the type you find hardest." };
+const REWRITE = { title: "Writing: rewrite using your last feedback", minutes: 20, href: "/writing/history", note: "Fix the weakest paragraph the marker pointed out." };
+const S_P2 = { title: "Speaking Part 2: talk for 2 minutes (3 topics)", minutes: 20, href: "/speaking?part=2", note: "1 minute to prepare, then speak for up to 2 minutes." };
+const L_FULL = { title: "Listening: full official test + review", minutes: 40, href: "/listening", note: "Official test, so it predicts your band." };
+const R_FULL = { title: "Reading: full official test (60 min)", minutes: 60, href: "/official?section=reading", note: "Official test, so it predicts your band." };
+const MISTAKES = { title: "Go over your mistake log", minutes: 20, href: "/tracker/mistakes" };
 
 function adaptiveDrills(weak: WeakType[]): PlanItem[] {
   return weak
     .filter((w) => w.pct < 70)
     .slice(0, 2)
     .map((w) => ({
-      title: `Extra drill: ${READING_TYPE_LABELS[w.qType as ReadingType] ?? w.qType} (${Math.round(w.pct)}%)`,
+      title: `Extra practice: ${READING_TYPE_LABELS[w.qType as ReadingType] ?? w.qType} (${Math.round(w.pct)}%)`,
       minutes: 15,
       href: w.section === "reading" ? `/reading?type=${w.qType}` : "/tracker/mistakes?section=listening",
-      note: "Below 70% accuracy — scheduled automatically",
+      note: "Added automatically because you score under 70% on this type.",
       adaptive: true,
     }));
 }
@@ -103,26 +103,26 @@ export function planFor(date: string, examDate: string, weak: WeakType[] = []): 
 
   switch (phase) {
     case "diagnostic":
-      headline = "Diagnostic: find your true starting band with an official familiarisation test.";
+      headline = "Find your starting level: take one free official practice test, then a Writing and a Speaking test.";
       day = [
-        { title: "BC IELTS on computer familiarisation test: Listening + Reading", minutes: 60, href: "/official", note: "Enter your raw scores after" },
+        { title: "Official practice test: Listening + Reading", minutes: 60, href: "/official", note: "Free British Council test online. Enter your answers here afterwards." },
       ];
       night = [
-        { title: "Familiarisation Writing (handwritten, 60 min)", minutes: 60, href: "/writing?task=both", note: "Upload photos for marking" },
-        { title: "Speaking mock (Parts 1–3)", minutes: 15, href: "/speaking/mock" },
+        { title: "Writing test: both tasks on paper", minutes: 60, href: "/writing/start?task=both", note: "Photograph your sheets afterwards to get marked." },
+        { title: "Speaking test: Parts 1–3", minutes: 15, href: "/speaking/mock", note: "The app asks the questions and records you." },
       ];
       break;
     case "build":
-      headline = "Build: weekly rotation with extra reps on your weakest question types.";
+      headline = "Build your skills: a different focus each day, plus extra practice on your weak spots.";
       rotation();
       if (wd !== 6) day = [...day, ...extra.slice(0, 1)];
       night = [...night, ...extra.slice(1)];
       break;
     case "mock": {
-      headline = "Mock week: full mocks under exam timing, review in between.";
+      headline = "Mock week: full practice exams under real timing, with review in between.";
       if (wd === 6) {
-        day = [{ title: "FULL MOCK: Listening → Reading → Writing", minutes: 170, href: "/mock", note: "Official L/R + handwritten W" }];
-        night = [{ title: "Speaking mock + review the full mock", minutes: 45, href: "/speaking/mock" }];
+        day = [{ title: "FULL MOCK: Listening → Reading → Writing", minutes: 170, href: "/mock", note: "Like the real exam, back to back." }];
+        night = [{ title: "Speaking test + review today's mock", minutes: 45, href: "/speaking/mock" }];
       } else if (wd === 3) {
         day = [R_TYPE, ...extra.slice(0, 1)];
         night = [{ title: "Extra full mock (evening)", minutes: 170, href: "/mock", note: "Free evening mock" }];
@@ -133,9 +133,9 @@ export function planFor(date: string, examDate: string, weak: WeakType[] = []): 
       break;
     }
     case "taper":
-      headline = "Taper: consolidate. No new full tests.";
-      day = [MISTAKES, { title: "Task 1 & Task 2 structures (read model answers)", minutes: 30, href: "/writing/structures" }];
-      night = [VOCAB, { title: "Speaking Part 2: two cue cards, relaxed", minutes: 20, href: "/speaking?part=2" }];
+      headline = "Final days: light review only. No new full tests.";
+      day = [MISTAKES, { title: "Read the essay and report structures", minutes: 30, href: "/writing/structures" }];
+      night = [VOCAB, { title: "Speaking Part 2: two relaxed topics", minutes: 20, href: "/speaking?part=2" }];
       break;
     case "exam":
       headline = "Exam day. Sleep, eat, arrive early. Good luck!";

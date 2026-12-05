@@ -135,7 +135,7 @@ function TaskPanel({ idx, attemptId, mode, t, apiKey }: { idx: number; attemptId
             <textarea className="input min-h-[35vh] font-serif text-base leading-7" value={answer} onChange={(e) => setAnswer(e.target.value)} onBlur={save} spellCheck={false} />
             <div className={`mt-1 text-right text-sm ${wc < min ? "text-amber-700" : "text-emerald-700"}`}>Words: {wc} / {min}</div>
           </div>
-          {busy && <div className="animate-pulse rounded-lg bg-blue-50 p-3 text-sm text-blue-800">⏳ {busy}</div>}
+          {busy && <div className="animate-pulse rounded-lg bg-indigo-50 p-3 text-sm text-indigo-800">⏳ {busy}</div>}
           <ErrorBox error={err} />
           <div className="flex flex-wrap gap-2">
             {apiKey && <button className="btn-primary" disabled={!!busy || !answer.trim()} onClick={mark}>✨ Mark with Claude</button>}
