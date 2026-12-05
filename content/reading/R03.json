@@ -130,33 +130,33 @@
         "title": "How water reaches a hiti",
         "nodes": [
           {
-            "x": 12,
-            "y": 15,
+            "x": 0,
+            "y": 5,
             "label": "Springs and rain in the hills"
           },
           {
-            "x": 40,
-            "y": 15,
+            "x": 50,
+            "y": 5,
             "label": "Open canals ({10})"
           },
           {
-            "x": 70,
-            "y": 15,
+            "x": 100,
+            "y": 5,
             "label": "{11} (store water, recharge ground)"
           },
           {
-            "x": 70,
-            "y": 55,
+            "x": 100,
+            "y": 80,
             "label": "Buried channels lined with brick and {12}"
           },
           {
-            "x": 40,
-            "y": 55,
+            "x": 50,
+            "y": 80,
             "label": "Filter: sand, {13} and special clay"
           },
           {
-            "x": 12,
-            "y": 55,
+            "x": 0,
+            "y": 80,
             "label": "Spout and sunken basin"
           }
         ],
