@@ -1,9 +1,196 @@
 # IELTS Practice System
 
-Personal IELTS Academic practice app (Next.js + SQLite). Full guide is written in milestone 5.
+A personal IELTS Academic practice app for a computer-delivered test with **Writing on paper**, aiming for **Band 7.5**.
+
+- It runs on your PC, and you can open it on your phone over Wi-Fi.
+- All data stays in a local SQLite file.
+- Claude marks your Writing and Speaking through the API if you have a key. Without a key, every marking screen offers **Copy marking prompt**: paste it into claude.ai, then paste the reply back.
+- Folder: [`skills/ielts-daily`](skills/ielts-daily). A matching Claude skill (`dist/ielts-daily.skill`) gives you the same coach in ordinary claude.ai chats.
+
+> **Honesty rules built in.**
+> - Reading and Listening bands are predicted **only from official tests** (Cambridge books, IELTS Ready, BC/IDP familiarisation tests).
+> - Practice drills show **"Drill — not score-predictive"** with an *approx.* band.
+> - Writing and Speaking scores are always labelled **estimates**.
+> - All practice content in `content/` is original. Official material is only linked to, never copied.
+
+---
+
+## 1. Setup (Windows, macOS or Linux)
+
+You need **Node.js 20+** (22 LTS recommended). Check with `node -v`.
 
 ```bash
 npm install
-cp .env.local.example .env.local   # optional: add ANTHROPIC_API_KEY
-npm run dev                        # http://localhost:3000
+cp .env.local.example .env.local     # optional, see below
+npm run dev                          # → http://localhost:3000
 ```
+
+On first start, the app creates `data/ielts.db`. Open **Settings** and check your exam date (default 29 Dec 2026), target band and session times (13:30 day, 21:00 night).
+
+### Optional: in-app marking with Claude
+Add your Anthropic API key to `.env.local`, then restart:
+
+```
+ANTHROPIC_API_KEY=sk-ant-...
+IELTS_MODEL=claude-opus-5-5      # or claude-sonnet-5-5 (cheaper, faster)
+```
+
+With a key you get:
+- **Transcribe handwriting**: photos of your answer sheets → text you can correct.
+- **Mark with Claude**: Writing and Speaking marking.
+
+You can also choose the model in Settings.
+
+Without a key, everything still works:
+1. Press **Copy marking prompt**.
+2. Paste it into claude.ai (attach your handwriting photos if you have them).
+3. Paste Claude's whole reply into **Paste Claude's reply**. The app reads the JSON block at the end and saves the marks.
+
+### Production mode (faster, uses less memory)
+```bash
+npm run build
+npm start                            # also listens on your LAN at port 3000
+```
+
+---
+
+## 2. Using it on your phone (LAN)
+
+1. Connect the PC and the phone to the **same Wi-Fi**.
+2. Start the app with `npm run dev` or `npm start`. Both listen on all network interfaces (`-H 0.0.0.0`).
+3. Find your PC's local IP:
+   - **Windows:** run `ipconfig` and use the "IPv4 Address" of your Wi-Fi adapter, e.g. `192.168.1.23`.
+   - **macOS/Linux:** run `ipconfig getifaddr en0` or `hostname -I`.
+4. On the phone, open **`http://192.168.1.23:3000`**, using your own IP.
+5. If it doesn't load, allow Node.js through the firewall. On Windows, accept the "Allow access" prompt the first time, or run this once in an **admin** PowerShell:
+   ```powershell
+   New-NetFirewallRule -DisplayName "IELTS app 3000" -Direction Inbound -Protocol TCP -LocalPort 3000 -Action Allow -Profile Private
+   ```
+   Also make sure your Wi-Fi network is set to **Private**, not Public.
+6. Optional: in Chrome's menu, choose **Add to Home screen** to get an app-like icon.
+
+### Microphone on the phone (Speaking practice)
+Browsers only allow the microphone on **secure pages**. `http://localhost` on the PC counts as secure; `http://192.168.x.x` on the phone does not. Choose one option:
+
+- **A. Quickest (Android Chrome):**
+  1. On the phone, open `chrome://flags/#unsafely-treat-insecure-origin-as-secure`.
+  2. Add `http://192.168.1.23:3000`, enable the flag and relaunch Chrome.
+- **B. HTTPS dev server:**
+  1. Run `npm run dev:https`. Next.js creates a self-signed certificate.
+  2. Open `https://192.168.1.23:3000` on the phone and accept the certificate warning.
+  3. If the browser still blocks the microphone, use **mkcert**:
+     1. Create a certificate for your IP:
+        ```bash
+        mkcert -install
+        mkcert -key-file certificates/lan-key.pem -cert-file certificates/lan.pem 192.168.1.23 localhost
+        npx next dev -H 0.0.0.0 -p 3000 --experimental-https --experimental-https-key certificates/lan-key.pem --experimental-https-cert certificates/lan.pem
+        ```
+     2. Install mkcert's root CA on the phone (`mkcert -CAROOT` shows where it is). On Android: Settings → Security → Install certificate → CA certificate.
+- **C.** Practise Speaking on the PC at `http://localhost:3000`, and use the phone for everything else.
+
+Live transcription uses the browser's speech recognition, so it needs **Chrome or Edge**. On other browsers, your audio is still recorded and you type the transcript afterwards. The Speaking page shows a banner when the microphone or transcription is unavailable.
+
+---
+
+## 3. Daily use
+
+| Where | What |
+|---|---|
+| **Today** (home) | Countdown, today's plan for the day/night session (phase-aware weekly rotation plus automatic extra drills for question types under 70 %), latest bands, predicted overall, target gap, streak, weakest 3 types |
+| **Writing** | Handwritten mode (default): timer → write on paper → photograph pages → transcription → correct it → mark. Typed mode is also available. Includes all Task 1 visuals as SVG charts and a structures page |
+| **Reading** | Computer-test style, by question type. Split screen, highlighter, flags, navigator and a timer. Results show the **evidence sentence** for every answer. Tag a reason for each mistake |
+| **Listening** | **Official entry:** enter your answers and the key from an official test; get raw → band and type accuracy, and tag errors. **Dictation drill:** 200 items covering names, numbers, dates, addresses and spelling |
+| **Speaking** | Parts 1–3 or a full mock with examiner mode (questions read aloud). Records audio, transcribes live, and lets you replay. Shows wpm, fillers and repeated words, then marks the transcript (pronunciation flagged as not reliably assessable from text) |
+| **Vocab** | About 400 words in 12 topic sets with SM-2 spaced repetition (15 new a day). Upgrades suggested by your marking are added automatically |
+| **Mock** | **Full:** official L → official R → handwritten W, on one clock. **Mini:** drill passage + Task 2 + Part 2. Results are compared with your previous mock |
+| **Tracker** | Bands over time, accuracy per type, Writing/Speaking criterion lines, speaking rate, study time (per day, per section, day vs night), mistake log with review mode, CSV/JSON export |
+| **Settings** | Exam date, target, session times, model, DB backup, exports, skill history |
+
+Scoring:
+- Raw → band uses the official averaged table.
+- Writing band = (T1 + 2 × T2) ÷ 3, rounded to the nearest 0.5.
+- Overall rounding: x.25 → x.5, x.75 → next band.
+
+The details are in [`lib/scoring.ts`](lib/scoring.ts) and [`DECISIONS.md`](DECISIONS.md).
+
+---
+
+## 4. Backups
+
+- **Settings → Download DB backup**: saves a copy to `data/backups/` and downloads it.
+- **`npm run backup`**: the same from the command line (keeps the 30 newest). To back up straight to cloud storage, pass a folder:
+  ```bash
+  npm run backup -- "D:/OneDrive/IELTS-backups"
+  ```
+- **Restore:** stop the app and copy a backup over `data/ielts.db`.
+- **Use a different database:** set `IELTS_DB_PATH=/path/to/file.db`.
+
+---
+
+## 5. Adding or changing content
+
+All content is plain JSON in `content/`. The app re-reads it on every request, so no restart or migration is needed.
+
+| File | Shape (see `lib/content-schemas.ts`; JSON Schemas in `content/schemas/`) |
+|---|---|
+| `writing-task2.json` | `{id: "T2-31", type: opinion\|discussion\|adv_disadv\|problem_solution\|two_part, topic, prompt, plan[], modelAnswer}` |
+| `writing-task1.json` | `{id: "T1-22", type, title, prompt, data: {kind: line\|bar\|pie\|table\|process\|map\|mixed, …}, overview, keyFeatures[]}` |
+| `reading/R26.json` | One passage: `{id, title, topic, paragraphs[{label, text}], questionSets[{id, type, instructions, wordLimit?, options?, summary?, diagram?, questions[{n, prompt, options?, answer[], evidence, explanation?}]}]}` |
+| `speaking-part1.json` | `{id: "P1-31", topic, questions[]}` |
+| `speaking-cuecards.json` | `{id: "CC-41", topic, title, bullets[], closing, part3[]}` |
+| `dictation.json` | `{id: "D201", category: name\|number\|date\|address\|spelling\|vocab, say, answer, acceptable?[]}` |
+| `vocab/<topic>.json` | `{id, word, meaning, collocations[], example, topic}`, seeded into the review deck automatically |
+| `official-sources.json` | Links and books for official tests (link-out only) |
+
+Rules:
+- Every Reading answer needs an `evidence` string copied **verbatim** from the passage.
+- Answer keys may contain alternatives (`"ten / 10"`) and optional words (`"(the) river"`).
+- `mcq_multi` answers list each correct letter, and each letter scores 1 mark.
+
+Check your content after editing:
+```bash
+npm run validate-content            # schema, evidence-in-passage, word limits, options, gaps
+npm run validate-content -- --strict   # also checks the full bank targets
+```
+
+Reading passages can also be written in a compact form in `scripts/reading-src/*.py` and built with `python scripts/reading-build.py scripts/reading-src/<file>.py`. The builder numbers the questions and adds the standard IELTS instructions.
+
+After changing content, run `npm run package-skill` so the Claude skill's reference catalogue matches.
+
+---
+
+## 6. The Claude skill (`ielts-daily`)
+
+```bash
+npm run package-skill      # regenerates skills/ielts-daily/references/* and writes dist/ielts-daily.skill
+```
+
+Upload `dist/ielts-daily.skill` in claude.ai under **Settings → Capabilities → Skills**. Then in any chat:
+
+- **"ielts day"**: today's set for your phase and weekday: a Writing prompt, a Reading drill type, a cue card and a vocab list.
+- **"mark my essay"** (paste text or attach a photo of your handwriting): per-criterion marking in the same JSON format as the app, so you can paste it into **Paste Claude's reply**.
+- **"speaking mock"**: Claude acts as the examiner for Parts 1–3, one question at a time, then marks the transcript.
+- **"ielts drill tfng"** (or any type): a new original passage with questions, then a key with evidence sentences.
+
+To stop the skill repeating prompts you have already done in the app:
+1. Go to Settings → **Copy skill history**.
+2. Save the block as `ielts-history.md`.
+3. Attach it in chat, or keep it in a Claude Project.
+
+The skill appends an updated block to every reply.
+
+---
+
+## 7. Development
+
+```bash
+npm run lint               # TypeScript check
+npm test                   # unit tests (scoring, rounding, writing weighting, answer matching, SRS)
+npm run build              # production build
+npm run screenshots        # Playwright screenshots at mobile and desktop widths → screenshots/
+```
+
+`BASE_URL=http://localhost:3100 PAGES="/,/reading" npm run screenshots` targets another server or a different set of pages. Git Bash users should add `MSYS_NO_PATHCONV=1`.
+
+- **Project layout:** `app/` (pages + API routes), `lib/` (scoring, schedule, SRS, DB, prompts), `components/`, `content/`, `scripts/`, `skills/`.
+- **Design choices:** listed in [`DECISIONS.md`](DECISIONS.md).

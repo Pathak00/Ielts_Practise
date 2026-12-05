@@ -61,3 +61,13 @@ Choices made while building, so you can see (and change) them.
 - Export: `/api/export?format=json` dumps every table; `format=csv&table=attempts|mistakes|question_results|…` gives one CSV per table (with a UTF-8 BOM so Excel opens it correctly).
 - Backup: `/api/backup` (Settings button) and `npm run backup` use SQLite's online backup API into `data/backups/` (safe while the app runs). The script keeps the 30 newest copies.
 - Mobile navigation: five tabs plus a "More" sheet (Vocab, Mock, Tracker, Settings).
+
+## Claude skill (M5)
+- `skills/ielts-daily/SKILL.md` handles the commands "ielts day", "mark my essay", "speaking mock", "ielts drill <type>" and "ielts history". Rubrics, question-type guides, the examiner script and the coaching rules are written by hand in my own words.
+- **Single source of truth:** `npm run package-skill` regenerates the content catalogues (T2/T1/cue cards/Part 1/vocab/reading index/official links), essay structures, the Task 1 language bank, the scoring table, the schedule and the JSON marking shapes from the app's own files, then zips the folder into `dist/ielts-daily.skill` with SKILL.md at the top level. The skill's output therefore pastes straight into the app.
+- **History:** claude.ai chats can't keep files, so the skill reads an attached `ielts-history.md` and appends an updated `<!-- ielts-history -->` block to each reply. The app produces the same block (Settings → Copy skill history) from `content_usage`, the latest bands and the weak types, so neither side repeats prompts.
+- The skill's Reading drills are newly generated passages, not the app's 25. The app's passages are listed only so the skill avoids reusing their topics.
+- `dist/ielts-daily.skill` is committed (the rest of `dist/` is ignored), so the deliverable is in the repo.
+
+## Phone use (M5)
+- `npm run dev` and `npm start` bind to 0.0.0.0:3000. The microphone needs a secure context on the phone, so the README gives three options: a Chrome flag for the LAN origin, `npm run dev:https` (or mkcert with the LAN IP), or doing Speaking on the PC at localhost.

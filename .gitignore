@@ -9,4 +9,6 @@ data/*.db-*
 data/uploads
 data/backups
 screenshots/*.tmp
-dist
+dist/*
+!dist/ielts-daily.skill
+certificates

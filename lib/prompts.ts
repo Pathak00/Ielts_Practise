@@ -7,7 +7,7 @@ export interface WritingTaskInfo {
   visualDescription?: string;
 }
 
-const WRITING_JSON_SHAPE = `{
+export const WRITING_JSON_SHAPE = `{
   "criteria": {
     "ta":  {"band": <0-9 whole number>, "reason": "<1-2 sentences>"},
     "cc":  {"band": ..., "reason": "..."},
@@ -68,7 +68,7 @@ export interface SpeakingInfo {
   stats: { wpm: number; fillers: number; repeated: { word: string; count: number }[] };
 }
 
-const SPEAKING_JSON_SHAPE = `{
+export const SPEAKING_JSON_SHAPE = `{
   "criteria": {
     "fc":   {"band": <0-9>, "reason": "..."},
     "lr":   {"band": ..., "reason": "..."},
