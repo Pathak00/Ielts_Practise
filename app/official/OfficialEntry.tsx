@@ -54,7 +54,8 @@ export default function OfficialEntry({ sources, initialSection, readingLabels, 
       });
       setResult(r);
       onSaved?.(r);
-      router.refresh();
+      if (mockId) router.push(`/mock/${mockId}`);
+      else router.refresh();
     } catch (e) {
       setErr(String((e as Error).message ?? e));
     } finally {

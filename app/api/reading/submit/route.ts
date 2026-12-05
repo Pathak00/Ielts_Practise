@@ -13,7 +13,7 @@ export async function POST(req: Request) {
     const types = [...new Set(results.map((r) => r.type))];
     const id = saveAttempt({
       section: "reading",
-      kind: b.mockId ? "mock" : "drill",
+      kind: "drill", // drills are never score-predictive, even inside a mini mock
       source: "drill",
       title: `${passage.id} ${passage.title}${types.length === 1 ? ` · ${types[0]}` : ""}`,
       contentId: passage.id,

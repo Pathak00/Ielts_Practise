@@ -4,7 +4,9 @@ import { latestBands, streakInfo, weakestTypes, slotNow } from "@/lib/data";
 import { planFor, PHASE_LABEL, type PlanItem } from "@/lib/schedule";
 import { todayKTM, daysBetween, fmtDate } from "@/lib/time";
 import { targetSentence, formatBand, SECTIONS } from "@/lib/scoring";
-import { READING_TYPE_LABELS, type ReadingType } from "@/lib/content-schemas";
+import { READING_TYPE_LABELS } from "@/lib/content-schemas";
+import { typeLabel } from "@/lib/official";
+import { inProgressMock } from "@/lib/mock";
 import { Band } from "@/components/ui";
 import { dueCount } from "@/lib/vocab";
 
@@ -39,9 +41,16 @@ export default function Dashboard() {
   const plan = planFor(today, s.examDate, weak);
   const slot = slotNow();
   const vocabDue = dueCount();
+  const openMock = inProgressMock();
 
   return (
     <div className="space-y-4">
+      {openMock && (
+        <Link href={`/mock/${openMock.id}`} className="flex items-center justify-between rounded-xl border border-amber-300 bg-amber-50 px-4 py-2 text-sm text-amber-900">
+          <span>⏱ You have a <b>{openMock.type}</b> mock in progress.</span>
+          <span className="font-semibold">Continue →</span>
+        </Link>
+      )}
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
           <h1 className="h1">
@@ -132,7 +141,7 @@ export default function Dashboard() {
               {weak.map((w) => (
                 <li key={w.section + w.qType} className="flex justify-between">
                   <span>
-                    <span className="capitalize text-slate-500">{w.section[0].toUpperCase()}</span> · {READING_TYPE_LABELS[w.qType as ReadingType] ?? w.qType}
+                    <span className="capitalize text-slate-500">{w.section[0].toUpperCase()}</span> · {typeLabel(w.section, w.qType, READING_TYPE_LABELS)}
                   </span>
                   <b className={w.pct < 70 ? "text-red-600" : ""}>{Math.round(w.pct)}%</b>
                 </li>

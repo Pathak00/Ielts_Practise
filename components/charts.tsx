@@ -61,7 +61,8 @@ export function LineChart({
   const ih = H - pad.t - pad.b;
   const x = (i: number) => pad.l + (xLabels.length === 1 ? iw / 2 : (i * iw) / (xLabels.length - 1));
   const y = (v: number) => pad.t + ih - ((v - lo) / (hi - lo || 1)) * ih;
-  const ticks = 5;
+  // whole-number steps when the range allows it (e.g. bands 3–9 → 6 ticks)
+  const ticks = Number.isInteger(hi - lo) && hi - lo >= 2 && hi - lo <= 10 ? hi - lo : 5;
   const skip = Math.ceil(xLabels.length / 10);
   return (
     <div>

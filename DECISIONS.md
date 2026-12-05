@@ -50,3 +50,14 @@ Choices made while building, so you can see (and change) them.
 - All content is original. Reading passages are authored with `scripts/reading-build.py` from the sources in `scripts/reading-src/`; the script numbers questions and writes standard IELTS instructions. `npm run validate-content -- --strict` checks the totals (25 passages, ≥ 6 sets per official type, 30 T2, 21 T1, 30 P1, 40 cue cards, 200 dictation, 400 vocab) and that every evidence sentence occurs in its passage.
 - Dictation items are generated deterministically by `scripts/gen-dictation.py` (names spelled letter by letter, UK-style phone numbers, prices, dates, times, postcodes, commonly misspelled words).
 - Task 1 items include an overview and key features (used by the marking prompt and shown after marking) rather than a full model answer; Task 2 items include a plan and a ~280–300-word Band 8-style model.
+
+## Mock mode (M4)
+- **Full mock** = official Listening → official Reading (entered on the official-entry screen, so they are score-predictive) → handwritten Writing T1+T2. One clock runs from the start of the mock (shown on the mock page against the planned 152 min); each section keeps its own timer as well. Writing is marked at the end ("Mark now"). Speaking is not part of the full mock because a separate examiner-mode session is more realistic; the overall band uses your latest Speaking estimate and says so.
+- **Mini mock** = 1 drill passage (20 min) + Task 2 (40 min) + Speaking Part 2. Its Reading attempt stays `kind = drill`, so it never feeds the predicted Reading band. No overall band is shown for mini mocks.
+- Progress comes from the attempts linked by `mock_id`, so a mock can be left and resumed (there is a dashboard banner for an open mock). A mock becomes "done" once every section has a band. Results compare each section with the previous completed mock of the same type and summarise the mistakes and their reasons.
+
+## Tracker, export, backup (M4)
+- Tracker: bands over time (official vs drill vs estimate), accuracy per question type for Reading and Listening (horizontal bars), lines for the Writing T1/T2 and Speaking criteria, speaking rate, minutes per day for the last 14 days, a 7/30-day table per section, and a day-vs-night split.
+- Export: `/api/export?format=json` dumps every table; `format=csv&table=attempts|mistakes|question_results|…` gives one CSV per table (with a UTF-8 BOM so Excel opens it correctly).
+- Backup: `/api/backup` (Settings button) and `npm run backup` use SQLite's online backup API into `data/backups/` (safe while the app runs). The script keeps the 30 newest copies.
+- Mobile navigation: five tabs plus a "More" sheet (Vocab, Mock, Tracker, Settings).

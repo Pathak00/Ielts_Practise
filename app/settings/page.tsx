@@ -22,7 +22,9 @@ export default function SettingsPage() {
         <p>
           <a className="btn-secondary" href="/api/backup">⬇️ Download DB backup</a>{" "}
           <a className="btn-secondary" href="/api/export?format=json">Export JSON</a>{" "}
-          <a className="btn-secondary" href="/api/export?format=csv">Export CSV</a>
+          <a className="btn-secondary" href="/api/export?format=csv">Attempts CSV</a>{" "}
+          <a className="btn-secondary" href="/api/export?format=csv&table=mistakes">Mistakes CSV</a>{" "}
+          <a className="btn-secondary" href="/api/export?format=csv&table=question_results">Question results CSV</a>
         </p>
       </section>
     </div>

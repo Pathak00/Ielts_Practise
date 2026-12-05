@@ -185,7 +185,7 @@ export default function ReadingTest({ passage, minutes, reasons, mockId, onDone 
           {!result ? (
             <button className="btn-primary" disabled={busy} onClick={submit}>Submit</button>
           ) : (
-            <Link className="btn-secondary" href="/reading">Back to Reading</Link>
+            mockId ? <Link className="btn-primary" href={`/mock/${mockId}`}>Continue mock →</Link> : <Link className="btn-secondary" href="/reading">Back to Reading</Link>
           )}
         </div>
       </div>
