@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^CC-\\d{2}$"
+      },
+      "topic": {
+        "type": "string"
+      },
+      "title": {
+        "type": "string"
+      },
+      "bullets": {
+        "minItems": 3,
+        "maxItems": 4,
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "closing": {
+        "type": "string"
+      },
+      "part3": {
+        "minItems": 4,
+        "maxItems": 5,
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      }
+    },
+    "required": [
+      "id",
+      "topic",
+      "title",
+      "bullets",
+      "closing",
+      "part3"
+    ]
+  }
+}

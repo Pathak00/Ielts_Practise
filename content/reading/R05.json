@@ -1,0 +1,169 @@
+{
+  "id": "R05",
+  "title": "Sleep and the Learning Brain",
+  "topic": "neuroscience & education",
+  "paragraphs": [
+    {
+      "label": "A",
+      "text": "For most of history, sleep was regarded as a passive state, a period in which the brain simply switched off to rest. Research over the past half-century has overturned this view. We now know that the sleeping brain is extremely active, and that one of its most important tasks is to process and store the information we have encountered during the day. Students who sacrifice sleep to study late into the night may therefore be undermining the very learning they are trying to achieve."
+    },
+    {
+      "label": "B",
+      "text": "Sleep is not uniform. Throughout the night, the brain cycles through several stages roughly every ninety minutes. Deep, slow-wave sleep dominates the first half of the night, while rapid eye movement (REM) sleep, the stage most associated with vivid dreaming, becomes longer towards morning. Researchers believe the two stages contribute to memory in different ways. Slow-wave sleep appears to be particularly important for facts and events, whereas REM sleep seems to help with skills and with finding connections between ideas. Most adults pass through four or five such cycles each night. Because REM sleep is concentrated in the final hours, someone who wakes two hours early may lose a disproportionate amount of it, even though they have lost only a quarter of their total sleep time."
+    },
+    {
+      "label": "C",
+      "text": "A key process during slow-wave sleep is known as consolidation. During the day, new memories are held temporarily in a region called the hippocampus, which has a limited capacity. At night, recent experiences are 'replayed', and information is gradually transferred to the cortex, where long-term memories are stored. Experiments with rats have provided striking evidence of this replay: patterns of brain cell activity recorded while the animals ran through a maze were repeated, in compressed form, while they slept afterwards. Similar replay has since been detected in humans using recordings from patients who had electrodes placed in their brains for medical reasons. Researchers have even found that playing a sound associated with a particular memory during slow-wave sleep can strengthen that memory, although this technique is still at an experimental stage."
+    },
+    {
+      "label": "D",
+      "text": "Studies with human volunteers support these findings. In a typical experiment, participants learn a list of word pairs in the evening and are tested the following morning, while a second group learns the same list in the morning and is tested in the evening after a normal day awake. Despite the equal length of time between learning and testing, the group that has slept usually remembers significantly more. Sleep also appears to protect new memories from interference, the confusion caused by learning similar information soon afterwards. This effect is not limited to word lists. Similar benefits have been found for learning musical sequences, motor skills such as typing and the vocabulary of a foreign language, suggesting that sleep plays a general role in learning rather than a narrow one."
+    },
+    {
+      "label": "E",
+      "text": "Sleep does more than preserve memories; it can also transform them. In a well-known German study, volunteers were given a mathematical task that contained a hidden shortcut. Those who slept for eight hours before returning to the task were more than twice as likely to discover the shortcut as those who had stayed awake for the same period. The researchers concluded that sleep had helped the brain to restructure what had been learned, producing insight."
+    },
+    {
+      "label": "F",
+      "text": "Sleep before learning matters too. When people are deprived of sleep, their ability to form new memories falls sharply: in one experiment, participants who had missed a night's sleep showed around 40 per cent less activity in the hippocampus when trying to learn new material. It seems that the brain needs sleep to clear space for new information, much as a computer needs storage to be freed before more files can be saved."
+    },
+    {
+      "label": "G",
+      "text": "These findings have clear implications for education. Teenagers, whose natural body clocks shift later during adolescence, are often required to start school early in the morning, which can leave them chronically short of sleep. Some school districts in the United States that delayed their start times by around an hour reported improvements in attendance and alertness. More immediately, the research offers a simple message for anyone preparing for an exam: a good night's sleep is not a reward for studying, but part of the studying itself. Critics of later start times point to practical difficulties, including transport costs and the effect on after-school activities and parents' working hours, but the evidence for the benefits has persuaded a growing number of schools."
+    }
+  ],
+  "questionSets": [
+    {
+      "id": "R05-S1",
+      "type": "short_answer",
+      "instructions": "Answer the questions below. Choose NO MORE THAN THREE WORDS from the passage for each answer.",
+      "wordLimit": "NO MORE THAN THREE WORDS",
+      "questions": [
+        {
+          "n": 1,
+          "prompt": "Approximately how often does the brain complete a full cycle of sleep stages?",
+          "answer": [
+            "every ninety minutes",
+            "ninety minutes"
+          ],
+          "evidence": "the brain cycles through several stages roughly every ninety minutes"
+        },
+        {
+          "n": 2,
+          "prompt": "Which stage of sleep is linked most closely with vivid dreams?",
+          "answer": [
+            "REM sleep",
+            "rapid eye movement",
+            "REM"
+          ],
+          "evidence": "rapid eye movement (REM) sleep, the stage most associated with vivid dreaming, becomes longer towards morning"
+        },
+        {
+          "n": 3,
+          "prompt": "In which part of the brain are new memories kept for a short time?",
+          "answer": [
+            "the hippocampus",
+            "hippocampus"
+          ],
+          "evidence": "During the day, new memories are held temporarily in a region called the hippocampus, which has a limited capacity."
+        },
+        {
+          "n": 4,
+          "prompt": "Where in the brain are long-term memories stored?",
+          "answer": [
+            "the cortex",
+            "cortex"
+          ],
+          "evidence": "information is gradually transferred to the cortex, where long-term memories are stored"
+        }
+      ]
+    },
+    {
+      "id": "R05-S2",
+      "type": "matching_information",
+      "instructions": "The passage has seven paragraphs, A–G. Which paragraph contains the following information? Write the correct letter, A–G.",
+      "questions": [
+        {
+          "n": 5,
+          "prompt": "a comparison between the brain and a machine",
+          "answer": [
+            "F"
+          ],
+          "evidence": "much as a computer needs storage to be freed before more files can be saved"
+        },
+        {
+          "n": 6,
+          "prompt": "an outdated belief about sleep",
+          "answer": [
+            "A"
+          ],
+          "evidence": "For most of history, sleep was regarded as a passive state, a period in which the brain simply switched off to rest."
+        },
+        {
+          "n": 7,
+          "prompt": "evidence from an animal study",
+          "answer": [
+            "C"
+          ],
+          "evidence": "Experiments with rats have provided striking evidence of this replay"
+        },
+        {
+          "n": 8,
+          "prompt": "a change to school timetables",
+          "answer": [
+            "G"
+          ],
+          "evidence": "Some school districts in the United States that delayed their start times by around an hour reported improvements in attendance and alertness."
+        }
+      ]
+    },
+    {
+      "id": "R05-S3",
+      "type": "ynng",
+      "instructions": "Do the following statements agree with the claims of the writer in the passage? Write YES, NO or NOT GIVEN.",
+      "questions": [
+        {
+          "n": 9,
+          "prompt": "Staying up late to study may reduce how much a student learns.",
+          "answer": [
+            "YES"
+          ],
+          "evidence": "Students who sacrifice sleep to study late into the night may therefore be undermining the very learning they are trying to achieve."
+        },
+        {
+          "n": 10,
+          "prompt": "In the word-pair experiments, the two groups had different amounts of time between learning and testing.",
+          "answer": [
+            "NO"
+          ],
+          "evidence": "Despite the equal length of time between learning and testing, the group that has slept usually remembers significantly more."
+        },
+        {
+          "n": 11,
+          "prompt": "The German study shows that sleep can lead people to new understanding.",
+          "answer": [
+            "YES"
+          ],
+          "evidence": "The researchers concluded that sleep had helped the brain to restructure what had been learned, producing insight."
+        },
+        {
+          "n": 12,
+          "prompt": "Short daytime naps are as effective as a full night's sleep for memory.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "evidence": "Sleep before learning matters too.",
+          "explanation": "Naps are never discussed in the passage."
+        },
+        {
+          "n": 13,
+          "prompt": "Getting enough sleep should be seen as an essential part of exam preparation.",
+          "answer": [
+            "YES"
+          ],
+          "evidence": "a good night's sleep is not a reward for studying, but part of the studying itself"
+        }
+      ]
+    }
+  ]
+}

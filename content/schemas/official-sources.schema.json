@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string"
+      },
+      "name": {
+        "type": "string"
+      },
+      "url": {
+        "type": "string",
+        "format": "uri"
+      },
+      "body": {
+        "type": "string",
+        "enum": [
+          "bc",
+          "idp",
+          "any"
+        ]
+      },
+      "kind": {
+        "type": "string",
+        "enum": [
+          "link",
+          "book"
+        ]
+      },
+      "sections": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "listening",
+            "reading",
+            "writing",
+            "speaking"
+          ]
+        }
+      },
+      "tests": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "note": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "id",
+      "name",
+      "body",
+      "kind",
+      "sections"
+    ]
+  }
+}

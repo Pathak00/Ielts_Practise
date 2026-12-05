@@ -1,0 +1,7 @@
+[
+  { "id": "P1-01", "topic": "Hometown", "questions": ["Where is your hometown?", "What do you like most about it?", "Has your hometown changed much since you were a child?", "Would you like to live there in the future? Why or why not?"] },
+  { "id": "P1-02", "topic": "Work or studies", "questions": ["Do you work or are you a student?", "Why did you choose that job or subject?", "What is the most difficult part of your work or studies?", "What would you like to do in the next five years?"] },
+  { "id": "P1-03", "topic": "Mobile phones", "questions": ["How often do you use your phone?", "What do you mainly use it for?", "Do you think people spend too much time on their phones?", "Would you find it hard to live without a phone for a week?"] },
+  { "id": "P1-04", "topic": "Food", "questions": ["What is your favourite food?", "Do you prefer eating at home or eating out?", "Is there any food you disliked as a child but like now?", "Do you cook? Why or why not?", "What food is your country famous for?"] },
+  { "id": "P1-05", "topic": "Weather", "questions": ["What's the weather like where you live?", "What kind of weather do you like best?", "Does the weather affect your mood?", "Has the weather in your country changed in recent years?"] }
+]

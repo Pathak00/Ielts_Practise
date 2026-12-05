@@ -1,0 +1,227 @@
+{
+  "id": "R04",
+  "title": "Cities of Coral",
+  "topic": "marine biology",
+  "paragraphs": [
+    {
+      "label": "A",
+      "text": "Coral reefs cover less than one per cent of the ocean floor, yet they are home to roughly a quarter of all known marine species. For this reason they are often described as the rainforests of the sea. Unlike rainforests, however, reefs are built by animals rather than plants. Each reef is the product of countless tiny creatures called polyps, which extract calcium from seawater and use it to construct hard skeletons of limestone. Over thousands of years, generations of polyps build on the remains of their predecessors, creating structures that can be seen from space. The largest reef systems took millions of years to reach their present size, although the living part of a reef is only a thin layer on top of the dead skeletons beneath. Reefs are found mainly in tropical waters, between about 30 degrees north and south of the equator."
+    },
+    {
+      "label": "B",
+      "text": "The success of reef-building corals depends on an extraordinary partnership. Living inside the tissues of each polyp are microscopic algae known as zooxanthellae. Through photosynthesis, the algae produce sugars, and they pass as much as 90 per cent of this energy to their coral host. In return, the coral provides the algae with shelter and with the carbon dioxide and nutrients they need. The algae also give corals much of their colour. Because the algae require sunlight, reef-building corals are restricted to clear, shallow water, usually less than about 60 metres deep. Polyps can also feed directly by catching tiny animals with their tentacles, usually at night, but for most reef-building species this provides only a small part of their energy. The partnership is so efficient that reefs can flourish in tropical waters that are, in fact, extremely poor in nutrients."
+    },
+    {
+      "label": "C",
+      "text": "This partnership is also the reefs' greatest weakness. When sea temperatures rise just one or two degrees above the normal summer maximum for several weeks, the relationship breaks down. Stressed corals expel their algae, losing both their main food source and their colour, and the white limestone skeleton becomes visible through the transparent tissue. This process is known as bleaching. Bleached corals are not dead, and if temperatures fall quickly enough, the algae can return. If the heat persists, however, the corals starve."
+    },
+    {
+      "label": "D",
+      "text": "Bleaching was rarely recorded before the 1980s, but it has since become increasingly frequent. The first global bleaching event was documented in 1998, and further events followed in 2010, between 2014 and 2017, and again in 2023 and 2024. On Australia's Great Barrier Reef, the world's largest reef system, surveys after the 2016 event found that around 30 per cent of corals had died in a single year. Scientists warn that if events continue to occur every few years, reefs will not have enough time to recover between them, since even fast-growing corals need around a decade to regrow fully."
+    },
+    {
+      "label": "E",
+      "text": "Rising temperatures are not the only threat. As the oceans absorb carbon dioxide from the atmosphere, seawater becomes more acidic, making it harder for corals to build their skeletons. Pollution from farms and cities can encourage the growth of seaweed that smothers reefs, while overfishing removes the plant-eating fish that would normally keep seaweed under control. Destructive fishing methods, coastal construction and careless tourism cause further damage. Disease outbreaks have also become more common, and some scientists suspect that corals weakened by heat are less able to resist infection. Where several of these pressures act together, as they do near many rapidly growing coastal cities, reefs decline far more quickly than any single cause would suggest."
+    },
+    {
+      "label": "F",
+      "text": "The loss of reefs would have serious consequences for people as well as wildlife. Hundreds of millions of people depend on reef fish for food and income, and reef tourism generates billions of dollars each year. Reefs also act as natural breakwaters, absorbing much of the energy of waves before they reach the shore. Studies suggest that a healthy reef can reduce wave energy by up to 97 per cent, protecting coastal communities from storms and erosion far more cheaply than artificial sea walls. Some reef organisms have also proved valuable to medicine: compounds found in reef sponges and other species have been used in the development of treatments for cancer and other diseases."
+    },
+    {
+      "label": "G",
+      "text": "Scientists are now experimenting with ways to help reefs survive. Some are breeding corals that tolerate heat better and transplanting them onto damaged reefs. Others are testing shade cloths and even devices that spray fine seawater mist into the air to create clouds over reefs during heatwaves. Most researchers emphasise, however, that such techniques can only buy time. Without significant reductions in global greenhouse gas emissions, they argue, no amount of local intervention will save the world's reefs."
+    }
+  ],
+  "questionSets": [
+    {
+      "id": "R04-S1",
+      "type": "mcq_multi",
+      "instructions": "Choose TWO letters, A–E, for each question.",
+      "questions": [
+        {
+          "n": 1,
+          "prompt": "Questions 1–2. Which TWO benefits do zooxanthellae receive from their coral hosts?",
+          "options": [
+            {
+              "key": "A",
+              "text": "sugars"
+            },
+            {
+              "key": "B",
+              "text": "protection"
+            },
+            {
+              "key": "C",
+              "text": "colour"
+            },
+            {
+              "key": "D",
+              "text": "carbon dioxide"
+            },
+            {
+              "key": "E",
+              "text": "sunlight"
+            }
+          ],
+          "answer": [
+            "B",
+            "D"
+          ],
+          "evidence": "In return, the coral provides the algae with shelter and with the carbon dioxide and nutrients they need."
+        },
+        {
+          "n": 3,
+          "prompt": "Questions 3–4. Which TWO of the following are mentioned as effects of overfishing or pollution?",
+          "options": [
+            {
+              "key": "A",
+              "text": "seaweed covering reefs"
+            },
+            {
+              "key": "B",
+              "text": "higher water temperatures"
+            },
+            {
+              "key": "C",
+              "text": "fewer fish that eat plants"
+            },
+            {
+              "key": "D",
+              "text": "more acidic seawater"
+            },
+            {
+              "key": "E",
+              "text": "fewer tourists"
+            }
+          ],
+          "answer": [
+            "A",
+            "C"
+          ],
+          "evidence": "Pollution from farms and cities can encourage the growth of seaweed that smothers reefs, while overfishing removes the plant-eating fish that would normally keep seaweed under control."
+        }
+      ]
+    },
+    {
+      "id": "R04-S2",
+      "type": "matching_sentence_endings",
+      "instructions": "Complete each sentence with the correct ending, A–G, below.",
+      "options": [
+        {
+          "key": "A",
+          "text": "because the algae inside them need sunlight."
+        },
+        {
+          "key": "B",
+          "text": "because they have lost their main source of energy."
+        },
+        {
+          "key": "C",
+          "text": "because the intervals between events may be too short."
+        },
+        {
+          "key": "D",
+          "text": "because they are cheaper than sea walls."
+        },
+        {
+          "key": "E",
+          "text": "because it makes skeleton-building more difficult."
+        },
+        {
+          "key": "F",
+          "text": "because tourists damage them."
+        },
+        {
+          "key": "G",
+          "text": "because emissions are not being reduced."
+        }
+      ],
+      "questions": [
+        {
+          "n": 5,
+          "prompt": "Reef-building corals are found only in shallow water",
+          "answer": [
+            "A"
+          ],
+          "evidence": "Because the algae require sunlight, reef-building corals are restricted to clear, shallow water"
+        },
+        {
+          "n": 6,
+          "prompt": "Corals that remain bleached for a long time die",
+          "answer": [
+            "B"
+          ],
+          "evidence": "If the heat persists, however, the corals starve."
+        },
+        {
+          "n": 7,
+          "prompt": "Scientists fear reefs may not recover from repeated bleaching",
+          "answer": [
+            "C"
+          ],
+          "evidence": "reefs will not have enough time to recover between them"
+        },
+        {
+          "n": 8,
+          "prompt": "Ocean acidification harms corals",
+          "answer": [
+            "E"
+          ],
+          "evidence": "seawater becomes more acidic, making it harder for corals to build their skeletons"
+        },
+        {
+          "n": 9,
+          "prompt": "Healthy reefs are a valuable form of coastal defence",
+          "answer": [
+            "D"
+          ],
+          "evidence": "protecting coastal communities from storms and erosion far more cheaply than artificial sea walls"
+        }
+      ]
+    },
+    {
+      "id": "R04-S3",
+      "type": "short_answer",
+      "instructions": "Answer the questions below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+      "questions": [
+        {
+          "n": 10,
+          "prompt": "What material do polyps use to build their skeletons?",
+          "answer": [
+            "limestone",
+            "calcium"
+          ],
+          "evidence": "which extract calcium from seawater and use it to construct hard skeletons of limestone"
+        },
+        {
+          "n": 11,
+          "prompt": "In which year was the first global bleaching event recorded?",
+          "answer": [
+            "1998"
+          ],
+          "evidence": "The first global bleaching event was documented in 1998"
+        },
+        {
+          "n": 12,
+          "prompt": "About how long do fast-growing corals need to regrow completely?",
+          "answer": [
+            "a decade",
+            "decade"
+          ],
+          "evidence": "since even fast-growing corals need around a decade to regrow fully"
+        },
+        {
+          "n": 13,
+          "prompt": "What do some devices spray into the air to create clouds?",
+          "answer": [
+            "seawater mist",
+            "fine seawater mist",
+            "mist"
+          ],
+          "evidence": "devices that spray fine seawater mist into the air to create clouds over reefs during heatwaves"
+        }
+      ]
+    }
+  ]
+}

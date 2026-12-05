@@ -1,0 +1,100 @@
+[
+  {
+    "id": "bc-familiarisation",
+    "name": "British Council — IELTS on computer familiarisation test",
+    "url": "https://takeielts.britishcouncil.org/take-ielts/prepare/ielts-on-computer/familiarisation-test",
+    "body": "bc",
+    "kind": "link",
+    "sections": ["listening", "reading", "writing"],
+    "tests": ["Familiarisation test"],
+    "note": "Closest to the real computer-delivered interface. Use for the diagnostic (6–7 Dec)."
+  },
+  {
+    "id": "bc-ielts-ready",
+    "name": "British Council — IELTS Ready (free + Premium)",
+    "url": "https://takeielts.britishcouncil.org/take-ielts/prepare/ielts-ready/member",
+    "body": "bc",
+    "kind": "link",
+    "sections": ["listening", "reading", "writing", "speaking"],
+    "tests": ["Mock test 1", "Mock test 2", "Mock test 3", "Mock test 4", "Practice test"],
+    "note": "Free members get practice tests; Premium (free if you booked with BC) adds full mocks."
+  },
+  {
+    "id": "ielts-org-academic",
+    "name": "IELTS.org — Academic sample test questions",
+    "url": "https://ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test",
+    "body": "any",
+    "kind": "link",
+    "sections": ["listening", "reading", "writing", "speaking"],
+    "tests": ["Sample questions"]
+  },
+  {
+    "id": "bc-reading-samples",
+    "name": "British Council — Academic Reading samples",
+    "url": "https://takeielts.britishcouncil.org/take-ielts/prepare/sample-test-questions/reading/academic",
+    "body": "bc",
+    "kind": "link",
+    "sections": ["reading"],
+    "tests": ["Sample set"]
+  },
+  {
+    "id": "bc-listening-samples",
+    "name": "British Council — free Listening practice tests",
+    "url": "https://takeielts.britishcouncil.org/take-ielts/prepare/free-ielts-listening-practice-tests",
+    "body": "bc",
+    "kind": "link",
+    "sections": ["listening"],
+    "tests": ["Practice test"]
+  },
+  {
+    "id": "idp-prepare-hub",
+    "name": "IDP — IELTS Prepare Hub",
+    "url": "https://ielts.idp.com/prepare/article-how-to-make-the-most-of-the-ielts-prepare-hub",
+    "body": "idp",
+    "kind": "link",
+    "sections": ["listening", "reading", "writing", "speaking"],
+    "tests": ["Practice test"],
+    "note": "IDP candidates: free practice tests and IELTS Prepare resources."
+  },
+  {
+    "id": "cambridge-17",
+    "name": "Cambridge IELTS 17 Academic (book)",
+    "body": "any",
+    "kind": "book",
+    "sections": ["listening", "reading", "writing", "speaking"],
+    "tests": ["Test 1", "Test 2", "Test 3", "Test 4"],
+    "note": "Book: audio from the book's resource bank. Enter your answers and the key here."
+  },
+  {
+    "id": "cambridge-18",
+    "name": "Cambridge IELTS 18 Academic (book)",
+    "body": "any",
+    "kind": "book",
+    "sections": ["listening", "reading", "writing", "speaking"],
+    "tests": ["Test 1", "Test 2", "Test 3", "Test 4"]
+  },
+  {
+    "id": "cambridge-19",
+    "name": "Cambridge IELTS 19 Academic (book)",
+    "body": "any",
+    "kind": "book",
+    "sections": ["listening", "reading", "writing", "speaking"],
+    "tests": ["Test 1", "Test 2", "Test 3", "Test 4"]
+  },
+  {
+    "id": "cambridge-20",
+    "name": "Cambridge IELTS 20 Academic (book)",
+    "body": "any",
+    "kind": "book",
+    "sections": ["listening", "reading", "writing", "speaking"],
+    "tests": ["Test 1", "Test 2", "Test 3", "Test 4"]
+  },
+  {
+    "id": "other",
+    "name": "Other official source",
+    "body": "any",
+    "kind": "book",
+    "sections": ["listening", "reading"],
+    "tests": ["Test"]
+  }
+]

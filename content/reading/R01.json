@@ -1,0 +1,199 @@
+{
+  "id": "R01",
+  "title": "Farming Upwards: The Promise and Limits of Vertical Agriculture",
+  "topic": "food & technology",
+  "paragraphs": [
+    {
+      "label": "A",
+      "text": "In a converted warehouse on the edge of a European city, lettuces grow in towers twelve layers high, their roots suspended in a fine mist of nutrient solution. There is no soil, no sunlight and no seasonal calendar: purple and blue LEDs provide the light, sensors monitor every plant, and harvests arrive every few weeks throughout the year. Supporters of this approach, known as vertical farming, claim that it could transform how cities feed themselves. Sceptics, however, argue that the technology solves problems that conventional agriculture has already largely solved, and creates new ones of its own. The first commercial operations of this kind appeared in Japan and the United States, and the industry attracted billions of dollars of investment during the following decade, much of it from technology investors rather than traditional agricultural firms."
+    },
+    {
+      "label": "B",
+      "text": "The idea is not new. The term 'vertical farming' was popularised in the late 1990s by an American ecologist, who asked his students to imagine how a city of several million people might grow its own food within its boundaries. Their answer was a thirty-storey building filled with crops. For more than a decade the concept remained largely theoretical, because the cost of artificial lighting made it hopelessly uneconomic. What changed the picture was the dramatic fall in the price of LEDs, which became roughly ten times cheaper and considerably more efficient between 2008 and 2018."
+    },
+    {
+      "label": "C",
+      "text": "The advantages claimed for indoor farms are considerable. Because conditions are controlled precisely, crops can be grown without pesticides, and yields per square metre of floor space can be many times higher than in an open field. Water use is particularly impressive: most systems recirculate water continuously, and operators commonly report using around 95 per cent less water than field growers producing the same crop. Moreover, since farms can be located inside cities, vegetables can reach supermarket shelves within hours of being picked, reducing both transport emissions and food waste. Because the crops never encounter bad weather, harvests are also highly predictable, allowing growers to sign long-term contracts with retailers at fixed prices. Some operators add that indoor farms free up land: every hectare that produces lettuce indoors is, in theory, a hectare of countryside that could be returned to forest or used for other crops."
+    },
+    {
+      "label": "D",
+      "text": "Yet the economics remain fragile. Electricity is by far the largest operating cost, and when energy prices rose sharply in 2022, several well-funded vertical farming companies in Europe and North America closed or filed for bankruptcy. The environmental case also depends heavily on where that electricity comes from. A farm powered largely by coal may generate more carbon emissions per kilogram of lettuce than a conventional farm that trucks its produce hundreds of kilometres. In regions with abundant renewable energy, by contrast, the balance looks far more favourable. Labour is another significant expense. Although many farms use robots to move trays and harvest plants, skilled technicians are still needed to maintain the lighting, irrigation and computer systems, and their salaries are considerably higher than those of agricultural workers. Critics also point out that the buildings themselves, with their steel racks, pumps and air-conditioning units, carry a substantial environmental cost before a single seed is planted."
+    },
+    {
+      "label": "E",
+      "text": "Another limitation concerns what can actually be grown. Leafy greens and herbs are ideal: they grow quickly, are mostly water, and sell at relatively high prices. Staple crops are a different matter. One analysis estimated that growing wheat indoors would require so much light that a loaf of bread could cost more than ten times its current price. Rice, maize and potatoes present similar difficulties, and fruit trees are simply too large. For the foreseeable future, therefore, vertical farms are unlikely to supply more than a small fraction of the calories that cities consume."
+    },
+    {
+      "label": "F",
+      "text": "Some researchers believe the most promising applications lie not in wealthy cities but in places where conventional farming is extremely difficult. Countries in the Middle East with little fresh water, remote northern communities that rely on expensive air-freighted vegetables, and even research stations in Antarctica have all experimented with indoor growing. In such settings, the high cost of production is compared not with cheap local farms but with the even higher cost of importing fresh food. Singapore, which imports more than ninety per cent of its food and has very little farmland, has set a national target of producing a far larger share of its nutritional needs locally, and indoor farms form an important part of that plan."
+    },
+    {
+      "label": "G",
+      "text": "What seems clear is that vertical farming will complement rather than replace traditional agriculture. Its future may depend less on engineering breakthroughs than on access to cheap, clean energy and on careful choices about which crops make sense to grow indoors. As one industry consultant put it, the question is no longer whether we can farm in skyscrapers, but where and for what it is worth doing."
+    }
+  ],
+  "questionSets": [
+    {
+      "id": "R01-S1",
+      "type": "tfng",
+      "instructions": "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+      "questions": [
+        {
+          "n": 1,
+          "prompt": "The warehouse farm described in paragraph A uses natural light for part of the day.",
+          "answer": [
+            "FALSE"
+          ],
+          "evidence": "There is no soil, no sunlight and no seasonal calendar",
+          "explanation": "The passage states there is no sunlight; LEDs provide the light."
+        },
+        {
+          "n": 2,
+          "prompt": "The ecologist who popularised the term 'vertical farming' later built a thirty-storey farm.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "evidence": "Their answer was a thirty-storey building filled with crops.",
+          "explanation": "The thirty-storey building was the students' imagined answer; nothing says it was built."
+        },
+        {
+          "n": 3,
+          "prompt": "Falling LED prices made vertical farming more economically realistic.",
+          "answer": [
+            "TRUE"
+          ],
+          "evidence": "What changed the picture was the dramatic fall in the price of LEDs, which became roughly ten times cheaper and considerably more efficient between 2008 and 2018."
+        },
+        {
+          "n": 4,
+          "prompt": "Some vertical farming companies failed when energy became more expensive.",
+          "answer": [
+            "TRUE"
+          ],
+          "evidence": "when energy prices rose sharply in 2022, several well-funded vertical farming companies in Europe and North America closed or filed for bankruptcy"
+        },
+        {
+          "n": 5,
+          "prompt": "A coal-powered vertical farm always produces lower emissions than a conventional farm.",
+          "answer": [
+            "FALSE"
+          ],
+          "evidence": "A farm powered largely by coal may generate more carbon emissions per kilogram of lettuce than a conventional farm that trucks its produce hundreds of kilometres."
+        }
+      ]
+    },
+    {
+      "id": "R01-S2",
+      "type": "matching_headings",
+      "instructions": "The passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–F from the list of headings below.",
+      "options": [
+        {
+          "key": "i",
+          "text": "Crops that are unsuitable for indoor growing"
+        },
+        {
+          "key": "ii",
+          "text": "A technological change that revived an old idea"
+        },
+        {
+          "key": "iii",
+          "text": "Why governments subsidise indoor farms"
+        },
+        {
+          "key": "iv",
+          "text": "Benefits in resource use and freshness"
+        },
+        {
+          "key": "v",
+          "text": "Where high costs may still be worthwhile"
+        },
+        {
+          "key": "vi",
+          "text": "Energy as both a financial and environmental weakness"
+        },
+        {
+          "key": "vii",
+          "text": "Consumer doubts about the taste of indoor vegetables"
+        }
+      ],
+      "questions": [
+        {
+          "n": 6,
+          "prompt": "Paragraph B",
+          "answer": [
+            "ii"
+          ],
+          "evidence": "What changed the picture was the dramatic fall in the price of LEDs"
+        },
+        {
+          "n": 7,
+          "prompt": "Paragraph C",
+          "answer": [
+            "iv"
+          ],
+          "evidence": "The advantages claimed for indoor farms are considerable."
+        },
+        {
+          "n": 8,
+          "prompt": "Paragraph D",
+          "answer": [
+            "vi"
+          ],
+          "evidence": "The environmental case also depends heavily on where that electricity comes from."
+        },
+        {
+          "n": 9,
+          "prompt": "Paragraph E",
+          "answer": [
+            "i"
+          ],
+          "evidence": "Another limitation concerns what can actually be grown."
+        },
+        {
+          "n": 10,
+          "prompt": "Paragraph F",
+          "answer": [
+            "v"
+          ],
+          "evidence": "In such settings, the high cost of production is compared not with cheap local farms but with the even higher cost of importing fresh food."
+        }
+      ]
+    },
+    {
+      "id": "R01-S3",
+      "type": "summary_completion",
+      "instructions": "Complete the summary below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS",
+      "summary": {
+        "title": "Limits of indoor farming",
+        "text": "Vertical farms are best suited to leafy greens and {11}, which grow fast and fetch good prices. Producing staple crops such as wheat indoors would need enormous amounts of {12}, so bread would become far more expensive. As a result, vertical farms will probably provide only a small fraction of the {13} eaten in cities."
+      },
+      "questions": [
+        {
+          "n": 11,
+          "prompt": "Gap 11",
+          "answer": [
+            "herbs"
+          ],
+          "evidence": "Leafy greens and herbs are ideal"
+        },
+        {
+          "n": 12,
+          "prompt": "Gap 12",
+          "answer": [
+            "light"
+          ],
+          "evidence": "growing wheat indoors would require so much light that a loaf of bread could cost more than ten times its current price"
+        },
+        {
+          "n": 13,
+          "prompt": "Gap 13",
+          "answer": [
+            "calories"
+          ],
+          "evidence": "vertical farms are unlikely to supply more than a small fraction of the calories that cities consume"
+        }
+      ]
+    }
+  ]
+}

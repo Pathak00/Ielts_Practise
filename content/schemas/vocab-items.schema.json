@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string"
+      },
+      "word": {
+        "type": "string"
+      },
+      "meaning": {
+        "type": "string"
+      },
+      "collocations": {
+        "minItems": 1,
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "example": {
+        "type": "string",
+        "minLength": 15
+      },
+      "topic": {
+        "type": "string",
+        "enum": [
+          "education",
+          "technology",
+          "environment",
+          "health",
+          "work",
+          "urbanisation",
+          "crime",
+          "globalisation",
+          "media",
+          "government_spending",
+          "task1_trends",
+          "linking"
+        ]
+      }
+    },
+    "required": [
+      "id",
+      "word",
+      "meaning",
+      "collocations",
+      "example",
+      "topic"
+    ]
+  }
+}

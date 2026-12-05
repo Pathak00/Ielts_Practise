@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^P1-\\d{2}$"
+      },
+      "topic": {
+        "type": "string"
+      },
+      "questions": {
+        "minItems": 4,
+        "maxItems": 5,
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      }
+    },
+    "required": [
+      "id",
+      "topic",
+      "questions"
+    ]
+  }
+}

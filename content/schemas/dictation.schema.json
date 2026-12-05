@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^D\\d{3}$"
+      },
+      "category": {
+        "type": "string",
+        "enum": [
+          "name",
+          "number",
+          "date",
+          "address",
+          "spelling",
+          "vocab"
+        ]
+      },
+      "say": {
+        "type": "string"
+      },
+      "answer": {
+        "type": "string"
+      },
+      "acceptable": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      }
+    },
+    "required": [
+      "id",
+      "category",
+      "say",
+      "answer"
+    ]
+  }
+}

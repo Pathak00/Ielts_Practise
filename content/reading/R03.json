@@ -1,0 +1,222 @@
+{
+  "id": "R03",
+  "title": "The Stone Spouts of the Kathmandu Valley",
+  "topic": "history & engineering",
+  "paragraphs": [
+    {
+      "label": "A",
+      "text": "Walk through the older neighbourhoods of Patan or Bhaktapur early in the morning and you will see people filling buckets, washing clothes and bathing at sunken stone fountains known locally as hiti. Water flows continuously from carved spouts, often shaped like mythical sea creatures, into stepped basins several metres below street level. Many of these structures are more than a thousand years old, and remarkably, a number of them still supply water today, even in a city where piped water is frequently unreliable. Visitors who see the spouts for the first time are often surprised to learn that they were not merely decorative monuments but the main source of drinking water for entire neighbourhoods. Even today, in some districts, residents queue at the spouts before dawn during the dry season, when the flow is weakest."
+    },
+    {
+      "label": "B",
+      "text": "The earliest dated stone spout in the valley bears an inscription from 570 CE, during the Licchavi period, although historians believe the tradition is older still. Construction continued under the Malla kings, who ruled from the thirteenth to the eighteenth century and regarded the provision of public water as a religious and political duty. By the end of the Malla era, the valley contained several hundred spouts, and their maintenance was entrusted to local community organisations called guthi, which were funded by income from land donated for the purpose. Some spouts were commissioned by members of the royal family to commemorate relatives, while others were funded by wealthy merchants seeking religious merit. Each was usually placed at the centre of a neighbourhood, so the hiti became a social space as well as a source of water, a place where news was exchanged and festivals were celebrated."
+    },
+    {
+      "label": "C",
+      "text": "The engineering behind the hiti is more sophisticated than its simple appearance suggests. Water was collected from springs and rainfall in the hills surrounding the valley and carried towards the towns through a network of open canals known as rajkulo. Within the settlements, the water was stored in ponds, which acted as reservoirs and also allowed rainwater to soak into the ground. From these ponds and from underground aquifers, water travelled through buried channels lined with brick and clay before emerging at the spout. Because the basin was dug deep below ground level, gravity alone was enough to keep the water flowing. Engineers who have studied the system note that the depth of the basin was carefully matched to the level of the local water table, which shows a detailed understanding of groundwater."
+    },
+    {
+      "label": "D",
+      "text": "Perhaps the most ingenious element was a natural filtration system. Before reaching the spout, water passed through layers of sand, gravel and a special clay that removed impurities. Some studies have suggested that the clay also helped to control bacteria, though this claim remains difficult to prove. What is certain is that, for centuries, the spouts provided water that residents considered safe to drink without boiling."
+    },
+    {
+      "label": "E",
+      "text": "The decline of the system began in the twentieth century. As modern piped supplies were introduced, the government took control of land that had once funded the guthi, and many community organisations lost both the money and the authority to maintain the spouts. Rapid urban growth caused further damage: ponds were filled in to create building land, canals were blocked, and new roads and basements cut through the underground channels. By the early 2000s, a survey found that a significant number of the valley's spouts had stopped flowing altogether. At the same time, the arrival of taps in individual houses meant that many families no longer depended on the spouts, so public interest in looking after them declined. In some cases, the outflow from the spouts was even diverted into the new piped network, leaving the historic basins dry."
+    },
+    {
+      "label": "F",
+      "text": "Ironically, the 2015 earthquake revealed the value of the old system. When modern pipes were broken and electric pumps stopped working, many residents returned to the stone spouts, which continued to flow. The disaster prompted renewed interest in restoration. Local volunteers, supported by heritage organisations and engineers, have since cleaned channels, rebuilt damaged basins and, in some cases, re-established the ponds that recharge the groundwater."
+    },
+    {
+      "label": "G",
+      "text": "Restoration is not straightforward, however. The original channels are often poorly mapped, and modern buildings now stand directly above them. Water quality is another concern, as leaking sewage pipes can contaminate the aquifers on which the spouts depend. Engineers working on the problem argue that the hiti cannot be saved in isolation: protecting them means protecting the ponds, open spaces and permeable ground that once formed part of a single integrated system."
+    }
+  ],
+  "questionSets": [
+    {
+      "id": "R03-S1",
+      "type": "matching_information",
+      "instructions": "The passage has seven paragraphs, A–G. Which paragraph contains the following information? Write the correct letter, A–G. You may use any letter more than once.",
+      "questions": [
+        {
+          "n": 1,
+          "prompt": "a reason why the spouts did not require pumps",
+          "answer": [
+            "C"
+          ],
+          "evidence": "Because the basin was dug deep below ground level, gravity alone was enough to keep the water flowing."
+        },
+        {
+          "n": 2,
+          "prompt": "how a natural disaster led people back to the spouts",
+          "answer": [
+            "F"
+          ],
+          "evidence": "When modern pipes were broken and electric pumps stopped working, many residents returned to the stone spouts, which continued to flow."
+        },
+        {
+          "n": 3,
+          "prompt": "an explanation of how maintenance was originally paid for",
+          "answer": [
+            "B"
+          ],
+          "evidence": "which were funded by income from land donated for the purpose"
+        },
+        {
+          "n": 4,
+          "prompt": "a risk to the cleanliness of the water today",
+          "answer": [
+            "G"
+          ],
+          "evidence": "leaking sewage pipes can contaminate the aquifers on which the spouts depend"
+        },
+        {
+          "n": 5,
+          "prompt": "a description of the decorative design of the spouts",
+          "answer": [
+            "A"
+          ],
+          "evidence": "Water flows continuously from carved spouts, often shaped like mythical sea creatures, into stepped basins several metres below street level."
+        }
+      ]
+    },
+    {
+      "id": "R03-S2",
+      "type": "sentence_completion",
+      "instructions": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS",
+      "questions": [
+        {
+          "n": 6,
+          "prompt": "The oldest stone spout with a date was built during the ________ period.",
+          "answer": [
+            "Licchavi"
+          ],
+          "evidence": "The earliest dated stone spout in the valley bears an inscription from 570 CE, during the Licchavi period"
+        },
+        {
+          "n": 7,
+          "prompt": "The Malla kings saw supplying public water as both a political and a ________ duty.",
+          "answer": [
+            "religious"
+          ],
+          "evidence": "regarded the provision of public water as a religious and political duty"
+        },
+        {
+          "n": 8,
+          "prompt": "In the twentieth century, many guthi lost their funding when the ________ took control of their land.",
+          "answer": [
+            "government"
+          ],
+          "evidence": "the government took control of land that had once funded the guthi"
+        },
+        {
+          "n": 9,
+          "prompt": "Ponds were filled in because the land was wanted for ________.",
+          "answer": [
+            "building",
+            "building land"
+          ],
+          "evidence": "ponds were filled in to create building land"
+        }
+      ]
+    },
+    {
+      "id": "R03-S3",
+      "type": "diagram_label",
+      "instructions": "Label the diagram below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "diagram": {
+        "title": "How water reaches a hiti",
+        "nodes": [
+          {
+            "x": 12,
+            "y": 15,
+            "label": "Springs and rain in the hills"
+          },
+          {
+            "x": 40,
+            "y": 15,
+            "label": "Open canals ({10})"
+          },
+          {
+            "x": 70,
+            "y": 15,
+            "label": "{11} (store water, recharge ground)"
+          },
+          {
+            "x": 70,
+            "y": 55,
+            "label": "Buried channels lined with brick and {12}"
+          },
+          {
+            "x": 40,
+            "y": 55,
+            "label": "Filter: sand, {13} and special clay"
+          },
+          {
+            "x": 12,
+            "y": 55,
+            "label": "Spout and sunken basin"
+          }
+        ],
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "n": 10,
+          "prompt": "Label 10",
+          "answer": [
+            "rajkulo"
+          ],
+          "evidence": "carried towards the towns through a network of open canals known as rajkulo"
+        },
+        {
+          "n": 11,
+          "prompt": "Label 11",
+          "answer": [
+            "ponds"
+          ],
+          "evidence": "Within the settlements, the water was stored in ponds, which acted as reservoirs and also allowed rainwater to soak into the ground."
+        },
+        {
+          "n": 12,
+          "prompt": "Label 12",
+          "answer": [
+            "clay"
+          ],
+          "evidence": "water travelled through buried channels lined with brick and clay before emerging at the spout"
+        },
+        {
+          "n": 13,
+          "prompt": "Label 13",
+          "answer": [
+            "gravel"
+          ],
+          "evidence": "water passed through layers of sand, gravel and a special clay that removed impurities"
+        }
+      ]
+    }
+  ]
+}

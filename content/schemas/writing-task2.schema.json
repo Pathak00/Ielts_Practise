@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^T2-\\d{2}$"
+      },
+      "type": {
+        "type": "string",
+        "enum": [
+          "opinion",
+          "discussion",
+          "adv_disadv",
+          "problem_solution",
+          "two_part"
+        ]
+      },
+      "topic": {
+        "type": "string"
+      },
+      "prompt": {
+        "type": "string",
+        "minLength": 40
+      },
+      "plan": {
+        "minItems": 3,
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "modelAnswer": {
+        "type": "string",
+        "minLength": 1200
+      }
+    },
+    "required": [
+      "id",
+      "type",
+      "topic",
+      "prompt",
+      "plan",
+      "modelAnswer"
+    ]
+  }
+}

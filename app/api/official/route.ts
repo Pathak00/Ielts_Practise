@@ -1,0 +1,50 @@
+import { NextResponse } from "next/server";
+import { saveAttempt, saveQuestionResults } from "@/lib/data";
+import { rawToBand } from "@/lib/scoring";
+import { isCorrect } from "@/lib/answers";
+
+interface Row { n: number; my: string; key: string; type: string; reason?: string }
+
+export async function POST(req: Request) {
+  const b = (await req.json()) as {
+    section: "listening" | "reading";
+    source: string;
+    test: string;
+    mode: "raw" | "answers";
+    raw?: number;
+    rows?: Row[];
+    durationSec?: number;
+    kind?: "official" | "mock";
+    mockId?: number;
+    notes?: string;
+  };
+  if (b.section !== "listening" && b.section !== "reading") return NextResponse.json({ error: "section must be listening or reading" }, { status: 400 });
+  let raw: number;
+  let results: { qType: string; qNum: number; correct: boolean; myAnswer: string; correctAnswer: string; reason?: string }[] = [];
+  if (b.mode === "answers") {
+    const rows = (b.rows ?? []).filter((r) => r.key.trim());
+    if (rows.length === 0) return NextResponse.json({ error: "Enter the answer key" }, { status: 400 });
+    results = rows.map((r) => {
+      const correct = isCorrect(r.my, [r.key]);
+      return { qType: r.type || "unknown", qNum: r.n, correct, myAnswer: r.my, correctAnswer: r.key, reason: correct ? undefined : r.reason || undefined };
+    });
+    raw = results.filter((r) => r.correct).length;
+  } else {
+    raw = Math.max(0, Math.min(40, Math.round(b.raw ?? 0)));
+  }
+  const id = saveAttempt({
+    section: b.section,
+    kind: b.kind ?? "official",
+    source: b.source,
+    title: `${b.source} — ${b.test}`,
+    raw,
+    total: 40,
+    band: rawToBand(raw),
+    approx: false,
+    details: { mode: b.mode, notes: b.notes ?? null },
+    durationSec: b.durationSec ?? (b.section === "listening" ? 40 * 60 : 60 * 60),
+    mockId: b.mockId,
+  });
+  if (results.length) saveQuestionResults(id, b.section, results, `${b.source} — ${b.test}`);
+  return NextResponse.json({ id, raw, band: rawToBand(raw), results });
+}

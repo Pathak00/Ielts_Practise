@@ -1,0 +1,250 @@
+{
+  "id": "R02",
+  "title": "The Science of Habit",
+  "topic": "psychology",
+  "paragraphs": [
+    {
+      "label": "A",
+      "text": "Every morning, millions of people perform the same sequence of actions without giving it a moment's thought: they switch off an alarm, reach for a phone, walk to the kitchen and put the kettle on. Psychologists estimate that a substantial proportion of our daily behaviour is habitual, carried out automatically in response to familiar situations. Understanding how such habits form, and how they might be changed, has become one of the most active areas of behavioural research, with obvious applications in health, education and business. Governments have shown particular interest, hoping that a better understanding of habit might help citizens to save more money, use less energy or follow medical advice. Advertisers, too, have long studied the habits of consumers in order to make their products part of daily routines."
+    },
+    {
+      "label": "B",
+      "text": "Early research on habits came largely from studies of animals. In the 1990s, neuroscientists at the Massachusetts Institute of Technology recorded the brain activity of rats as they learned to find chocolate in a simple maze. At first, activity in a region called the basal ganglia was high throughout each run, as the rats explored. As the route became familiar, however, activity peaked only at the beginning and end of the run, while the middle of the journey required little mental effort. The researchers concluded that the brain had 'chunked' the sequence into a single automatic routine, freeing attention for other tasks. Later experiments showed that the same pattern appeared in other animals and, using brain-imaging techniques, in humans. Interestingly, when the reward was removed, the rats continued to run the maze for some time, suggesting that a habit, once formed, can persist long after the reason for it has disappeared."
+    },
+    {
+      "label": "C",
+      "text": "This finding gave rise to an influential model, popularised by the journalist Charles Duhigg, in which every habit consists of three parts: a cue that triggers the behaviour, the routine itself, and a reward that makes the brain want to repeat it. Although the model has been criticised as an oversimplification, it offers a practical way of analysing behaviour. A person who snacks every afternoon, for example, may discover that the cue is boredom and the real reward is a short social break rather than the food."
+    },
+    {
+      "label": "D",
+      "text": "A widely quoted claim is that it takes twenty-one days to form a new habit. This figure, however, has little scientific basis; it appears to derive from a plastic surgeon's observations in the 1960s about how long patients took to adjust to changes in their appearance. When the psychologist Phillippa Lally and her colleagues at University College London actually tracked volunteers trying to adopt new behaviours, such as eating fruit with lunch or running before dinner, they found that the time taken for the behaviour to become automatic varied from 18 to 254 days, with an average of 66. Missing a single day, encouragingly, did not significantly affect the process. Unsurprisingly, simple behaviours such as drinking a glass of water became automatic much faster than more demanding ones such as doing fifty sit-ups. Lally's study also found that the strength of a habit increased rapidly at first and then levelled off, so that the early weeks of repetition matter most."
+    },
+    {
+      "label": "E",
+      "text": "Other research has focused on the role of context. The American psychologist Wendy Wood has shown that habits are closely tied to the environments in which they are performed. In one study, students who transferred to a new university were more likely to change long-standing habits, such as exercising or watching television, than students who stayed in the same place, because the cues that had supported the old behaviour were no longer present. Wood argues that moments of change, such as moving house or starting a new job, offer unusual opportunities to establish better routines. Her research suggests that around forty per cent of everyday actions are performed in the same place almost every day, usually while the person is thinking about something else entirely."
+    },
+    {
+      "label": "F",
+      "text": "In my view, the most important practical lesson from this research is that willpower is overrated. People who appear highly self-disciplined, Wood's studies suggest, do not resist temptation more successfully; instead, they arrange their lives so that they rarely face it. Someone who wants to read more, for instance, might leave a book on their pillow and charge their phone in another room. Altering the environment is less dramatic than resolving to try harder, but it is far more likely to succeed."
+    },
+    {
+      "label": "G",
+      "text": "Nevertheless, it would be a mistake to see habits only as problems to be fixed. Without them, every small decision would require conscious thought, and we would be exhausted long before lunchtime. The goal, then, is not to eliminate habitual behaviour but to ensure that the routines we perform without thinking are ones we would choose if we did think about them."
+    }
+  ],
+  "questionSets": [
+    {
+      "id": "R02-S1",
+      "type": "ynng",
+      "instructions": "Do the following statements agree with the claims of the writer in the passage? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "questions": [
+        {
+          "n": 1,
+          "prompt": "The cue–routine–reward model is a perfectly accurate description of how habits work.",
+          "answer": [
+            "NO"
+          ],
+          "evidence": "Although the model has been criticised as an oversimplification, it offers a practical way of analysing behaviour.",
+          "explanation": "The writer accepts it has been criticised as an oversimplification, so does not claim it is perfectly accurate."
+        },
+        {
+          "n": 2,
+          "prompt": "The popular belief that habits take twenty-one days to form is not supported by good evidence.",
+          "answer": [
+            "YES"
+          ],
+          "evidence": "This figure, however, has little scientific basis"
+        },
+        {
+          "n": 3,
+          "prompt": "Changing one's surroundings is a more effective strategy than relying on self-control.",
+          "answer": [
+            "YES"
+          ],
+          "evidence": "Altering the environment is less dramatic than resolving to try harder, but it is far more likely to succeed."
+        },
+        {
+          "n": 4,
+          "prompt": "Companies should not use habit research to influence customers.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "evidence": "with obvious applications in health, education and business",
+          "explanation": "Business applications are mentioned, but the writer gives no view on whether they are acceptable."
+        },
+        {
+          "n": 5,
+          "prompt": "People would be better off if they had no habits at all.",
+          "answer": [
+            "NO"
+          ],
+          "evidence": "The goal, then, is not to eliminate habitual behaviour"
+        }
+      ]
+    },
+    {
+      "id": "R02-S2",
+      "type": "matching_features",
+      "instructions": "Look at the following findings or ideas (Questions 6–9) and the list of people below. Match each finding or idea with the correct person, A, B or C. You may use any letter more than once.",
+      "options": [
+        {
+          "key": "A",
+          "text": "researchers at the Massachusetts Institute of Technology"
+        },
+        {
+          "key": "B",
+          "text": "Phillippa Lally and colleagues"
+        },
+        {
+          "key": "C",
+          "text": "Wendy Wood"
+        }
+      ],
+      "questions": [
+        {
+          "n": 6,
+          "prompt": "Occasional lapses do not stop a habit from forming.",
+          "answer": [
+            "B"
+          ],
+          "evidence": "Missing a single day, encouragingly, did not significantly affect the process."
+        },
+        {
+          "n": 7,
+          "prompt": "A change of location can make it easier to break an old routine.",
+          "answer": [
+            "C"
+          ],
+          "evidence": "students who transferred to a new university were more likely to change long-standing habits"
+        },
+        {
+          "n": 8,
+          "prompt": "Once a routine is learned, it requires much less mental effort.",
+          "answer": [
+            "A"
+          ],
+          "evidence": "The researchers concluded that the brain had 'chunked' the sequence into a single automatic routine, freeing attention for other tasks."
+        },
+        {
+          "n": 9,
+          "prompt": "Self-disciplined people avoid situations that test their willpower.",
+          "answer": [
+            "C"
+          ],
+          "evidence": "instead, they arrange their lives so that they rarely face it"
+        }
+      ]
+    },
+    {
+      "id": "R02-S3",
+      "type": "mcq_single",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "questions": [
+        {
+          "n": 10,
+          "prompt": "In the MIT study, brain activity in the basal ganglia",
+          "options": [
+            {
+              "key": "A",
+              "text": "increased as the rats became familiar with the maze."
+            },
+            {
+              "key": "B",
+              "text": "remained high throughout every run."
+            },
+            {
+              "key": "C",
+              "text": "became concentrated at the start and finish of each run."
+            },
+            {
+              "key": "D",
+              "text": "stopped completely once the chocolate was found."
+            }
+          ],
+          "answer": [
+            "C"
+          ],
+          "evidence": "activity peaked only at the beginning and end of the run, while the middle of the journey required little mental effort"
+        },
+        {
+          "n": 11,
+          "prompt": "The example of the afternoon snacker shows that",
+          "options": [
+            {
+              "key": "A",
+              "text": "people often misunderstand what they really gain from a habit."
+            },
+            {
+              "key": "B",
+              "text": "boredom is the main cause of unhealthy eating."
+            },
+            {
+              "key": "C",
+              "text": "social breaks should be avoided at work."
+            },
+            {
+              "key": "D",
+              "text": "rewards are less important than cues."
+            }
+          ],
+          "answer": [
+            "A"
+          ],
+          "evidence": "the real reward is a short social break rather than the food"
+        },
+        {
+          "n": 12,
+          "prompt": "According to Lally's research, the average time to form a habit was",
+          "options": [
+            {
+              "key": "A",
+              "text": "18 days."
+            },
+            {
+              "key": "B",
+              "text": "21 days."
+            },
+            {
+              "key": "C",
+              "text": "66 days."
+            },
+            {
+              "key": "D",
+              "text": "254 days."
+            }
+          ],
+          "answer": [
+            "C"
+          ],
+          "evidence": "varied from 18 to 254 days, with an average of 66"
+        },
+        {
+          "n": 13,
+          "prompt": "What is the writer's main point in the final paragraph?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Habits are mostly harmful and should be reduced."
+            },
+            {
+              "key": "B",
+              "text": "Habits save mental effort, so the aim is to choose good ones."
+            },
+            {
+              "key": "C",
+              "text": "Conscious decisions are always better than automatic ones."
+            },
+            {
+              "key": "D",
+              "text": "Most people are exhausted by lunchtime."
+            }
+          ],
+          "answer": [
+            "B"
+          ],
+          "evidence": "ensure that the routines we perform without thinking are ones we would choose if we did think about them"
+        }
+      ]
+    }
+  ]
+}
