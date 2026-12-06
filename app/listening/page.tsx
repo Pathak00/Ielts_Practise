@@ -66,6 +66,15 @@ export default async function ListeningPage({ searchParams }: { searchParams: Pr
         The recordings are real people from <b>VOA Learning English</b> (public domain, US accents), stored in the app so they work offline. The questions are written in the official IELTS formats. Bands use the official conversion table but are estimates: real IELTS has more accents and everyday conversations.
       </Notice>
 
+      <Link href="/book?section=listening" className="card flex items-center gap-4 border-2 border-amber-200 bg-amber-50/60 hover:border-amber-300">
+        <span className="text-3xl">📕</span>
+        <span className="flex-1">
+          <span className="block font-semibold">Have a Cambridge IELTS book? Do its tests here</span>
+          <span className="block text-sm text-slate-600">Open each part&apos;s audio from the book&apos;s links (like www.cambridge.org/ELT_IELTS17_t3_audio1), type your answers on screen, then mark them with the book&apos;s key. These give your most accurate band.</span>
+        </span>
+        <span className="font-semibold text-amber-800">Open →</span>
+      </Link>
+
       <section className="card">
         <SectionTitle hint={`${tests.length} tests · ${doneTests} done. “Section” buttons let you pause and change speed; “Exam” plays everything once.`}>All Listening tests</SectionTitle>
         <ul className="divide-y divide-slate-100">

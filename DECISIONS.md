@@ -99,3 +99,10 @@ Choices made while building, so you can see (and change) them.
 - **Your own books.** The official-test page can play local audio files (object URLs, nothing uploaded), so a Cambridge book the user owns can be done inside the app and marked with its key.
 - **Full Reading tests.** These are three existing passages (`content/reading-tests.json`), renumbered 1–40 on the server (`shiftSet`). The 25 passages can't all be split into groups of exactly 40 marks, so some tests have 41–42 marks. The raw score is scaled to /40 before the official table is applied.
 - **Kinds.** Full in-app tests are saved as kind `test`. They count towards "Where you stand", labelled "full practice test" and *approx.* Single sections and passages stay `drill`.
+
+## Cambridge books the user owns (`/book`)
+
+- The audio links printed in Cambridge books (QR codes such as `www.cambridge.org/ELT_IELTS17_t3_audio1`) are opened by the user's own browser in a small pop-up window. The app does not download or store Cambridge audio, and cambridge.org refuses automated requests anyway.
+- The book's questions and answer key are copyrighted, so they are not copied into the app. The app provides the answer sheet (40 boxes by part/passage), a timer, marking against the key the user types from the book, error reasons and question types. These are saved as kind `official`, so they count towards "Where you stand" as the most reliable estimate.
+- Answers and keys are kept in `localStorage` per book/test/section, so a test can be paused and the key is typed only once.
+- The link pattern can be edited (`{book}`, `{test}`, `{part}`) in case a book uses a different format.

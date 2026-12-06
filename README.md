@@ -131,9 +131,9 @@ Live transcription uses the browser's speech recognition, so it needs **Chrome o
 | Where | What |
 |---|---|
 | **Today** (home) | Countdown, today's plan for the day/night session (phase-aware weekly rotation plus automatic extra drills for question types under 70 %), latest bands, predicted overall, target gap, streak, weakest 3 types |
-| **Writing** | Handwritten mode (default): timer → write on paper → photograph pages → transcription → correct it → mark. Typed mode is also available. Includes all Task 1 visuals as SVG charts and a structures page |
+| **Writing** | **60 Task 2 questions** (12 of each essay type) and **35 Task 1 visuals** (5 each of line, bar, pie, table, mixed, process, map), all with plans/key features and model answers. Handwritten mode (default): timer → write on paper → photograph pages → transcription → correct it → mark. Typed mode is also available. Includes all Task 1 visuals as SVG charts and a structures page |
 | **Reading** | **8 full tests** (3 passages, 60 min, Part 1–3 tabs, one band) and 25 single passages. Computer-test style, by question type. Split screen, highlighter, flags, navigator and a timer. Results show the **evidence sentence** for every answer. Tag a reason for each mistake |
-| **Listening** | **8 full tests with real recordings** (4 sections × 10 questions, heard once in exam mode, 2 minutes to check, then marked). Every section can also be practised alone with pause and speed control (recordings are slowed for learners, so 1.15× ≈ IELTS speed). After marking you get the transcript with each answer highlighted and a player to re-listen. **3 extra tests** with everyday conversations (forms, a map, bookings) read by the browser's voices. **Your own book:** play its audio inside the app and mark it with the key. **Dictation drill:** 200 items |
+| **Listening** | **8 full tests with real recordings** (4 sections × 10 questions, heard once in exam mode, 2 minutes to check, then marked). Every section can also be practised alone with pause and speed control (recordings are slowed for learners, so 1.15× ≈ IELTS speed). After marking you get the transcript with each answer highlighted and a player to re-listen. **3 extra tests** with everyday conversations (forms, a map, bookings) read by the browser's voices. **Your Cambridge book** (Listening → "Have a Cambridge IELTS book?", or `/book`): choose the book and test, open each part's audio from the book's own links (`www.cambridge.org/ELT_IELTS17_t3_audio1` style, the pattern can be changed) in a small window, type your answers on the app's answer sheet, then enter the key from the back of the book to be marked. Answers and keys are saved on the device. Also works for Reading tests from the book. **Dictation drill:** 200 items |
 | **Speaking** | Parts 1–3 or a full mock with examiner mode (questions read aloud). Records audio, transcribes live, and lets you replay. Shows wpm, fillers and repeated words, then marks the transcript (pronunciation flagged as not reliably assessable from text) |
 | **Vocab** | About 400 words in 12 topic sets with SM-2 spaced repetition (15 new a day). Upgrades suggested by your marking are added automatically |
 | **Mock** | **Full:** Listening test → Reading test → handwritten Writing, on one clock, all inside the app. **Mini:** drill passage + Task 2 + Part 2. Results are compared with your previous mock |
@@ -189,6 +189,8 @@ Check your content after editing:
 npm run validate-content            # schema, evidence-in-passage, word limits, options, gaps
 npm run validate-content -- --strict   # also checks the full bank targets
 ```
+
+Writing questions can be added in `scripts/writing-src/*.py` (lists of Python dicts) and merged with `python scripts/writing-src/merge.py`.
 
 Reading passages can also be written in a compact form in `scripts/reading-src/*.py` and built with `python scripts/reading-build.py scripts/reading-src/<file>.py`. The builder numbers the questions and adds the standard IELTS instructions.
 

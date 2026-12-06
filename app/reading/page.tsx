@@ -107,7 +107,7 @@ export default async function ReadingPage({ searchParams }: { searchParams: Prom
       </More>
 
       <p className="text-center text-sm text-slate-500">
-        Finished everything here? Do a free official test online, then <Link className="font-semibold text-indigo-700 hover:underline" href="/official?section=reading">record its score</Link>.
+        Have a Cambridge IELTS book? <Link className="font-semibold text-indigo-700 hover:underline" href="/book?section=reading">Use the answer sheet for its tests</Link>. Or do a free official test online, then <Link className="font-semibold text-indigo-700 hover:underline" href="/official?section=reading">record its score</Link>.
       </p>
     </div>
   );
