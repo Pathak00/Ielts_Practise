@@ -84,7 +84,7 @@
   {
    "id": "R11-S2",
    "type": "matching_features",
-   "instructions": "Look at the following statements (Questions 6–8) and the list of people below. Match each statement with the correct person, A, B or C. You may use any letter more than once.",
+   "instructions": "Look at the following statements and the list of people below. Match each statement with the correct person, A, B or C. You may use any letter more than once.",
    "options": [
     {
      "key": "A",
@@ -123,6 +123,14 @@
       "A"
      ],
      "evidence": "each language represents a unique experiment in how human beings can organise thought"
+    },
+    {
+     "n": 9,
+     "prompt": "argues that studying many languages could reveal the limits of human thinking",
+     "answer": [
+      "A"
+     ],
+     "evidence": "studying the full range of languages is essential if we are to understand the limits of human cognition"
     }
    ]
   },
@@ -133,11 +141,11 @@
    "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
    "summary": {
     "title": "Language revival",
-    "text": "Some languages have been successfully revived. In Wales, schools teaching in Welsh and the language's {9} status have increased the number of young speakers. Hebrew, previously used mostly in {10} settings, became an everyday language again and now has millions of native speakers. New tools such as apps and online {11} help speakers who live far apart. However, a language survives only if its {12} decides to use it daily."
+    "text": "Some languages have been successfully revived. In Wales, schools teaching in Welsh and the language's {10} status have increased the number of young speakers. Hebrew, previously used mostly in {11} settings, became an everyday language again and now has millions of native speakers. New tools such as apps and online {12} help speakers who live far apart. However, a language survives only if its {13} decides to use it daily."
    },
    "questions": [
     {
-     "n": 9,
+     "n": 10,
      "prompt": "Gap 9",
      "answer": [
       "official"
@@ -145,7 +153,7 @@
      "evidence": "thanks largely to Welsh-medium schools and the language's official status"
     },
     {
-     "n": 10,
+     "n": 11,
      "prompt": "Gap 10",
      "answer": [
       "religious"
@@ -153,7 +161,7 @@
      "evidence": "having been used for many centuries mainly in religious contexts"
     },
     {
-     "n": 11,
+     "n": 12,
      "prompt": "Gap 11",
      "answer": [
       "dictionaries"
@@ -161,7 +169,7 @@
      "evidence": "Smartphone apps, online dictionaries and recordings allow scattered speakers to stay in contact"
     },
     {
-     "n": 12,
+     "n": 13,
      "prompt": "Gap 12",
      "answer": [
       "community"

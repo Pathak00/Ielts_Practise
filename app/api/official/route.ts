@@ -17,6 +17,8 @@ export async function POST(req: Request) {
     kind?: "official" | "mock";
     mockId?: number;
     notes?: string;
+    /** Cambridge book test id (CAM19-T2-L), so the daily plan knows it is done. */
+    contentId?: string;
   };
   if (b.section !== "listening" && b.section !== "reading") return NextResponse.json({ error: "section must be listening or reading" }, { status: 400 });
   let raw: number;
@@ -44,6 +46,7 @@ export async function POST(req: Request) {
     details: { mode: b.mode, notes: b.notes ?? null },
     durationSec: b.durationSec ?? (b.section === "listening" ? 40 * 60 : 60 * 60),
     mockId: b.mockId,
+    contentId: /^CAM\d+-T[1-4]-[LR]$/.test(b.contentId ?? "") ? b.contentId : undefined,
   });
   if (results.length) saveQuestionResults(id, b.section, results, `${b.source} — ${b.test}`);
   return NextResponse.json({ id, raw, band: rawToBand(raw), results });

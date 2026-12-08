@@ -6,6 +6,8 @@ import { READING_TYPE_LABELS, type ReadingType } from "@/lib/content-schemas";
 import { useCountdown, TimerDisplay, postJson, ErrorBox, Band } from "@/components/ui";
 import { QuestionSetView, type Answers } from "@/components/questions";
 import { formatBand } from "@/lib/scoring";
+import { passageIntro, qRange } from "@/lib/cambridge";
+import { Rich } from "@/components/questions";
 
 type Range = [number, number];
 
@@ -187,6 +189,12 @@ export default function ReadingTest({
   }
 
   const resultFor = (n: number) => result?.results.find((r) => r.n === n);
+  /** First and last question number of each passage. */
+  const span = (idx: number): [number, number] => {
+    const qs = allQ.filter((q) => q.pi === idx);
+    return [qs[0].n, qs[qs.length - 1].n];
+  };
+  const [showKey, setShowKey] = useState(false);
   const isTest = Boolean(test);
 
   return (
@@ -234,8 +242,10 @@ export default function ReadingTest({
             </div>
           </div>
           <div className="text-xs text-slate-500">Green underline shows where each answer is in the passage. Tag each wrong answer with a reason; it feeds your progress page.</div>
+          <button className="btn-secondary ml-auto" onClick={() => setShowKey((v) => !v)}>{showKey ? "Hide answer key" : "📋 Answer key"}</button>
         </div>
       )}
+      {result && showKey && <AnswerKey passages={passages.map((_, idx) => span(idx))} result={result} />}
 
       {/* passage tabs (full test) */}
       {passages.length > 1 && (
@@ -245,7 +255,7 @@ export default function ReadingTest({
             const done = qs.filter((q) => answered(q.n, q.base)).length;
             return (
               <button key={p.id} onClick={() => setPi(idx)} className={`rounded-t-lg border border-b-0 px-3 py-1.5 text-sm ${pi === idx ? "border-slate-200 bg-slate-50 font-semibold text-indigo-700" : "border-transparent text-slate-500 hover:text-slate-800"}`}>
-                Part {idx + 1} <span className="text-xs text-slate-400">({done}/{qs.length})</span>
+                Passage {idx + 1} <span className="text-xs text-slate-400">Q{qRange(span(idx)[0], span(idx)[1]).replace(" and ", "–")} · {done}/{qs.length}</span>
               </button>
             );
           })}
@@ -263,11 +273,14 @@ export default function ReadingTest({
 
       <div className="grid min-h-0 flex-1 md:grid-cols-2">
         <div className={`overflow-y-auto border-r border-slate-200 bg-white px-5 py-4 ${tab === "passage" ? "" : "hidden md:block"}`} onMouseUp={() => !result && addHighlightFromSelection()}>
-          {passages.length > 1 && <div className="eyebrow mb-1">Reading passage {pi + 1}</div>}
-          <h2 className="mb-3 text-xl font-bold">{passage.title}</h2>
+          <div className="mb-1 text-lg font-bold tracking-wide">READING PASSAGE {pi + 1}</div>
+          <p className="mb-5 text-[15px] text-slate-700">
+            <Rich text={passageIntro(pi + 1, ...span(pi))} />
+          </p>
+          <h2 className="mb-4 text-center font-serif text-2xl font-bold">{passage.title}</h2>
           {passage.paragraphs.map((p) => (
-            <div key={p.label} className="mb-4 flex gap-3">
-              <span className="mt-0.5 font-bold text-slate-400">{p.label}</span>
+            <div key={p.label} className="mb-4 flex gap-3 font-serif text-[16.5px]">
+              <span className="mt-0.5 w-4 shrink-0 font-sans font-bold text-slate-900">{p.label}</span>
               <p data-para={`${pi}:${p.label}`} className="select-text leading-7">
                 {renderPara(`${pi}:${p.label}`, p.text)}
               </p>
@@ -275,12 +288,13 @@ export default function ReadingTest({
           ))}
           {!result && <button className="btn-secondary mb-6 sm:hidden" onClick={addHighlightFromSelection}>🖍 Highlight selection</button>}
         </div>
-        <div ref={qPane} className={`overflow-y-auto bg-slate-50 px-4 py-4 ${tab === "questions" ? "" : "hidden md:block"}`}>
+        <div ref={qPane} className={`overflow-y-auto bg-white px-5 py-4 ${tab === "questions" ? "" : "hidden md:block"}`}>
           {passage.questionSets.map((s) => (
             <QuestionSetView
               key={s.id}
               set={s}
               paragraphs={passage.paragraphs.map((p) => p.label)}
+              cambridge={{ passageNo: pi + 1, paraLabels: passage.paragraphs.map((p) => p.label) }}
               answers={answers}
               setAns={setAns}
               flags={flags}
@@ -296,7 +310,7 @@ export default function ReadingTest({
           ))}
           {passages.length > 1 && pi < passages.length - 1 && (
             <button className="btn-secondary w-full" onClick={() => { setPi(pi + 1); qPane.current?.scrollTo({ top: 0 }); }}>
-              Next: Part {pi + 2} →
+              Next: Reading Passage {pi + 2} →
             </button>
           )}
         </div>
@@ -327,6 +341,45 @@ export default function ReadingTest({
           );
         })}
       </div>
+    </div>
+  );
+}
+
+/** Cambridge-style answer key: every question 1–40 with the correct answer and a tick or cross. */
+function AnswerKey({ passages, result }: { passages: [number, number][]; result: Result }) {
+  // "Choose TWO" pairs are one line, as the books print them: 12–13  IN EITHER ORDER  A, C
+  const rows = result.results.map((r) => ({
+    n: r.n,
+    label: r.maxMarks > 1 ? qRange(r.n, r.n + r.maxMarks - 1).replace(" and ", "–") : String(r.n),
+    correct: r.maxMarks > 1 ? `${r.correct} (either order)` : r.correct,
+    given: r.given,
+    ok: r.marks === r.maxMarks,
+    part: r.maxMarks > 1 && r.marks > 0 ? `${r.marks}/${r.maxMarks}` : "",
+  }));
+  return (
+    <div className="border-b border-slate-200 bg-white px-4 py-4">
+      <div className="mb-3 text-center text-lg font-bold">Answer key</div>
+      <div className="grid gap-4 md:grid-cols-3">
+        {passages.map(([a, b], idx) => (
+          <div key={idx}>
+            <div className="mb-1 font-bold">Reading Passage {idx + 1}, Questions {qRange(a, b)}</div>
+            <table className="w-full text-sm">
+              <tbody>
+                {rows.filter((r) => r.n >= a && r.n <= b).map((r) => (
+                  <tr key={r.n} className="border-b border-slate-100">
+                    <td className="w-12 whitespace-nowrap py-0.5 font-bold">{r.label}</td>
+                    <td className="py-0.5 font-semibold">{r.correct}</td>
+                    <td className={`py-0.5 ${r.ok ? "text-emerald-700" : "text-red-600"}`}>{r.ok ? "✓" : `${r.part ? `🟡 ${r.part}` : "✗"} ${r.given || "—"}`}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        ))}
+      </div>
+      <p className="mt-3 text-xs text-slate-500">
+        Answers separated by / are all accepted. For “choose TWO” questions the letters can be in either order. Score: {result.correct}/{result.total}.
+      </p>
     </div>
   );
 }

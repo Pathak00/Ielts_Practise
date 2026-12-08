@@ -38,6 +38,15 @@ export default async function SpeakingPage({ searchParams }: { searchParams: Pro
         </ActionCard>
       </div>
 
+      <Link href="/speaking/book" className="card flex items-center gap-4 border-2 border-amber-200 bg-amber-50/60 hover:border-amber-300">
+        <span className="text-3xl">📕</span>
+        <span className="flex-1">
+          <span className="block font-semibold">Have a Cambridge IELTS book? Do its Speaking test here</span>
+          <span className="block text-sm text-slate-600">Type the book&apos;s questions once; the app reads them out, records you and marks your answers.</span>
+        </span>
+        <span className="font-semibold text-amber-800">Open →</span>
+      </Link>
+
       <Notice>
         Use Chrome or Edge so the app can write down your words as you speak. Your scores are estimates: pronunciation can&apos;t be judged fully from text.
       </Notice>

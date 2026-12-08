@@ -36,7 +36,7 @@
   {
    "id": "R18-S1",
    "type": "matching_features",
-   "instructions": "Look at the following statements (Questions 1–5) and the list of writing systems below. Match each statement with the correct writing system, A, B or C. You may use any letter more than once.",
+   "instructions": "Look at the following statements and the list of writing systems below. Match each statement with the correct writing system, A, B or C. You may use any letter more than once.",
    "options": [
     {
      "key": "A",

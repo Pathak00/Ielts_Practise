@@ -3,9 +3,11 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 import type { Settings } from "@/lib/settings";
 import { postJson, ErrorBox } from "@/components/ui";
+import { parseBooks } from "@/lib/cambridge-plan";
 
 export default function SettingsForm({ initial, ollamaModels }: { initial: Settings; ollamaModels: { name: string; sizeGB: number; vision: boolean }[] | null }) {
   const [s, setS] = useState(initial);
+  const [booksText, setBooksText] = useState((initial.cambridgeBooks ?? []).join(", "));
   const [saved, setSaved] = useState(false);
   const [err, setErr] = useState<string | null>(null);
   const router = useRouter();
@@ -100,6 +102,19 @@ export default function SettingsForm({ initial, ollamaModels }: { initial: Setti
       <div>
         <label className="label">Reading minutes per passage</label>
         <input type="number" min={10} max={30} className="input" value={s.readingMinutesPerPassage} onChange={(e) => set("readingMinutesPerPassage", Number(e.target.value))} />
+      </div>
+      <div>
+        <label className="label">Cambridge IELTS books you have</label>
+        <input
+          className="input"
+          placeholder="e.g. 21, 20, 19"
+          value={booksText}
+          onChange={(e) => {
+            setBooksText(e.target.value);
+            set("cambridgeBooks", parseBooks(e.target.value));
+          }}
+        />
+        <p className="mt-1 text-xs text-slate-500">Today&apos;s plan adds a test from these books every weekday, in this order (Tests 1–4 of each). Leave empty to use only the app&apos;s own tests.</p>
       </div>
       <div className="flex items-center gap-3 sm:col-span-2">
         <button className="btn-primary">Save</button>

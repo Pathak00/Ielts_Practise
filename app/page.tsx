@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { getSettings } from "@/lib/settings";
-import { latestBands, streakInfo, weakestTypes, slotNow } from "@/lib/data";
+import { latestBands, streakInfo, weakestTypes, slotNow, camPicks } from "@/lib/data";
 import { planFor, PHASE_LABEL } from "@/lib/schedule";
 import { todayKTM, nowKTM, fmtDate } from "@/lib/time";
 import { formatBand, neededForTarget, overallBand, SECTIONS } from "@/lib/scoring";
@@ -26,7 +26,7 @@ export default function Dashboard() {
   const { bands, known, predicted } = latestBands();
   const st = streakInfo();
   const weak = weakestTypes(3);
-  const plan = planFor(today, s.examDate, weak);
+  const plan = planFor(today, s.examDate, weak, camPicks(s.cambridgeBooks ?? []));
   const vocabDue = dueCount();
   const openMock = inProgressMock();
   const missing = SECTIONS.filter((sec) => known[sec] === undefined);

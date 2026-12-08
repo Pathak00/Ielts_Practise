@@ -206,7 +206,7 @@
    "questions": [
     {
      "n": 12,
-     "prompt": "Questions 12–13. Which TWO abilities of octopuses are described in the passage?",
+     "prompt": "Which TWO abilities of octopuses are described in the passage?",
      "answer": [
       "A",
       "B"
@@ -232,37 +232,6 @@
       {
        "key": "E",
        "text": "teaching skills to their young"
-      }
-     ]
-    },
-    {
-     "n": 14,
-     "prompt": "Questions 14–15. Which TWO animals does the mimic octopus imitate?",
-     "answer": [
-      "A",
-      "B"
-     ],
-     "evidence": "such as poisonous lionfish and sea snakes",
-     "options": [
-      {
-       "key": "A",
-       "text": "poisonous lionfish"
-      },
-      {
-       "key": "B",
-       "text": "sea snakes"
-      },
-      {
-       "key": "C",
-       "text": "crabs"
-      },
-      {
-       "key": "D",
-       "text": "seals"
-      },
-      {
-       "key": "E",
-       "text": "coconut shells"
       }
      ]
     }

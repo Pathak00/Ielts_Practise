@@ -1,0 +1,1029 @@
+{
+ "id": "RL09",
+ "title": "Real Recordings Test 9",
+ "kind": "real",
+ "parts": [
+  {
+   "n": 1,
+   "title": "Learning English with English Clubs",
+   "context": "A radio programme gives advice on starting an English club.",
+   "audio": {
+    "file": "RL09-1.mp3",
+    "remote": "https://voa-audio.voanews.eu/vle/2017/07/17/1959ddf4-5d15-462e-a760-55be5bfd5494.mp3",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/learning-english-with-english-clubs-starting-and-organizing-your-club/3947928.html",
+    "license": "Public domain (Voice of America)",
+    "speed": 1.15
+   },
+   "speakers": [
+    {
+     "id": "N",
+     "name": "Jill Robbins",
+     "gender": "f",
+     "accent": "US"
+    }
+   ],
+   "script": [
+    {
+     "pause": 30
+    },
+    {
+     "s": "N",
+     "t": "For many English learners, speaking is the most difficult part of the language to master. To improve your speaking skills, you need to be able to practice with other English learners or English speakers."
+    },
+    {
+     "s": "N",
+     "t": "One way to do this is by joining – or starting – an English club. In today's Education Tips, we discuss how English clubs can be helpful to your language-learning process."
+    },
+    {
+     "s": "N",
+     "t": "This is part one of a two-part series on English clubs. In this episode, we offer advice for how to start and organize an English club. In next week's episode, we will suggest some fun and educational activities for your club."
+    },
+    {
+     "s": "N",
+     "t": "English clubs for language learning"
+    },
+    {
+     "s": "N",
+     "t": "There are many reasons why English clubs can help learners of all ages and levels improve their English. The most important reason is that they offer learners a chance to practice English by actually speaking it."
+    },
+    {
+     "s": "N",
+     "t": "There are other advantages, too. English clubs are less formal than a classroom setting. Many learners find them more fun than usual English classes. They also let learners practice English in more real-life situations. This can increase a learner's desire to practice and learn on their own."
+    },
+    {
+     "s": "N",
+     "t": "Bonnie Norton and Ernst Von Glasersfeld are learning theory experts. They say that using a language in authentic situations is very important for learners. So is being motivated to practice and improve, they say."
+    },
+    {
+     "s": "N",
+     "t": "Now that you understand some of the benefits of an English club, let's discus how you can create your own club."
+    },
+    {
+     "s": "N",
+     "t": "​Starting an English club"
+    },
+    {
+     "s": "N",
+     "t": "Step1: Finding club members:"
+    },
+    {
+     "s": "N",
+     "t": "The first step in starting an English club is to find club members. There are different ways to do this."
+    },
+    {
+     "s": "N",
+     "t": "If you are a teacher creating the club for your students, then the easiest way is to put up signs in classrooms advertising the club's first meeting. You can also pass around a sign-up sheet in classes."
+    },
+    {
+     "s": "N",
+     "t": "If you are trying to start a club at your place of work, you can advertise your club by sending an email around to coworkers. You can also put up signs about the club around the workplace."
+    },
+    {
+     "s": "N",
+     "t": "If your club is open for anyone to join, you can use the internet to find members. Websites such as Meetup or Facebook are great places to announce club meetings and communicate with members."
+    },
+    {
+     "s": "N",
+     "t": "Step 2 – Find a meeting location:"
+    },
+    {
+     "s": "N",
+     "t": "Next, you must find a place for your club to meet. This step is very important. The location of your club will affect how many people come to your meetings. It is important to consider several things when choosing a location."
+    },
+    {
+     "s": "N",
+     "t": "First, how easy is it for members to find and get to the location? It is a good idea to find a central location that is easy to get to. Otherwise, members may slowly stop coming. Second, it is important to find a location that is safe. You want your members to feel comfortable as they are arriving and leaving."
+    },
+    {
+     "s": "N",
+     "t": "If you are a teacher, the easiest location is probably in a classroom or another room in the school building. English clubs often meet after school or work hours. This can make it easier to find an available room."
+    },
+    {
+     "s": "N",
+     "t": "If you are creating an English club outside of a class or work setting, consider holding meetings at a cafe, restaurant or bar. These places often have enough space for large groups. Club members coming straight from school or work will also have a chance to eat or drink something."
+    },
+    {
+     "s": "N",
+     "t": "Wherever you meet, make sure to speak with the owners of the business or building and get their permission."
+    },
+    {
+     "s": "N",
+     "t": "​Step 3 – Holding your first meeting"
+    },
+    {
+     "s": "N",
+     "t": "The third step is to hold your first meeting. The first meeting is important for every English club. It is a good idea to use the first meeting as a chance to talk with members about logistics. This includes how often and where the club will meet, whether or not there will be membership fees, and how the club leadership will work."
+    },
+    {
+     "s": "N",
+     "t": "Club leadership"
+    },
+    {
+     "s": "N",
+     "t": "Club leadership is one of the most important parts of starting an English club. If you have a good system of leadership, your club has a better chance at lasting."
+    },
+    {
+     "s": "N",
+     "t": "If your club is small enough, or more informal, sometimes all you need is one person to lead the club. The main responsibility of the one leader is to organize and lead the meetings. The leader also must communicate information to club members."
+    },
+    {
+     "s": "N",
+     "t": "However, if your club is large, it is a good idea to have a group of people that can help run the club."
+    },
+    {
+     "s": "N",
+     "t": "This kind of leadership is useful for many reasons. It divides the amount of work it takes to run a club among several people. It also helps club members practice speaking English with real-life tasks. And, if the members of your club are mostly students, it can help them develop teamwork and leadership skills."
+    },
+    {
+     "s": "N",
+     "t": "It is also important to have rules for the leadership system. For example, how long will club leaders hold their positions? How will they transfer power to someone else if they must quit the club? You should consider holding elections to choose new leaders."
+    },
+    {
+     "s": "N",
+     "t": "Whatever leadership system you choose, the goal of an English club remains the same: to keep your club members motivated to continue participating. So, club leaders should not try to do everything themselves."
+    },
+    {
+     "s": "N",
+     "t": "In fact, it is a good idea to give tasks to many different club members. This makes the members feel important. They are more likely to remain committed to the club. And it can increase their desire to learn."
+    },
+    {
+     "s": "N",
+     "t": "Final thoughts"
+    },
+    {
+     "s": "N",
+     "t": "English clubs can take many forms and serve many purposes. Following these steps will help any club have a successful start."
+    },
+    {
+     "s": "N",
+     "t": "Join us next week as we talk about fun and creative activities to do with your newly formed English club."
+    },
+    {
+     "s": "N",
+     "t": "Hello readers! For part two in this series on English clubs, we would love to hear about your experiences and ideas for club activities. We are looking for people who are either in an English club or have had experience with one, or have started an English club. If you fit this description and would like to answer a few questions about your experience for our article, please let us know in the \"comments\" section below, or on our Facebook page, and we will get in touch with you. Thanks!"
+    }
+   ],
+   "questionSets": [
+    {
+     "id": "RL09-1a",
+     "type": "note_completion",
+     "instructions": "Complete the notes below.",
+     "wordLimit": "ONE WORD ONLY",
+     "summary": {
+      "title": "Starting an English club",
+      "text": "# Why join a club?\n- Main benefit: a chance to practise by actually {1} English\n- Clubs are less {2} than a classroom\n# Step 1: Finding members\n- Teachers: put up {3} in classrooms\n- Pass around a sign-up {4}\n- At work: send an {5} to coworkers\n# Step 2: Choosing a place\n- Choose a {6} location that is easy to get to\n- The place must also be {7}\n- Cafés and restaurants: get the owner's {8}\n# Step 3: First meeting\n- Discuss whether there will be membership {9}\n- Think about holding {10} to choose new leaders"
+     },
+     "questions": [
+      {
+       "n": 1,
+       "prompt": "",
+       "answer": [
+        "speaking"
+       ],
+       "evidence": "offer learners a chance to practice English by actually speaking it"
+      },
+      {
+       "n": 2,
+       "prompt": "",
+       "answer": [
+        "formal"
+       ],
+       "evidence": "English clubs are less formal than a classroom setting"
+      },
+      {
+       "n": 3,
+       "prompt": "",
+       "answer": [
+        "signs"
+       ],
+       "evidence": "put up signs in classrooms advertising the club"
+      },
+      {
+       "n": 4,
+       "prompt": "",
+       "answer": [
+        "sheet"
+       ],
+       "evidence": "You can also pass around a sign-up sheet in classes."
+      },
+      {
+       "n": 5,
+       "prompt": "",
+       "answer": [
+        "email"
+       ],
+       "evidence": "sending an email around to coworkers"
+      },
+      {
+       "n": 6,
+       "prompt": "",
+       "answer": [
+        "central"
+       ],
+       "evidence": "It is a good idea to find a central location that is easy to get to."
+      },
+      {
+       "n": 7,
+       "prompt": "",
+       "answer": [
+        "safe"
+       ],
+       "evidence": "it is important to find a location that is safe"
+      },
+      {
+       "n": 8,
+       "prompt": "",
+       "answer": [
+        "permission"
+       ],
+       "evidence": "speak with the owners of the business or building and get their permission"
+      },
+      {
+       "n": 9,
+       "prompt": "",
+       "answer": [
+        "fees"
+       ],
+       "evidence": "whether or not there will be membership fees"
+      },
+      {
+       "n": 10,
+       "prompt": "",
+       "answer": [
+        "elections"
+       ],
+       "evidence": "You should consider holding elections to choose new leaders."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "What Is Art Deco and Why Is It Popular Again?",
+   "context": "A report about the return of the Art Deco style.",
+   "audio": {
+    "file": "RL09-2.mp3",
+    "remote": "https://voa-audio.voanews.eu/vle/2025/01/14/217e653a-0548-4577-8fc5-829892c56cce.mp3",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/what-is-art-deco-and-why-is-it-popular-again-/7935369.html",
+    "license": "Public domain (Voice of America)",
+    "speed": 1.15
+   },
+   "speakers": [
+    {
+     "id": "N",
+     "name": "John Russell",
+     "gender": "m",
+     "accent": "US"
+    }
+   ],
+   "script": [
+    {
+     "pause": 30
+    },
+    {
+     "s": "N",
+     "t": "Art Deco is an international artistic style that was popular in the 1920s and 1930s."
+    },
+    {
+     "s": "N",
+     "t": "Now, interest in the style and its qualities is growing. A new generation is enjoying the style's roots and turning it into something new."
+    },
+    {
+     "s": "N",
+     "t": "A public showing, or exhibition, at the Museum of the City of New York provides a look at the style that helped define the city 100 years ago."
+    },
+    {
+     "s": "N",
+     "t": "Famous Art Deco buildings include the Chrysler Building, the Empire State Building, Rockefeller Center and Radio City Music Hall."
+    },
+    {
+     "s": "N",
+     "t": "The public showing, called \"Art Deco City: New York Postcards from the Leonard A. Lauder Collection,\" also has clothing and film clips from the time."
+    },
+    {
+     "s": "N",
+     "t": "In London, the Victoria and Albert Museum has a collection of day and evening clothing, jewelry and more. The collection comes from Les Ballets Russes, a dance company that had a major effect on fashion."
+    },
+    {
+     "s": "N",
+     "t": "And in Paris, organizers of the 2024 Olympics created Art Deco posters last year to celebrate the games and mark the one hundred years since the 1924 Olympics, which Paris also hosted."
+    },
+    {
+     "s": "N",
+     "t": "A style of the 1920s and 30s"
+    },
+    {
+     "s": "N",
+     "t": "Experts have different opinions about Art Deco. Design writer Arricca Elin Sansone, for example, said last year in Elle Décor magazine: \"Ask three historians to define the term Art Deco, and you'll likely get three varying answers.\""
+    },
+    {
+     "s": "N",
+     "t": "Appearing after World War I, the first Art Deco era had a spirit of creativity and freedom. With the aim of appearing modern, the style became one of the most important forms of design in the 1920s and early 1930s."
+    },
+    {
+     "s": "N",
+     "t": "The Art Deco style is believed to have first appeared at the 1925 International Exhibition of Modern Decorative and Industrial Arts, in Paris."
+    },
+    {
+     "s": "N",
+     "t": "The early 1930s saw the development of the style in Miami where South Beach's Art Deco District is popular with visitors and a center for design."
+    },
+    {
+     "s": "N",
+     "t": "In some large cities, low-rise buildings of two or three floors turned into landscapes of high-rise skyscrapers. Public and private spaces showed themes involving geometrical designs and luxurious materials."
+    },
+    {
+     "s": "N",
+     "t": "In transportation, faster cars and better trains suggested a new age while jazz music urged people to celebrate."
+    },
+    {
+     "s": "N",
+     "t": "\"A fashionable renaissance\""
+    },
+    {
+     "s": "N",
+     "t": "The same energy can be found in today's fashion shows and red-carpet events for stars. Some of today's colorful clothing suggests the Jazz Age, another name for the period when Art Deco was popular. Stars like Zendaya, Gigi Hadid, Beyoncé and Demi Lovato have used elements of the Deco era in new ways."
+    },
+    {
+     "s": "N",
+     "t": "\"The aesthetic of the 1920s is enjoying a fashionable renaissance,\" said Kirsty Thatcher of the Australian fashion magazine Russh. A \"renaissance\" represents a rebirth of something from the past."
+    },
+    {
+     "s": "N",
+     "t": "New York-based interior designer Vanessa DeLeon told the Associated Press, \"The boldness and elegance of Art Deco are what appeals to me.\""
+    },
+    {
+     "s": "N",
+     "t": "Jamie Watkins and Tom Kennedy of the London design company Divine Savages include Art Deco elements in their collections of products for the home. Watkins suggested: \"It's no wonder we're drawn to it again.\""
+    },
+    {
+     "s": "N",
+     "t": "Lynda Klich is the co-organizer or curator of the exhibition at the Museum of the City of New York. Klich noted that postcards were the social media of their day. Travelers at the time busily wrote messages to friends and family. New York's famous Art Deco buildings appear in over 250 postcards. There is also a selection of clothing from the 1920s, shoes and other objects."
+    },
+    {
+     "s": "N",
+     "t": "\"Art Deco was the look that sold the city to the world,\" said co-curator Lilly Tuttle."
+    },
+    {
+     "s": "N",
+     "t": "The exhibition in New York City runs through February 17."
+    }
+   ],
+   "questionSets": [
+    {
+     "id": "RL09-2a",
+     "type": "mcq_single",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "questions": [
+      {
+       "n": 11,
+       "prompt": "Art Deco was most popular in",
+       "options": [
+        {
+         "key": "A",
+         "text": "the 1900s and 1910s."
+        },
+        {
+         "key": "B",
+         "text": "the 1920s and 1930s."
+        },
+        {
+         "key": "C",
+         "text": "the 1940s and 1950s."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "popular in the 1920s and 1930s"
+      },
+      {
+       "n": 12,
+       "prompt": "The Art Deco posters for the Paris Olympics were made to",
+       "options": [
+        {
+         "key": "A",
+         "text": "advertise a new museum."
+        },
+        {
+         "key": "B",
+         "text": "mark one hundred years since the 1924 Olympics."
+        },
+        {
+         "key": "C",
+         "text": "sell clothing to visitors."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "mark the one hundred years since the 1924 Olympics"
+      },
+      {
+       "n": 13,
+       "prompt": "The style is believed to have first appeared",
+       "options": [
+        {
+         "key": "A",
+         "text": "at an exhibition in Paris."
+        },
+        {
+         "key": "B",
+         "text": "in a museum in New York."
+        },
+        {
+         "key": "C",
+         "text": "in a district of Miami."
+        }
+       ],
+       "answer": [
+        "A"
+       ],
+       "evidence": "first appeared at the 1925 International Exhibition of Modern Decorative and Industrial Arts, in Paris"
+      },
+      {
+       "n": 14,
+       "prompt": "The collection at the Victoria and Albert Museum came from",
+       "options": [
+        {
+         "key": "A",
+         "text": "a film studio."
+        },
+        {
+         "key": "B",
+         "text": "a jewellery designer."
+        },
+        {
+         "key": "C",
+         "text": "a dance company."
+        }
+       ],
+       "answer": [
+        "C"
+       ],
+       "evidence": "Les Ballets Russes, a dance company"
+      }
+     ]
+    },
+    {
+     "id": "RL09-2b",
+     "type": "matching",
+     "instructions": "What does each person say about Art Deco? Choose SIX answers from the box and write the correct letter, A–H, next to Questions 15–20.",
+     "options": [
+      {
+       "key": "A",
+       "text": "Experts disagree about what the term means."
+      },
+      {
+       "key": "B",
+       "text": "The style of the 1920s is having a rebirth."
+      },
+      {
+       "key": "C",
+       "text": "Its boldness and elegance are attractive."
+      },
+      {
+       "key": "D",
+       "text": "It is not surprising that people like it again."
+      },
+      {
+       "key": "E",
+       "text": "Postcards were the social media of their time."
+      },
+      {
+       "key": "F",
+       "text": "The style helped to sell the city to the world."
+      },
+      {
+       "key": "G",
+       "text": "It is too expensive for ordinary homes."
+      },
+      {
+       "key": "H",
+       "text": "Young designers have never heard of it."
+      }
+     ],
+     "questions": [
+      {
+       "n": 15,
+       "prompt": "Arricca Elin Sansone",
+       "answer": [
+        "A"
+       ],
+       "evidence": "Ask three historians to define the term Art Deco, and you'll likely get three varying answers."
+      },
+      {
+       "n": 16,
+       "prompt": "Kirsty Thatcher",
+       "answer": [
+        "B"
+       ],
+       "evidence": "The aesthetic of the 1920s is enjoying a fashionable renaissance"
+      },
+      {
+       "n": 17,
+       "prompt": "Vanessa DeLeon",
+       "answer": [
+        "C"
+       ],
+       "evidence": "The boldness and elegance of Art Deco are what appeals to me."
+      },
+      {
+       "n": 18,
+       "prompt": "Jamie Watkins",
+       "answer": [
+        "D"
+       ],
+       "evidence": "It's no wonder we're drawn to it again."
+      },
+      {
+       "n": 19,
+       "prompt": "Lynda Klich",
+       "answer": [
+        "E"
+       ],
+       "evidence": "Klich noted that postcards were the social media of their day."
+      },
+      {
+       "n": 20,
+       "prompt": "Lilly Tuttle",
+       "answer": [
+        "F"
+       ],
+       "evidence": "Art Deco was the look that sold the city to the world"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Rise in ADHD Cases Raises Questions",
+   "context": "A health report on the rise in adults being diagnosed with ADHD.",
+   "audio": {
+    "file": "RL09-3.mp3",
+    "remote": "https://voa-audio.voanews.eu/vle/2025/02/11/1062ebed-7224-4328-b6f0-08dd481ae9e5.mp3",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/rise-in-adhd-cases-raises-questions/7958876.html",
+    "license": "Public domain (Voice of America)",
+    "speed": 1.15
+   },
+   "speakers": [
+    {
+     "id": "N",
+     "name": "Anna Matteo and Jill Robbins",
+     "gender": "f",
+     "accent": "US"
+    }
+   ],
+   "script": [
+    {
+     "pause": 30
+    },
+    {
+     "s": "N",
+     "t": "Allison Burk's daughter was struggling. The American teenager had uncontrolled emotions, a decreased ability to pay attention and trouble completing work on time. A family doctor suggested testing for attention-deficit/hyperactivity disorder, or ADHD."
+    },
+    {
+     "s": "N",
+     "t": "This led to an unexpected discovery: The teen had ADHD, and her mother, Allison Burk, did too. During her daughter's testing, Burk thought, \"Wait a minute. This sounds familiar.\""
+    },
+    {
+     "s": "N",
+     "t": "\"I was able to piece together that this might be something I was experiencing,\" said Burk, who lives in Columbus, Ohio. She sought testing for herself and was diagnosed with ADHD — at 42 years old."
+    },
+    {
+     "s": "N",
+     "t": "More adults are being diagnosed with ADHD. Diagnoses have been rising for at least 20 years but seem to have increased sharply in the last few years."
+    },
+    {
+     "s": "N",
+     "t": "A recent government study suggested that more than 15 million adults in the United States — about 1 in 17 — have been diagnosed with ADHD. The condition starts in childhood, but about half of adults with ADHD are diagnosed when they are 18 or older."
+    },
+    {
+     "s": "N",
+     "t": "Some doctors say the number of people seeking ADHD testing is sharply increasing."
+    },
+    {
+     "s": "N",
+     "t": "\"Just in our clinic, requests for assessments have doubled in the last two years,\" said Justin Barterian. He is a psychologist based at Ohio State University."
+    },
+    {
+     "s": "N",
+     "t": "Signs of ADHD in adults"
+    },
+    {
+     "s": "N",
+     "t": "ADHD makes it hard for people to pay attention and control their behaviors. The disorder can be genetic. Doctors often treat the disorder with drugs, behavioral therapy, or both."
+    },
+    {
+     "s": "N",
+     "t": "Judy Sandler is 62 years old and lives in the U.S. state of Maine. She was diagnosed in her 50s. Sandler describes what ADHD feels like for her. \"It's like there's an engine in you and you feel like it's always running, and you can't turn it off except with medication,\" Sandler said."
+    },
+    {
+     "s": "N",
+     "t": "ADHD has been called the most commonly diagnosed mental health disorder in American children. More than 7 million children in the U.S. have been diagnosed. The disorder was once thought to be something that resolved as children became adults."
+    },
+    {
+     "s": "N",
+     "t": "But now, experts say they believe that many people are not diagnosed as kids and that the disorder continues into adulthood."
+    },
+    {
+     "s": "N",
+     "t": "Adults with the condition talk about having trouble focusing on immediate responsibilities and planning their time. Some say the disorder has led to problems in their personal relationships."
+    },
+    {
+     "s": "N",
+     "t": "Diagnoses have been rising"
+    },
+    {
+     "s": "N",
+     "t": "Diagnoses have been increasing in both kids and adults. The recent government report also found adult ADHD was more common than earlier estimates had suggested."
+    },
+    {
+     "s": "N",
+     "t": "\"We haven't had (federal) adult ADHD data in a long time,\" said Angelika Claussen. The U.S. Centers for Disease Control and Prevention researcher was one of the study's writers."
+    },
+    {
+     "s": "N",
+     "t": "There were signs of the rise, she added. Increasing demand for ADHD medication led to severe shortages after the COVID-19 pandemic hit in March 2020. A 2023 study showed the rise in prescriptions, or doctors' orders for such medication, was notable in adults — especially among women."
+    },
+    {
+     "s": "N",
+     "t": "ADHD diagnoses and medication were increasing before the pandemic. This is partly because of a change in general diagnostic measures in 2013. Those changes expanded the definition of ADHD and reduced the number of signs, or symptoms, required for diagnosis."
+    },
+    {
+     "s": "N",
+     "t": "But cases really seemed to increase in 2020, when schools closed and many adults were forced to work from home."
+    },
+    {
+     "s": "N",
+     "t": "\"It's very difficult to focus when you are home and you have kids,\" Claussen said. She said such conditions may have worsened ADHD symptoms in people with less severe cases."
+    },
+    {
+     "s": "N",
+     "t": "How ADHD is diagnosed in adults"
+    },
+    {
+     "s": "N",
+     "t": "Experts say that it was long believed that ADHD was underdiagnosed in adults. Now, experts debate about whether it has become over-diagnosed."
+    },
+    {
+     "s": "N",
+     "t": "There is no blood or brain test for the disorder. Experts say it is diagnosed when symptoms cause ongoing problems in more than one area of life, and when those symptoms began in early childhood. Experts say the best way professionals diagnose ADHD is by getting careful histories from patients and from people who know them. They also might test a patient's memory and ability to focus."
+    },
+    {
+     "s": "N",
+     "t": "But getting an appointment with a mental health professional can take months. And assessments can cost thousands of dollars. Many people turn to family doctors. People also take online diagnostic tests, some of which are linked to health companies that prescribe medications."
+    },
+    {
+     "s": "N",
+     "t": "\"There is a wide variability in this country in how people diagnose, how strict they are, and who they diagnose,\" said Margaret Sibley. She is psychologist at University of Washington."
+    },
+    {
+     "s": "N",
+     "t": "The American Professional Society of ADHD and Related Disorders is preparing a set of diagnosis and treatment guidelines for American health professionals who treat adults. Sibley is leading the work on the guidelines, which the organization expects to release later this year."
+    },
+    {
+     "s": "N",
+     "t": "The Associated Press Health and Science Department receives support from the Howard Hughes Medical Institute's Science and Educational Media Group and the Robert Wood Johnson Foundation. The AP is solely responsible for all content."
+    }
+   ],
+   "questionSets": [
+    {
+     "id": "RL09-3a",
+     "type": "mcq_multi",
+     "instructions": "Choose TWO letters, A–E.",
+     "questions": [
+      {
+       "n": 21,
+       "prompt": "Which TWO treatments for ADHD are mentioned?",
+       "options": [
+        {
+         "key": "A",
+         "text": "drugs"
+        },
+        {
+         "key": "B",
+         "text": "a special diet"
+        },
+        {
+         "key": "C",
+         "text": "behavioural therapy"
+        },
+        {
+         "key": "D",
+         "text": "surgery"
+        },
+        {
+         "key": "E",
+         "text": "regular exercise"
+        }
+       ],
+       "answer": [
+        "A",
+        "C"
+       ],
+       "evidence": "Doctors often treat the disorder with drugs, behavioral therapy, or both."
+      }
+     ]
+    },
+    {
+     "id": "RL09-3b",
+     "type": "mcq_multi",
+     "instructions": "Choose TWO letters, A–E.",
+     "questions": [
+      {
+       "n": 23,
+       "prompt": "Which TWO reasons are given for the rise in diagnoses?",
+       "options": [
+        {
+         "key": "A",
+         "text": "a change to diagnostic measures in 2013"
+        },
+        {
+         "key": "B",
+         "text": "the introduction of a blood test"
+        },
+        {
+         "key": "C",
+         "text": "people working and studying at home in 2020"
+        },
+        {
+         "key": "D",
+         "text": "an increase in the number of doctors"
+        },
+        {
+         "key": "E",
+         "text": "a fall in the cost of assessments"
+        }
+       ],
+       "answer": [
+        "A",
+        "C"
+       ],
+       "evidence": "This is partly because of a change in general diagnostic measures in 2013."
+      }
+     ]
+    },
+    {
+     "id": "RL09-3c",
+     "type": "matching",
+     "instructions": "Which person made each statement? Write the correct letter, A–E, next to Questions 25–30. You may use any letter more than once.",
+     "options": [
+      {
+       "key": "A",
+       "text": "Allison Burk"
+      },
+      {
+       "key": "B",
+       "text": "Justin Barterian"
+      },
+      {
+       "key": "C",
+       "text": "Judy Sandler"
+      },
+      {
+       "key": "D",
+       "text": "Angelika Claussen"
+      },
+      {
+       "key": "E",
+       "text": "Margaret Sibley"
+      }
+     ],
+     "questions": [
+      {
+       "n": 25,
+       "prompt": "discovered her own condition while her child was being tested",
+       "answer": [
+        "A"
+       ],
+       "evidence": "During her daughter's testing, Burk thought, \"Wait a minute. This sounds familiar.\""
+      },
+      {
+       "n": 26,
+       "prompt": "says that requests for assessments at a clinic have doubled",
+       "answer": [
+        "B"
+       ],
+       "evidence": "requests for assessments have doubled in the last two years"
+      },
+      {
+       "n": 27,
+       "prompt": "compares the condition to an engine that is always running",
+       "answer": [
+        "C"
+       ],
+       "evidence": "It's like there's an engine in you and you feel like it's always running"
+      },
+      {
+       "n": 28,
+       "prompt": "says there had been no national adult data for a long time",
+       "answer": [
+        "D"
+       ],
+       "evidence": "We haven't had (federal) adult ADHD data in a long time"
+      },
+      {
+       "n": 29,
+       "prompt": "says it is hard to concentrate at home with children",
+       "answer": [
+        "D"
+       ],
+       "evidence": "It's very difficult to focus when you are home and you have kids"
+      },
+      {
+       "n": 30,
+       "prompt": "is leading work on new guidelines for treating adults",
+       "answer": [
+        "E"
+       ],
+       "evidence": "Sibley is leading the work on the guidelines"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Total Lunar Eclipse to Turn Moon Red",
+   "context": "A science report explaining a total lunar eclipse.",
+   "audio": {
+    "file": "RL09-4.mp3",
+    "remote": "https://voa-audio.voanews.eu/vle/2025/03/10/ab869609-867b-4773-048b-08dd5c8b1668.mp3",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/total-lunar-eclipse-to-turn-moon-red/8005741.html",
+    "license": "Public domain (Voice of America)",
+    "speed": 1.15
+   },
+   "speakers": [
+    {
+     "id": "N",
+     "name": "Caty Weaver",
+     "gender": "f",
+     "accent": "US"
+    }
+   ],
+   "script": [
+    {
+     "pause": 30
+    },
+    {
+     "s": "N",
+     "t": "A total lunar eclipse is about to make the moon appear a reddish color across the Western Hemisphere."
+    },
+    {
+     "s": "N",
+     "t": "The event will happen Thursday night into Friday morning. The best places to see the eclipse will be in North America and South America. Parts of Africa and Europe may also get brief views."
+    },
+    {
+     "s": "N",
+     "t": "A lunar eclipse happens when the sun, Earth, and moon line up just right, with Earth positioned between the sun and moon. This causes the Earth to create a shadow on the moon. In a total lunar eclipse, the Earth's shadow covers all of the moon."
+    },
+    {
+     "s": "N",
+     "t": "Another kind of eclipse is a solar eclipse. In a solar eclipse, the moon gets in a position where it blocks light from the sun, causing a partial or full shadow on Earth."
+    },
+    {
+     "s": "N",
+     "t": "A total lunar eclipse can also be called a blood moon. It makes the moon appear reddish-orange, similar to the element copper. The color comes from small amounts of sunlight passing through the Earth's atmosphere."
+    },
+    {
+     "s": "N",
+     "t": "The American space agency NASA says lunar and solar eclipses happen between four and seven times a year. The last total lunar eclipse was in 2022."
+    },
+    {
+     "s": "N",
+     "t": "This one will be visible for about one hour starting Friday morning at 2:26 a.m. Eastern Daylight Time (EDT). The time when the Earth's shadow covers all of the moon will be close to 3 a.m. EDT."
+    },
+    {
+     "s": "N",
+     "t": "\"As long as the sky is clear, you should be able to see it,\" Shannon Schmoll told the Associated Press. She is the director of Abrams Planetarium at Michigan State University. No special equipment will be needed to see the reddish moon."
+    },
+    {
+     "s": "N",
+     "t": "The total lunar eclipse may be harder to see in Europe and Africa because the moon will be close to setting."
+    },
+    {
+     "s": "N",
+     "t": "Michael Faison is an astronomy expert from Yale University. He told the AP, \"This is really an eclipse for North and South America.\""
+    },
+    {
+     "s": "N",
+     "t": "Zoe Ortiz is a historian with the University of North Texas. She noted that different civilizations have observed lunar eclipses for thousands of years. This helped ancient people learn things about the behaviors of the sun, moon, and stars."
+    },
+    {
+     "s": "N",
+     "t": "\"They were looking at the night sky and they had a much brighter vision than we do today,\" Ortiz said."
+    },
+    {
+     "s": "N",
+     "t": "The ancient Greek thinker and writer Aristotle observed that Earths' shadow on the moon during a lunar eclipse was always curved. This fact supported proof that the Earth is round."
+    },
+    {
+     "s": "N",
+     "t": "The next total lunar eclipse will appear in the sky September 7, across parts of Asia, Africa, Australia and Europe. Parts of the Americas will get the next chance to see one in March 2026."
+    }
+   ],
+   "questionSets": [
+    {
+     "id": "RL09-4a",
+     "type": "note_completion",
+     "instructions": "Complete the notes below.",
+     "wordLimit": "ONE WORD AND/OR A NUMBER",
+     "summary": {
+      "title": "Total lunar eclipse",
+      "text": "# How it happens\n- The Earth is positioned between the sun and the {31}\n- The Earth creates a {32} on the moon\n# Appearance\n- Also known as a {33} moon\n- Colour similar to the element {34}\n- Colour caused by sunlight passing through the Earth's {35}\n# Facts\n- Eclipses happen between four and {36} times a year\n- This eclipse visible for about one {37}\n- No special {38} needed to see it\n# History\n- Aristotle saw that the Earth's shadow was always {39}\n- This supported the idea that the Earth is {40}"
+     },
+     "questions": [
+      {
+       "n": 31,
+       "prompt": "",
+       "answer": [
+        "moon"
+       ],
+       "evidence": "with Earth positioned between the sun and moon"
+      },
+      {
+       "n": 32,
+       "prompt": "",
+       "answer": [
+        "shadow"
+       ],
+       "evidence": "This causes the Earth to create a shadow on the moon."
+      },
+      {
+       "n": 33,
+       "prompt": "",
+       "answer": [
+        "blood"
+       ],
+       "evidence": "A total lunar eclipse can also be called a blood moon."
+      },
+      {
+       "n": 34,
+       "prompt": "",
+       "answer": [
+        "copper"
+       ],
+       "evidence": "similar to the element copper"
+      },
+      {
+       "n": 35,
+       "prompt": "",
+       "answer": [
+        "atmosphere"
+       ],
+       "evidence": "small amounts of sunlight passing through the Earth's atmosphere"
+      },
+      {
+       "n": 36,
+       "prompt": "",
+       "answer": [
+        "seven",
+        "7"
+       ],
+       "evidence": "lunar and solar eclipses happen between four and seven times a year"
+      },
+      {
+       "n": 37,
+       "prompt": "",
+       "answer": [
+        "hour"
+       ],
+       "evidence": "This one will be visible for about one hour"
+      },
+      {
+       "n": 38,
+       "prompt": "",
+       "answer": [
+        "equipment"
+       ],
+       "evidence": "No special equipment will be needed to see the reddish moon."
+      },
+      {
+       "n": 39,
+       "prompt": "",
+       "answer": [
+        "curved"
+       ],
+       "evidence": "Earths' shadow on the moon during a lunar eclipse was always curved"
+      },
+      {
+       "n": 40,
+       "prompt": "",
+       "answer": [
+        "round"
+       ],
+       "evidence": "This fact supported proof that the Earth is round."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -9,10 +9,11 @@ import { parseNumberedList, isCorrect } from "@/lib/answers";
 import { rawToBand, formatBand } from "@/lib/scoring";
 import { postJson, ErrorBox, Band } from "@/components/ui";
 import LocalAudio from "@/app/official/LocalAudio";
+import { camId, CAM_NEWEST } from "@/lib/cambridge-plan";
 
 type Section = "listening" | "reading";
 const DEFAULT_TEMPLATE = "https://www.cambridge.org/ELT_IELTS{book}_t{test}_audio{part}";
-const BOOKS = Array.from({ length: 20 }, (_, i) => 20 - i);
+const BOOKS = Array.from({ length: CAM_NEWEST }, (_, i) => CAM_NEWEST - i);
 const GROUPS: Record<Section, { label: string; from: number; to: number }[]> = {
   listening: [1, 2, 3, 4].map((p) => ({ label: `Part ${p}`, from: p * 10 - 9, to: p * 10 })),
   reading: [
@@ -42,10 +43,10 @@ function useLocal<T>(k: string, init: () => T): [T, (v: T) => void] {
   return [v, (nv: T) => { setV(nv); if (loaded.current === k) localStorage.setItem(k, JSON.stringify(nv)); }];
 }
 
-export default function BookTest({ initialSection, readingLabels }: { initialSection: Section; readingLabels: Record<string, string> }) {
+export default function BookTest({ initialSection, initialBook, initialTest, readingLabels }: { initialSection: Section; initialBook?: number; initialTest?: number; readingLabels: Record<string, string> }) {
   const [section, setSection] = useState<Section>(initialSection);
-  const [book, setBook] = useState(17);
-  const [test, setTest] = useState(1);
+  const [book, setBook] = useState(initialBook ?? CAM_NEWEST);
+  const [test, setTest] = useState(initialTest ?? 1);
   const [template, setTemplate] = useLocal("book:template", () => DEFAULT_TEMPLATE);
   const [data, setData] = useLocal<Saved>(`book:${section}:${book}:${test}`, empty);
   const [stage, setStage] = useState<"answer" | "check">("answer");
@@ -95,7 +96,7 @@ export default function BookTest({ initialSection, readingLabels }: { initialSec
     try {
       const rows = NUMS.map((n) => ({ n, my: data.my[n] ?? "", key: data.key[n] ?? "", type: data.type[n] ?? "unknown", reason: data.reason[n] ?? "" }));
       const r = await postJson<{ id: number; raw: number; band: number }>("/api/official", {
-        section, source: `Cambridge IELTS ${book} Academic`, test: `Test ${test}`, mode: "answers", rows, kind: "official",
+        section, source: `Cambridge IELTS ${book} Academic`, test: `Test ${test}`, mode: "answers", rows, kind: "official", contentId: camId(book, test, section),
         durationSec: data.startedAt ? Math.min(elapsed, 3 * 3600) : undefined,
       });
       setResult(r);

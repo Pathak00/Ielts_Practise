@@ -1,0 +1,613 @@
+{
+ "id": "RL10",
+ "title": "Real Recordings Test 10",
+ "sections": [
+  {
+   "voa": "American Places",
+   "speaker": "Mario Ritter, Jr.",
+   "gender": "m",
+   "context": "Information about visiting the Gettysburg National Military Park.",
+   "questionSets": [
+    {
+     "id": "RL10-1a",
+     "type": "note_completion",
+     "instructions": "Complete the notes below.",
+     "wordLimit": "ONE WORD AND/OR A NUMBER",
+     "summary": {
+      "title": "Visiting Gettysburg National Military Park",
+      "text": "# Location\n- Small town in the state of {1}\n- Surrounded by good {2}\n# The battle\n- Union army commanded by General {3}\n- Began on July {4}, 1863\n- About {5} soldiers fought for three days\n# The museum\n- Has more than 1 million {6}\n- The cyclorama painting completely {7} the people looking at it\n- Shows the final attack, now called Pickett's {8}\n- Furthest point reached: the 'High Water {9}'\n# Lincoln's visit\n- The Gettysburg Address lasted just two {10}"
+     },
+     "questions": [
+      {
+       "n": 1,
+       "prompt": "",
+       "answer": [
+        "Pennsylvania"
+       ],
+       "evidence": "in the eastern state of Pennsylvania"
+      },
+      {
+       "n": 2,
+       "prompt": "",
+       "answer": [
+        "farmland"
+       ],
+       "evidence": "The town is in the middle of good farmland."
+      },
+      {
+       "n": 3,
+       "prompt": "",
+       "answer": [
+        "Meade",
+        "George Meade"
+       ],
+       "evidence": "commanded by General George Meade"
+      },
+      {
+       "n": 4,
+       "prompt": "",
+       "answer": [
+        "1",
+        "1st",
+        "first"
+       ],
+       "evidence": "The battle of Gettysburg began on July 1, 1863."
+      },
+      {
+       "n": 5,
+       "prompt": "",
+       "answer": [
+        "170,000",
+        "170000"
+       ],
+       "evidence": "About 170,000 soldiers fought for three days."
+      },
+      {
+       "n": 6,
+       "prompt": "",
+       "answer": [
+        "artifacts",
+        "artefacts"
+       ],
+       "evidence": "The museum has more than 1 million artifacts"
+      },
+      {
+       "n": 7,
+       "prompt": "",
+       "answer": [
+        "surrounds"
+       ],
+       "evidence": "This kind of artwork completely surrounds the people looking at it."
+      },
+      {
+       "n": 8,
+       "prompt": "",
+       "answer": [
+        "Charge"
+       ],
+       "evidence": "it has come to be called Pickett's Charge"
+      },
+      {
+       "n": 9,
+       "prompt": "",
+       "answer": [
+        "Mark"
+       ],
+       "evidence": "Today, the point is called the \"High Water Mark.\""
+      },
+      {
+       "n": 10,
+       "prompt": "",
+       "answer": [
+        "minutes"
+       ],
+       "evidence": "Lincoln spoke for just two minutes."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "voa": "New Fruits and Vegetables",
+   "speaker": "Caty Weaver",
+   "gender": "f",
+   "context": "A gardening report about new edible plants that have won awards.",
+   "questionSets": [
+    {
+     "id": "RL10-2a",
+     "type": "mcq_single",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "questions": [
+      {
+       "n": 11,
+       "prompt": "How many judges does All-America Selections use?",
+       "options": [
+        {
+         "key": "A",
+         "text": "about 20"
+        },
+        {
+         "key": "B",
+         "text": "about 50"
+        },
+        {
+         "key": "C",
+         "text": "more than 80"
+        }
+       ],
+       "answer": [
+        "C"
+       ],
+       "evidence": "enlists more than 80 horticultural professionals"
+      },
+      {
+       "n": 12,
+       "prompt": "The judges grow the new plants next to",
+       "options": [
+        {
+         "key": "A",
+         "text": "wild plants."
+        },
+        {
+         "key": "B",
+         "text": "varieties that are already available."
+        },
+        {
+         "key": "C",
+         "text": "plants from other countries."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "grow the new plants side-by-side with currently available varieties"
+      },
+      {
+       "n": 13,
+       "prompt": "How many of the 2025 winners can be eaten?",
+       "options": [
+        {
+         "key": "A",
+         "text": "five"
+        },
+        {
+         "key": "B",
+         "text": "seven"
+        },
+        {
+         "key": "C",
+         "text": "twenty"
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "Seven of them are edible plants"
+      },
+      {
+       "n": 14,
+       "prompt": "The Basil Piedmont was praised especially for",
+       "options": [
+        {
+         "key": "A",
+         "text": "its resistance to disease."
+        },
+        {
+         "key": "B",
+         "text": "the size of its leaves."
+        },
+        {
+         "key": "C",
+         "text": "its low price."
+        }
+       ],
+       "answer": [
+        "A"
+       ],
+       "evidence": "was noted for its strong resistance to disease"
+      }
+     ]
+    },
+    {
+     "id": "RL10-2b",
+     "type": "matching",
+     "instructions": "What did the judges say about each plant? Choose SIX answers from the box and write the correct letter, A–H, next to Questions 15–20.",
+     "options": [
+      {
+       "key": "A",
+       "text": "changes colour as it grows"
+      },
+      {
+       "key": "B",
+       "text": "has purple flowers and can be eaten raw"
+      },
+      {
+       "key": "C",
+       "text": "grows well in both spring and autumn"
+      },
+      {
+       "key": "D",
+       "text": "resists a disease that affects its leaves"
+      },
+      {
+       "key": "E",
+       "text": "has a small space for seeds"
+      },
+      {
+       "key": "F",
+       "text": "has fruit that cracks less"
+      },
+      {
+       "key": "G",
+       "text": "needs very little water"
+      },
+      {
+       "key": "H",
+       "text": "is grown mainly in Canada"
+      }
+     ],
+     "questions": [
+      {
+       "n": 15,
+       "prompt": "Tomato Tonatico",
+       "answer": [
+        "F"
+       ],
+       "evidence": "reduced fruit cracking and splitting of this cherry tomato"
+      },
+      {
+       "n": 16,
+       "prompt": "Cauliflower Murasaki",
+       "answer": [
+        "B"
+       ],
+       "evidence": "would make a beautiful purple food to serve raw"
+      },
+      {
+       "n": 17,
+       "prompt": "Kohlrabi Konstance",
+       "answer": [
+        "C"
+       ],
+       "evidence": "Judges said it grew well in both spring and fall."
+      },
+      {
+       "n": 18,
+       "prompt": "Pepper Pick-N-Pop",
+       "answer": [
+        "D"
+       ],
+       "evidence": "resistance to bacterial leaf spot disease"
+      },
+      {
+       "n": 19,
+       "prompt": "Squash Green Lightning",
+       "answer": [
+        "E"
+       ],
+       "evidence": "was praised for its small seed cavity"
+      },
+      {
+       "n": 20,
+       "prompt": "Squash Thriller",
+       "answer": [
+        "A"
+       ],
+       "evidence": "change color as they mature"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "voa": "Tips for Better Writing",
+   "speaker": "Jeri Watson",
+   "gender": "f",
+   "context": "A university writing teacher gives advice on academic writing.",
+   "questionSets": [
+    {
+     "id": "RL10-3a",
+     "type": "mcq_single",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "questions": [
+      {
+       "n": 21,
+       "prompt": "Ahern-Dodson begins by asking writers about",
+       "options": [
+        {
+         "key": "A",
+         "text": "their earlier writing experiences."
+        },
+        {
+         "key": "B",
+         "text": "the length of their paper."
+        },
+        {
+         "key": "C",
+         "text": "their favourite authors."
+        }
+       ],
+       "answer": [
+        "A"
+       ],
+       "evidence": "She asks about their earlier writing experiences."
+      },
+      {
+       "n": 22,
+       "prompt": "According to Ahern-Dodson, writing is",
+       "options": [
+        {
+         "key": "A",
+         "text": "easy for most students."
+        },
+        {
+         "key": "B",
+         "text": "difficult for everyone."
+        },
+        {
+         "key": "C",
+         "text": "easier in a second language."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "She says everyone struggles with writing."
+      },
+      {
+       "n": 23,
+       "prompt": "Most negative writing experiences happen because",
+       "options": [
+        {
+         "key": "A",
+         "text": "writers must follow a fixed formula, including an exact length."
+        },
+        {
+         "key": "B",
+         "text": "writers choose topics they do not like."
+        },
+        {
+         "key": "C",
+         "text": "writers do not read enough."
+        }
+       ],
+       "answer": [
+        "A"
+       ],
+       "evidence": "a very specific formula is required for a paper including an exact length"
+      },
+      {
+       "n": 24,
+       "prompt": "Focusing on the final product makes it hard to",
+       "options": [
+        {
+         "key": "A",
+         "text": "finish a paper."
+        },
+        {
+         "key": "B",
+         "text": "get started."
+        },
+        {
+         "key": "C",
+         "text": "choose a topic."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "focusing on the end makes it really hard to get started"
+      }
+     ]
+    },
+    {
+     "id": "RL10-3b",
+     "type": "mcq_multi",
+     "instructions": "Choose TWO letters, A–E.",
+     "questions": [
+      {
+       "n": 25,
+       "prompt": "Which TWO high-pressure writing tasks does she mention?",
+       "options": [
+        {
+         "key": "A",
+         "text": "a timed essay exam"
+        },
+        {
+         "key": "B",
+         "text": "a college application essay"
+        },
+        {
+         "key": "C",
+         "text": "a job application letter"
+        },
+        {
+         "key": "D",
+         "text": "a newspaper article"
+        },
+        {
+         "key": "E",
+         "text": "an email to a professor"
+        }
+       ],
+       "answer": [
+        "A",
+        "B"
+       ],
+       "evidence": "like a timed essay exam, or a college application essay"
+      }
+     ]
+    },
+    {
+     "id": "RL10-3c",
+     "type": "mcq_multi",
+     "instructions": "Choose TWO letters, A–E.",
+     "questions": [
+      {
+       "n": 27,
+       "prompt": "Which TWO questions does she advise writers to ask themselves?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Why is this subject important?"
+        },
+        {
+         "key": "B",
+         "text": "How long should the paper be?"
+        },
+        {
+         "key": "C",
+         "text": "Who will be reading it?"
+        },
+        {
+         "key": "D",
+         "text": "What grade will I get?"
+        },
+        {
+         "key": "E",
+         "text": "Which sources are the most recent?"
+        }
+       ],
+       "answer": [
+        "A",
+        "C"
+       ],
+       "evidence": "Why is this subject important? For whom is it meaningful? Who will be reading it?"
+      }
+     ]
+    },
+    {
+     "id": "RL10-3d",
+     "type": "note_completion",
+     "instructions": "Complete the notes below.",
+     "wordLimit": "ONE WORD ONLY",
+     "summary": {
+      "title": "When writing goes well",
+      "text": "- Writing comes easily when writers feel they have something important to {29}.\n- Think about who your {30} is and what you really want to say to them."
+     },
+     "questions": [
+      {
+       "n": 29,
+       "prompt": "",
+       "answer": [
+        "say"
+       ],
+       "evidence": "the writers feel they have something important to say"
+      },
+      {
+       "n": 30,
+       "prompt": "",
+       "answer": [
+        "audience"
+       ],
+       "evidence": "Think about who your audience is"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "voa": "Private Lander",
+   "speaker": "Bryan Lynn",
+   "gender": "m",
+   "context": "A science report about a private spacecraft landing on the moon.",
+   "questionSets": [
+    {
+     "id": "RL10-4a",
+     "type": "note_completion",
+     "instructions": "Complete the notes below.",
+     "wordLimit": "ONE WORD AND/OR A NUMBER",
+     "summary": {
+      "title": "The Blue Ghost moon landing",
+      "text": "# The landing\n- Lander called Blue {31}, built by Firefly Aerospace\n- Landed on the near side, the side facing {32}\n- First private company to land without {33} or a major problem\n- Only {34} countries have landed successfully on the moon\n# The spacecraft\n- Two metres tall and {35} metres wide\n- Carried {36} experiments for NASA\n- Experiments work for one lunar day, about {37} Earth days\n# NASA's programme\n- NASA paid ${38} million for the spacecraft\n- Aim: use private companies to reduce {39}\n- Private spacecraft now operate {40}"
+     },
+     "questions": [
+      {
+       "n": 31,
+       "prompt": "",
+       "answer": [
+        "Ghost"
+       ],
+       "evidence": "The lander, called Blue Ghost"
+      },
+      {
+       "n": 32,
+       "prompt": "",
+       "answer": [
+        "Earth"
+       ],
+       "evidence": "The near side of the moon is the side facing Earth."
+      },
+      {
+       "n": 33,
+       "prompt": "",
+       "answer": [
+        "crashing"
+       ],
+       "evidence": "without crashing or having a major problem"
+      },
+      {
+       "n": 34,
+       "prompt": "",
+       "answer": [
+        "five",
+        "5"
+       ],
+       "evidence": "Only five countries can claim successful moon landings"
+      },
+      {
+       "n": 35,
+       "prompt": "",
+       "answer": [
+        "3.5"
+       ],
+       "evidence": "two meters tall and 3.5 meters wide"
+      },
+      {
+       "n": 36,
+       "prompt": "",
+       "answer": [
+        "10",
+        "ten"
+       ],
+       "evidence": "carrying 10 experiments for the American space agency NASA"
+      },
+      {
+       "n": 37,
+       "prompt": "",
+       "answer": [
+        "14",
+        "fourteen"
+       ],
+       "evidence": "which is about 14 Earth days"
+      },
+      {
+       "n": 38,
+       "prompt": "",
+       "answer": [
+        "101"
+       ],
+       "evidence": "NASA paid $101 million for the spacecraft"
+      },
+      {
+       "n": 39,
+       "prompt": "",
+       "answer": [
+        "costs"
+       ],
+       "evidence": "to reduce costs"
+      },
+      {
+       "n": 40,
+       "prompt": "",
+       "answer": [
+        "robotically"
+       ],
+       "evidence": "the spacecraft operate robotically"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

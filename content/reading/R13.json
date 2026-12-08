@@ -36,7 +36,7 @@
   {
    "id": "R13-S1",
    "type": "matching_features",
-   "instructions": "Look at the following statements (Questions 1–5) and the list of researchers below. Match each statement with the correct researcher, A, B, C or D. You may use any letter more than once.",
+   "instructions": "Look at the following statements and the list of researchers below. Match each statement with the correct researcher, A, B, C or D. You may use any letter more than once.",
    "options": [
     {
      "key": "A",
@@ -247,6 +247,33 @@
       {
        "key": "D",
        "text": "They are more effective than real medicine."
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "prompt": "According to paragraph F, the nocebo effect",
+     "answer": [
+      "B"
+     ],
+     "evidence": "the way doctors describe possible side effects can therefore influence how often they occur",
+     "explanation": "Colloca argues that how side effects are described affects how often patients experience them.",
+     "options": [
+      {
+       "key": "A",
+       "text": "occurs only in trials of cholesterol-lowering drugs."
+      },
+      {
+       "key": "B",
+       "text": "may be influenced by how doctors explain side effects."
+      },
+      {
+       "key": "C",
+       "text": "is less common than the placebo effect."
+      },
+      {
+       "key": "D",
+       "text": "has been eliminated by careful communication."
       }
      ]
     }

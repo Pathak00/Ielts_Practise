@@ -113,14 +113,6 @@
       "E"
      ],
      "evidence": "other researchers have argued that this figure is far too high"
-    },
-    {
-     "n": 9,
-     "prompt": "a legal requirement for a household appliance",
-     "answer": [
-      "G"
-     ],
-     "evidence": "requiring new washing machines to be fitted with filters that capture fibres"
     }
    ]
   },
@@ -130,7 +122,7 @@
    "instructions": "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
    "questions": [
     {
-     "n": 10,
+     "n": 9,
      "prompt": "Microplastics are defined as pieces of plastic smaller than five millimetres.",
      "answer": [
       "TRUE"
@@ -138,7 +130,7 @@
      "evidence": "Particles less than five millimetres in length are known as microplastics"
     },
     {
-     "n": 11,
+     "n": 10,
      "prompt": "Primary microplastics make up most of the microplastics in the environment.",
      "answer": [
       "FALSE"
@@ -146,7 +138,7 @@
      "evidence": "Secondary microplastics, which account for the majority"
     },
     {
-     "n": 12,
+     "n": 11,
      "prompt": "Arctic sea ice contains less plastic than ocean water near cities.",
      "answer": [
       "NOT GIVEN"
@@ -154,7 +146,7 @@
      "evidence": "Arctic sea ice has been found to contain some of the highest concentrations of microplastics ever recorded"
     },
     {
-     "n": 13,
+     "n": 12,
      "prompt": "The World Health Organization concluded that microplastics in water are harmful to humans.",
      "answer": [
       "FALSE"
@@ -162,7 +154,7 @@
      "evidence": "concluded that there was not yet enough evidence to determine whether microplastics in drinking water pose a risk to human health"
     },
     {
-     "n": 14,
+     "n": 13,
      "prompt": "Plastic that is already in the environment will continue to break down into smaller pieces.",
      "answer": [
       "TRUE"

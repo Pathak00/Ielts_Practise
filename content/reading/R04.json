@@ -40,7 +40,7 @@
       "questions": [
         {
           "n": 1,
-          "prompt": "Questions 1–2. Which TWO benefits do zooxanthellae receive from their coral hosts?",
+          "prompt": "Which TWO benefits do zooxanthellae receive from their coral hosts?",
           "options": [
             {
               "key": "A",
@@ -71,7 +71,7 @@
         },
         {
           "n": 3,
-          "prompt": "Questions 3–4. Which TWO of the following are mentioned as effects of overfishing or pollution?",
+          "prompt": "Which TWO of the following are mentioned as effects of overfishing or pollution?",
           "options": [
             {
               "key": "A",

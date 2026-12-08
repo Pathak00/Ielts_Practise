@@ -5,7 +5,9 @@ import type { WritingDetails } from "@/lib/writing";
 export async function POST(req: Request) {
   const body = (await req.json()) as {
     mode: "hand" | "typed";
-    tasks: { task: 1 | 2; contentId: string; answer?: string }[];
+    tasks: { task: 1 | 2; contentId: string; answer?: string; promptText?: string; visualDescription?: string }[];
+    /** Title for a Cambridge book attempt, e.g. "Cambridge IELTS 19, Test 2: Writing". */
+    title?: string;
     durationSec: number;
     kind?: "drill" | "mock";
     mockId?: number;
@@ -14,7 +16,7 @@ export async function POST(req: Request) {
   const id = saveAttempt({
     section: "writing",
     kind: body.kind ?? "drill",
-    title: body.tasks.map((t) => t.contentId).join(" + "),
+    title: body.title?.slice(0, 120) || body.tasks.map((t) => t.contentId).join(" + "),
     contentId: body.tasks.length === 1 ? body.tasks[0].contentId : undefined,
     source: body.mode === "hand" ? "handwritten" : "typed",
     details: details as unknown as Record<string, unknown>,

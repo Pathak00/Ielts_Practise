@@ -1,0 +1,164 @@
+{
+ "id": "R29",
+ "title": "A Clear Advantage: The Story of Glass",
+ "topic": "history of materials",
+ "paragraphs": [
+  {
+   "label": "A",
+   "text": "Glass is so common today that it is easy to forget how remarkable it is. It is made from some of the most ordinary materials on Earth, chiefly sand, together with soda ash and limestone, yet when these are heated to around 1,500 degrees Celsius they melt and fuse into a substance that is hard, waterproof and, most unusually, transparent. For most of its history, however, glass was neither cheap nor clear. Its transformation from a rare luxury into an everyday material took thousands of years and depended on a series of technical breakthroughs."
+  },
+  {
+   "label": "B",
+   "text": "The earliest known glass objects are beads made in Mesopotamia, in what is now Iraq, more than four thousand years ago. Archaeologists believe that glassmaking may have developed as a by-product of other high-temperature crafts, such as metalworking or the production of glazed pottery. These early beads were small and usually coloured, and they were valued in much the same way as precious stones. Later, craftsmen in Egypt and Mesopotamia learned to make small vessels by winding threads of molten glass around a core of clay and sand, which was scraped out once the glass had cooled. The process was slow, and the finished containers, used mainly for perfume and oils, were affordable only for the wealthy."
+  },
+  {
+   "label": "C",
+   "text": "The single most important advance came in the first century BC, somewhere on the eastern coast of the Mediterranean, when craftsmen discovered that molten glass could be inflated by blowing air into it through a hollow metal tube. Glassblowing made it possible to produce vessels of many shapes and sizes quickly and in large numbers. Under the Roman Empire, the technique spread rapidly, and glass bottles, cups and bowls became common in ordinary households for the first time. The Romans also made the first glass windows, although these were thick and cloudy, and admitted light rather than offering a clear view."
+  },
+  {
+   "label": "D",
+   "text": "After the decline of the Roman Empire, the centre of European glassmaking gradually moved to Venice. In 1291 the city's authorities ordered glassmakers to move their furnaces to the nearby island of Murano. The official reason was the danger of fire in a crowded city built largely of wood, but the move also made it easier to protect the industry's secrets. Glassmakers enjoyed high social status, but they were forbidden to leave the Venetian Republic, and those who did so risked severe punishment. In the fifteenth century, a Murano glassmaker named Angelo Barovier developed a nearly colourless glass known as cristallo, which was much admired across Europe."
+  },
+  {
+   "label": "E",
+   "text": "Other centres eventually challenged Venice's dominance. In England in the 1670s, George Ravenscroft developed a new type of glass by adding lead oxide to the mixture. The result, known as lead crystal, was heavier and more brilliant than Venetian glass and was easier to cut and engrave, making it ideal for decorative tableware. At around the same time, improvements in the quality of glass made it possible to manufacture better lenses, which contributed to the development of microscopes and telescopes and therefore to some of the great scientific discoveries of the period."
+  },
+  {
+   "label": "F",
+   "text": "Window glass, meanwhile, remained difficult to produce. For centuries, the most common method involved blowing a large bubble of glass and spinning it until it formed a flat disc, from which small panes were cut. These panes were often uneven, and the centre of the disc, where the glassblower's tube had been attached, left a thick lump that was usually sold cheaply. Larger sheets could be made by casting molten glass on a table and then grinding and polishing it until it was flat, but this was expensive and labour-intensive, and good-quality windows remained a sign of wealth."
+  },
+  {
+   "label": "G",
+   "text": "The modern era of flat glass began in the 1950s, when the British engineer Alastair Pilkington and his colleague Kenneth Bickerstaff developed the float glass process. In this method, molten glass is poured onto a bath of liquid tin. Because the glass floats on the tin, it spreads out into a perfectly flat sheet of even thickness, with surfaces so smooth that no grinding or polishing is needed. The process took several years to perfect and was extremely costly to develop, but once it was introduced in 1959 it rapidly replaced older methods. Today almost all the world's flat glass, from windows to car windscreens and smartphone screens, is made in this way."
+  },
+  {
+   "label": "H",
+   "text": "Glass continues to evolve. Engineers have developed glass that is strong enough to be used in floors and staircases, glass that darkens automatically in bright sunlight, and extremely thin, flexible glass for electronic devices. Optical fibres, thin strands of very pure glass that carry information as pulses of light, form the backbone of the internet. A material first used to make decorative beads now makes possible almost every form of modern communication."
+  }
+ ],
+ "questionSets": [
+  {
+   "id": "R29-S1",
+   "type": "tfng",
+   "instructions": "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+   "questions": [
+    {
+     "n": 1,
+     "prompt": "Glass is made mainly from sand.",
+     "answer": [
+      "TRUE"
+     ],
+     "evidence": "chiefly sand, together with soda ash and limestone"
+    },
+    {
+     "n": 2,
+     "prompt": "The first glass beads were made by people who specialised only in glass.",
+     "answer": [
+      "NOT GIVEN"
+     ],
+     "evidence": "glassmaking may have developed as a by-product of other high-temperature crafts"
+    },
+    {
+     "n": 3,
+     "prompt": "Early glass containers in Egypt were mainly used for storing food.",
+     "answer": [
+      "FALSE"
+     ],
+     "evidence": "used mainly for perfume and oils"
+    },
+    {
+     "n": 4,
+     "prompt": "Roman windows gave people a clear view of the outside.",
+     "answer": [
+      "FALSE"
+     ],
+     "evidence": "these were thick and cloudy, and admitted light rather than offering a clear view"
+    },
+    {
+     "n": 5,
+     "prompt": "Murano glassmakers were allowed to work in other countries if they paid a fee.",
+     "answer": [
+      "FALSE"
+     ],
+     "evidence": "they were forbidden to leave the Venetian Republic"
+    },
+    {
+     "n": 6,
+     "prompt": "Barovier's cristallo was more expensive than any other glass of the time.",
+     "answer": [
+      "NOT GIVEN"
+     ],
+     "evidence": "a nearly colourless glass known as cristallo, which was much admired across Europe"
+    }
+   ]
+  },
+  {
+   "id": "R29-S2",
+   "type": "summary_completion",
+   "wordLimit": "ONE WORD ONLY",
+   "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+   "summary": {
+    "title": "Later developments in glassmaking",
+    "text": "# Lead crystal (1670s)\n- developed by Ravenscroft by adding lead {7} to the mixture\n- easier to cut and {8} than Venetian glass\n- better glass also led to improved {9} for scientific instruments\n# Traditional window glass\n- panes cut from a spinning {10} of glass\n- larger sheets made by casting, then grinding and {11}\n# Float glass (introduced 1959)\n- molten glass poured onto liquid {12}\n- now also used for windscreens and smartphone {13}"
+   },
+   "questions": [
+    {
+     "n": 7,
+     "prompt": "Gap 7",
+     "answer": [
+      "oxide"
+     ],
+     "evidence": "by adding lead oxide to the mixture"
+    },
+    {
+     "n": 8,
+     "prompt": "Gap 8",
+     "answer": [
+      "engrave"
+     ],
+     "evidence": "was easier to cut and engrave"
+    },
+    {
+     "n": 9,
+     "prompt": "Gap 9",
+     "answer": [
+      "lenses"
+     ],
+     "evidence": "made it possible to manufacture better lenses"
+    },
+    {
+     "n": 10,
+     "prompt": "Gap 10",
+     "answer": [
+      "disc"
+     ],
+     "evidence": "spinning it until it formed a flat disc, from which small panes were cut"
+    },
+    {
+     "n": 11,
+     "prompt": "Gap 11",
+     "answer": [
+      "polishing"
+     ],
+     "evidence": "then grinding and polishing it until it was flat"
+    },
+    {
+     "n": 12,
+     "prompt": "Gap 12",
+     "answer": [
+      "tin"
+     ],
+     "evidence": "molten glass is poured onto a bath of liquid tin"
+    },
+    {
+     "n": 13,
+     "prompt": "Gap 13",
+     "answer": [
+      "screens"
+     ],
+     "evidence": "from windows to car windscreens and smartphone screens"
+    }
+   ]
+  }
+ ]
+}

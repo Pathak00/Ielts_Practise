@@ -137,7 +137,7 @@
   {
    "id": "R07-S2",
    "type": "matching_features",
-   "instructions": "Look at the following statements (Questions 8–12) and the list of people below. Match each statement with the correct person, A, B, C, D, E or F. You may use any letter more than once.",
+   "instructions": "Look at the following statements and the list of people below. Match each statement with the correct person, A, B, C, D, E or F. You may use any letter more than once.",
    "options": [
     {
      "key": "A",
@@ -196,14 +196,6 @@
       "A"
      ],
      "evidence": "but no pedals: riders pushed themselves along with their feet"
-    },
-    {
-     "n": 12,
-     "prompt": "used a chain to drive the back wheel",
-     "answer": [
-      "E"
-     ],
-     "evidence": "a chain that transferred power from the pedals to the rear wheel"
     }
    ]
   },
@@ -214,7 +206,7 @@
    "instructions": "Complete the sentences below. Choose NO MORE THAN THREE WORDS from the passage for each answer.",
    "questions": [
     {
-     "n": 13,
+     "n": 12,
      "prompt": "Drais's machine was prohibited from city ________ after accidents involving people walking.",
      "answer": [
       "pavements"
@@ -222,7 +214,7 @@
      "evidence": "it was banned from pavements in several cities after collisions with pedestrians"
     },
     {
-     "n": 14,
+     "n": 13,
      "prompt": "Velocipedes were given the name '________' because riding them was so uncomfortable.",
      "answer": [
       "boneshakers"
@@ -230,20 +222,12 @@
      "evidence": "they earned the nickname 'boneshakers'"
     },
     {
-     "n": 15,
+     "n": 14,
      "prompt": "Being thrown over the handlebars of a high-wheeler was known as '________'.",
      "answer": [
       "taking a header"
      ],
      "evidence": "an accident so common that it had its own name: 'taking a header'"
-    },
-    {
-     "n": 16,
-     "prompt": "Pneumatic tyres later turned out to be vital for the ________.",
-     "answer": [
-      "motor car"
-     ],
-     "evidence": "Dunlop's idea would later prove essential for the motor car"
     }
    ]
   }

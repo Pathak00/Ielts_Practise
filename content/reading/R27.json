@@ -1,0 +1,230 @@
+{
+ "id": "R27",
+ "title": "The Surprising Value of Boredom",
+ "topic": "psychology",
+ "paragraphs": [
+  {
+   "label": "A",
+   "text": "Boredom has a poor reputation. It is associated with wasted time, restless children and dull office meetings, and an entire industry of entertainment, from streaming services to mobile games, exists largely to make sure that we never experience it. Yet over the past two decades psychologists have begun to take boredom seriously as a subject of research. Their findings suggest that this most unwelcome of feelings may serve a useful purpose, and that our determination to avoid it at all costs may come at a price."
+  },
+  {
+   "label": "B",
+   "text": "Defining boredom turns out to be harder than it might seem. It is not the same as having nothing to do: people can feel bored in the middle of a busy day, and perfectly content while doing nothing at all. The Canadian psychologist John Eastwood and his colleagues have proposed that boredom is best understood as the experience of an 'unengaged mind', a state in which we want to be mentally occupied but are unable to connect our attention with anything in our surroundings. On this view, boredom arises from a mismatch between our need for stimulation and what the situation offers, whether the task in front of us is too easy, too difficult or simply without meaning."
+  },
+  {
+   "label": "C",
+   "text": "How strongly do people dislike being left alone with their thoughts? A striking answer came from a series of experiments led by the American psychologist Timothy Wilson, published in 2014. Participants were asked to sit alone in a plain room for between six and fifteen minutes with nothing to do but think. Most reported that they found the experience unpleasant. In one version of the study, participants were given the option of pressing a button to give themselves a mild electric shock, which all of them had earlier said they would pay money to avoid. Even so, a majority of the men and about a quarter of the women chose to shock themselves at least once rather than simply sit and think."
+  },
+  {
+   "label": "D",
+   "text": "If boredom is so unpleasant, why do we experience it at all? Researchers who study emotions point out that unpleasant feelings often serve as signals. Pain warns us of injury, and fear alerts us to danger. The psychologists Shane Bench and Heather Lench have argued that boredom plays a similar role: it tells us that our current activity is no longer rewarding and pushes us to look for new goals and experiences. In their experiments, people who had been made to feel bored were more likely to choose a new task over a familiar one, even when the new task was less enjoyable. Boredom, in other words, may be one of the forces that drives human beings to explore."
+  },
+  {
+   "label": "E",
+   "text": "There is also evidence that boredom can encourage creativity. In a study by the British psychologist Sandi Mann, one group of participants spent fifteen minutes copying numbers out of a telephone directory, a deliberately tedious task, while another group went straight on to the next stage of the experiment. Both groups were then asked to think of as many uses as possible for a pair of plastic cups. Those who had first done the boring task produced more ideas, and more original ones. Mann suggests that when the mind has nothing interesting to focus on, it begins to wander, and that this daydreaming allows unusual connections to be made."
+  },
+  {
+   "label": "F",
+   "text": "More recent work has refined this picture. The psychologist Erin Westgate has argued that boredom has two distinct sources. We may become bored because an activity fails to hold our attention, or because it seems to lack meaning, and these two kinds of boredom call for different responses. A meaningful task that is too easy can be made more engaging by adding a challenge, whereas a task that feels pointless will remain boring however absorbing it is, unless we can see why it matters. Westgate's research suggests that people who understand which kind of boredom they are experiencing are better able to deal with it."
+  },
+  {
+   "label": "G",
+   "text": "None of this means that boredom is always good for us. People who are frequently bored are more likely to suffer from anxiety and depression, and boredom has been linked to risky behaviour such as overeating, gambling and dangerous driving. Researchers distinguish between the occasional, short-lived boredom that everyone experiences and a chronic tendency to feel bored, which appears to be more harmful. Much depends on what people do in response. Turning to a challenging hobby is a very different reaction from reaching for something that offers instant but empty stimulation."
+  },
+  {
+   "label": "H",
+   "text": "This is where modern technology may be changing the picture. Smartphones make it possible to escape the slightest moment of boredom, whether waiting for a bus or standing in a queue. Some researchers worry that by filling every gap with quick distractions, we lose the opportunity for the mind to wander and for boredom to do its useful work. Others are more cautious, noting that the evidence on the long-term effects of constant connectivity is still limited. What does seem clear is that the brief discomfort of having nothing to do is not always a problem to be solved. Sometimes it may be a message worth listening to."
+  }
+ ],
+ "questionSets": [
+  {
+   "id": "R27-S1",
+   "type": "matching_information",
+   "instructions": "The passage has 8 paragraphs, A–H. Which paragraph contains the following information? Write the correct letter, A–H. You may use any letter more than once.",
+   "questions": [
+    {
+     "n": 1,
+     "prompt": "an explanation of why people may feel bored even when they are busy",
+     "answer": [
+      "B"
+     ],
+     "evidence": "people can feel bored in the middle of a busy day"
+    },
+    {
+     "n": 2,
+     "prompt": "a comparison between boredom and other unpleasant feelings",
+     "answer": [
+      "D"
+     ],
+     "evidence": "Pain warns us of injury, and fear alerts us to danger."
+    },
+    {
+     "n": 3,
+     "prompt": "a reference to harmful activities associated with boredom",
+     "answer": [
+      "G"
+     ],
+     "evidence": "boredom has been linked to risky behaviour such as overeating, gambling and dangerous driving"
+    },
+    {
+     "n": 4,
+     "prompt": "a mention of industries that profit from preventing boredom",
+     "answer": [
+      "A"
+     ],
+     "evidence": "an entire industry of entertainment, from streaming services to mobile games, exists largely to make sure that we never experience it"
+    }
+   ]
+  },
+  {
+   "id": "R27-S2",
+   "type": "matching_features",
+   "instructions": "Look at the following findings and the list of researchers below. Match each finding with the correct researcher, A, B, C, D or E. You may use any letter more than once.",
+   "options": [
+    {
+     "key": "A",
+     "text": "John Eastwood"
+    },
+    {
+     "key": "B",
+     "text": "Timothy Wilson"
+    },
+    {
+     "key": "C",
+     "text": "Shane Bench and Heather Lench"
+    },
+    {
+     "key": "D",
+     "text": "Sandi Mann"
+    },
+    {
+     "key": "E",
+     "text": "Erin Westgate"
+    }
+   ],
+   "questions": [
+    {
+     "n": 5,
+     "prompt": "Many people prefer physical discomfort to being alone with their thoughts.",
+     "answer": [
+      "B"
+     ],
+     "evidence": "a majority of the men and about a quarter of the women chose to shock themselves at least once rather than simply sit and think"
+    },
+    {
+     "n": 6,
+     "prompt": "Bored people tend to choose something unfamiliar to do.",
+     "answer": [
+      "C"
+     ],
+     "evidence": "people who had been made to feel bored were more likely to choose a new task over a familiar one"
+    },
+    {
+     "n": 7,
+     "prompt": "Recognising the cause of boredom helps people to cope with it.",
+     "answer": [
+      "E"
+     ],
+     "evidence": "people who understand which kind of boredom they are experiencing are better able to deal with it"
+    },
+    {
+     "n": 8,
+     "prompt": "Boredom happens when attention cannot find anything to connect with.",
+     "answer": [
+      "A"
+     ],
+     "evidence": "unable to connect our attention with anything in our surroundings"
+    }
+   ]
+  },
+  {
+   "id": "R27-S3",
+   "type": "summary_completion",
+   "instructions": "Complete the summary using the list of words, A–I, below.",
+   "options": [
+    {
+     "key": "A",
+     "text": "original"
+    },
+    {
+     "key": "B",
+     "text": "familiar"
+    },
+    {
+     "key": "C",
+     "text": "tedious"
+    },
+    {
+     "key": "D",
+     "text": "wander"
+    },
+    {
+     "key": "E",
+     "text": "rest"
+    },
+    {
+     "key": "F",
+     "text": "focus"
+    },
+    {
+     "key": "G",
+     "text": "quicker"
+    },
+    {
+     "key": "H",
+     "text": "connections"
+    },
+    {
+     "key": "I",
+     "text": "rules"
+    }
+   ],
+   "summary": {
+    "title": "Boredom and creativity",
+    "text": "In Sandi Mann's experiment, one group first did a {9} task before both groups were asked to suggest uses for some plastic cups. The group that had been bored came up with ideas that were more numerous and more {10}. According to Mann, a mind with nothing to {11} on starts to {12}, and this makes it possible for unusual {13} to form."
+   },
+   "questions": [
+    {
+     "n": 9,
+     "prompt": "Gap 9",
+     "answer": [
+      "C"
+     ],
+     "evidence": "a deliberately tedious task"
+    },
+    {
+     "n": 10,
+     "prompt": "Gap 10",
+     "answer": [
+      "A"
+     ],
+     "evidence": "produced more ideas, and more original ones"
+    },
+    {
+     "n": 11,
+     "prompt": "Gap 11",
+     "answer": [
+      "F"
+     ],
+     "evidence": "when the mind has nothing interesting to focus on"
+    },
+    {
+     "n": 12,
+     "prompt": "Gap 12",
+     "answer": [
+      "D"
+     ],
+     "evidence": "it begins to wander"
+    },
+    {
+     "n": 13,
+     "prompt": "Gap 13",
+     "answer": [
+      "H"
+     ],
+     "evidence": "allows unusual connections to be made"
+    }
+   ]
+  }
+ ]
+}

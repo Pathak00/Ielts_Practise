@@ -1,0 +1,214 @@
+{
+ "id": "R30",
+ "title": "Getting It Wrong to Get It Right",
+ "topic": "education & psychology",
+ "paragraphs": [
+  {
+   "label": "A",
+   "text": "Most students learn early that mistakes are something to be avoided. Wrong answers lose marks, and in many classrooms making an error in front of others is a source of embarrassment. Teachers, too, often try to prevent errors by explaining a method carefully before asking students to use it, so that they get the answer right first time. In recent years, however, a growing body of research has suggested that this approach may not always be the best way to learn. Under the right conditions, it seems, making mistakes can help people to remember information and to understand it more deeply."
+  },
+  {
+   "label": "B",
+   "text": "One line of evidence comes from studies of what psychologists call 'pretesting'. In a typical experiment, participants are asked questions about a topic before they have studied it, so that most of their answers are wrong. They are then shown the correct answers. Surprisingly, people who take a pretest in this way often remember the material better than people who simply spend the same amount of time studying it. The psychologist Nate Kornell and his colleagues found this effect even when participants had almost no chance of guessing correctly. One explanation is that attempting to answer a question activates related knowledge in memory, which makes the correct answer easier to connect to what the learner already knows."
+  },
+  {
+   "label": "C",
+   "text": "Another surprising finding concerns the confidence with which mistakes are made. It might be expected that errors made with great confidence would be the hardest to correct, since the learner is so sure of the wrong answer. Research by the American psychologist Janet Metcalfe has shown the opposite. When people are told that an answer they were confident about is wrong, they are more likely to remember the correct answer later than when they correct an error they were unsure about. Metcalfe calls this the 'hypercorrection effect' and suggests that the surprise of discovering a confident error causes people to pay closer attention to the correction."
+  },
+  {
+   "label": "D",
+   "text": "The benefits of errors are not limited to memorising facts. The educational researcher Manu Kapur has studied an approach he calls 'productive failure', in which students are given a challenging problem before they have been taught how to solve it. Working in small groups, they generate a variety of solutions, most of which are incomplete or incorrect. Only afterwards does the teacher explain the standard method. In studies carried out in mathematics classrooms, Kapur found that students taught in this way performed as well as other students on routine questions and better on questions that required them to apply their knowledge to unfamiliar situations. Struggling with the problem first, he argues, helps students to understand which features of the problem matter."
+  },
+  {
+   "label": "E",
+   "text": "Not all mistakes are useful, however. Researchers emphasise that the benefits depend on errors being followed by prompt and clear feedback. If a mistake is never corrected, it may simply be learned and repeated. The timing of the correction also appears to matter: some studies suggest that feedback given soon after an error is more effective, especially for younger learners. Moreover, the errors that help learning are generally those made while trying hard to solve a problem, rather than careless mistakes made through lack of attention."
+  },
+  {
+   "label": "F",
+   "text": "Attitudes towards mistakes play an important part too. The psychologist Carol Dweck has argued that people differ in what she calls their 'mindset'. Those with a fixed mindset tend to see ability as something that cannot be changed, and so they view mistakes as evidence that they are not clever enough. Those with a growth mindset see ability as something that can be developed, and treat mistakes as an opportunity to learn. Dweck's research suggests that students who adopt a growth mindset are more willing to take on difficult tasks and recover more quickly from setbacks, although later studies have found that the effects of attempts to change students' mindsets are smaller than was first claimed."
+  },
+  {
+   "label": "G",
+   "text": "What do these findings mean for teachers? Few researchers would recommend that students should be allowed to struggle without support, or that explanation should be abandoned. Rather, they suggest that there is value in giving students a chance to attempt problems before being shown the solution, in using low-stakes quizzes that do not count towards final grades, and in creating a classroom atmosphere in which mistakes are discussed openly rather than hidden. Some teachers now ask students to share interesting errors with the class, so that everyone can learn from them."
+  },
+  {
+   "label": "H",
+   "text": "The idea that errors can aid learning also has implications outside the classroom. In fields such as aviation and medicine, organisations that encourage people to report mistakes without fear of punishment have been able to reduce serious accidents, because problems are identified and fixed before they cause harm. Whether in a school, a hospital or an aeroplane cockpit, it seems, the most dangerous mistakes may be the ones that nobody is willing to talk about."
+  }
+ ],
+ "questionSets": [
+  {
+   "id": "R30-S1",
+   "type": "matching_information",
+   "instructions": "The passage has 8 paragraphs, A–H. Which paragraph contains the following information? Write the correct letter, A–H. You may use any letter more than once.",
+   "questions": [
+    {
+     "n": 1,
+     "prompt": "a reason why traditional teaching tries to prevent errors",
+     "answer": [
+      "A"
+     ],
+     "evidence": "so that they get the answer right first time"
+    },
+    {
+     "n": 2,
+     "prompt": "an example of a technique in which students share mistakes with classmates",
+     "answer": [
+      "G"
+     ],
+     "evidence": "Some teachers now ask students to share interesting errors with the class"
+    },
+    {
+     "n": 3,
+     "prompt": "a description of how careless errors differ from useful ones",
+     "answer": [
+      "E"
+     ],
+     "evidence": "rather than careless mistakes made through lack of attention"
+    },
+    {
+     "n": 4,
+     "prompt": "a reference to the benefits of reporting mistakes in workplaces",
+     "answer": [
+      "H"
+     ],
+     "evidence": "organisations that encourage people to report mistakes without fear of punishment have been able to reduce serious accidents"
+    },
+    {
+     "n": 5,
+     "prompt": "a suggestion that some research findings were exaggerated at first",
+     "answer": [
+      "F"
+     ],
+     "evidence": "the effects of attempts to change students' mindsets are smaller than was first claimed"
+    }
+   ]
+  },
+  {
+   "id": "R30-S2",
+   "type": "matching_features",
+   "instructions": "Look at the following statements and the list of researchers below. Match each statement with the correct researcher, A, B, C or D. You may use any letter more than once.",
+   "options": [
+    {
+     "key": "A",
+     "text": "Nate Kornell"
+    },
+    {
+     "key": "B",
+     "text": "Janet Metcalfe"
+    },
+    {
+     "key": "C",
+     "text": "Manu Kapur"
+    },
+    {
+     "key": "D",
+     "text": "Carol Dweck"
+    }
+   ],
+   "questions": [
+    {
+     "n": 6,
+     "prompt": "Being surprised by an error makes people focus more carefully on the right answer.",
+     "answer": [
+      "B"
+     ],
+     "evidence": "the surprise of discovering a confident error causes people to pay closer attention to the correction"
+    },
+    {
+     "n": 7,
+     "prompt": "Trying to answer before studying can help even when the guesses are wrong.",
+     "answer": [
+      "A"
+     ],
+     "evidence": "found this effect even when participants had almost no chance of guessing correctly"
+    },
+    {
+     "n": 8,
+     "prompt": "How people interpret their mistakes affects their willingness to attempt hard tasks.",
+     "answer": [
+      "D"
+     ],
+     "evidence": "students who adopt a growth mindset are more willing to take on difficult tasks"
+    },
+    {
+     "n": 9,
+     "prompt": "Students who struggled first were better at using knowledge in new situations.",
+     "answer": [
+      "C"
+     ],
+     "evidence": "better on questions that required them to apply their knowledge to unfamiliar situations"
+    }
+   ]
+  },
+  {
+   "id": "R30-S3",
+   "type": "mcq_multi",
+   "instructions": "Choose TWO letters, A–E, for each question.",
+   "questions": [
+    {
+     "n": 10,
+     "prompt": "Which TWO conditions does the writer mention as necessary for mistakes to be useful?",
+     "answer": [
+      "A",
+      "C"
+     ],
+     "evidence": "the benefits depend on errors being followed by prompt and clear feedback",
+     "options": [
+      {
+       "key": "A",
+       "text": "The errors should be corrected quickly and clearly."
+      },
+      {
+       "key": "B",
+       "text": "Students should always work alone."
+      },
+      {
+       "key": "C",
+       "text": "Mistakes should be made while trying hard."
+      },
+      {
+       "key": "D",
+       "text": "Students should be given marks for every attempt."
+      },
+      {
+       "key": "E",
+       "text": "Teachers should avoid explaining methods."
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "prompt": "Which TWO classroom practices are suggested by researchers?",
+     "answer": [
+      "A",
+      "C"
+     ],
+     "evidence": "giving students a chance to attempt problems before being shown the solution, in using low-stakes quizzes that do not count towards final grades",
+     "options": [
+      {
+       "key": "A",
+       "text": "holding quizzes that do not affect final grades"
+      },
+      {
+       "key": "B",
+       "text": "removing explanations from lessons"
+      },
+      {
+       "key": "C",
+       "text": "letting students try problems before seeing the method"
+      },
+      {
+       "key": "D",
+       "text": "giving extra marks to students who make mistakes"
+      },
+      {
+       "key": "E",
+       "text": "dividing classes according to mindset"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

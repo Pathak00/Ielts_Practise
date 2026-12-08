@@ -1,0 +1,560 @@
+{
+ "id": "RL09",
+ "title": "Real Recordings Test 9",
+ "sections": [
+  {
+   "voa": "Learning English with English Clubs",
+   "speaker": "Jill Robbins",
+   "gender": "f",
+   "context": "A radio programme gives advice on starting an English club.",
+   "questionSets": [
+    {
+     "id": "RL09-1a",
+     "type": "note_completion",
+     "instructions": "Complete the notes below.",
+     "wordLimit": "ONE WORD ONLY",
+     "summary": {
+      "title": "Starting an English club",
+      "text": "# Why join a club?\n- Main benefit: a chance to practise by actually {1} English\n- Clubs are less {2} than a classroom\n# Step 1: Finding members\n- Teachers: put up {3} in classrooms\n- Pass around a sign-up {4}\n- At work: send an {5} to coworkers\n# Step 2: Choosing a place\n- Choose a {6} location that is easy to get to\n- The place must also be {7}\n- Cafés and restaurants: get the owner's {8}\n# Step 3: First meeting\n- Discuss whether there will be membership {9}\n- Think about holding {10} to choose new leaders"
+     },
+     "questions": [
+      {
+       "n": 1,
+       "prompt": "",
+       "answer": [
+        "speaking"
+       ],
+       "evidence": "offer learners a chance to practice English by actually speaking it"
+      },
+      {
+       "n": 2,
+       "prompt": "",
+       "answer": [
+        "formal"
+       ],
+       "evidence": "English clubs are less formal than a classroom setting"
+      },
+      {
+       "n": 3,
+       "prompt": "",
+       "answer": [
+        "signs"
+       ],
+       "evidence": "put up signs in classrooms advertising the club"
+      },
+      {
+       "n": 4,
+       "prompt": "",
+       "answer": [
+        "sheet"
+       ],
+       "evidence": "You can also pass around a sign-up sheet in classes."
+      },
+      {
+       "n": 5,
+       "prompt": "",
+       "answer": [
+        "email"
+       ],
+       "evidence": "sending an email around to coworkers"
+      },
+      {
+       "n": 6,
+       "prompt": "",
+       "answer": [
+        "central"
+       ],
+       "evidence": "It is a good idea to find a central location that is easy to get to."
+      },
+      {
+       "n": 7,
+       "prompt": "",
+       "answer": [
+        "safe"
+       ],
+       "evidence": "it is important to find a location that is safe"
+      },
+      {
+       "n": 8,
+       "prompt": "",
+       "answer": [
+        "permission"
+       ],
+       "evidence": "speak with the owners of the business or building and get their permission"
+      },
+      {
+       "n": 9,
+       "prompt": "",
+       "answer": [
+        "fees"
+       ],
+       "evidence": "whether or not there will be membership fees"
+      },
+      {
+       "n": 10,
+       "prompt": "",
+       "answer": [
+        "elections"
+       ],
+       "evidence": "You should consider holding elections to choose new leaders."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "voa": "What Is Art Deco",
+   "speaker": "John Russell",
+   "gender": "m",
+   "context": "A report about the return of the Art Deco style.",
+   "questionSets": [
+    {
+     "id": "RL09-2a",
+     "type": "mcq_single",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "questions": [
+      {
+       "n": 11,
+       "prompt": "Art Deco was most popular in",
+       "options": [
+        {
+         "key": "A",
+         "text": "the 1900s and 1910s."
+        },
+        {
+         "key": "B",
+         "text": "the 1920s and 1930s."
+        },
+        {
+         "key": "C",
+         "text": "the 1940s and 1950s."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "popular in the 1920s and 1930s"
+      },
+      {
+       "n": 12,
+       "prompt": "The Art Deco posters for the Paris Olympics were made to",
+       "options": [
+        {
+         "key": "A",
+         "text": "advertise a new museum."
+        },
+        {
+         "key": "B",
+         "text": "mark one hundred years since the 1924 Olympics."
+        },
+        {
+         "key": "C",
+         "text": "sell clothing to visitors."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "mark the one hundred years since the 1924 Olympics"
+      },
+      {
+       "n": 13,
+       "prompt": "The style is believed to have first appeared",
+       "options": [
+        {
+         "key": "A",
+         "text": "at an exhibition in Paris."
+        },
+        {
+         "key": "B",
+         "text": "in a museum in New York."
+        },
+        {
+         "key": "C",
+         "text": "in a district of Miami."
+        }
+       ],
+       "answer": [
+        "A"
+       ],
+       "evidence": "first appeared at the 1925 International Exhibition of Modern Decorative and Industrial Arts, in Paris"
+      },
+      {
+       "n": 14,
+       "prompt": "The collection at the Victoria and Albert Museum came from",
+       "options": [
+        {
+         "key": "A",
+         "text": "a film studio."
+        },
+        {
+         "key": "B",
+         "text": "a jewellery designer."
+        },
+        {
+         "key": "C",
+         "text": "a dance company."
+        }
+       ],
+       "answer": [
+        "C"
+       ],
+       "evidence": "Les Ballets Russes, a dance company"
+      }
+     ]
+    },
+    {
+     "id": "RL09-2b",
+     "type": "matching",
+     "instructions": "What does each person say about Art Deco? Choose SIX answers from the box and write the correct letter, A–H, next to Questions 15–20.",
+     "options": [
+      {
+       "key": "A",
+       "text": "Experts disagree about what the term means."
+      },
+      {
+       "key": "B",
+       "text": "The style of the 1920s is having a rebirth."
+      },
+      {
+       "key": "C",
+       "text": "Its boldness and elegance are attractive."
+      },
+      {
+       "key": "D",
+       "text": "It is not surprising that people like it again."
+      },
+      {
+       "key": "E",
+       "text": "Postcards were the social media of their time."
+      },
+      {
+       "key": "F",
+       "text": "The style helped to sell the city to the world."
+      },
+      {
+       "key": "G",
+       "text": "It is too expensive for ordinary homes."
+      },
+      {
+       "key": "H",
+       "text": "Young designers have never heard of it."
+      }
+     ],
+     "questions": [
+      {
+       "n": 15,
+       "prompt": "Arricca Elin Sansone",
+       "answer": [
+        "A"
+       ],
+       "evidence": "Ask three historians to define the term Art Deco, and you'll likely get three varying answers."
+      },
+      {
+       "n": 16,
+       "prompt": "Kirsty Thatcher",
+       "answer": [
+        "B"
+       ],
+       "evidence": "The aesthetic of the 1920s is enjoying a fashionable renaissance"
+      },
+      {
+       "n": 17,
+       "prompt": "Vanessa DeLeon",
+       "answer": [
+        "C"
+       ],
+       "evidence": "The boldness and elegance of Art Deco are what appeals to me."
+      },
+      {
+       "n": 18,
+       "prompt": "Jamie Watkins",
+       "answer": [
+        "D"
+       ],
+       "evidence": "It's no wonder we're drawn to it again."
+      },
+      {
+       "n": 19,
+       "prompt": "Lynda Klich",
+       "answer": [
+        "E"
+       ],
+       "evidence": "Klich noted that postcards were the social media of their day."
+      },
+      {
+       "n": 20,
+       "prompt": "Lilly Tuttle",
+       "answer": [
+        "F"
+       ],
+       "evidence": "Art Deco was the look that sold the city to the world"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "voa": "Rise in ADHD",
+   "speaker": "Anna Matteo and Jill Robbins",
+   "gender": "f",
+   "context": "A health report on the rise in adults being diagnosed with ADHD.",
+   "questionSets": [
+    {
+     "id": "RL09-3a",
+     "type": "mcq_multi",
+     "instructions": "Choose TWO letters, A–E.",
+     "questions": [
+      {
+       "n": 21,
+       "prompt": "Which TWO treatments for ADHD are mentioned?",
+       "options": [
+        {
+         "key": "A",
+         "text": "drugs"
+        },
+        {
+         "key": "B",
+         "text": "a special diet"
+        },
+        {
+         "key": "C",
+         "text": "behavioural therapy"
+        },
+        {
+         "key": "D",
+         "text": "surgery"
+        },
+        {
+         "key": "E",
+         "text": "regular exercise"
+        }
+       ],
+       "answer": [
+        "A",
+        "C"
+       ],
+       "evidence": "Doctors often treat the disorder with drugs, behavioral therapy, or both."
+      }
+     ]
+    },
+    {
+     "id": "RL09-3b",
+     "type": "mcq_multi",
+     "instructions": "Choose TWO letters, A–E.",
+     "questions": [
+      {
+       "n": 23,
+       "prompt": "Which TWO reasons are given for the rise in diagnoses?",
+       "options": [
+        {
+         "key": "A",
+         "text": "a change to diagnostic measures in 2013"
+        },
+        {
+         "key": "B",
+         "text": "the introduction of a blood test"
+        },
+        {
+         "key": "C",
+         "text": "people working and studying at home in 2020"
+        },
+        {
+         "key": "D",
+         "text": "an increase in the number of doctors"
+        },
+        {
+         "key": "E",
+         "text": "a fall in the cost of assessments"
+        }
+       ],
+       "answer": [
+        "A",
+        "C"
+       ],
+       "evidence": "This is partly because of a change in general diagnostic measures in 2013."
+      }
+     ]
+    },
+    {
+     "id": "RL09-3c",
+     "type": "matching",
+     "instructions": "Which person made each statement? Write the correct letter, A–E, next to Questions 25–30. You may use any letter more than once.",
+     "options": [
+      {
+       "key": "A",
+       "text": "Allison Burk"
+      },
+      {
+       "key": "B",
+       "text": "Justin Barterian"
+      },
+      {
+       "key": "C",
+       "text": "Judy Sandler"
+      },
+      {
+       "key": "D",
+       "text": "Angelika Claussen"
+      },
+      {
+       "key": "E",
+       "text": "Margaret Sibley"
+      }
+     ],
+     "questions": [
+      {
+       "n": 25,
+       "prompt": "discovered her own condition while her child was being tested",
+       "answer": [
+        "A"
+       ],
+       "evidence": "During her daughter's testing, Burk thought, \"Wait a minute. This sounds familiar.\""
+      },
+      {
+       "n": 26,
+       "prompt": "says that requests for assessments at a clinic have doubled",
+       "answer": [
+        "B"
+       ],
+       "evidence": "requests for assessments have doubled in the last two years"
+      },
+      {
+       "n": 27,
+       "prompt": "compares the condition to an engine that is always running",
+       "answer": [
+        "C"
+       ],
+       "evidence": "It's like there's an engine in you and you feel like it's always running"
+      },
+      {
+       "n": 28,
+       "prompt": "says there had been no national adult data for a long time",
+       "answer": [
+        "D"
+       ],
+       "evidence": "We haven't had (federal) adult ADHD data in a long time"
+      },
+      {
+       "n": 29,
+       "prompt": "says it is hard to concentrate at home with children",
+       "answer": [
+        "D"
+       ],
+       "evidence": "It's very difficult to focus when you are home and you have kids"
+      },
+      {
+       "n": 30,
+       "prompt": "is leading work on new guidelines for treating adults",
+       "answer": [
+        "E"
+       ],
+       "evidence": "Sibley is leading the work on the guidelines"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "voa": "Total Lunar Eclipse",
+   "speaker": "Caty Weaver",
+   "gender": "f",
+   "context": "A science report explaining a total lunar eclipse.",
+   "questionSets": [
+    {
+     "id": "RL09-4a",
+     "type": "note_completion",
+     "instructions": "Complete the notes below.",
+     "wordLimit": "ONE WORD AND/OR A NUMBER",
+     "summary": {
+      "title": "Total lunar eclipse",
+      "text": "# How it happens\n- The Earth is positioned between the sun and the {31}\n- The Earth creates a {32} on the moon\n# Appearance\n- Also known as a {33} moon\n- Colour similar to the element {34}\n- Colour caused by sunlight passing through the Earth's {35}\n# Facts\n- Eclipses happen between four and {36} times a year\n- This eclipse visible for about one {37}\n- No special {38} needed to see it\n# History\n- Aristotle saw that the Earth's shadow was always {39}\n- This supported the idea that the Earth is {40}"
+     },
+     "questions": [
+      {
+       "n": 31,
+       "prompt": "",
+       "answer": [
+        "moon"
+       ],
+       "evidence": "with Earth positioned between the sun and moon"
+      },
+      {
+       "n": 32,
+       "prompt": "",
+       "answer": [
+        "shadow"
+       ],
+       "evidence": "This causes the Earth to create a shadow on the moon."
+      },
+      {
+       "n": 33,
+       "prompt": "",
+       "answer": [
+        "blood"
+       ],
+       "evidence": "A total lunar eclipse can also be called a blood moon."
+      },
+      {
+       "n": 34,
+       "prompt": "",
+       "answer": [
+        "copper"
+       ],
+       "evidence": "similar to the element copper"
+      },
+      {
+       "n": 35,
+       "prompt": "",
+       "answer": [
+        "atmosphere"
+       ],
+       "evidence": "small amounts of sunlight passing through the Earth's atmosphere"
+      },
+      {
+       "n": 36,
+       "prompt": "",
+       "answer": [
+        "seven",
+        "7"
+       ],
+       "evidence": "lunar and solar eclipses happen between four and seven times a year"
+      },
+      {
+       "n": 37,
+       "prompt": "",
+       "answer": [
+        "hour"
+       ],
+       "evidence": "This one will be visible for about one hour"
+      },
+      {
+       "n": 38,
+       "prompt": "",
+       "answer": [
+        "equipment"
+       ],
+       "evidence": "No special equipment will be needed to see the reddish moon."
+      },
+      {
+       "n": 39,
+       "prompt": "",
+       "answer": [
+        "curved"
+       ],
+       "evidence": "Earths' shadow on the moon during a lunar eclipse was always curved"
+      },
+      {
+       "n": 40,
+       "prompt": "",
+       "answer": [
+        "round"
+       ],
+       "evidence": "This fact supported proof that the Earth is round."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

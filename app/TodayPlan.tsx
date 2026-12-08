@@ -96,7 +96,7 @@ export default function TodayPlan({
                     const id = `${s}-${i}`;
                     const isDone = done.includes(id);
                     return (
-                      <li key={id} className={`flex items-center gap-3 rounded-xl border p-3 ${it.adaptive ? "border-amber-200 bg-amber-50/60" : "border-slate-200"}`}>
+                      <li key={id} className={`flex items-center gap-3 rounded-xl border p-3 ${it.adaptive ? "border-amber-200 bg-amber-50/60" : it.cambridge ? "border-sky-200 bg-sky-50/60" : "border-slate-200"}`}>
                         <button
                           onClick={() => toggle(id)}
                           aria-label={isDone ? "Mark as not done" : "Mark as done"}

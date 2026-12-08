@@ -82,22 +82,6 @@
    "questions": [
     {
      "n": 1,
-     "prompt": "Paragraph A",
-     "answer": [
-      "i"
-     ],
-     "evidence": "To see the ocean floor, scientists must rely on sound, and the history of ocean mapping is largely the history of listening to echoes."
-    },
-    {
-     "n": 2,
-     "prompt": "Paragraph B",
-     "answer": [
-      "ii"
-     ],
-     "evidence": "Early attempts to measure the depth of the sea were slow and laborious."
-    },
-    {
-     "n": 3,
      "prompt": "Paragraph C",
      "answer": [
       "iii"
@@ -105,7 +89,7 @@
      "evidence": "the depth can be calculated almost instantly"
     },
     {
-     "n": 4,
+     "n": 2,
      "prompt": "Paragraph D",
      "answer": [
       "iv"
@@ -113,7 +97,7 @@
      "evidence": "became an important part of the case for plate tectonics"
     },
     {
-     "n": 5,
+     "n": 3,
      "prompt": "Paragraph E",
      "answer": [
       "v"
@@ -121,7 +105,7 @@
      "evidence": "but the process remains slow and expensive"
     },
     {
-     "n": 6,
+     "n": 4,
      "prompt": "Paragraph F",
      "answer": [
       "vi"
@@ -129,7 +113,7 @@
      "evidence": "Satellites provide a partial alternative."
     },
     {
-     "n": 7,
+     "n": 5,
      "prompt": "Paragraph G",
      "answer": [
       "vii"
@@ -137,7 +121,7 @@
      "evidence": "the project collects data from many sources"
     },
     {
-     "n": 8,
+     "n": 6,
      "prompt": "Paragraph H",
      "answer": [
       "ix"
@@ -152,7 +136,7 @@
    "instructions": "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
    "questions": [
     {
-     "n": 9,
+     "n": 7,
      "prompt": "Light can travel deep enough into seawater for satellites to map the seabed.",
      "answer": [
       "FALSE"
@@ -160,7 +144,7 @@
      "evidence": "cannot penetrate more than a short distance into seawater"
     },
     {
-     "n": 10,
+     "n": 8,
      "prompt": "The Challenger expedition made more soundings than any previous expedition.",
      "answer": [
       "NOT GIVEN"
@@ -168,7 +152,7 @@
      "evidence": "the crew made fewer than 500 deep-sea soundings in more than three years at sea"
     },
     {
-     "n": 11,
+     "n": 9,
      "prompt": "Heezen immediately accepted Tharp's interpretation of the valley.",
      "answer": [
       "FALSE"
@@ -176,7 +160,7 @@
      "evidence": "Heezen initially dismissed her idea"
     },
     {
-     "n": 12,
+     "n": 10,
      "prompt": "Satellite measurements can detect every seamount on the ocean floor.",
      "answer": [
       "FALSE"
@@ -192,7 +176,7 @@
    "instructions": "Answer the questions below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage for each answer.",
    "questions": [
     {
-     "n": 13,
+     "n": 11,
      "prompt": "What did the Meteor expedition discover in the South Atlantic?",
      "answer": [
       "mountain range",
@@ -201,7 +185,7 @@
      "evidence": "revealing a rugged mountain range running down the middle of the ocean"
     },
     {
-     "n": 14,
+     "n": 12,
      "prompt": "Which group of people was not allowed on research ships in the 1950s?",
      "answer": [
       "women"
@@ -209,7 +193,7 @@
      "evidence": "Because women were not allowed on research ships at the time"
     },
     {
-     "n": 15,
+     "n": 13,
      "prompt": "Approximately how long would one ship take to map the whole ocean floor?",
      "answer": [
       "350 years",
@@ -218,7 +202,7 @@
      "evidence": "would take around 350 years"
     },
     {
-     "n": 16,
+     "n": 14,
      "prompt": "What carries most of the world's internet traffic?",
      "answer": [
       "undersea cables",

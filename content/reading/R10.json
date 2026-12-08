@@ -234,7 +234,7 @@
    "questions": [
     {
      "n": 12,
-     "prompt": "Questions 12–13. Which TWO practices are mentioned as helping to keep lokta harvesting sustainable?",
+     "prompt": "Which TWO practices are mentioned as helping to keep lokta harvesting sustainable?",
      "answer": [
       "A",
       "C"
@@ -260,37 +260,6 @@
       {
        "key": "E",
        "text": "they sell harvesting rights to companies"
-      }
-     ]
-    },
-    {
-     "n": 14,
-     "prompt": "Questions 14–15. Which TWO statements about the lokta industry today are made in the passage?",
-     "answer": [
-      "C",
-      "D"
-     ],
-     "evidence": "Nevertheless, most of the value is added not in the villages but in the workshops of Kathmandu",
-     "options": [
-      {
-       "key": "A",
-       "text": "it is the most time-consuming stage of production"
-      },
-      {
-       "key": "B",
-       "text": "it is mostly carried out by men"
-      },
-      {
-       "key": "C",
-       "text": "women do much of the finishing work"
-      },
-      {
-       "key": "D",
-       "text": "most value is added in Kathmandu"
-      },
-      {
-       "key": "E",
-       "text": "rural producers already receive most of the price"
       }
      ]
     }

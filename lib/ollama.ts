@@ -73,6 +73,10 @@ async function chat<T>(
   if (!res.ok) {
     const t = await res.text();
     if (/not found/i.test(t)) throw new Error(`The Ollama model "${model}" is not installed. Run: ollama pull ${model}`);
+    if (/out of memory|failed to allocate|cudaMalloc/i.test(t))
+      throw new Error(
+        `Your PC ran out of memory loading the local AI (${model}). Close other apps (browser tabs, VS Code) and try again, or type your answer in instead of uploading photos.`,
+      );
     throw new Error(`Ollama error (${res.status}): ${t.slice(0, 300)}`);
   }
   const data = (await res.json()) as { message?: { content?: string } };
@@ -127,5 +131,5 @@ export async function ollamaMarkSpeaking(url: string, model: string, rubric: str
 }
 
 export async function ollamaTranscribe(url: string, model: string, imagesBase64: string[]): Promise<Transcription> {
-  return chat(url, model, Transcription, [{ role: "user", content: transcriptionPrompt(), images: imagesBase64 }], 16384);
+  return chat(url, model, Transcription, [{ role: "user", content: transcriptionPrompt(), images: imagesBase64 }], 8192);
 }

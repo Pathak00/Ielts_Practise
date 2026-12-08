@@ -15,3 +15,6 @@ certificates
 
 # downloaded by npm run fetch-audio (public-domain recordings)
 public/listening-audio/
+
+__pycache__/
+*.pyc

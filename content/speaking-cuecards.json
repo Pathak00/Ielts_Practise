@@ -718,5 +718,651 @@
    "What are the environmental benefits of public transport?",
    "Will self-driving cars replace public transport?"
   ]
+ },
+ {
+  "id": "CC-41",
+  "topic": "people",
+  "title": "Describe a person you met only once and would like to know better.",
+  "bullets": [
+   "who this person is",
+   "where and when you met them",
+   "what you talked about"
+  ],
+  "closing": "and explain why you would like to know this person better.",
+  "part3": [
+   "How do people usually make new friends in your country?",
+   "Is it easier to make friends as a child or as an adult?",
+   "Do you think first impressions are reliable?",
+   "How has social media changed the way people make friends?"
+  ]
+ },
+ {
+  "id": "CC-42",
+  "topic": "people",
+  "title": "Describe a person much older than you whom you admire.",
+  "bullets": [
+   "who this person is",
+   "how you know them",
+   "what this person does"
+  ],
+  "closing": "and explain why you admire them.",
+  "part3": [
+   "What can young people learn from older people?",
+   "How are older people treated in your country?",
+   "Do young and old people have different values?",
+   "Should older people continue working after retirement age?"
+  ]
+ },
+ {
+  "id": "CC-43",
+  "topic": "places",
+  "title": "Describe a city you have visited that you would like to visit again.",
+  "bullets": [
+   "which city it is",
+   "when you went there and who with",
+   "what you did there"
+  ],
+  "closing": "and explain why you would like to visit it again.",
+  "part3": [
+   "What makes a city attractive to tourists?",
+   "How does tourism affect local people?",
+   "Do you think cities are becoming too similar to each other?",
+   "Is it better to visit many places or to visit one place several times?"
+  ]
+ },
+ {
+  "id": "CC-44",
+  "topic": "events",
+  "title": "Describe a time when you had to change a plan.",
+  "bullets": [
+   "what the plan was",
+   "why you had to change it",
+   "what you did instead"
+  ],
+  "closing": "and explain how you felt about the change.",
+  "part3": [
+   "Do you think it is important to make plans?",
+   "Why do some people find it hard to change their plans?",
+   "Is it better to plan a holiday or be spontaneous?",
+   "How do companies prepare for unexpected changes?"
+  ]
+ },
+ {
+  "id": "CC-45",
+  "topic": "people",
+  "title": "Describe a person you know who is good at making things by hand.",
+  "bullets": [
+   "who this person is",
+   "what they make",
+   "how they learned to make these things"
+  ],
+  "closing": "and explain how you feel about this person's skill.",
+  "part3": [
+   "Why do some people enjoy making things by hand?",
+   "Are handmade products better than factory-made ones?",
+   "Should schools teach practical skills like woodwork and sewing?",
+   "Will traditional crafts disappear in the future?"
+  ]
+ },
+ {
+  "id": "CC-46",
+  "topic": "media",
+  "title": "Describe a film you watched but did not like.",
+  "bullets": [
+   "what the film was",
+   "when and where you watched it",
+   "what it was about"
+  ],
+  "closing": "and explain why you did not like it.",
+  "part3": [
+   "What makes a film successful?",
+   "Do you trust film reviews?",
+   "Why do some people prefer watching films at home rather than in a cinema?",
+   "Should governments support the national film industry?"
+  ]
+ },
+ {
+  "id": "CC-47",
+  "topic": "people",
+  "title": "Describe a happy person you know.",
+  "bullets": [
+   "who this person is",
+   "how you know them",
+   "what they are like"
+  ],
+  "closing": "and explain why you think this person is happy.",
+  "part3": [
+   "What makes people happy?",
+   "Is money important for happiness?",
+   "Are people today happier than in the past?",
+   "Can people learn to be happier?"
+  ]
+ },
+ {
+  "id": "CC-48",
+  "topic": "places",
+  "title": "Describe a noisy place you have been to.",
+  "bullets": [
+   "where it was",
+   "when you went there",
+   "why it was noisy"
+  ],
+  "closing": "and explain how you felt about the noise.",
+  "part3": [
+   "What are the main sources of noise in cities?",
+   "How does noise affect people's health?",
+   "Should there be laws to control noise?",
+   "Do young people and old people react differently to noise?"
+  ]
+ },
+ {
+  "id": "CC-49",
+  "topic": "events",
+  "title": "Describe a party you went to after a special event.",
+  "bullets": [
+   "what the special event was",
+   "where the party was held",
+   "who was there"
+  ],
+  "closing": "and explain how you felt at the party.",
+  "part3": [
+   "Why do people celebrate special events?",
+   "Are celebrations becoming more expensive?",
+   "Do you prefer big parties or small gatherings?",
+   "How have celebrations changed in your country?"
+  ]
+ },
+ {
+  "id": "CC-50",
+  "topic": "people",
+  "title": "Describe a person who taught you a new skill when you were a child.",
+  "bullets": [
+   "who this person was",
+   "what skill they taught you",
+   "how they taught you"
+  ],
+  "closing": "and explain how this skill has been useful to you.",
+  "part3": [
+   "What skills should children learn at a young age?",
+   "Should parents or schools teach practical skills?",
+   "Is it easier for children or adults to learn new skills?",
+   "How has technology changed the way people learn skills?"
+  ]
+ },
+ {
+  "id": "CC-51",
+  "topic": "people",
+  "title": "Describe a person you know who runs a successful business.",
+  "bullets": [
+   "who this person is",
+   "what the business is",
+   "how they started it"
+  ],
+  "closing": "and explain why you think the business is successful.",
+  "part3": [
+   "What qualities does a successful businessperson need?",
+   "Why do some young people want to start their own business?",
+   "What are the risks of running a small business?",
+   "Should schools teach students how to start a business?"
+  ]
+ },
+ {
+  "id": "CC-52",
+  "topic": "people",
+  "title": "Describe a person you know who is good at learning languages.",
+  "bullets": [
+   "who this person is",
+   "which languages they speak",
+   "how they learned them"
+  ],
+  "closing": "and explain why you think they are good at learning languages.",
+  "part3": [
+   "Why do people learn foreign languages?",
+   "What is the best age to start learning a language?",
+   "Will translation technology make language learning unnecessary?",
+   "Which languages will be most important in the future?"
+  ]
+ },
+ {
+  "id": "CC-53",
+  "topic": "people",
+  "title": "Describe a person you know who likes learning about history.",
+  "bullets": [
+   "who this person is",
+   "what kind of history they like",
+   "how they learn about it"
+  ],
+  "closing": "and explain why you think they are interested in history.",
+  "part3": [
+   "Why is it important to learn about history?",
+   "How do young people learn about history today?",
+   "Should old buildings be preserved?",
+   "Do museums help people understand history?"
+  ]
+ },
+ {
+  "id": "CC-54",
+  "topic": "people",
+  "title": "Describe a person you know who really likes taking photos.",
+  "bullets": [
+   "who this person is",
+   "what they like to photograph",
+   "how they take their photos"
+  ],
+  "closing": "and explain why you think they enjoy taking photos.",
+  "part3": [
+   "Why do people take so many photos today?",
+   "Do people take photos to remember or to share?",
+   "Is professional photography still a good career?",
+   "Should there be rules about taking photos of other people?"
+  ]
+ },
+ {
+  "id": "CC-55",
+  "topic": "places",
+  "title": "Describe a home you visited that you liked but would not want to live in.",
+  "bullets": [
+   "whose home it was",
+   "where it was",
+   "what it was like"
+  ],
+  "closing": "and explain why you would not want to live there.",
+  "part3": [
+   "What kind of homes do people in your country prefer?",
+   "Is it better to rent or buy a home?",
+   "How have homes changed over the last few decades?",
+   "Why do young people find it hard to buy a home?"
+  ]
+ },
+ {
+  "id": "CC-56",
+  "topic": "places",
+  "title": "Describe a place where you felt bored.",
+  "bullets": [
+   "where it was",
+   "when you went there",
+   "why you went there"
+  ],
+  "closing": "and explain why you felt bored there.",
+  "part3": [
+   "Why do people get bored?",
+   "Is boredom always a bad thing?",
+   "Do children get bored more easily than adults?",
+   "How has technology changed the way people deal with boredom?"
+  ]
+ },
+ {
+  "id": "CC-57",
+  "topic": "travel",
+  "title": "Describe a short journey you often make but do not enjoy.",
+  "bullets": [
+   "where you go",
+   "how you travel",
+   "how often you make this journey"
+  ],
+  "closing": "and explain why you do not enjoy it.",
+  "part3": [
+   "What are the main transport problems in your city?",
+   "Should public transport be free?",
+   "How could commuting be made more pleasant?",
+   "Will more people work from home in the future?"
+  ]
+ },
+ {
+  "id": "CC-58",
+  "topic": "people",
+  "title": "Describe a sportsperson who did very well at a sports event.",
+  "bullets": [
+   "who this person is",
+   "what the event was",
+   "what they achieved"
+  ],
+  "closing": "and explain how you felt about their success.",
+  "part3": [
+   "Why do people admire famous athletes?",
+   "Are top athletes paid too much?",
+   "Should children be encouraged to take part in competitive sport?",
+   "What are the benefits of hosting a major sports event?"
+  ]
+ },
+ {
+  "id": "CC-59",
+  "topic": "media",
+  "title": "Describe a story you like that has animals in it.",
+  "bullets": [
+   "what the story is",
+   "where you heard or read it",
+   "what happens in it"
+  ],
+  "closing": "and explain why you like this story.",
+  "part3": [
+   "Why do children's stories often have animals in them?",
+   "What can children learn from stories?",
+   "Do people read fewer stories than in the past?",
+   "Should zoos exist?"
+  ]
+ },
+ {
+  "id": "CC-60",
+  "topic": "places",
+  "title": "Describe a tall building that you like or dislike.",
+  "bullets": [
+   "where it is",
+   "what it looks like",
+   "what it is used for"
+  ],
+  "closing": "and explain why you like or dislike it.",
+  "part3": [
+   "Why are cities building more tall buildings?",
+   "What are the disadvantages of living in a tall building?",
+   "Should historic buildings be replaced with modern ones?",
+   "What makes a building beautiful?"
+  ]
+ },
+ {
+  "id": "CC-61",
+  "topic": "events",
+  "title": "Describe a time when you changed your opinion about something important.",
+  "bullets": [
+   "what your original opinion was",
+   "what made you change it",
+   "what your opinion is now"
+  ],
+  "closing": "and explain how you felt about changing your opinion.",
+  "part3": [
+   "Why do people change their opinions?",
+   "Is it a sign of weakness to change your mind?",
+   "How much do the media influence people's opinions?",
+   "Do older people find it harder to change their opinions?"
+  ]
+ },
+ {
+  "id": "CC-62",
+  "topic": "events",
+  "title": "Describe a time when you had to get up very early.",
+  "bullets": [
+   "when it was",
+   "why you had to get up early",
+   "what you did"
+  ],
+  "closing": "and explain how you felt that day.",
+  "part3": [
+   "Are you a morning person or an evening person?",
+   "Why do some jobs require people to start very early?",
+   "Should schools start later in the day?",
+   "How important is sleep for students?"
+  ]
+ },
+ {
+  "id": "CC-63",
+  "topic": "events",
+  "title": "Describe a time when you listened to a talk that was not very interesting.",
+  "bullets": [
+   "what the talk was about",
+   "who gave it",
+   "why you had to listen to it"
+  ],
+  "closing": "and explain why you found it uninteresting.",
+  "part3": [
+   "What makes a talk or presentation interesting?",
+   "Are lectures still a good way to teach students?",
+   "Why are some people afraid of public speaking?",
+   "Should public speaking be taught at school?"
+  ]
+ },
+ {
+  "id": "CC-64",
+  "topic": "events",
+  "title": "Describe a time when you received very good service in a shop.",
+  "bullets": [
+   "which shop it was",
+   "what you bought",
+   "what the staff did"
+  ],
+  "closing": "and explain why you think the service was so good.",
+  "part3": [
+   "What makes good customer service?",
+   "Is customer service better in small shops or big shops?",
+   "Will online shopping replace shops?",
+   "Should customers complain when they receive bad service?"
+  ]
+ },
+ {
+  "id": "CC-65",
+  "topic": "goals",
+  "title": "Describe a time when you saved money for something special.",
+  "bullets": [
+   "what you wanted to buy",
+   "how long you saved for it",
+   "how you saved the money"
+  ],
+  "closing": "and explain how you felt when you bought it.",
+  "part3": [
+   "Should children receive pocket money?",
+   "Is it important to teach children to save money?",
+   "Why do some people find it hard to save?",
+   "Is it better to save money or to enjoy it now?"
+  ]
+ },
+ {
+  "id": "CC-66",
+  "topic": "events",
+  "title": "Describe a live sports event that you watched.",
+  "bullets": [
+   "what the event was",
+   "where and when you watched it",
+   "who you watched it with"
+  ],
+  "closing": "and explain how you felt while watching it.",
+  "part3": [
+   "Why do people enjoy watching sports live?",
+   "Are sports events too expensive to attend?",
+   "How has television changed sport?",
+   "Should governments spend money on sports facilities?"
+  ]
+ },
+ {
+  "id": "CC-67",
+  "topic": "events",
+  "title": "Describe a time when you waited a long time for a reply to a message.",
+  "bullets": [
+   "who you sent the message to",
+   "what the message was about",
+   "how long you waited"
+  ],
+  "closing": "and explain how you felt while you were waiting.",
+  "part3": [
+   "Do people expect quick replies to messages nowadays?",
+   "Is it rude not to reply to a message quickly?",
+   "How has mobile technology changed communication?",
+   "Do people communicate better now than in the past?"
+  ]
+ },
+ {
+  "id": "CC-68",
+  "topic": "objects",
+  "title": "Describe a food that people in your country eat on special occasions.",
+  "bullets": [
+   "what the food is",
+   "when people eat it",
+   "how it is made"
+  ],
+  "closing": "and explain why it is eaten on special occasions.",
+  "part3": [
+   "How important is traditional food in your culture?",
+   "Are young people still interested in traditional food?",
+   "How has the food people eat changed in your country?",
+   "Do you think fast food is a threat to local food culture?"
+  ]
+ },
+ {
+  "id": "CC-69",
+  "topic": "people",
+  "title": "Describe a well-organised person you know.",
+  "bullets": [
+   "who this person is",
+   "how you know them",
+   "what they organise"
+  ],
+  "closing": "and explain why you think they are well organised.",
+  "part3": [
+   "Why are some people more organised than others?",
+   "Is being organised important at work?",
+   "Can people learn to be more organised?",
+   "Do apps and technology help people organise their lives?"
+  ]
+ },
+ {
+  "id": "CC-70",
+  "topic": "activities",
+  "title": "Describe a routine activity that you think is a waste of time.",
+  "bullets": [
+   "what the activity is",
+   "when you do it",
+   "why you have to do it"
+  ],
+  "closing": "and explain why you think it is a waste of time.",
+  "part3": [
+   "What daily activities waste the most time?",
+   "How do people manage their time well?",
+   "Is it good to have a daily routine?",
+   "Has technology given people more free time?"
+  ]
+ },
+ {
+  "id": "CC-71",
+  "topic": "events",
+  "title": "Describe an enjoyable evening you spent with friends.",
+  "bullets": [
+   "when it was",
+   "where you went",
+   "what you did"
+  ],
+  "closing": "and explain why you enjoyed it.",
+  "part3": [
+   "Where do young people in your country like to meet friends?",
+   "Is it important to have many friends?",
+   "How have friendships changed with social media?",
+   "Do people spend less time with friends as they get older?"
+  ]
+ },
+ {
+  "id": "CC-72",
+  "topic": "media",
+  "title": "Describe an exciting book you have read.",
+  "bullets": [
+   "what the book was",
+   "when you read it",
+   "what it was about"
+  ],
+  "closing": "and explain why you found it exciting.",
+  "part3": [
+   "Do young people read as much as in the past?",
+   "Are e-books better than printed books?",
+   "Should parents read to their children?",
+   "Will libraries still be needed in the future?"
+  ]
+ },
+ {
+  "id": "CC-73",
+  "topic": "media",
+  "title": "Describe an interesting video you watched on the internet.",
+  "bullets": [
+   "what the video was about",
+   "where you found it",
+   "when you watched it"
+  ],
+  "closing": "and explain why you found it interesting.",
+  "part3": [
+   "Why are online videos so popular?",
+   "Can people learn useful things from online videos?",
+   "Should there be more control over online content?",
+   "Will online videos replace television?"
+  ]
+ },
+ {
+  "id": "CC-74",
+  "topic": "media",
+  "title": "Describe an interview you watched or read with a famous person.",
+  "bullets": [
+   "who the famous person was",
+   "where you saw or read the interview",
+   "what they talked about"
+  ],
+  "closing": "and explain what you thought of the interview.",
+  "part3": [
+   "Why are people interested in the lives of famous people?",
+   "Do celebrities have a responsibility to set a good example?",
+   "Should famous people have a private life?",
+   "How do the media influence how we see famous people?"
+  ]
+ },
+ {
+  "id": "CC-75",
+  "topic": "media",
+  "title": "Describe a piece of local news that interested people in your area.",
+  "bullets": [
+   "what the news was",
+   "how you heard about it",
+   "how people reacted"
+  ],
+  "closing": "and explain why people were interested in it.",
+  "part3": [
+   "Why do people follow the news?",
+   "Is local news more important than international news?",
+   "Do you trust news on social media?",
+   "How has the way people get news changed?"
+  ]
+ },
+ {
+  "id": "CC-76",
+  "topic": "people",
+  "title": "Describe someone you know who has always wanted to work in medicine.",
+  "bullets": [
+   "who this person is",
+   "what job they want to do",
+   "why they chose this career"
+  ],
+  "closing": "and explain how you feel about their choice.",
+  "part3": [
+   "Why do people choose careers in medicine?",
+   "Are doctors and nurses paid enough?",
+   "Should medical treatment be free for everyone?",
+   "What qualities does a good doctor need?"
+  ]
+ },
+ {
+  "id": "CC-77",
+  "topic": "environment",
+  "title": "Describe a law that you think your country should have to protect the environment.",
+  "bullets": [
+   "what the law would be",
+   "how it would work",
+   "who it would affect"
+  ],
+  "closing": "and explain why you think it would help the environment.",
+  "part3": [
+   "Should individuals or governments be responsible for protecting the environment?",
+   "Are environmental laws effective?",
+   "Should companies pay for the pollution they cause?",
+   "What environmental problems are most serious in your country?"
+  ]
+ },
+ {
+  "id": "CC-78",
+  "topic": "events",
+  "title": "Describe a time when you lost something in a public place.",
+  "bullets": [
+   "what you lost",
+   "where you lost it",
+   "what you did to find it"
+  ],
+  "closing": "and explain how you felt about losing it.",
+  "part3": [
+   "Why do people lose things?",
+   "Are people in your country honest about returning lost things?",
+   "Is technology helping people to find lost items?",
+   "What should public places do with lost property?"
+  ]
  }
 ]

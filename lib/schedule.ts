@@ -1,6 +1,7 @@
 // Today's plan: phase (relative to exam date) × weekday rotation × adaptive extra drills. Pure.
 import { daysBetween, weekday, WEEKDAYS } from "./time";
 import { READING_TYPE_LABELS, type ReadingType } from "./content-schemas";
+import { camHref, camLabel, type CamPick, type CamSkill } from "./cambridge-plan";
 
 export type Phase = "diagnostic" | "build" | "mock" | "taper" | "exam" | "after";
 
@@ -30,6 +31,8 @@ export interface PlanItem {
   href: string;
   note?: string;
   adaptive?: boolean;
+  /** A test from the user's own Cambridge IELTS book. */
+  cambridge?: boolean;
 }
 
 export interface DayPlan {
@@ -79,7 +82,24 @@ function adaptiveDrills(weak: WeakType[]): PlanItem[] {
     }));
 }
 
-export function planFor(date: string, examDate: string, weak: WeakType[] = []): DayPlan {
+export type CamPicks = Partial<Record<CamSkill, CamPick>>;
+
+const CAM_TEXT: Record<CamSkill, { what: string; minutes: number; note: string }> = {
+  listening: { what: "Listening (all 4 parts)", minutes: 40, note: "Play the book's audio, answer here, then type the key from the back of the book. Review every mistake with the transcript." },
+  reading: { what: "Reading (3 passages, 60 min)", minutes: 70, note: "Read the passages in your book, answer here, then mark with the book's key. Find the evidence for every mistake." },
+  writing: { what: "Writing Tasks 1 and 2", minutes: 65, note: "Type the two questions from your book, write your answers on paper in 60 minutes, then get them marked." },
+  speaking: { what: "Speaking (Parts 1–3)", minutes: 20, note: "Type the book's Speaking questions; the app reads them out, records you and marks you." },
+};
+
+/** Plan item for the next Cambridge book test in a skill, or null when no books are set. */
+export function camItem(cam: CamPicks, skill: CamSkill): PlanItem | null {
+  const p = cam[skill];
+  if (!p) return null;
+  const t = CAM_TEXT[skill];
+  return { title: `📘 ${camLabel(p.book, p.test)}: ${t.what}`, minutes: t.minutes, href: camHref(p), note: p.repeat ? `${t.note} (Repeat: you've done every test in your books.)` : t.note, cambridge: true };
+}
+
+export function planFor(date: string, examDate: string, weak: WeakType[] = [], cam: CamPicks = {}): DayPlan {
   const phase = phaseFor(date, examDate);
   const wd = weekday(date);
   const daysLeft = daysBetween(date, examDate);
@@ -88,33 +108,44 @@ export function planFor(date: string, examDate: string, weak: WeakType[] = []): 
   let night: PlanItem[] = [];
   let headline = "";
 
+  const camL = camItem(cam, "listening");
+  const camR = camItem(cam, "reading");
+  const camW = camItem(cam, "writing");
+  const camS = camItem(cam, "speaking");
+  // One Cambridge book test every weekday, so the week covers all four skills from the real books:
+  // Sun Writing · Mon Reading · Tue Listening · Wed Speaking · Thu Listening · Fri Reading. Saturday keeps the app's full tests.
   const rotation = () => {
     if (wd === 6) {
       day = [L_FULL];
       night = [R_FULL];
     } else if (wd === 0 || wd === 2 || wd === 4) {
-      day = [W_HAND, W_T1];
-      night = [L_2PARTS, S_FULL, VOCAB];
+      day = wd === 0 && camW ? [camW] : [W_HAND, W_T1];
+      const listen = (wd === 2 || wd === 4) && camL ? camL : L_2PARTS;
+      night = [listen, S_FULL, VOCAB];
     } else {
-      day = [R_PASSAGE, R_TYPE];
-      night = [REWRITE, L_2PARTS, S_P2];
+      day = (wd === 1 || wd === 5) && camR ? [camR, R_TYPE] : [R_PASSAGE, R_TYPE];
+      night = [REWRITE, L_2PARTS, wd === 3 && camS ? camS : S_P2];
     }
   };
 
   switch (phase) {
     case "diagnostic":
-      headline = "Find your starting level: a full Listening and Reading test, then a Writing and a Speaking test.";
+      headline = camL
+        ? "Find your starting level with a real Cambridge test: Listening and Reading, then Writing and Speaking."
+        : "Find your starting level: a full Listening and Reading test, then a Writing and a Speaking test.";
       day = [
-        { title: "Listening test: all 4 parts", minutes: 35, href: "/listening?go=test", note: "The app plays the recording. Heard once, like the exam." },
-        { title: "Reading test: 3 passages", minutes: 60, href: "/reading?go=test", note: "60 minutes, 40 questions." },
+        camL ?? { title: "Listening test: all 4 parts", minutes: 35, href: "/listening?go=test", note: "The app plays the recording. Heard once, like the exam." },
+        camR ?? { title: "Reading test: 3 passages", minutes: 60, href: "/reading?go=test", note: "60 minutes, 40 questions." },
       ];
       night = [
-        { title: "Writing test: both tasks on paper", minutes: 60, href: "/writing/start?task=both", note: "Photograph your sheets afterwards to get marked." },
-        { title: "Speaking test: Parts 1–3", minutes: 15, href: "/speaking/mock", note: "The app asks the questions and records you." },
+        camW ?? { title: "Writing test: both tasks on paper", minutes: 60, href: "/writing/start?task=both", note: "Photograph your sheets afterwards to get marked." },
+        camS ?? { title: "Speaking test: Parts 1–3", minutes: 15, href: "/speaking/mock", note: "The app asks the questions and records you." },
       ];
       break;
     case "build":
-      headline = "Build your skills: a different focus each day, plus extra practice on your weak spots.";
+      headline = camL
+        ? "Build your skills: a different focus each day, a test from your Cambridge books, and extra practice on your weak spots."
+        : "Build your skills: a different focus each day, plus extra practice on your weak spots.";
       rotation();
       if (wd !== 6) day = [...day, ...extra.slice(0, 1)];
       night = [...night, ...extra.slice(1)];

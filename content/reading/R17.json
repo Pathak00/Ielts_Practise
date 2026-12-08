@@ -125,14 +125,6 @@
    "questions": [
     {
      "n": 6,
-     "prompt": "Paragraph A",
-     "answer": [
-      "i"
-     ],
-     "evidence": "That prediction has not come true."
-    },
-    {
-     "n": 7,
      "prompt": "Paragraph B",
      "answer": [
       "ii"
@@ -140,7 +132,7 @@
      "evidence": "The largest trial so far took place in the United Kingdom in 2022"
     },
     {
-     "n": 8,
+     "n": 7,
      "prompt": "Paragraph D",
      "answer": [
       "iii"
@@ -148,7 +140,7 @@
      "evidence": "The benefits may extend beyond the workplace."
     },
     {
-     "n": 9,
+     "n": 8,
      "prompt": "Paragraph E",
      "answer": [
       "iv"
@@ -156,7 +148,7 @@
      "evidence": "It is far from clear that the same results could be achieved in hospitals, schools, shops or factories"
     },
     {
-     "n": 10,
+     "n": 9,
      "prompt": "Paragraph F",
      "answer": [
       "v"
@@ -164,7 +156,7 @@
      "evidence": "Critics also question how the trials were measured."
     },
     {
-     "n": 11,
+     "n": 10,
      "prompt": "Paragraph G",
      "answer": [
       "vi"
@@ -179,7 +171,7 @@
    "instructions": "Choose the correct letter, A, B, C or D.",
    "questions": [
     {
-     "n": 12,
+     "n": 11,
      "prompt": "According to paragraph B, during the UK trial",
      "answer": [
       "B"
@@ -205,7 +197,7 @@
      ]
     },
     {
-     "n": 13,
+     "n": 12,
      "prompt": "Why did government offices in Utah adopt a four-day week?",
      "answer": [
       "C"
@@ -231,7 +223,7 @@
      ]
     },
     {
-     "n": 14,
+     "n": 13,
      "prompt": "Which statement best summarises the writer's view in the final paragraph?",
      "answer": [
       "B"

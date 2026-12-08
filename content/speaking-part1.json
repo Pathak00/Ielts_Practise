@@ -299,5 +299,235 @@
    "Do you have the same routine at weekends?",
    "Would you like to change anything about your routine?"
   ]
+ },
+ {
+  "id": "P1-31",
+  "topic": "Advertisements",
+  "questions": [
+   "Do you often notice advertisements?",
+   "What kind of advertisements do you like?",
+   "Have you ever bought something because of an advertisement?",
+   "Are there too many advertisements online these days?"
+  ]
+ },
+ {
+  "id": "P1-32",
+  "topic": "Being tidy",
+  "questions": [
+   "Are you a tidy person?",
+   "Is your room usually tidy?",
+   "Were you tidy when you were a child?",
+   "Do you think it's important to be tidy at work?"
+  ]
+ },
+ {
+  "id": "P1-33",
+  "topic": "Headphones",
+  "questions": [
+   "Do you use headphones?",
+   "What do you usually listen to with headphones?",
+   "Do you prefer big headphones or small earphones?",
+   "Is it rude to wear headphones when you are with other people?"
+  ]
+ },
+ {
+  "id": "P1-34",
+  "topic": "Jokes and comedy",
+  "questions": [
+   "Do you like telling jokes?",
+   "Do you enjoy watching comedy shows or films?",
+   "Do your friends often make you laugh?",
+   "Is it easy to understand jokes in a foreign language?"
+  ]
+ },
+ {
+  "id": "P1-35",
+  "topic": "Trying new things",
+  "questions": [
+   "Do you like trying new things?",
+   "What new thing have you tried recently?",
+   "Is there anything new you would like to try in the future?",
+   "Were you more willing to try new things when you were younger?"
+  ]
+ },
+ {
+  "id": "P1-36",
+  "topic": "Letters and emails",
+  "questions": [
+   "Do you write letters or emails more often?",
+   "When did you last write a letter by hand?",
+   "Do you prefer to receive a letter or a message?",
+   "Do you think people will still write letters in the future?"
+  ]
+ },
+ {
+  "id": "P1-37",
+  "topic": "Politeness",
+  "questions": [
+   "Are people in your country generally polite?",
+   "Who taught you to be polite?",
+   "How do people show politeness in your culture?",
+   "Is it important for children to learn good manners?"
+  ]
+ },
+ {
+  "id": "P1-38",
+  "topic": "Remembering names",
+  "questions": [
+   "Are you good at remembering names?",
+   "How do you try to remember people's names?",
+   "Have you ever forgotten someone's name? What happened?",
+   "Is it rude to forget someone's name?"
+  ]
+ },
+ {
+  "id": "P1-39",
+  "topic": "Rubbish and recycling",
+  "questions": [
+   "Do you recycle things at home?",
+   "What kinds of things do you throw away most often?",
+   "Is recycling common where you live?",
+   "What could be done to reduce rubbish in your area?"
+  ]
+ },
+ {
+  "id": "P1-40",
+  "topic": "Science",
+  "questions": [
+   "Did you like science subjects at school?",
+   "Which science subject do you find most interesting?",
+   "Do you watch science programmes or read about science?",
+   "How has science changed your daily life?"
+  ]
+ },
+ {
+  "id": "P1-41",
+  "topic": "Secondary school",
+  "questions": [
+   "Where did you go to secondary school?",
+   "What did you enjoy most about secondary school?",
+   "Did you have a favourite teacher there?",
+   "Is there anything you would change about your secondary school?"
+  ]
+ },
+ {
+  "id": "P1-42",
+  "topic": "Shoes",
+  "questions": [
+   "Do you like buying shoes?",
+   "What kind of shoes do you usually wear?",
+   "Do you prefer comfortable shoes or fashionable ones?",
+   "Have you ever bought shoes online?"
+  ]
+ },
+ {
+  "id": "P1-43",
+  "topic": "Singing",
+  "questions": [
+   "Do you like singing?",
+   "Did you sing when you were a child?",
+   "Do people in your country sing at celebrations?",
+   "Would you like to learn to sing better?"
+  ]
+ },
+ {
+  "id": "P1-44",
+  "topic": "Space and space travel",
+  "questions": [
+   "Are you interested in space?",
+   "Did you learn about space at school?",
+   "Would you like to travel into space one day?",
+   "Do you think space exploration is worth the money?"
+  ]
+ },
+ {
+  "id": "P1-45",
+  "topic": "Tiredness",
+  "questions": [
+   "When do you usually feel tired?",
+   "What do you do when you feel tired?",
+   "Do you think students today are more tired than in the past?",
+   "Do you ever take a nap during the day?"
+  ]
+ },
+ {
+  "id": "P1-46",
+  "topic": "Wearing a watch",
+  "questions": [
+   "Do you wear a watch?",
+   "Have you ever received a watch as a gift?",
+   "Why do some people still wear watches when phones show the time?",
+   "Do you think watches are more of a fashion item now?"
+  ]
+ },
+ {
+  "id": "P1-47",
+  "topic": "Websites",
+  "questions": [
+   "Which websites do you visit most often?",
+   "What makes a website easy to use?",
+   "Have you ever had a problem with a website?",
+   "Do you prefer using websites or apps?"
+  ]
+ },
+ {
+  "id": "P1-48",
+  "topic": "Losing things",
+  "questions": [
+   "Do you often lose things?",
+   "What was the last thing you lost?",
+   "What do you do to avoid losing things?",
+   "Have you ever found something that someone else lost?"
+  ]
+ },
+ {
+  "id": "P1-49",
+  "topic": "Punctuality",
+  "questions": [
+   "Are you usually on time?",
+   "How do you feel when other people are late?",
+   "Is punctuality important in your culture?",
+   "What do you do if you know you are going to be late?"
+  ]
+ },
+ {
+  "id": "P1-50",
+  "topic": "Collecting things",
+  "questions": [
+   "Do you collect anything?",
+   "Did you collect anything when you were a child?",
+   "Why do you think people like collecting things?",
+   "Are there any collections you would like to see in a museum?"
+  ]
+ },
+ {
+  "id": "P1-51",
+  "topic": "Computers and tablets",
+  "questions": [
+   "Do you use a computer or a tablet more often?",
+   "What do you mainly use it for?",
+   "When did you first start using a computer?",
+   "Do you think children should use tablets at school?"
+  ]
+ },
+ {
+  "id": "P1-52",
+  "topic": "Fruit and vegetables",
+  "questions": [
+   "Do you eat a lot of fruit and vegetables?",
+   "What is your favourite fruit?",
+   "Did you like vegetables when you were a child?",
+   "Is it easy to buy fresh fruit and vegetables where you live?"
+  ]
+ },
+ {
+  "id": "P1-53",
+  "topic": "Cars",
+  "questions": [
+   "Do you have a car?",
+   "Do you like travelling by car?",
+   "Are cars expensive to own in your country?",
+   "Do you think people will use cars less in the future?"
+  ]
  }
 ]

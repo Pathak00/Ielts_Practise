@@ -60,6 +60,15 @@ export default async function WritingPage({ searchParams }: { searchParams: Prom
       </div>
       <p className="muted -mt-2">Each button picks a question you haven&apos;t done recently.</p>
 
+      <Link href="/writing/book" className="card flex items-center gap-4 border-2 border-amber-200 bg-amber-50/60 hover:border-amber-300">
+        <span className="text-3xl">📕</span>
+        <span className="flex-1">
+          <span className="block font-semibold">Have a Cambridge IELTS book? Do its Writing test here</span>
+          <span className="block text-sm text-slate-600">Type the two questions from the book, write under exam timing, and get marked like any other essay.</span>
+        </span>
+        <span className="font-semibold text-amber-800">Open →</span>
+      </Link>
+
       <More title="Or choose a specific question" hint={`${t2.length} essay questions · ${t1.length} charts`} open={!!sp.type || sp.task === "1"}>
         <div className="mb-4 flex gap-1 border-b border-slate-200">
           {[["2", "Task 2 essays"], ["1", "Task 1 charts"]].map(([k, l]) => (

@@ -25,7 +25,7 @@ export default async function AttemptPage({ params, searchParams }: { params: Pr
   const { attempt, details } = data;
   const rubrics = { 1: loadRubric("writing-task1"), 2: loadRubric("writing-task2") };
   const tasks = details.tasks.map((t) => {
-    const info = taskInfo(t.task, t.contentId);
+    const info = taskInfo(t);
     const content = t.task === 1 ? getTask1().find((x) => x.id === t.contentId) : getTask2().find((x) => x.id === t.contentId);
     return {
       ...t,

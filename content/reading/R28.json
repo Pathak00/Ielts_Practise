@@ -1,0 +1,288 @@
+{
+ "id": "R28",
+ "title": "Review: Counting on Tomorrow",
+ "topic": "book review: prediction and algorithms",
+ "paragraphs": [
+  {
+   "label": "A",
+   "text": "Predicting the future used to be the business of prophets and fortune-tellers. Today it is the business of almost everyone. Banks predict which customers will repay their loans, streaming services predict which film you will watch next, and hospitals predict which patients are most likely to be readmitted. In Counting on Tomorrow, the science writer Hilary Brandt sets out to explain how this transformation came about and to ask whether our growing faith in statistical prediction is justified. The result is an engaging and generally well-informed book, although it is more convincing when it describes the past than when it speculates about the future."
+  },
+  {
+   "label": "B",
+   "text": "Brandt begins with the history of insurance, which she presents, persuasively, as the first great industry built on prediction. Seventeenth-century merchants who insured ships could not know which particular vessel would sink, but by collecting records of many voyages they could estimate how many would be lost each year and set their prices accordingly. The insight that individual events are uncertain while patterns across large numbers are surprisingly stable is, Brandt argues, the foundation on which all modern forecasting rests. These opening chapters are the strongest in the book, combining vivid stories with clear explanations of the underlying mathematics."
+  },
+  {
+   "label": "C",
+   "text": "The middle section turns to weather forecasting, and here Brandt is on equally firm ground. She describes how forecasts improved from little better than guesswork in the early twentieth century to the point where a five-day forecast today is about as accurate as a one-day forecast was in the 1980s. She is careful to explain that this progress depended not only on faster computers but also on better observations from satellites and weather stations, and on a culture of constant testing. Forecasters, she notes, find out every day whether they were right, and this regular feedback has allowed them to correct their errors in a way that few other forecasters can."
+  },
+  {
+   "label": "D",
+   "text": "It is this point about feedback that gives the book its central argument. Brandt distinguishes between predictions that can be checked quickly and repeatedly, such as tomorrow's weather, and those that cannot, such as the long-term success of a new government policy or the likelihood that a particular job applicant will perform well over many years. In the first case, she argues, algorithms can learn from their mistakes and steadily improve. In the second, they may simply reproduce the assumptions of the people who designed them, while appearing to offer objective answers. This is a valuable distinction, and it is one that public debates about artificial intelligence would do well to adopt."
+  },
+  {
+   "label": "E",
+   "text": "Less successful is Brandt's treatment of the human forecasters she clearly admires. A long chapter describes tournaments in which ordinary volunteers competed to predict world events, and in which a small group of so-called 'superforecasters' consistently outperformed professional analysts. The research is fascinating, but Brandt's enthusiasm leads her to overstate its implications. The tournaments involved questions that would be resolved within a year or so, precisely the kind of short-term prediction that, by her own argument, is most easily improved. She does not explain why we should expect the same skills to help with questions whose answers lie decades away."
+  },
+  {
+   "label": "F",
+   "text": "A further weakness is the book's tendency to treat prediction as a purely technical matter. Brandt mentions, almost in passing, that predictions can change the outcomes they describe: a forecast that a bank is about to fail may cause customers to withdraw their money and so bring about the very collapse it predicted. This is one of the most interesting problems in the whole field, yet it receives only a few pages. Similarly, the ethical questions raised by algorithms that decide who receives a loan or a medical treatment are acknowledged but never examined in any depth. Readers looking for a discussion of fairness will need to look elsewhere."
+  },
+  {
+   "label": "G",
+   "text": "The final chapters, which attempt to forecast the future of forecasting itself, are the weakest. Brandt suggests that within a generation, most important decisions in business and government will be made with the help of algorithms, and that the main question will be how much authority to give them. This may well be true, but it is asserted rather than demonstrated, and it sits awkwardly with the caution she recommends elsewhere. A writer who has spent three hundred pages warning against confident long-term predictions might have been expected to avoid making one herself."
+  },
+  {
+   "label": "H",
+   "text": "These criticisms should not obscure the book's real merits. Brandt writes clearly and without unnecessary technical language, and she has a gift for finding the human story behind a statistical idea. Her account of how insurers, meteorologists and data scientists learned to manage uncertainty is both entertaining and instructive. Counting on Tomorrow will not be the last word on its subject, but for readers who want to understand why prediction has become so central to modern life, and why it sometimes fails, it is an excellent place to start."
+  }
+ ],
+ "questionSets": [
+  {
+   "id": "R28-S1",
+   "type": "mcq_single",
+   "instructions": "Choose the correct letter, A, B, C or D.",
+   "questions": [
+    {
+     "n": 1,
+     "prompt": "In the first paragraph, the reviewer suggests that the book",
+     "answer": [
+      "A"
+     ],
+     "evidence": "it is more convincing when it describes the past than when it speculates about the future",
+     "options": [
+      {
+       "key": "A",
+       "text": "it is better at explaining history than at predicting what will happen."
+      },
+      {
+       "key": "B",
+       "text": "it contains too much technical detail for general readers."
+      },
+      {
+       "key": "C",
+       "text": "it repeats arguments already made in other books."
+      },
+      {
+       "key": "D",
+       "text": "it focuses too narrowly on the history of insurance."
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "prompt": "According to Brandt, the basic principle behind modern forecasting is that",
+     "answer": [
+      "B"
+     ],
+     "evidence": "patterns across large numbers are surprisingly stable",
+     "options": [
+      {
+       "key": "A",
+       "text": "individual events are easier to predict than general patterns."
+      },
+      {
+       "key": "B",
+       "text": "records of many cases can reveal stable patterns."
+      },
+      {
+       "key": "C",
+       "text": "seventeenth-century merchants were skilled mathematicians."
+      },
+      {
+       "key": "D",
+       "text": "insurance companies invented modern statistics."
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "prompt": "Brandt explains that improvements in weather forecasting resulted from",
+     "answer": [
+      "C"
+     ],
+     "evidence": "not only on faster computers but also on better observations from satellites and weather stations, and on a culture of constant testing",
+     "options": [
+      {
+       "key": "A",
+       "text": "the use of more powerful computers alone."
+      },
+      {
+       "key": "B",
+       "text": "the work of a small number of talented scientists."
+      },
+      {
+       "key": "C",
+       "text": "a combination of technology, data and regular checking."
+      },
+      {
+       "key": "D",
+       "text": "co-operation between weather services in different countries."
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "prompt": "The reviewer criticises Brandt's account of the forecasting tournaments because",
+     "answer": [
+      "B"
+     ],
+     "evidence": "The tournaments involved questions that would be resolved within a year or so",
+     "options": [
+      {
+       "key": "A",
+       "text": "they were not relevant to the book's main argument."
+      },
+      {
+       "key": "B",
+       "text": "they dealt only with short-term predictions."
+      },
+      {
+       "key": "C",
+       "text": "the volunteers were less skilled than professional analysts."
+      },
+      {
+       "key": "D",
+       "text": "the results have not been repeated by other researchers."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R28-S2",
+   "type": "ynng",
+   "instructions": "Do the following statements agree with the claims of the writer? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
+   "questions": [
+    {
+     "n": 5,
+     "prompt": "The early chapters of the book explain mathematical ideas clearly.",
+     "answer": [
+      "YES"
+     ],
+     "evidence": "combining vivid stories with clear explanations of the underlying mathematics"
+    },
+    {
+     "n": 6,
+     "prompt": "Brandt's distinction between different kinds of prediction would be useful in discussions of artificial intelligence.",
+     "answer": [
+      "YES"
+     ],
+     "evidence": "it is one that public debates about artificial intelligence would do well to adopt"
+    },
+    {
+     "n": 7,
+     "prompt": "Brandt gives enough attention to the way predictions can affect events.",
+     "answer": [
+      "NO"
+     ],
+     "evidence": "This is one of the most interesting problems in the whole field, yet it receives only a few pages."
+    },
+    {
+     "n": 8,
+     "prompt": "Brandt has worked as a professional forecaster.",
+     "answer": [
+      "NOT GIVEN"
+     ],
+     "evidence": "the science writer Hilary Brandt sets out to explain how this transformation came about"
+    },
+    {
+     "n": 9,
+     "prompt": "Brandt's final prediction is consistent with the advice she gives earlier in the book.",
+     "answer": [
+      "NO"
+     ],
+     "evidence": "it sits awkwardly with the caution she recommends elsewhere"
+    }
+   ]
+  },
+  {
+   "id": "R28-S3",
+   "type": "summary_completion",
+   "instructions": "Complete the summary using the list of words, A–I, below.",
+   "options": [
+    {
+     "key": "A",
+     "text": "feedback"
+    },
+    {
+     "key": "B",
+     "text": "objective"
+    },
+    {
+     "key": "C",
+     "text": "designers"
+    },
+    {
+     "key": "D",
+     "text": "users"
+    },
+    {
+     "key": "E",
+     "text": "repeatedly"
+    },
+    {
+     "key": "F",
+     "text": "rarely"
+    },
+    {
+     "key": "G",
+     "text": "funding"
+    },
+    {
+     "key": "H",
+     "text": "errors"
+    },
+    {
+     "key": "I",
+     "text": "fairness"
+    }
+   ],
+   "summary": {
+    "title": "Brandt's central argument",
+    "text": "Brandt argues that the key difference between predictions is whether they can be checked quickly and {10}. Weather forecasters receive daily {11}, which allows them to correct their {12}. Where results cannot be checked, however, algorithms may simply repeat the assumptions of their {13}, even though they seem to give {14} answers."
+   },
+   "questions": [
+    {
+     "n": 10,
+     "prompt": "Gap 10",
+     "answer": [
+      "E"
+     ],
+     "evidence": "predictions that can be checked quickly and repeatedly"
+    },
+    {
+     "n": 11,
+     "prompt": "Gap 11",
+     "answer": [
+      "A"
+     ],
+     "evidence": "this regular feedback has allowed them to correct their errors"
+    },
+    {
+     "n": 12,
+     "prompt": "Gap 12",
+     "answer": [
+      "H"
+     ],
+     "evidence": "this regular feedback has allowed them to correct their errors"
+    },
+    {
+     "n": 13,
+     "prompt": "Gap 13",
+     "answer": [
+      "C"
+     ],
+     "evidence": "reproduce the assumptions of the people who designed them"
+    },
+    {
+     "n": 14,
+     "prompt": "Gap 14",
+     "answer": [
+      "B"
+     ],
+     "evidence": "while appearing to offer objective answers"
+    }
+   ]
+  }
+ ]
+}

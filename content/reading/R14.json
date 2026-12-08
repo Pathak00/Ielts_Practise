@@ -82,14 +82,6 @@
    "questions": [
     {
      "n": 1,
-     "prompt": "Paragraph A",
-     "answer": [
-      "iv"
-     ],
-     "evidence": "did more to drive the globalisation of trade in the second half of the twentieth century than any trade agreement"
-    },
-    {
-     "n": 2,
      "prompt": "Paragraph B",
      "answer": [
       "iii"
@@ -97,7 +89,7 @@
      "evidence": "the cost of handling goods at ports frequently exceeded the cost of the ocean voyage itself"
     },
     {
-     "n": 3,
+     "n": 2,
      "prompt": "Paragraph C",
      "answer": [
       "vii"
@@ -105,7 +97,7 @@
      "evidence": "it would be far more efficient to lift the entire body of a truck onto a ship"
     },
     {
-     "n": 4,
+     "n": 3,
      "prompt": "Paragraph D",
      "answer": [
       "i"
@@ -113,7 +105,7 @@
      "evidence": "a single box could travel by ship, train and truck without its contents ever being touched"
     },
     {
-     "n": 5,
+     "n": 4,
      "prompt": "Paragraph E",
      "answer": [
       "ii"
@@ -121,7 +113,7 @@
      "evidence": "Dockworkers, whose jobs had depended on handling individual items, saw their numbers fall dramatically."
     },
     {
-     "n": 6,
+     "n": 5,
      "prompt": "Paragraph F",
      "answer": [
       "viii"
@@ -129,7 +121,7 @@
      "evidence": "it became profitable for companies to manufacture goods in one country, assemble them in another and sell them in a third"
     },
     {
-     "n": 7,
+     "n": 6,
      "prompt": "Paragraph G",
      "answer": [
       "v"
@@ -145,11 +137,11 @@
    "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
    "summary": {
     "title": "Environmental challenges",
-    "text": "Shipping is responsible for around three per cent of global greenhouse gas emissions, and the {8} fuel oil used by large ships also releases sulphur. The industry aims to reach net-zero emissions by about 2050, which will require new fuels such as ammonia or {9}, as well as more efficient {10}."
+    "text": "Shipping is responsible for around three per cent of global greenhouse gas emissions, and the {7} fuel oil used by large ships also releases sulphur. The industry aims to reach net-zero emissions by about 2050, which will require new fuels such as ammonia or {8}, as well as more efficient {9}."
    },
    "questions": [
     {
-     "n": 8,
+     "n": 7,
      "prompt": "Gap 8",
      "answer": [
       "heavy"
@@ -157,7 +149,7 @@
      "evidence": "the heavy fuel oil used by most large vessels also releases sulphur and other pollutants"
     },
     {
-     "n": 9,
+     "n": 8,
      "prompt": "Gap 9",
      "answer": [
       "methanol"
@@ -165,7 +157,7 @@
      "evidence": "new fuels such as ammonia or methanol"
     },
     {
-     "n": 10,
+     "n": 9,
      "prompt": "Gap 10",
      "answer": [
       "designs"
@@ -181,7 +173,7 @@
    "instructions": "Answer the questions below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage for each answer.",
    "questions": [
     {
-     "n": 11,
+     "n": 10,
      "prompt": "How many containers did the Ideal X carry on its first voyage?",
      "answer": [
       "58",
@@ -190,7 +182,7 @@
      "evidence": "carrying fifty-eight metal containers"
     },
     {
-     "n": 12,
+     "n": 11,
      "prompt": "What parts of containers were standardised so they could be lifted and locked together?",
      "answer": [
       "corner fittings"
@@ -198,7 +190,7 @@
      "evidence": "It also standardised the corner fittings by which containers are lifted and locked together."
     },
     {
-     "n": 13,
+     "n": 12,
      "prompt": "What two things did container terminals need that old city docks lacked? (flat land and ...)",
      "answer": [
       "deep water"
@@ -206,7 +198,7 @@
      "evidence": "container terminals needed vast areas of flat land and deep water for larger ships"
     },
     {
-     "n": 14,
+     "n": 13,
      "prompt": "For how many days did the Ever Given block the Suez Canal?",
      "answer": [
       "six",

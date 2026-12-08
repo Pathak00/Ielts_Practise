@@ -1,5 +1,6 @@
 import "server-only";
 import { getDb, schema } from "./db";
+import { DEFAULT_CAM_BOOKS } from "./cambridge-plan";
 
 export interface Settings {
   examDate: string;
@@ -13,6 +14,8 @@ export interface Settings {
   /** Who marks Writing/Speaking. auto = Claude API if a key is set, else local Ollama if running, else copy-prompt. */
   engine: "auto" | "claude" | "ollama" | "copy";
   ollamaModel: string;
+  /** Cambridge IELTS books you own, in the order to work through them (newest first). Empty = no book items in the plan. */
+  cambridgeBooks: number[];
 }
 
 export const DEFAULT_SETTINGS: Settings = {
@@ -26,6 +29,7 @@ export const DEFAULT_SETTINGS: Settings = {
   readingMinutesPerPassage: 20,
   engine: "auto",
   ollamaModel: process.env.OLLAMA_MODEL || "gemma3:4b",
+  cambridgeBooks: DEFAULT_CAM_BOOKS,
 };
 
 export function getSettings(): Settings {

@@ -1,0 +1,251 @@
+{
+ "id": "R31",
+ "title": "The Myth of the Lone Genius",
+ "topic": "history of science & innovation",
+ "paragraphs": [
+  {
+   "label": "A",
+   "text": "Popular histories of science and invention are full of solitary heroes. Isaac Newton sees an apple fall and discovers gravity; Thomas Edison works through the night and invents the light bulb; a young Albert Einstein, working alone in a patent office, transforms our understanding of space and time. These stories are memorable, and they contain elements of truth. But I believe they give a seriously misleading picture of how new ideas come into being, and that this picture has consequences for the way we organise research, reward achievement and educate young people."
+  },
+  {
+   "label": "B",
+   "text": "Consider Edison. He is often described as the greatest inventor in history, and he did indeed hold more than a thousand patents. Yet his most important invention may have been the laboratory he built at Menlo Park, New Jersey, in 1876, where dozens of machinists, chemists and engineers worked together on a wide range of projects. The development of a practical electric light involved testing thousands of materials and relied on the skills of many people whose names are now forgotten. Edison was a brilliant organiser and promoter, but to credit him alone with the light bulb is to misunderstand what his laboratory actually achieved. It is also to overlook the many earlier inventors who had already produced electric lights that worked, if not very well."
+  },
+  {
+   "label": "C",
+   "text": "Newton himself was more modest about his achievements than many of his admirers. In a famous letter written in 1675, he remarked that if he had seen further than others, it was by 'standing on the shoulders of giants'. Whatever his exact intention, the phrase captures an important truth: every discovery builds on earlier work. Newton's laws of motion drew on the observations of Galileo and the planetary data collected by Kepler, and calculus, one of his greatest achievements, was developed independently at around the same time by the German mathematician Gottfried Leibniz. The bitter dispute that followed over which of the two deserved the credit was, in my view, a perfect illustration of the problem: both men were so attached to the idea of individual genius that they could not accept that the time was simply right for the discovery."
+  },
+  {
+   "label": "D",
+   "text": "Such simultaneous discoveries are surprisingly common. In 1922 two American sociologists, William Ogburn and Dorothy Thomas, published a list of almost 150 cases in which the same discovery or invention had been made independently by two or more people. The theory of evolution by natural selection is a well-known example: Charles Darwin and Alfred Russel Wallace reached the same idea separately, and their work was presented together in 1858. If great discoveries depended entirely on rare individual genius, such coincidences would be extremely unlikely. They become much easier to explain if we accept that discoveries tend to emerge when the necessary knowledge, tools and questions are already in place."
+  },
+  {
+   "label": "E",
+   "text": "None of this is to deny that some individuals are exceptionally talented. Darwin's patience, Newton's mathematical skill and Einstein's imagination were real and extraordinary. My argument is not that individuals do not matter, but that their talents can only flourish in the right environment: one in which knowledge is shared, ideas are tested and criticised, and people with different skills can learn from each other. Einstein himself relied heavily on conversations with friends and on the help of a mathematician friend, Marcel Grossmann, when he needed mathematical tools that he did not yet possess."
+  },
+  {
+   "label": "F",
+   "text": "In modern science, the importance of collaboration has become impossible to ignore. A widely cited study published in 2007 by Stefan Wuchty, Benjamin Jones and Brian Uzzi analysed nearly twenty million scientific papers and two million patents. It found that research was increasingly produced by teams rather than individuals in almost every field, and that papers written by teams were, on average, more frequently cited than those written by individuals. Some of the most celebrated recent achievements, such as the detection of gravitational waves, have involved collaborations of more than a thousand researchers."
+  },
+  {
+   "label": "G",
+   "text": "Why, then, does the myth of the lone genius persist? Part of the answer is that stories about individuals are easier to tell and to remember than stories about institutions. Prizes and honours also play a role. The Nobel Prize in a scientific subject, for example, can be shared by no more than three people, which forces committees to select a few names from what may have been a very large team. The media, too, prefer a single face to a complicated network of contributors. I suspect that the myth also appeals to us because it suggests that greatness is a matter of personal destiny rather than circumstance."
+  },
+  {
+   "label": "H",
+   "text": "The myth is not harmless. Students who believe that great work is produced by solitary geniuses may conclude that, if they are not obviously brilliant, they have nothing to contribute. Funding bodies may concentrate resources on a few star researchers rather than supporting the teams and infrastructure on which progress depends. A more accurate picture would celebrate individual talent while recognising that it is one ingredient among many. Discoveries, like the people who make them, are products of their time."
+  }
+ ],
+ "questionSets": [
+  {
+   "id": "R31-S1",
+   "type": "ynng",
+   "instructions": "Do the following statements agree with the claims of the writer? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
+   "questions": [
+    {
+     "n": 1,
+     "prompt": "Traditional stories about famous scientists are entirely untrue.",
+     "answer": [
+      "NO"
+     ],
+     "evidence": "they contain elements of truth"
+    },
+    {
+     "n": 2,
+     "prompt": "Edison deserves sole credit for the invention of the practical light bulb.",
+     "answer": [
+      "NO"
+     ],
+     "evidence": "to credit him alone with the light bulb is to misunderstand what his laboratory actually achieved"
+    },
+    {
+     "n": 3,
+     "prompt": "Newton was more modest than his admirers about his own work.",
+     "answer": [
+      "YES"
+     ],
+     "evidence": "Newton himself was more modest about his achievements than many of his admirers."
+    },
+    {
+     "n": 4,
+     "prompt": "Leibniz's version of calculus was more useful than Newton's.",
+     "answer": [
+      "NOT GIVEN"
+     ],
+     "evidence": "calculus, one of his greatest achievements, was developed independently at around the same time by the German mathematician Gottfried Leibniz"
+    },
+    {
+     "n": 5,
+     "prompt": "The dispute between Newton and Leibniz shows the influence of the idea of individual genius.",
+     "answer": [
+      "YES"
+     ],
+     "evidence": "both men were so attached to the idea of individual genius that they could not accept that the time was simply right for the discovery"
+    }
+   ]
+  },
+  {
+   "id": "R31-S2",
+   "type": "mcq_single",
+   "instructions": "Choose the correct letter, A, B, C or D.",
+   "questions": [
+    {
+     "n": 6,
+     "prompt": "The writer uses the example of Darwin and Wallace to show that",
+     "answer": [
+      "C"
+     ],
+     "evidence": "discoveries tend to emerge when the necessary knowledge, tools and questions are already in place",
+     "options": [
+      {
+       "key": "A",
+       "text": "many people already accepted the theory of evolution."
+      },
+      {
+       "key": "B",
+       "text": "scientific knowledge spreads rapidly between countries."
+      },
+      {
+       "key": "C",
+       "text": "discoveries happen when the necessary conditions exist."
+      },
+      {
+       "key": "D",
+       "text": "most discoveries are made by accident."
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "prompt": "In the fifth paragraph, the writer makes the point that",
+     "answer": [
+      "B"
+     ],
+     "evidence": "their talents can only flourish in the right environment",
+     "options": [
+      {
+       "key": "A",
+       "text": "individuals play no part in scientific progress."
+      },
+      {
+       "key": "B",
+       "text": "exceptional ability needs a supportive environment."
+      },
+      {
+       "key": "C",
+       "text": "Einstein was less talented than is often claimed."
+      },
+      {
+       "key": "D",
+       "text": "mathematical skill is the most important quality in science."
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "prompt": "The 2007 study found that",
+     "answer": [
+      "B"
+     ],
+     "evidence": "papers written by teams were, on average, more frequently cited than those written by individuals",
+     "options": [
+      {
+       "key": "A",
+       "text": "the number of researchers working alone is increasing."
+      },
+      {
+       "key": "B",
+       "text": "team research has more influence than individual research."
+      },
+      {
+       "key": "C",
+       "text": "patents are now more valuable than scientific papers."
+      },
+      {
+       "key": "D",
+       "text": "large collaborations produce fewer important discoveries."
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "prompt": "According to the writer, the Nobel Prize contributes to the myth because",
+     "answer": [
+      "A"
+     ],
+     "evidence": "can be shared by no more than three people",
+     "options": [
+      {
+       "key": "A",
+       "text": "prize rules restrict the number of people who can be honoured."
+      },
+      {
+       "key": "B",
+       "text": "committees do not understand how research is carried out."
+      },
+      {
+       "key": "C",
+       "text": "large teams are unwilling to share credit."
+      },
+      {
+       "key": "D",
+       "text": "the media do not report scientific prizes accurately."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R31-S3",
+   "type": "summary_completion",
+   "wordLimit": "NO MORE THAN THREE WORDS",
+   "instructions": "Complete the summary below. Choose NO MORE THAN THREE WORDS from the passage for each answer.",
+   "summary": {
+    "title": "Why the myth matters",
+    "text": "The writer believes that the idea of the lone genius can cause harm. Students who do not see themselves as brilliant may feel that they have {10}. In addition, organisations that provide money for research may support only a few {11}, instead of funding the teams and the {12} that progress relies on. The writer recommends a picture that values individual {13} but regards it as only one of many ingredients. In the end, discoveries are {14} of their time."
+   },
+   "questions": [
+    {
+     "n": 10,
+     "prompt": "Gap 10",
+     "answer": [
+      "nothing to contribute"
+     ],
+     "evidence": "they have nothing to contribute"
+    },
+    {
+     "n": 11,
+     "prompt": "Gap 11",
+     "answer": [
+      "star researchers"
+     ],
+     "evidence": "concentrate resources on a few star researchers"
+    },
+    {
+     "n": 12,
+     "prompt": "Gap 12",
+     "answer": [
+      "infrastructure"
+     ],
+     "evidence": "the teams and infrastructure on which progress depends"
+    },
+    {
+     "n": 13,
+     "prompt": "Gap 13",
+     "answer": [
+      "talent"
+     ],
+     "evidence": "celebrate individual talent while recognising that it is one ingredient among many"
+    },
+    {
+     "n": 14,
+     "prompt": "Gap 14",
+     "answer": [
+      "products"
+     ],
+     "evidence": "are products of their time"
+    }
+   ]
+  }
+ ]
+}

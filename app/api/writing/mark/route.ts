@@ -13,7 +13,7 @@ export async function POST(req: Request) {
       indexes.map(async (i) => {
         const t = details.tasks[i];
         if (!t.answer.trim()) throw new Error(`Task ${t.task} has no answer text yet.`);
-        return { i, ...(await markWriting(taskInfo(t.task, t.contentId), t.answer, details.mode === "hand")) };
+        return { i, ...(await markWriting(taskInfo(t), t.answer, details.mode === "hand")) };
       }),
     );
     for (const { i, mark, tag } of marks) applyWritingMark(attemptId, i, mark, tag);

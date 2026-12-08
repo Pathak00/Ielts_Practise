@@ -35,7 +35,6 @@ def build(pid, title, topic, paras, sets, out="content/reading"):
                 item["options"] = [{"key": LET[i], "text": o} for i, o in enumerate(s["opts"][len(qs_out)])]
             if t == "mcq_multi":
                 item["options"] = [{"key": LET[i], "text": o} for i, o in enumerate(s["opts"][len(qs_out)])]
-                item["prompt"] = f"Questions {n}–{n+len(ans)-1}. {prompt}"
                 n += len(ans) - 1
             if t in ("summary_completion", "diagram_label") and not prompt:
                 item["prompt"] = f"Gap {n}" if t == "summary_completion" else f"Label {n}"
@@ -52,11 +51,13 @@ def build(pid, title, topic, paras, sets, out="content/reading"):
         elif t == "matching_headings":
             set_out["instructions"] = f"The passage has {len(paras)} paragraphs, A–{labels[-1]}. Choose the correct heading for each paragraph from the list of headings below. Write the correct number, i–{['i','ii','iii','iv','v','vi','vii','viii','ix','x'][len(s['opts'])-1]}."
         elif t == "matching_features":
-            set_out["instructions"] = f"Look at the following statements (Questions {start}–{end}) and the list of {s.get('what','people')} below. Match each statement with the correct {s.get('one','person')}, {', '.join(LET[:len(s['opts'])-1])} or {LET[len(s['opts'])-1]}. You may use any letter more than once."
+            set_out["instructions"] = f"Look at the following {s.get('items','statements')} and the list of {s.get('what','people')} below. Match each {s.get('item','statement')} with the correct {s.get('one','person')}, {', '.join(LET[:len(s['opts'])-1])} or {LET[len(s['opts'])-1]}. You may use any letter more than once."
         elif t == "matching_sentence_endings":
             set_out["instructions"] = f"Complete each sentence with the correct ending, A–{LET[len(s['opts'])-1]}, below."
         elif t == "sentence_completion":
             set_out["instructions"] = f"Complete the sentences below. Choose {LIMIT_TEXT[lim]} from the passage for each answer."
+        elif t == "summary_completion" and s.get("bank"):
+            set_out["instructions"] = f"Complete the {s.get('kind','summary')} using the list of words, A–{LET[len(s['bank'])-1]}, below."
         elif t == "summary_completion":
             set_out["instructions"] = f"Complete the {s.get('kind','summary')} below. Choose {LIMIT_TEXT[lim]} from the passage for each answer."
         elif t == "diagram_label":
@@ -66,6 +67,8 @@ def build(pid, title, topic, paras, sets, out="content/reading"):
         if t == "matching_headings":
             roman = ["i", "ii", "iii", "iv", "v", "vi", "vii", "viii", "ix", "x"]
             set_out["options"] = [{"key": roman[i], "text": o} for i, o in enumerate(s["opts"])]
+        elif t == "summary_completion" and s.get("bank"):
+            set_out["options"] = [{"key": LET[i], "text": o} for i, o in enumerate(s["bank"])]
         elif t in ("matching_features", "matching_sentence_endings"):
             set_out["options"] = [{"key": LET[i], "text": o} for i, o in enumerate(s["opts"])]
         if t == "summary_completion":

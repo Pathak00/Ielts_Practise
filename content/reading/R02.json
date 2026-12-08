@@ -85,7 +85,7 @@
     {
       "id": "R02-S2",
       "type": "matching_features",
-      "instructions": "Look at the following findings or ideas (Questions 6–9) and the list of people below. Match each finding or idea with the correct person, A, B or C. You may use any letter more than once.",
+      "instructions": "Look at the following findings or ideas and the list of people below. Match each finding or idea with the correct person, A, B or C. You may use any letter more than once.",
       "options": [
         {
           "key": "A",

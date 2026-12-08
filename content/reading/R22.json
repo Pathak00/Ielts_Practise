@@ -153,14 +153,6 @@
       "sacred"
      ],
      "evidence": "sometimes treating them as sacred"
-    },
-    {
-     "n": 9,
-     "prompt": "Traditional rice varieties taste better but give smaller ________.",
-     "answer": [
-      "harvests"
-     ],
-     "evidence": "but produce smaller harvests"
     }
    ]
   },
@@ -200,7 +192,7 @@
    ],
    "questions": [
     {
-     "n": 10,
+     "n": 9,
      "prompt": "Standing water helps rice plants",
      "answer": [
       "A"
@@ -208,7 +200,7 @@
      "evidence": "supports bacteria that make nitrogen available to the crop"
     },
     {
-     "n": 11,
+     "n": 10,
      "prompt": "The terrace floor must stop water entering the slope below",
      "answer": [
       "B"
@@ -216,7 +208,7 @@
      "evidence": "where it could cause landslides"
     },
     {
-     "n": 12,
+     "n": 11,
      "prompt": "Ducks are useful in the fields",
      "answer": [
       "C"
@@ -224,7 +216,7 @@
      "evidence": "eating insects that would otherwise damage the crop"
     },
     {
-     "n": 13,
+     "n": 12,
      "prompt": "Terraces reduce the risk of flooding",
      "answer": [
       "F"
@@ -232,7 +224,7 @@
      "evidence": "slowing the flow of rainwater during heavy storms"
     },
     {
-     "n": 14,
+     "n": 13,
      "prompt": "Many terraces are now being damaged",
      "answer": [
       "D"

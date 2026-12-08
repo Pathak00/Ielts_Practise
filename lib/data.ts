@@ -4,6 +4,7 @@ import { getDb, schema } from "./db";
 import { todayKTM, nowKTM, addDaysISO } from "./time";
 import type { Section } from "./scoring";
 import { overallBand, SECTIONS } from "./scoring";
+import { CAM_SKILLS, camIdFromTitle, nextCamTest, type CamPick, type CamSkill } from "./cambridge-plan";
 
 export type AttemptInput = typeof schema.attempts.$inferInsert;
 
@@ -202,4 +203,24 @@ export function attemptsList(section?: Section, limit = 500) {
     .orderBy(desc(schema.attempts.createdAt))
     .limit(limit)
     .all();
+}
+
+/** Next Cambridge book test per skill. Book tests saved before ids existed are matched by their title. */
+export function camPicks(books: number[]): Partial<Record<CamSkill, CamPick>> {
+  const used = usedContentIds();
+  const rows = getDb()
+    .select({ section: schema.attempts.section, title: schema.attempts.title, createdAt: schema.attempts.createdAt })
+    .from(schema.attempts)
+    .where(inArray(schema.attempts.section, ["listening", "reading"]))
+    .all();
+  for (const r of rows) {
+    const id = camIdFromTitle(r.section, r.title);
+    if (id && (used.get(id) ?? "") < r.createdAt) used.set(id, r.createdAt);
+  }
+  const out: Partial<Record<CamSkill, CamPick>> = {};
+  for (const sk of CAM_SKILLS) {
+    const p = nextCamTest(sk, books, used);
+    if (p) out[sk] = p;
+  }
+  return out;
 }

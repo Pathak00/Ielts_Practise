@@ -1,0 +1,1006 @@
+{
+ "id": "RL10",
+ "title": "Real Recordings Test 10",
+ "kind": "real",
+ "parts": [
+  {
+   "n": 1,
+   "title": "American Places – Gettysburg, Pennsylvania",
+   "context": "Information about visiting the Gettysburg National Military Park.",
+   "audio": {
+    "file": "RL10-1.mp3",
+    "remote": "https://voa-audio.voanews.eu/vle/2025/02/06/4f3c93f1-910e-4a8e-83a9-5a3394b41f0c.mp3",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/american-places-gettysburg-pennsylvania/7965779.html",
+    "license": "Public domain (Voice of America)",
+    "speed": 1.15
+   },
+   "speakers": [
+    {
+     "id": "N",
+     "name": "Mario Ritter, Jr.",
+     "gender": "m",
+     "accent": "US"
+    }
+   ],
+   "script": [
+    {
+     "pause": 30
+    },
+    {
+     "s": "N",
+     "t": "The Gettysburg National Military Park is in the small town of Gettysburg in the eastern state of Pennsylvania."
+    },
+    {
+     "s": "N",
+     "t": "Much of the area around Gettysburg still looks like it did in the 1860s, during the American Civil War. The town is in the middle of good farmland."
+    },
+    {
+     "s": "N",
+     "t": "Roads pass through Gettysburg that lead to Baltimore, Washington, D.C., and other eastern cities. It is hard to believe that two huge armies fought there."
+    },
+    {
+     "s": "N",
+     "t": "One fighting force was the United States Army of the Potomac, commanded by General George Meade. The other was the Confederate Army of Northern Virginia led by General Robert E. Lee. Lee's troops had moved north into Pennsylvania from Virginia."
+    },
+    {
+     "s": "N",
+     "t": "Lee believed that a Southern win of a battle on Northern land would force a negotiated settlement of the Civil War and mean independence for the Confederate States."
+    },
+    {
+     "s": "N",
+     "t": "The battle of Gettysburg began on July 1, 1863. About 170,000 soldiers fought for three days. When it ended on July 3, more than 50,000 soldiers were dead, wounded or missing."
+    },
+    {
+     "s": "N",
+     "t": "Lee's army lost the battle."
+    },
+    {
+     "s": "N",
+     "t": "Many visitors start their visit to Gettysburg at the Gettysburg Museum of the Civil War. The museum has a large collection of Civil War objects. The museum has more than 1 million artifacts, from soldiers' private notebooks and clothing to maps of the battlefield."
+    },
+    {
+     "s": "N",
+     "t": "The museum also houses the Gettysburg cyclorama painting. This kind of artwork completely surrounds the people looking at it."
+    },
+    {
+     "s": "N",
+     "t": "The painting shows the artist's vision of the final major attack of the battle on July 3, 1863. Over time, it has come to be called Pickett's Charge. George Pickett was one of several Confederate commanders ordered to make the charge."
+    },
+    {
+     "s": "N",
+     "t": "The Confederate soldiers reached a point close to the northern lines and headquarters. Today, the point is called the \"High Water Mark.\" Northern forces then turned the Confederates back."
+    },
+    {
+     "s": "N",
+     "t": "The charge failed. Southern forces would never again reach so far north."
+    },
+    {
+     "s": "N",
+     "t": "Soon after the battle, people began to visit Gettysburg to try to understand what happened there. One of those visitors, on November 19, 1863, was President Abraham Lincoln. He was invited to help dedicate a burial ground for Union soldiers killed in the battle."
+    },
+    {
+     "s": "N",
+     "t": "Lincoln spoke for just two minutes. But his speech, known as \"The Gettysburg Address,\" is one of the most famous pieces of American oratory."
+    }
+   ],
+   "questionSets": [
+    {
+     "id": "RL10-1a",
+     "type": "note_completion",
+     "instructions": "Complete the notes below.",
+     "wordLimit": "ONE WORD AND/OR A NUMBER",
+     "summary": {
+      "title": "Visiting Gettysburg National Military Park",
+      "text": "# Location\n- Small town in the state of {1}\n- Surrounded by good {2}\n# The battle\n- Union army commanded by General {3}\n- Began on July {4}, 1863\n- About {5} soldiers fought for three days\n# The museum\n- Has more than 1 million {6}\n- The cyclorama painting completely {7} the people looking at it\n- Shows the final attack, now called Pickett's {8}\n- Furthest point reached: the 'High Water {9}'\n# Lincoln's visit\n- The Gettysburg Address lasted just two {10}"
+     },
+     "questions": [
+      {
+       "n": 1,
+       "prompt": "",
+       "answer": [
+        "Pennsylvania"
+       ],
+       "evidence": "in the eastern state of Pennsylvania"
+      },
+      {
+       "n": 2,
+       "prompt": "",
+       "answer": [
+        "farmland"
+       ],
+       "evidence": "The town is in the middle of good farmland."
+      },
+      {
+       "n": 3,
+       "prompt": "",
+       "answer": [
+        "Meade",
+        "George Meade"
+       ],
+       "evidence": "commanded by General George Meade"
+      },
+      {
+       "n": 4,
+       "prompt": "",
+       "answer": [
+        "1",
+        "1st",
+        "first"
+       ],
+       "evidence": "The battle of Gettysburg began on July 1, 1863."
+      },
+      {
+       "n": 5,
+       "prompt": "",
+       "answer": [
+        "170,000",
+        "170000"
+       ],
+       "evidence": "About 170,000 soldiers fought for three days."
+      },
+      {
+       "n": 6,
+       "prompt": "",
+       "answer": [
+        "artifacts",
+        "artefacts"
+       ],
+       "evidence": "The museum has more than 1 million artifacts"
+      },
+      {
+       "n": 7,
+       "prompt": "",
+       "answer": [
+        "surrounds"
+       ],
+       "evidence": "This kind of artwork completely surrounds the people looking at it."
+      },
+      {
+       "n": 8,
+       "prompt": "",
+       "answer": [
+        "Charge"
+       ],
+       "evidence": "it has come to be called Pickett's Charge"
+      },
+      {
+       "n": 9,
+       "prompt": "",
+       "answer": [
+        "Mark"
+       ],
+       "evidence": "Today, the point is called the \"High Water Mark.\""
+      },
+      {
+       "n": 10,
+       "prompt": "",
+       "answer": [
+        "minutes"
+       ],
+       "evidence": "Lincoln spoke for just two minutes."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "New Fruits and Vegetables for Gardeners to Try",
+   "context": "A gardening report about new edible plants that have won awards.",
+   "audio": {
+    "file": "RL10-2.mp3",
+    "remote": "https://voa-audio.voanews.eu/vle/2025/02/21/a344ac01-c0c2-4c34-8b0d-08dd4a843460.mp3",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/new-fruits-and-vegetables-for-gardeners-to-try/7983385.html",
+    "license": "Public domain (Voice of America)",
+    "speed": 1.15
+   },
+   "speakers": [
+    {
+     "id": "N",
+     "name": "Caty Weaver",
+     "gender": "f",
+     "accent": "US"
+    }
+   ],
+   "script": [
+    {
+     "pause": 30
+    },
+    {
+     "s": "N",
+     "t": "If you are a gardener, you probably have some favorite plants that you grow year after year. But you might also like to try new plants sometimes."
+    },
+    {
+     "s": "N",
+     "t": "Gardening expert Jessica Damiano recently reported for the Associated Press about one way to find new plants that might appeal to growers."
+    },
+    {
+     "s": "N",
+     "t": "Each year, the independent, nonprofit organization All-America Selections (AAS) enlists more than 80 horticultural professionals from around the United States and Canada to serve as plant-trial judges."
+    },
+    {
+     "s": "N",
+     "t": "Their job is to grow the new plants side-by-side with currently available varieties. The group then compares plant performance, time to reach full growth, flower or fruit size, disease resistance and other qualities important to home gardeners."
+    },
+    {
+     "s": "N",
+     "t": "When the results are gathered, the best plants are named AAS winners for the following year in time for their launch on the market."
+    },
+    {
+     "s": "N",
+     "t": "For 2025, 20 plants have been named national or local winners. Seven of them are edible plants, meaning they can be eaten. Here are the new kinds of edible plants that some gardeners might be interested in."
+    },
+    {
+     "s": "N",
+     "t": "Plants you can eat"
+    },
+    {
+     "s": "N",
+     "t": "Two of the winners received the honor under the regional, or local, identification."
+    },
+    {
+     "s": "N",
+     "t": "The Basil Piedmont of the Great Lakes and Heartland regions was noted for its strong resistance to disease, especially that of the fungus called downy mildew. The experts also favored its strong smell, classic flavor and \"refined habit.\" Harvested plants keep for a long period, the judges said. The dense, bushy plant also was honored for strong growth and health, even in difficult growing conditions. Garden Genetics and Seeds by Design produced the new plant."
+    },
+    {
+     "s": "N",
+     "t": "Tomato Tonatico F1 of the Mountain/Southwest and Northeast regions also was a winner."
+    },
+    {
+     "s": "N",
+     "t": "Judges praised the taste, texture, yield, disease resistance and reduced fruit cracking and splitting of this cherry tomato. Tonatico also was noted for its strongly attached, uniform fruit clusters that were easy to remove at harvest time. The fruit was created, or bred, by Bejo USA."
+    },
+    {
+     "s": "N",
+     "t": "The Cauliflower Murasaki Fioretto 70 F1 is among the five winners in the national class."
+    },
+    {
+     "s": "N",
+     "t": "Murasaki translates to \"purple\" in Japanese. This cauliflower has bright purple flowers, as well as long, soft stems. The experts said the plant matures, or reaches full growth, early and is easy to harvest. It does not have a strong flavor and would make a beautiful purple food to serve raw, or uncooked. It will turn to a fuchsia color in vinegar and golden brown when lightly cooked. Tokita Seed America bred the plant."
+    },
+    {
+     "s": "N",
+     "t": "Winner Kohlrabi Konstance F1 is also a purple plant."
+    },
+    {
+     "s": "N",
+     "t": "Judges said it grew well in both spring and fall. It produced crack-resistant, long-lasting bulbs with smooth, bright skin. It also offers a longer harvest period than other varieties and tasty leaves. Bejo Seeds is the breeder."
+    },
+    {
+     "s": "N",
+     "t": "The winning Pepper Pick-N-Pop Yellow F1 was noted for \"outstanding\" resistance to bacterial leaf spot disease. Judges also found that the plant produced sweet, yellow, small peppers throughout the growing season. The company Seminis Home Garden was the breeder."
+    },
+    {
+     "s": "N",
+     "t": "Squash Green Lightning F1 was praised for its small seed cavity. This results in more edible flesh from each fruit. Green Lightning lived up to its name in the trials, judges said. They noted how quickly it reached maturity."
+    },
+    {
+     "s": "N",
+     "t": "One judge said, \"This entry not only looked better but also tasted better than the comparison,\" adding it looked good enough to use as a decoration. The judge said the squash's flavor when cooked \"stood up to added seasonings.\" Green Lightning was bred by Joseph Stern and marketed by PanAmerican Seed."
+    },
+    {
+     "s": "N",
+     "t": "Another winner, Squash Thriller F1, was noted for its unusual color-changing quality. Judges also said it was easy to grow. The plants produce 1-to-2-pound fruits with bright orange-, green- and white-ridged lines that change color as they mature. Sakata America bred the Squash Thriller."
+    },
+    {
+     "s": "N",
+     "t": "I'm Caty Weaver."
+    },
+    {
+     "s": "N",
+     "t": "The Associated Press gardening expert Jessica Damiano wrote this report. Caty Weaver adapted it for VOA Learning English. ____________________________________________________"
+    },
+    {
+     "s": "N",
+     "t": "gardener –n. a person who grows plants for food or beauty"
+    },
+    {
+     "s": "N",
+     "t": "enlist –v. to use in a certain way"
+    },
+    {
+     "s": "N",
+     "t": "horticulture –n. the science of growing garden plants"
+    },
+    {
+     "s": "N",
+     "t": "variety –n. a particular kind of thing that belongs to a larger group of similar things"
+    },
+    {
+     "s": "N",
+     "t": "fungus –n. a simple form of life that does not use sunlight to make food but is less complex than an animal"
+    },
+    {
+     "s": "N",
+     "t": "classic –adj. the best or most representative example of something"
+    },
+    {
+     "s": "N",
+     "t": "texture –n. the way something feels to the touch"
+    },
+    {
+     "s": "N",
+     "t": "yield –n. the amount of fruit, vegetables, roots or seeds that can be harvested from a plant"
+    },
+    {
+     "s": "N",
+     "t": "cracking –n. linear breaks in the skin or surface of something"
+    },
+    {
+     "s": "N",
+     "t": "uniform –adj. similar in appearance"
+    },
+    {
+     "s": "N",
+     "t": "cluster –n. a bunch of things, such as fruit, that are tightly grouped together"
+    },
+    {
+     "s": "N",
+     "t": "bulb –n. a round group of cells that certain flowering plants can grow from"
+    },
+    {
+     "s": "N",
+     "t": "cavity –n. a space in something"
+    },
+    {
+     "s": "N",
+     "t": "flesh –n. the inside part of a fruit"
+    },
+    {
+     "s": "N",
+     "t": "decoration –n. a thing that is used to make a home or room more beautiful and pleasing"
+    }
+   ],
+   "questionSets": [
+    {
+     "id": "RL10-2a",
+     "type": "mcq_single",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "questions": [
+      {
+       "n": 11,
+       "prompt": "How many judges does All-America Selections use?",
+       "options": [
+        {
+         "key": "A",
+         "text": "about 20"
+        },
+        {
+         "key": "B",
+         "text": "about 50"
+        },
+        {
+         "key": "C",
+         "text": "more than 80"
+        }
+       ],
+       "answer": [
+        "C"
+       ],
+       "evidence": "enlists more than 80 horticultural professionals"
+      },
+      {
+       "n": 12,
+       "prompt": "The judges grow the new plants next to",
+       "options": [
+        {
+         "key": "A",
+         "text": "wild plants."
+        },
+        {
+         "key": "B",
+         "text": "varieties that are already available."
+        },
+        {
+         "key": "C",
+         "text": "plants from other countries."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "grow the new plants side-by-side with currently available varieties"
+      },
+      {
+       "n": 13,
+       "prompt": "How many of the 2025 winners can be eaten?",
+       "options": [
+        {
+         "key": "A",
+         "text": "five"
+        },
+        {
+         "key": "B",
+         "text": "seven"
+        },
+        {
+         "key": "C",
+         "text": "twenty"
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "Seven of them are edible plants"
+      },
+      {
+       "n": 14,
+       "prompt": "The Basil Piedmont was praised especially for",
+       "options": [
+        {
+         "key": "A",
+         "text": "its resistance to disease."
+        },
+        {
+         "key": "B",
+         "text": "the size of its leaves."
+        },
+        {
+         "key": "C",
+         "text": "its low price."
+        }
+       ],
+       "answer": [
+        "A"
+       ],
+       "evidence": "was noted for its strong resistance to disease"
+      }
+     ]
+    },
+    {
+     "id": "RL10-2b",
+     "type": "matching",
+     "instructions": "What did the judges say about each plant? Choose SIX answers from the box and write the correct letter, A–H, next to Questions 15–20.",
+     "options": [
+      {
+       "key": "A",
+       "text": "changes colour as it grows"
+      },
+      {
+       "key": "B",
+       "text": "has purple flowers and can be eaten raw"
+      },
+      {
+       "key": "C",
+       "text": "grows well in both spring and autumn"
+      },
+      {
+       "key": "D",
+       "text": "resists a disease that affects its leaves"
+      },
+      {
+       "key": "E",
+       "text": "has a small space for seeds"
+      },
+      {
+       "key": "F",
+       "text": "has fruit that cracks less"
+      },
+      {
+       "key": "G",
+       "text": "needs very little water"
+      },
+      {
+       "key": "H",
+       "text": "is grown mainly in Canada"
+      }
+     ],
+     "questions": [
+      {
+       "n": 15,
+       "prompt": "Tomato Tonatico",
+       "answer": [
+        "F"
+       ],
+       "evidence": "reduced fruit cracking and splitting of this cherry tomato"
+      },
+      {
+       "n": 16,
+       "prompt": "Cauliflower Murasaki",
+       "answer": [
+        "B"
+       ],
+       "evidence": "would make a beautiful purple food to serve raw"
+      },
+      {
+       "n": 17,
+       "prompt": "Kohlrabi Konstance",
+       "answer": [
+        "C"
+       ],
+       "evidence": "Judges said it grew well in both spring and fall."
+      },
+      {
+       "n": 18,
+       "prompt": "Pepper Pick-N-Pop",
+       "answer": [
+        "D"
+       ],
+       "evidence": "resistance to bacterial leaf spot disease"
+      },
+      {
+       "n": 19,
+       "prompt": "Squash Green Lightning",
+       "answer": [
+        "E"
+       ],
+       "evidence": "was praised for its small seed cavity"
+      },
+      {
+       "n": 20,
+       "prompt": "Squash Thriller",
+       "answer": [
+        "A"
+       ],
+       "evidence": "change color as they mature"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Tips for Better Writing",
+   "context": "A university writing teacher gives advice on academic writing.",
+   "audio": {
+    "file": "RL10-3.mp3",
+    "remote": "https://voa-audio.voanews.eu/vle/2014/09/17/2842b94b-c0ea-4100-85b8-0461e9dcb245.mp3",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/tips-for-better-writing/2453053.html",
+    "license": "Public domain (Voice of America)",
+    "speed": 1.15
+   },
+   "speakers": [
+    {
+     "id": "N",
+     "name": "Jeri Watson",
+     "gender": "f",
+     "accent": "US"
+    }
+   ],
+   "script": [
+    {
+     "pause": 30
+    },
+    {
+     "s": "N",
+     "t": "From VOA Learning English, this is the Education Report."
+    },
+    {
+     "s": "N",
+     "t": "Today we continue our series of expert suggestions for academic writing. Our guest is Jennifer Ahern-Dodson, assistant professor of the Practice in Writing Studies at Duke University in North Carolina."
+    },
+    {
+     "s": "N",
+     "t": "Ms. Ahern-Dodson starts a conversation with both students and professors planning to write a paper or essay. She asks about their earlier writing experiences. Were they negative or positive?"
+    },
+    {
+     "s": "N",
+     "t": "She advises that you are not alone if you have had problems with your writing. She says everyone struggles with writing."
+    },
+    {
+     "s": "N",
+     "t": "\"Writing is hard. All writers struggle at some point. And even if writing has come easily for you, at some point in your work as a student, that eventually you're going to hit a roadblock. And so part of what I like to get folks thinking about is -- besides writing's hard for everybody – is to really take a moment to think about their past writing experiences. And when the writing is going well, what was happening? When the writing wasn't going well, what was happening?\""
+    },
+    {
+     "s": "N",
+     "t": "She says most people's negative writing experiences happened because a very specific formula is required for a paper including an exact length."
+    },
+    {
+     "s": "N",
+     "t": "\"And so they primarily focus on, and worry about, what the final product has to look like, like how many pages for a research essay? Or if it is in the second or third language, you know, punctuation and grammar, like whether it gets communicated in the right language."
+    },
+    {
+     "s": "N",
+     "t": "\"And so focusing on the end makes it really hard to get started.\""
+    },
+    {
+     "s": "N",
+     "t": "Another problem can arise when the need to do well on a paper is extremely important."
+    },
+    {
+     "s": "N",
+     "t": "\"…like a timed essay exam, or a college application essay, or a research paper that is at the end of the semester, and it's tied to the entire grade for the class. So worrying about what will happen if they don't do well – get bad grades, don't get into college -- creates, of course, significant anxiety. And that can make it harder to get the writing done.\""
+    },
+    {
+     "s": "N",
+     "t": "Then she and the people she's helping move to more positive projects. She says usually when writing comes easily, the writers feel they have something important to say."
+    },
+    {
+     "s": "N",
+     "t": "The teacher advises asking yourself questions. What personal understanding of the subject can you bring to your paper? Why is this subject important? For whom is it meaningful? Who will be reading it?"
+    },
+    {
+     "s": "N",
+     "t": "\"…Think about who your audience is, and what it is that you really want to say to them. And what that can do is help you switch from the final product and what it can look like (to) really more on what you have to offer, your particular perspective.\""
+    },
+    {
+     "s": "N",
+     "t": "She says that is an important change for all writers."
+    },
+    {
+     "s": "N",
+     "t": "And that's the VOA Learning English Education Report. Coming soon: Jennifer Ahern-Dodson talks about doing research, sitting down to write and sharing your writing with others."
+    }
+   ],
+   "questionSets": [
+    {
+     "id": "RL10-3a",
+     "type": "mcq_single",
+     "instructions": "Choose the correct letter, A, B or C.",
+     "questions": [
+      {
+       "n": 21,
+       "prompt": "Ahern-Dodson begins by asking writers about",
+       "options": [
+        {
+         "key": "A",
+         "text": "their earlier writing experiences."
+        },
+        {
+         "key": "B",
+         "text": "the length of their paper."
+        },
+        {
+         "key": "C",
+         "text": "their favourite authors."
+        }
+       ],
+       "answer": [
+        "A"
+       ],
+       "evidence": "She asks about their earlier writing experiences."
+      },
+      {
+       "n": 22,
+       "prompt": "According to Ahern-Dodson, writing is",
+       "options": [
+        {
+         "key": "A",
+         "text": "easy for most students."
+        },
+        {
+         "key": "B",
+         "text": "difficult for everyone."
+        },
+        {
+         "key": "C",
+         "text": "easier in a second language."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "She says everyone struggles with writing."
+      },
+      {
+       "n": 23,
+       "prompt": "Most negative writing experiences happen because",
+       "options": [
+        {
+         "key": "A",
+         "text": "writers must follow a fixed formula, including an exact length."
+        },
+        {
+         "key": "B",
+         "text": "writers choose topics they do not like."
+        },
+        {
+         "key": "C",
+         "text": "writers do not read enough."
+        }
+       ],
+       "answer": [
+        "A"
+       ],
+       "evidence": "a very specific formula is required for a paper including an exact length"
+      },
+      {
+       "n": 24,
+       "prompt": "Focusing on the final product makes it hard to",
+       "options": [
+        {
+         "key": "A",
+         "text": "finish a paper."
+        },
+        {
+         "key": "B",
+         "text": "get started."
+        },
+        {
+         "key": "C",
+         "text": "choose a topic."
+        }
+       ],
+       "answer": [
+        "B"
+       ],
+       "evidence": "focusing on the end makes it really hard to get started"
+      }
+     ]
+    },
+    {
+     "id": "RL10-3b",
+     "type": "mcq_multi",
+     "instructions": "Choose TWO letters, A–E.",
+     "questions": [
+      {
+       "n": 25,
+       "prompt": "Which TWO high-pressure writing tasks does she mention?",
+       "options": [
+        {
+         "key": "A",
+         "text": "a timed essay exam"
+        },
+        {
+         "key": "B",
+         "text": "a college application essay"
+        },
+        {
+         "key": "C",
+         "text": "a job application letter"
+        },
+        {
+         "key": "D",
+         "text": "a newspaper article"
+        },
+        {
+         "key": "E",
+         "text": "an email to a professor"
+        }
+       ],
+       "answer": [
+        "A",
+        "B"
+       ],
+       "evidence": "like a timed essay exam, or a college application essay"
+      }
+     ]
+    },
+    {
+     "id": "RL10-3c",
+     "type": "mcq_multi",
+     "instructions": "Choose TWO letters, A–E.",
+     "questions": [
+      {
+       "n": 27,
+       "prompt": "Which TWO questions does she advise writers to ask themselves?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Why is this subject important?"
+        },
+        {
+         "key": "B",
+         "text": "How long should the paper be?"
+        },
+        {
+         "key": "C",
+         "text": "Who will be reading it?"
+        },
+        {
+         "key": "D",
+         "text": "What grade will I get?"
+        },
+        {
+         "key": "E",
+         "text": "Which sources are the most recent?"
+        }
+       ],
+       "answer": [
+        "A",
+        "C"
+       ],
+       "evidence": "Why is this subject important? For whom is it meaningful? Who will be reading it?"
+      }
+     ]
+    },
+    {
+     "id": "RL10-3d",
+     "type": "note_completion",
+     "instructions": "Complete the notes below.",
+     "wordLimit": "ONE WORD ONLY",
+     "summary": {
+      "title": "When writing goes well",
+      "text": "- Writing comes easily when writers feel they have something important to {29}.\n- Think about who your {30} is and what you really want to say to them."
+     },
+     "questions": [
+      {
+       "n": 29,
+       "prompt": "",
+       "answer": [
+        "say"
+       ],
+       "evidence": "the writers feel they have something important to say"
+      },
+      {
+       "n": 30,
+       "prompt": "",
+       "answer": [
+        "audience"
+       ],
+       "evidence": "Think about who your audience is"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Private Lander Carrying NASA Experiments Lands on the Moon",
+   "context": "A science report about a private spacecraft landing on the moon.",
+   "audio": {
+    "file": "RL10-4.mp3",
+    "remote": "https://voa-audio.voanews.eu/vle/2025/03/05/790f9bd6-2f65-4af7-a59d-08dd5afe0892.mp3",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/private-lander-carrying-nasa-experiments-lands-on-the-moon/7998600.html",
+    "license": "Public domain (Voice of America)",
+    "speed": 1.15
+   },
+   "speakers": [
+    {
+     "id": "N",
+     "name": "Bryan Lynn",
+     "gender": "m",
+     "accent": "US"
+    }
+   ],
+   "script": [
+    {
+     "pause": 30
+    },
+    {
+     "s": "N",
+     "t": "A private spacecraft carrying several science experiments has successfully landed on the moon."
+    },
+    {
+     "s": "N",
+     "t": "The lander, called Blue Ghost, was built by the American company Firefly Aerospace. The spacecraft touched down March 2 on the part of the moon's near side called Mare Crisium. The near side of the moon is the side facing Earth."
+    },
+    {
+     "s": "N",
+     "t": "Officials at Firefly's Mission Control center near Austin, Texas, confirmed the successful landing. The chief engineer for the Blue Ghost mission, Will Coogan, announced to excited workers: \"We're on the moon.\""
+    },
+    {
+     "s": "N",
+     "t": "The officials said the spacecraft landed in the right position and was operating normally. The successful touchdown makes Firefly the first private company to land a spacecraft on the moon without crashing or having a major problem."
+    },
+    {
+     "s": "N",
+     "t": "Only five countries can claim successful moon landings: Russia, the United States, China, India and Japan."
+    },
+    {
+     "s": "N",
+     "t": "Blue Ghost is named after a rare kind of firefly found in the U.S. The four-legged lander is two meters tall and 3.5 meters wide. It launched in mid-January from Florida, carrying 10 experiments for the American space agency NASA."
+    },
+    {
+     "s": "N",
+     "t": "In a statement, NASA said the 10 experiments are designed to operate on the surface of the moon for one lunar day, which is about 14 Earth days. The Associated Press reported that NASA paid $101 million for the spacecraft and $44 million for the equipment it carried."
+    },
+    {
+     "s": "N",
+     "t": "It was the third mission under NASA's Commercial Lunar Payload Services (CLPS) program. The program aims to turn over the country's major space missions to private companies to reduce costs. Several other companies are part of the program."
+    },
+    {
+     "s": "N",
+     "t": "Another lander, called Athena, is set to attempt a moon landing on March 6. That four-meter-tall spacecraft was built and operated by Houston-based Intuitive Machines. It will land on another part of the moon, about 160 kilometers from the lunar south pole."
+    },
+    {
+     "s": "N",
+     "t": "A third lander from private Japanese company ispace will attempt a moon landing in about three months. The lander, called Resilience, shared its rocket ride with Blue Ghost. But it took a longer path to the moon. The company is also attempting to land on the moon for the second time. Its first lander crashed in 2023."
+    },
+    {
+     "s": "N",
+     "t": "NASA has said it aims to have two private landers launch to the moon each year, realizing some missions will fail. The space agency's top science officer is Nicky Fox. She told the AP the latest launches \"open up a whole new way for us to get more science to space and to the moon.\""
+    },
+    {
+     "s": "N",
+     "t": "In the past, NASA's successful moon landings involving astronauts cost billions of dollars. But Firefly chief Jason Kim said the private companies now building and launching spacecraft have a limited budget and the spacecraft operate robotically."
+    },
+    {
+     "s": "N",
+     "t": "Kim said everything went just as planned with Blue Ghost's landing. \"We got some moon dust on our boots,\" he added."
+    }
+   ],
+   "questionSets": [
+    {
+     "id": "RL10-4a",
+     "type": "note_completion",
+     "instructions": "Complete the notes below.",
+     "wordLimit": "ONE WORD AND/OR A NUMBER",
+     "summary": {
+      "title": "The Blue Ghost moon landing",
+      "text": "# The landing\n- Lander called Blue {31}, built by Firefly Aerospace\n- Landed on the near side, the side facing {32}\n- First private company to land without {33} or a major problem\n- Only {34} countries have landed successfully on the moon\n# The spacecraft\n- Two metres tall and {35} metres wide\n- Carried {36} experiments for NASA\n- Experiments work for one lunar day, about {37} Earth days\n# NASA's programme\n- NASA paid ${38} million for the spacecraft\n- Aim: use private companies to reduce {39}\n- Private spacecraft now operate {40}"
+     },
+     "questions": [
+      {
+       "n": 31,
+       "prompt": "",
+       "answer": [
+        "Ghost"
+       ],
+       "evidence": "The lander, called Blue Ghost"
+      },
+      {
+       "n": 32,
+       "prompt": "",
+       "answer": [
+        "Earth"
+       ],
+       "evidence": "The near side of the moon is the side facing Earth."
+      },
+      {
+       "n": 33,
+       "prompt": "",
+       "answer": [
+        "crashing"
+       ],
+       "evidence": "without crashing or having a major problem"
+      },
+      {
+       "n": 34,
+       "prompt": "",
+       "answer": [
+        "five",
+        "5"
+       ],
+       "evidence": "Only five countries can claim successful moon landings"
+      },
+      {
+       "n": 35,
+       "prompt": "",
+       "answer": [
+        "3.5"
+       ],
+       "evidence": "two meters tall and 3.5 meters wide"
+      },
+      {
+       "n": 36,
+       "prompt": "",
+       "answer": [
+        "10",
+        "ten"
+       ],
+       "evidence": "carrying 10 experiments for the American space agency NASA"
+      },
+      {
+       "n": 37,
+       "prompt": "",
+       "answer": [
+        "14",
+        "fourteen"
+       ],
+       "evidence": "which is about 14 Earth days"
+      },
+      {
+       "n": 38,
+       "prompt": "",
+       "answer": [
+        "101"
+       ],
+       "evidence": "NASA paid $101 million for the spacecraft"
+      },
+      {
+       "n": 39,
+       "prompt": "",
+       "answer": [
+        "costs"
+       ],
+       "evidence": "to reduce costs"
+      },
+      {
+       "n": 40,
+       "prompt": "",
+       "answer": [
+        "robotically"
+       ],
+       "evidence": "the spacecraft operate robotically"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

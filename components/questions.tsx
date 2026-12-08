@@ -2,6 +2,7 @@
 // Renders question sets for Reading and Listening (every official question type), with feedback after marking.
 import { useState } from "react";
 import type { ClientSet, QResult } from "@/lib/qsets";
+import { cambridgeInstructions, groupHeading, listTitle, type CamCtx, type InstrLine } from "@/lib/cambridge";
 import { postJson } from "@/components/ui";
 
 export type Answers = Record<string, string | string[]>;
@@ -22,6 +23,38 @@ export interface SetViewProps {
   attemptId?: number;
   showEvidence: (n: number) => void;
   evidenceLabel?: string;
+  /** Reading: word headings and instructions as in the Cambridge IELTS books. */
+  cambridge?: CamCtx;
+}
+
+/** Text with **bold** spans. */
+export function Rich({ text }: { text: string }) {
+  return <>{text.split(/(\*\*[^*]+\*\*)/).map((t, i) => (t.startsWith("**") ? <b key={i}>{t.slice(2, -2)}</b> : <span key={i}>{t}</span>))}</>;
+}
+
+function InstructionLines({ lines }: { lines: InstrLine[] }) {
+  return (
+    <div className="mb-3 space-y-1 text-[15px] leading-6 text-slate-800">
+      {lines.map((l, i) =>
+        "rows" in l ? (
+          <table key={i} className="my-1">
+            <tbody>
+              {l.rows.map(([k, v]) => (
+                <tr key={k}>
+                  <td className="whitespace-nowrap pr-6 align-top font-bold">{k}</td>
+                  <td>{v}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        ) : (
+          <p key={i} className={i === 0 ? "italic" : ""}>
+            <Rich text={l.text} />
+          </p>
+        ),
+      )}
+    </div>
+  );
 }
 
 const MATCH_TYPES = ["matching_headings", "matching_features", "matching_sentence_endings", "matching_information", "matching"];
@@ -33,7 +66,10 @@ export function lastNumber(set: ClientSet) {
 }
 
 export function QuestionSetView(props: SetViewProps) {
-  const { set, answers, setAns, disabled } = props;
+  const { set, answers, setAns, disabled, cambridge } = props;
+  // Cambridge prints each "Choose TWO letters" question as its own group (Questions 12 and 13).
+  if (cambridge && set.type === "mcq_multi" && set.questions.length > 1)
+    return <>{set.questions.map((q) => <QuestionSetView key={q.n} {...props} set={{ ...set, questions: [q] }} />)}</>;
   const first = set.questions[0].n;
   const last = lastNumber(set);
   const letterOptions =
@@ -69,13 +105,26 @@ export function QuestionSetView(props: SetViewProps) {
 
   return (
     <section className="mb-6">
-      <h3 className="font-bold">Questions {first}{last !== first ? `–${last}` : ""}</h3>
-      <p className="mb-1 whitespace-pre-line text-sm text-slate-700">{set.instructions}</p>
-      {set.wordLimit && <p className="mb-2 text-sm font-semibold">Write {set.wordLimit} for each answer.</p>}
+      {cambridge ? (
+        <>
+          <h3 className="mb-2 text-base font-bold">{groupHeading(first, last)}</h3>
+          <InstructionLines lines={cambridgeInstructions(set, first, last, cambridge)} />
+        </>
+      ) : (
+        <>
+          <h3 className="font-bold">Questions {first}{last !== first ? `–${last}` : ""}</h3>
+          <p className="mb-1 whitespace-pre-line text-sm text-slate-700">{set.instructions}</p>
+          {set.wordLimit && <p className="mb-2 text-sm font-semibold">Write {set.wordLimit} for each answer.</p>}
+        </>
+      )}
 
       {set.options && set.options.length > 0 && (MATCH_TYPES.includes(set.type) || (set.type === "map_plan_labelling" && set.options.some((o) => o.text))) && (
-        <div className="mb-3 rounded-lg border border-slate-200 bg-white p-3 text-sm">
-          <div className="label">{set.type === "matching_headings" ? "List of headings" : set.type === "matching_sentence_endings" ? "Endings" : "Options"}</div>
+        <div className={cambridge ? "mx-auto mb-4 max-w-md border border-slate-800 bg-white px-4 py-3 text-[15px]" : "mb-3 rounded-lg border border-slate-200 bg-white p-3 text-sm"}>
+          {cambridge ? (
+            listTitle(set) && <div className="mb-2 text-center font-bold">{listTitle(set)}</div>
+          ) : (
+            <div className="label">{set.type === "matching_headings" ? "List of headings" : set.type === "matching_sentence_endings" ? "Endings" : "Options"}</div>
+          )}
           <ul className="space-y-0.5">
             {set.options.map((o) => (
               <li key={o.key}><b className="inline-block w-8">{o.key}</b>{o.text}</li>
@@ -142,11 +191,20 @@ export function QuestionSetView(props: SetViewProps) {
       ) : (
         <ol className="space-y-3">
           {set.questions.map((q) => (
-            <li key={q.n} id={`q-${q.n}`} className={`rounded-lg border bg-white p-3 ${props.current === q.n ? "border-indigo-400" : "border-slate-200"}`} onClick={() => props.setCurrent(q.n)}>
+            <li
+              key={q.n}
+              id={`q-${q.n}`}
+              className={
+                cambridge
+                  ? `border-l-2 py-1.5 pl-3 ${props.current === q.n ? "border-indigo-500 bg-indigo-50/40" : "border-transparent"}`
+                  : `rounded-lg border bg-white p-3 ${props.current === q.n ? "border-indigo-400" : "border-slate-200"}`
+              }
+              onClick={() => props.setCurrent(q.n)}
+            >
               <div className="mb-2 flex items-start justify-between gap-2">
-                <div className="text-sm leading-8">
+                <div className={cambridge ? "text-[15px] leading-7" : "text-sm leading-8"}>
                   <b className="mr-2">{q.selectCount ? `${q.n}–${q.n + q.selectCount - 1}` : q.n}</b>
-                  {q.prompt.includes("________") ? q.prompt.split("________").map((part, i, arr) => <span key={i}>{part}{i < arr.length - 1 && <TextIn n={q.n} cls="w-40" {...props} />}</span>) : q.prompt}
+                  {cambridge && /^(Label|Gap) \d+$/.test(q.prompt) ? null : q.prompt.includes("________") ? q.prompt.split("________").map((part, i, arr) => <span key={i}>{part}{i < arr.length - 1 && <TextIn n={q.n} cls="w-40" {...props} />}</span>) : q.prompt}
                 </div>
                 <FlagBtn {...props} n={q.n} />
               </div>
@@ -172,7 +230,7 @@ export function QuestionSetView(props: SetViewProps) {
               )}
               {set.type === "mcq_multi" && (
                 <div className="space-y-1 text-sm">
-                  <div className="text-xs text-slate-500">Choose {q.selectCount === 2 ? "TWO" : q.selectCount === 3 ? "THREE" : q.selectCount} letters.</div>
+                  {!cambridge && <div className="text-xs text-slate-500">Choose {q.selectCount === 2 ? "TWO" : q.selectCount === 3 ? "THREE" : q.selectCount} letters.</div>}
                   {(q.options ?? set.options)?.map((o) => {
                     const cur = (answers[q.n] as string[]) ?? [];
                     const checked = cur.includes(o.key);

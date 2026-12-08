@@ -6,7 +6,30 @@ import { Visual } from "@/components/charts";
 import { useCountdown, TimerDisplay, postJson, ErrorBox } from "@/components/ui";
 import { countWords } from "@/lib/prompts";
 
-export default function WritingExam({ t1, t2, mode, mockId }: { t1?: Task1; t2?: Task2; mode: "hand" | "typed"; mockId?: number }) {
+/** A task whose question was typed in from a Cambridge book (the app has no copy of it). */
+export interface BookTask {
+  id: string;
+  prompt: string;
+  /** "Cambridge IELTS 19, Test 2" */
+  book: string;
+  /** Task 1: the user's notes on the chart, passed to the marker. */
+  chartNotes?: string;
+}
+const isBook = (t: Task1 | Task2 | BookTask): t is BookTask => "book" in t;
+
+export default function WritingExam({
+  t1,
+  t2,
+  mode,
+  mockId,
+  title,
+}: {
+  t1?: Task1 | BookTask;
+  t2?: Task2 | BookTask;
+  mode: "hand" | "typed";
+  mockId?: number;
+  title?: string;
+}) {
   const total = (t1 ? 20 : 0) * 60 + (t2 ? 40 : 0) * 60;
   const [started, setStarted] = useState(false);
   const [view, setView] = useState<1 | 2>(t1 ? 1 : 2);
@@ -21,10 +44,10 @@ export default function WritingExam({ t1, t2, mode, mockId }: { t1?: Task1; t2?:
     setBusy(true);
     try {
       const tasks = [
-        ...(t1 ? [{ task: 1 as const, contentId: t1.id, answer: mode === "typed" ? a1 : "" }] : []),
-        ...(t2 ? [{ task: 2 as const, contentId: t2.id, answer: mode === "typed" ? a2 : "" }] : []),
+        ...(t1 ? [{ task: 1 as const, contentId: t1.id, answer: mode === "typed" ? a1 : "", ...(isBook(t1) ? { promptText: t1.prompt, visualDescription: t1.chartNotes } : {}) }] : []),
+        ...(t2 ? [{ task: 2 as const, contentId: t2.id, answer: mode === "typed" ? a2 : "", ...(isBook(t2) ? { promptText: t2.prompt } : {}) }] : []),
       ];
-      const { id } = await postJson<{ id: number }>("/api/writing/attempt", { mode, tasks, durationSec: timer.elapsed, kind: mockId ? "mock" : "drill", mockId });
+      const { id } = await postJson<{ id: number }>("/api/writing/attempt", { mode, tasks, title, durationSec: timer.elapsed, kind: mockId ? "mock" : "drill", mockId });
       router.push(`/writing/attempt/${id}${mockId ? `?mock=${mockId}` : ""}`);
     } catch (e) {
       setErr(String(e));
@@ -60,9 +83,13 @@ export default function WritingExam({ t1, t2, mode, mockId }: { t1?: Task1; t2?:
       {view === 1 && t1 && (
         <div className="card space-y-3">
           <div className="text-xs font-semibold uppercase text-slate-500">Writing Task 1 · You should spend about 20 minutes on this task.</div>
-          <p className="font-medium">{t1.prompt}</p>
+          <p className="whitespace-pre-line font-medium">{t1.prompt}</p>
           <p className="text-sm">Write at least 150 words.</p>
-          <div className="rounded-lg border border-slate-200 p-2"><Visual data={t1.data} title={t1.title} /></div>
+          {isBook(t1) ? (
+            <p className="rounded-lg border border-sky-200 bg-sky-50 p-3 text-sm">📘 The chart is in your book: {t1.book}, Writing Task 1.</p>
+          ) : (
+            <div className="rounded-lg border border-slate-200 p-2"><Visual data={t1.data} title={t1.title} /></div>
+          )}
           {mode === "typed" && <Answer value={a1} onChange={setA1} min={150} disabled={!started} />}
         </div>
       )}

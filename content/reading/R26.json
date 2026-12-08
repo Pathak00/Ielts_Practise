@@ -1,0 +1,165 @@
+{
+ "id": "R26",
+ "title": "The Humble Pencil",
+ "topic": "history of technology",
+ "paragraphs": [
+  {
+   "label": "A",
+   "text": "Few objects are as ordinary as the pencil. Billions are made every year, and most people use one without giving it a second thought. Yet the pencil has a surprisingly long and eventful history, involving shepherds, smugglers, wartime shortages and some of the most careful industrial chemistry of the early modern period. It is also, in one respect, wrongly named. The so-called 'lead' at the centre of a pencil contains no lead at all; it is made of graphite, a soft form of carbon, mixed with clay."
+  },
+  {
+   "label": "B",
+   "text": "The story begins in the sixteenth century in Borrowdale, a valley in the north-west of England, where an unusually large and pure deposit of graphite was discovered. Local people found that the dark, greasy material left a clear mark, and shepherds used lumps of it to mark their sheep so that they could tell their animals apart. At the time, nobody knew what the substance was. Because it looked similar to lead and left a similar grey mark, it was called 'plumbago', from the Latin word for lead, and the confusion in the name has survived ever since."
+  },
+  {
+   "label": "C",
+   "text": "The Borrowdale graphite soon proved valuable for more than marking sheep. It could be used to line the moulds in which cannonballs were cast, allowing the metal balls to be removed easily and giving them a smoother, rounder shape. As a result, the mine came under the control of the Crown, and its output was strictly limited to keep prices high. The mine was opened for only a few weeks each year, and guards were employed to protect it. Even so, theft was common, and a black market in stolen graphite developed in the surrounding towns. In 1752 Parliament made the theft of graphite a crime that could be punished by long prison sentences or transportation to the colonies."
+  },
+  {
+   "label": "D",
+   "text": "The first pencils were simply sticks of graphite wrapped in string or sheepskin to keep the user's fingers clean. Later, craftsmen began to place the graphite sticks inside hollowed-out pieces of wood. The design was gradually improved by cutting a groove in one piece of wood, laying the graphite in it, and gluing a second strip of wood on top, a method that is still used today. Because pure graphite of the Borrowdale kind was so rare, however, pencil makers elsewhere in Europe struggled to produce a reliable product. Many experimented with mixtures of powdered graphite and other materials such as sulphur or glue, but the results were brittle and gave an uneven line."
+  },
+  {
+   "label": "E",
+   "text": "The decisive breakthrough came in France in 1795. At war with Britain, France could no longer import English graphite, and the government asked an engineer, Nicolas-Jacques Conté, to find a substitute. Conté discovered that powdered graphite mixed with clay and water could be shaped into rods and then fired in a kiln, like pottery. His method had two great advantages. First, it allowed lower-quality graphite to be used, since impurities could be removed when the graphite was ground into powder. Second, by changing the amount of clay in the mixture, manufacturers could control how hard or soft the pencil was: more clay produced a harder pencil and a lighter line, while less clay produced a softer pencil and a darker line. This is the origin of the grading systems still printed on pencils today."
+  },
+  {
+   "label": "F",
+   "text": "Conté's process spread quickly, and pencil manufacturing became an important industry in several countries, particularly Germany, where firms in the region around Nuremberg grew into some of the largest producers in the world. In the United States, the writer Henry David Thoreau, better known for his book about living simply in the woods, worked for a time in his family's pencil business and helped to improve the quality of its products by developing a better method of grinding graphite."
+  },
+  {
+   "label": "G",
+   "text": "Other familiar features were added during the nineteenth century. In 1858 an American, Hymen Lipman, received a patent for a pencil with an eraser attached to one end, although the patent was later declared invalid because it merely combined two existing objects. Towards the end of the century, a company from Central Europe launched a premium pencil painted yellow, a colour associated with luxury and with China, the source of the finest graphite then available. The design was so successful that other manufacturers copied it, and yellow remains the most common colour for pencils in North America."
+  },
+  {
+   "label": "H",
+   "text": "Despite the arrival of ballpoint pens, typewriters and computers, the pencil has never disappeared. It writes upside down and in extreme cold, which ballpoint pens often do not, and its marks can be erased easily, which makes it popular with artists, architects and students taking examinations. A typical pencil can draw a line around fifty kilometres long before it is used up. For an object that most people consider unremarkable, it has proved to be one of the most durable inventions in history."
+  }
+ ],
+ "questionSets": [
+  {
+   "id": "R26-S1",
+   "type": "summary_completion",
+   "wordLimit": "ONE WORD ONLY",
+   "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+   "summary": {
+    "title": "The early history of graphite",
+    "text": "# Borrowdale, England (16th century)\n- graphite first used by shepherds to mark their {1}\n- given the name 'plumbago' because it looked like {2}\n# Uses and control\n- used to coat the {3} for making cannonballs\n- mine controlled by the Crown; protected by {4}\n- stolen graphite sold on a black {5}\n# First pencils\n- graphite sticks covered with string or {6}\n- later placed inside a hollow piece of {7}"
+   },
+   "questions": [
+    {
+     "n": 1,
+     "prompt": "Gap 1",
+     "answer": [
+      "sheep"
+     ],
+     "evidence": "shepherds used lumps of it to mark their sheep"
+    },
+    {
+     "n": 2,
+     "prompt": "Gap 2",
+     "answer": [
+      "lead"
+     ],
+     "evidence": "Because it looked similar to lead and left a similar grey mark"
+    },
+    {
+     "n": 3,
+     "prompt": "Gap 3",
+     "answer": [
+      "moulds"
+     ],
+     "evidence": "It could be used to line the moulds in which cannonballs were cast"
+    },
+    {
+     "n": 4,
+     "prompt": "Gap 4",
+     "answer": [
+      "guards"
+     ],
+     "evidence": "guards were employed to protect it"
+    },
+    {
+     "n": 5,
+     "prompt": "Gap 5",
+     "answer": [
+      "market"
+     ],
+     "evidence": "a black market in stolen graphite developed in the surrounding towns"
+    },
+    {
+     "n": 6,
+     "prompt": "Gap 6",
+     "answer": [
+      "sheepskin"
+     ],
+     "evidence": "sticks of graphite wrapped in string or sheepskin"
+    },
+    {
+     "n": 7,
+     "prompt": "Gap 7",
+     "answer": [
+      "wood"
+     ],
+     "evidence": "inside hollowed-out pieces of wood"
+    }
+   ]
+  },
+  {
+   "id": "R26-S2",
+   "type": "tfng",
+   "instructions": "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+   "questions": [
+    {
+     "n": 8,
+     "prompt": "The Borrowdale mine was worked throughout the year.",
+     "answer": [
+      "FALSE"
+     ],
+     "evidence": "The mine was opened for only a few weeks each year",
+     "explanation": "It was opened only for a few weeks each year."
+    },
+    {
+     "n": 9,
+     "prompt": "Pencil makers outside England found it easy to make good pencils from mixed materials.",
+     "answer": [
+      "FALSE"
+     ],
+     "evidence": "the results were brittle and gave an uneven line"
+    },
+    {
+     "n": 10,
+     "prompt": "Conté was asked to solve the problem by the French government.",
+     "answer": [
+      "TRUE"
+     ],
+     "evidence": "the government asked an engineer, Nicolas-Jacques Conté, to find a substitute"
+    },
+    {
+     "n": 11,
+     "prompt": "Adding more clay to the mixture makes a pencil softer.",
+     "answer": [
+      "FALSE"
+     ],
+     "evidence": "more clay produced a harder pencil and a lighter line"
+    },
+    {
+     "n": 12,
+     "prompt": "Thoreau earned more from making pencils than from his writing.",
+     "answer": [
+      "NOT GIVEN"
+     ],
+     "evidence": "worked for a time in his family's pencil business"
+    },
+    {
+     "n": 13,
+     "prompt": "Lipman's patent for the pencil with an eraser was eventually cancelled.",
+     "answer": [
+      "TRUE"
+     ],
+     "evidence": "the patent was later declared invalid"
+    }
+   ]
+  }
+ ]
+}

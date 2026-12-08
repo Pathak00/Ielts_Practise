@@ -10,6 +10,10 @@ export interface WritingTaskEntry {
   task: 1 | 2;
   contentId: string;
   answer: string;
+  /** Questions typed in from a Cambridge book (contentId CAM…): kept here because the app has no copy. */
+  promptText?: string;
+  /** Task 1 from a book: the user's notes on the chart, so the marker can check the figures. */
+  visualDescription?: string;
   transcribed?: boolean;
   legibilityNotes?: string;
   photos?: string[];
@@ -26,15 +30,31 @@ export interface WritingDetails {
   [k: string]: unknown;
 }
 
-export function taskInfo(task: 1 | 2, contentId: string): WritingTaskInfo {
-  if (task === 1) {
-    const t = getTask1().find((x) => x.id === contentId);
-    if (!t) throw new Error(`Task 1 ${contentId} not found`);
-    return { task, promptText: `${t.title}\n\n${t.prompt}`, visualDescription: describeVisual(t.data) };
+export function taskInfo(t: { task: 1 | 2; contentId: string; promptText?: string; visualDescription?: string }): WritingTaskInfo {
+  const { task, contentId } = t;
+  if (t.promptText) {
+    const vis = t.visualDescription?.trim();
+    return {
+      task,
+      promptText: t.promptText,
+      visualDescription:
+        task === 1
+          ? vis
+            ? `Key facts from the visual, as noted by the student (from a Cambridge IELTS book): ${vis}`
+            : "The visual is printed in a Cambridge IELTS book and is not available. Judge the overview, organisation and comparisons, and do not penalise figures you cannot check."
+          : undefined,
+    };
   }
-  const t = getTask2().find((x) => x.id === contentId);
-  if (!t) throw new Error(`Task 2 ${contentId} not found`);
-  return { task, promptText: t.prompt };
+  if (task === 1) {
+    const t1 = getTask1().find((x) => x.id === contentId);
+    if (!t1) throw new Error(`Task 1 ${contentId} not found`);
+    return { task, promptText: `${t1.title}
+
+${t1.prompt}`, visualDescription: describeVisual(t1.data) };
+  }
+  const t2 = getTask2().find((x) => x.id === contentId);
+  if (!t2) throw new Error(`Task 2 ${contentId} not found`);
+  return { task, promptText: t2.prompt };
 }
 
 export function getWritingAttempt(id: number) {

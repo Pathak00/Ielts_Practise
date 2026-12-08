@@ -83,7 +83,7 @@
   {
    "id": "R23-S2",
    "type": "matching_features",
-   "instructions": "Look at the following statements (Questions 6–8) and the list of people below. Match each statement with the correct person, A, B or C. You may use any letter more than once.",
+   "instructions": "Look at the following statements and the list of people below. Match each statement with the correct person, A, B or C. You may use any letter more than once.",
    "options": [
     {
      "key": "A",
@@ -122,6 +122,14 @@
       "A"
      ],
      "evidence": "only a fraction had been documented in detail"
+    },
+    {
+     "n": 9,
+     "prompt": "A very large number of objects were lost in a single event.",
+     "answer": [
+      "A"
+     ],
+     "evidence": "the fire destroyed millions of items"
     }
    ]
   },
@@ -132,11 +140,11 @@
    "instructions": "Complete the summary below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
    "summary": {
     "title": "The costs of digitisation",
-    "text": "Digitising a collection is very expensive. Every object must be handled with care and photographed under controlled {9}, and accurate descriptions must be written. Digital files also need to be stored and moved to new {10} over time. Museums with small {11} may need outside funding, and spending on digitisation reduces the money available for exhibitions, education and {12}."
+    "text": "Digitising a collection is very expensive. Every object must be handled with care and photographed under controlled {10}, and accurate descriptions must be written. Digital files also need to be stored and moved to new {11} over time. Museums with small {12} may need outside funding, and spending on digitisation reduces the money available for exhibitions, education and {13}."
    },
    "questions": [
     {
-     "n": 9,
+     "n": 10,
      "prompt": "Gap 9",
      "answer": [
       "lighting"
@@ -144,7 +152,7 @@
      "evidence": "photographed under controlled lighting"
     },
     {
-     "n": 10,
+     "n": 11,
      "prompt": "Gap 10",
      "answer": [
       "formats"
@@ -152,7 +160,7 @@
      "evidence": "migrated to new formats as technology changes"
     },
     {
-     "n": 11,
+     "n": 12,
      "prompt": "Gap 11",
      "answer": [
       "budgets"
@@ -160,7 +168,7 @@
      "evidence": "For smaller museums with limited budgets"
     },
     {
-     "n": 12,
+     "n": 13,
      "prompt": "Gap 12",
      "answer": [
       "conservation"
