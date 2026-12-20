@@ -23,7 +23,7 @@ export default function WritingHistory() {
               <Link href={`/writing/attempt/${a.id}`} className="card flex items-center gap-3 hover:bg-slate-50">
                 <Band value={a.band} size="sm" />
                 <div className="flex-1 text-sm">
-                  <div className="font-medium">{a.title} <span className="text-xs text-slate-500">({d.mode === "hand" ? "handwritten" : "typed"}{a.kind === "mock" ? ", mock" : ""})</span></div>
+                  <div className="font-medium">{a.title} <span className="text-xs text-slate-500">({d.mode === "hand" ? "handwritten" : "typed"}{a.kind === "mock" ? ", mock" : a.kind === "coached" ? ", with help" : ""})</span></div>
                   <div className="text-xs text-slate-500">{fmtDateTime(a.createdAt)} · {marked}/{d.tasks.length} marked</div>
                 </div>
                 {marked < d.tasks.length && <span className="tag bg-amber-100 text-amber-800">needs marking</span>}

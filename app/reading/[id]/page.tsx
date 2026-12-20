@@ -14,7 +14,8 @@ export default async function ReadingTestPage({ params, searchParams }: { params
   if (!p) notFound();
   const client = sanitizePassage(p, sp.type ? [sp.type] : undefined);
   if (!client.questionSets.length) notFound();
-  const perPassage = getSettings().readingMinutesPerPassage;
+  const settings = getSettings();
+  const perPassage = settings.readingMinutesPerPassage;
   const minutes = sp.type ? Math.max(8, Math.round((perPassage * client.questionSets[0].questions.length) / 13)) : perPassage;
-  return <ReadingTest passages={[client]} minutes={minutes} reasons={[...ERROR_REASONS]} mockId={sp.mock ? Number(sp.mock) : undefined} />;
+  return <ReadingTest passages={[client]} minutes={minutes} reasons={[...ERROR_REASONS]} mockId={sp.mock ? Number(sp.mock) : undefined} computer={settings.testFormat !== "paper"} />;
 }

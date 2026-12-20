@@ -6,12 +6,12 @@ import WritingExam from "../exam/WritingExam";
 
 interface Q { t1: string; chart: string; t2: string }
 
-export default function BookWriting({ initialBook, initialTest }: { initialBook: number; initialTest: number }) {
+export default function BookWriting({ initialBook, initialTest, initialMode }: { initialBook: number; initialTest: number; initialMode: "hand" | "typed" }) {
   const [book, setBook] = useState(initialBook);
   const [test, setTest] = useState(initialTest);
   const [q, setQ] = useSaved<Q>(`book:writing:${book}:${test}`, () => ({ t1: "", chart: "", t2: "" }));
   const [which, setWhich] = useState<"both" | "1" | "2">("both");
-  const [mode, setMode] = useState<"hand" | "typed">("hand");
+  const [mode, setMode] = useState<"hand" | "typed">(initialMode);
   const [started, setStarted] = useState(false);
   const label = camLabel(book, test);
   const id = camId(book, test, "writing");

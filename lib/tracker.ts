@@ -10,6 +10,7 @@ export function writingCriteria(task: 1 | 2) {
   const rows = getDb().select().from(schema.attempts).where(eq(schema.attempts.section, "writing")).orderBy(asc(schema.attempts.createdAt)).all();
   const out: { date: string; ta: number; cc: number; lr: number; gra: number }[] = [];
   for (const r of rows) {
+    if (r.kind === "coached") continue; // written with help in Think mode
     const d = r.details as unknown as WritingDetails | null;
     for (const t of d?.tasks ?? [])
       if (t.task === task && t.mark) {

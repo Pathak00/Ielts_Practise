@@ -4,9 +4,11 @@ import { useRouter } from "next/navigation";
 import type { WritingTaskEntry } from "@/lib/writing";
 import { CopyButton, ErrorBox, postJson } from "@/components/ui";
 import { countWords } from "@/lib/prompts";
-import MarkView from "@/components/WritingMarkView";
+import MarkView, { markerLabel } from "@/components/WritingMarkView";
+import { Visual } from "@/components/charts";
+import type { VisualData } from "@/lib/content-schemas";
 
-type TaskView = WritingTaskEntry & { promptText: string; copyPromptTemplate: string; copyPromptPhotos: string; model?: string; overview?: string };
+type TaskView = WritingTaskEntry & { promptText: string; copyPromptTemplate: string; copyPromptPhotos: string; rewritePromptTemplate: string; needsModel: boolean; visual?: VisualData; visualTitle?: string; bookRef?: string; model?: string; overview?: string };
 
 /** Downscale a phone photo to ≤2000px JPEG so uploads stay small and within API image limits. */
 async function downscale(file: File, max = 2000): Promise<Blob> {
@@ -40,6 +42,9 @@ function TaskPanel({ idx, attemptId, mode, t, apiKey, engine }: { idx: number; a
   const [err, setErr] = useState<string | null>(null);
   const [reply, setReply] = useState("");
   const [editing, setEditing] = useState(!t.mark);
+  const [rwBusy, setRwBusy] = useState<string | null>(null);
+  const [rwErr, setRwErr] = useState<string | null>(null);
+  const [rwReply, setRwReply] = useState("");
   const min = t.task === 1 ? 150 : 250;
   const wc = countWords(answer);
 
@@ -81,8 +86,35 @@ function TaskPanel({ idx, attemptId, mode, t, apiKey, engine }: { idx: number; a
       router.refresh();
     } catch (e) {
       setErr(String((e as Error).message ?? e));
+      return;
     } finally {
       setBusy(null);
+    }
+    // Marks are saved and shown first; the full Band 8 rewrite follows on its own (a failure here never affects the marks).
+    await generateRewrite();
+  }
+
+  async function generateRewrite() {
+    setRwErr(null);
+    setRwBusy(`Writing your whole answer at Band 8 with ${engine.label}… (${engine.wait}). Your marks are already saved.`);
+    try {
+      await postJson("/api/writing/rewrite", { attemptId, idx });
+      router.refresh();
+    } catch (e) {
+      setRwErr(String((e as Error).message ?? e));
+    } finally {
+      setRwBusy(null);
+    }
+  }
+
+  async function saveRewritePaste() {
+    setRwErr(null);
+    try {
+      await postJson("/api/writing/rewrite", { attemptId, idx, reply: rwReply });
+      setRwReply("");
+      router.refresh();
+    } catch (e) {
+      setRwErr(String((e as Error).message ?? e));
     }
   }
 
@@ -105,13 +137,35 @@ function TaskPanel({ idx, attemptId, mode, t, apiKey, engine }: { idx: number; a
         <h2 className="h2">Task {t.task} · {t.contentId}</h2>
         {t.mark && !editing && <button className="btn-secondary" onClick={() => setEditing(true)}>Edit answer / re-mark</button>}
       </div>
-      <details className="rounded-lg bg-slate-50 p-2 text-sm">
-        <summary className="cursor-pointer font-medium">Task prompt</summary>
-        <p className="mt-2 whitespace-pre-line">{t.promptText}</p>
+      <details className="rounded-lg bg-slate-50 p-2 text-sm" open>
+        <summary className="cursor-pointer font-medium">The question{t.task === 1 ? " and chart" : ""}</summary>
+        <p className="mt-2 whitespace-pre-line font-medium">{t.promptText}</p>
+        {t.task === 1 &&
+          (t.visual ? (
+            <div className="mt-2 rounded-lg border border-slate-200 bg-white p-2"><Visual data={t.visual} title={t.visualTitle} /></div>
+          ) : (
+            <div className="mt-2 rounded-lg border border-sky-200 bg-sky-50 p-3">
+              📘 The chart is in your book{t.bookRef ? `: ${t.bookRef}, Writing Task 1` : ""}. Keep it open beside you.
+              {t.visualDescription?.trim() && <p className="mt-1 whitespace-pre-line text-xs text-slate-600"><b>Your notes on the chart:</b> {t.visualDescription}</p>}
+            </div>
+          ))}
       </details>
 
       {t.mark && !editing ? (
-        <MarkView task={t.task} mark={t.mark} taskBand={t.taskBand!} answer={t.answer} legibility={t.legibilityNotes} markedBy={t.markedBy} model={t.model} overview={t.overview} />
+        <>
+          <MarkView task={t.task} mark={t.mark} taskBand={t.taskBand!} answer={t.answer} legibility={t.legibilityNotes} markedBy={t.markedBy} model={t.model} overview={t.overview} />
+          <FullRewritePanel
+            t={t}
+            apiKey={apiKey}
+            engine={engine}
+            busy={rwBusy}
+            err={rwErr}
+            reply={rwReply}
+            setReply={setRwReply}
+            onGenerate={generateRewrite}
+            onSavePaste={saveRewritePaste}
+          />
+        </>
       ) : (
         <>
           {mode === "hand" && (
@@ -152,5 +206,111 @@ function TaskPanel({ idx, attemptId, mode, t, apiKey, engine }: { idx: number; a
         </>
       )}
     </section>
+  );
+}
+
+/** The candidate's whole answer next to a full Band 8 rewrite of it. */
+function FullRewritePanel({
+  t,
+  apiKey,
+  engine,
+  busy,
+  err,
+  reply,
+  setReply,
+  onGenerate,
+  onSavePaste,
+}: {
+  t: TaskView;
+  apiKey: boolean;
+  engine: EngineView;
+  busy: string | null;
+  err: string | null;
+  reply: string;
+  setReply: (s: string) => void;
+  onGenerate: () => void;
+  onSavePaste: () => void;
+}) {
+  const fr = t.fullRewrite;
+  const needsModel = t.needsModel;
+  const stale = fr && fr.basedOn.trim() !== t.answer.trim();
+  const min = t.task === 1 ? 150 : 250;
+  return (
+    <div className="space-y-3 border-t border-slate-200 pt-4">
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <h3 className="font-semibold">Your whole answer → Band 8 rewrite</h3>
+        {fr && (
+          <div className="flex flex-wrap gap-2">
+            <CopyButton text={fr.rewrite} label="Copy Band 8 version" />
+            {apiKey && <button className="btn-secondary" disabled={!!busy} onClick={onGenerate}>↻ Rewrite again</button>}
+          </div>
+        )}
+      </div>
+      {fr ? (
+        <>
+          <p className="text-xs text-slate-500">
+            Same task, ideas and data as yours, organised and written at Band 8 · written {markerLabel(fr.by)} · {countWords(fr.rewrite)} words (yours: {countWords(fr.basedOn)}, minimum {min})
+          </p>
+          {stale && <p className="rounded bg-amber-50 p-2 text-xs text-amber-900">You edited your answer after this rewrite was made, so it is based on your earlier version.{apiKey ? " Use “Rewrite again” for a fresh one." : ""}</p>}
+          <div className="grid gap-3 md:grid-cols-2">
+            <div className="rounded-lg bg-red-50 p-3 text-sm">
+              <div className="label">Yours</div>
+              <p className="whitespace-pre-line font-serif leading-7">{fr.basedOn}</p>
+            </div>
+            <div className="rounded-lg bg-emerald-50 p-3 text-sm">
+              <div className="label">Band 8</div>
+              <p className="whitespace-pre-line font-serif leading-7">{fr.rewrite}</p>
+            </div>
+          </div>
+          {fr.changes.length > 0 && (
+            <div>
+              <div className="mb-1 text-sm font-medium">What changed</div>
+              <ul className="list-disc space-y-1 pl-5 text-sm text-slate-700">
+                {fr.changes.map((c, i) => <li key={i}>{c}</li>)}
+              </ul>
+            </div>
+          )}
+          {fr.modelAnswer && (
+            <div className="space-y-2 rounded-lg border border-indigo-200 bg-indigo-50/50 p-3">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <div>
+                  <div className="font-semibold">Complete Band 8 model answer</div>
+                  <div className="text-xs text-slate-500">A full answer to the same task, start to finish, written {markerLabel(fr.by)} · {countWords(fr.modelAnswer)} words</div>
+                </div>
+                <CopyButton text={fr.modelAnswer} label="Copy model answer" />
+              </div>
+              <p className="whitespace-pre-line font-serif text-sm leading-7">{fr.modelAnswer}</p>
+            </div>
+          )}
+          {needsModel && !fr.modelAnswer && (
+            <div className="space-y-2 rounded-lg bg-amber-50 p-3 text-sm text-amber-900">
+              <p>This task has no complete model answer in the app (only a short overview). {apiKey ? "Use “Rewrite again” to get one, or copy" : "Copy"} the prompt below into claude.ai: it asks for your rewrite <i>and</i> a complete Band 8 answer, start to finish.</p>
+              <CopyButton text={() => t.rewritePromptTemplate.replace("{{ANSWER}}", () => t.answer)} label="Copy rewrite + model answer prompt" />
+            </div>
+          )}
+        </>
+      ) : (
+        <>
+          <p className="text-sm text-slate-600">
+            See your complete answer rewritten at Band 8 — every paragraph, keeping your task, ideas and data — to compare organisation, transitions, vocabulary and grammar.
+            {needsModel && " You also get a complete Band 8 model answer to the task, start to finish."}
+          </p>
+          <div className="flex flex-wrap gap-2">
+            {apiKey && <button className="btn-primary" disabled={!!busy} onClick={onGenerate}>✨ Rewrite my whole answer with {engine.label}</button>}
+            <CopyButton text={() => t.rewritePromptTemplate.replace("{{ANSWER}}", () => t.answer)} label="Copy rewrite prompt" className={apiKey ? "btn-secondary" : "btn-primary"} />
+          </div>
+        </>
+      )}
+      {busy && <div className="animate-pulse rounded-lg bg-indigo-50 p-3 text-sm text-indigo-800">⏳ {busy}</div>}
+      <ErrorBox error={err} />
+      {(!fr || (needsModel && !fr.modelAnswer)) && (
+        <details className="rounded-lg border border-slate-200 p-3" open={!apiKey}>
+          <summary className="cursor-pointer text-sm font-medium">Paste the rewrite from claude.ai</summary>
+          <p className="my-2 text-xs text-slate-500">Paste the whole reply: the app reads the JSON block at the end, or uses the text as it is.</p>
+          <textarea className="input min-h-32 font-mono text-xs" value={reply} onChange={(e) => setReply(e.target.value)} placeholder="```json { &quot;rewrite&quot;: … } ```" />
+          <button className="btn-primary mt-2" disabled={!reply.trim()} onClick={onSavePaste}>Save pasted rewrite</button>
+        </details>
+      )}
+    </div>
   );
 }

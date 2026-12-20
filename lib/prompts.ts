@@ -5,6 +5,8 @@ export interface WritingTaskInfo {
   promptText: string;
   /** Task 1: a textual description of the visual's data so the marker can check accuracy. */
   visualDescription?: string;
+  /** The app has no full model answer for this task (all Task 1s, Cambridge book tasks): ask for a complete one. */
+  wantModelAnswer?: boolean;
 }
 
 export const WRITING_JSON_SHAPE = `{
@@ -31,12 +33,24 @@ The scores you give are ESTIMATES and will be labelled as such.
 ${rubric}`;
 }
 
+/**
+ * How to judge Task 1 figures. The marker gets exact data, but the candidate only sees the picture and
+ * must estimate values read off an axis, as in the real test. Without this rule markers dock TA for
+ * reasonable estimates.
+ */
+export const FIGURE_ACCURACY_RULES = `How to judge the figures (Task 1):
+- You may have the exact data; the candidate only had the visual. Where the data says values are not printed on the visual, the candidate had to estimate them by eye, exactly as in the real test.
+- Accept any reading within about half a gridline step of the true value (roughly ±5% of the axis range), especially with approximation language ("about", "around", "just under", "roughly a third"). Treat such figures as ACCURATE: never lower Task Achievement, never list them as errors, and never "correct" them to the exact number.
+- Rounding a printed value is also fine (46.3% → "about 46%" or "nearly half").
+- Only count a figure as inaccurate when it is clearly misread: well outside that range, the wrong series or category, the wrong unit or scale, or when it reverses a trend, ranking or comparison. Judge accuracy by whether the trends and comparisons are right, not by matching decimals.
+- Sensible approximation language is a strength (Band 7+ uses it naturally), not a weakness.`;
+
 export function writingUserPrompt(info: WritingTaskInfo, answer: string, handwritten: boolean): string {
   const label = info.task === 1 ? "Task 1 (Academic report, ≥150 words, ~20 min)" : "Task 2 (essay, ≥250 words, ~40 min)";
   return `Mark this IELTS Academic Writing ${label}.
 ${handwritten ? "The answer was handwritten on paper and transcribed; ignore transcription formatting, but do count genuine spelling errors." : "The answer was typed."}
 For Task 1 the "ta" criterion means Task Achievement; for Task 2 it means Task Response.
-
+${info.task === 1 ? `\n${FIGURE_ACCURACY_RULES}\n` : ""}
 === TASK PROMPT ===
 ${info.promptText}
 ${info.visualDescription ? `\n=== DATA IN THE VISUAL (for checking accuracy) ===\n${info.visualDescription}\n` : ""}
@@ -51,9 +65,90 @@ export function writingCopyPrompt(rubric: string, info: WritingTaskInfo, answer:
 
 ${writingUserPrompt(info, answer || "[I will attach photos of my handwritten answer. First transcribe them exactly — keep my errors — then mark.]", handwritten)}
 
-Give me: band per criterion with a short reason, the task band (mean of the 4), the top 5 errors with corrections, word count and legibility notes, a Band 8 rewrite of my weakest paragraph, and 3 vocabulary upgrades.
+Give me: band per criterion with a short reason, the task band (mean of the 4), the top 5 errors with corrections, word count and legibility notes, a Band 8 rewrite of my weakest paragraph, 3 vocabulary upgrades, and finally my WHOLE answer rewritten as a Band 8 model answer${info.wantModelAnswer ? ", plus a complete Band 8 model answer of your own to the same task" : ""}.
+${rewriteRules(info.task)}
+${info.wantModelAnswer ? modelAnswerRules(info.task) + "\n" : ""}Finish with ONE fenced \`\`\`json block in exactly this shape (I paste it back into my tracker app):
+${writingJsonShapeWithRewrite(!!info.wantModelAnswer)}`;
+}
+
+/* ---------- full Band 8 rewrite of the whole answer ---------- */
+
+export const REWRITE_JSON_SHAPE = `{
+  "rewrite": "<my WHOLE answer rewritten at Band 8: every paragraph, separated by a blank line>",
+  "changes": ["<one short point: what you changed and which criterion it helps>", "..."]  // 4-6 points
+}`;
+
+const MODEL_ANSWER_LINE = `  "modelAnswer": "<YOUR OWN complete Band 8 answer to the task, first word to last: every paragraph, separated by a blank line>"`;
+
+/** The rewrite JSON, optionally with a complete model answer written from scratch. */
+export function rewriteJsonShape(withModel: boolean): string {
+  return withModel ? REWRITE_JSON_SHAPE.replace(/\n\}$/, `,\n${MODEL_ANSWER_LINE}\n}`) : REWRITE_JSON_SHAPE;
+}
+
+/** The marking JSON with the full rewrite added (copy-prompt flow only; the API marks and rewrites in two calls). */
+export function writingJsonShapeWithRewrite(withModel: boolean): string {
+  return WRITING_JSON_SHAPE.replace(
+    /\n\}$/,
+    `,
+  "fullRewrite": ${rewriteJsonShape(withModel).replace(/\n/g, "\n  ")}
+}`,
+  );
+}
+export const WRITING_JSON_SHAPE_WITH_REWRITE = writingJsonShapeWithRewrite(false);
+
+/** A complete model answer of the model's own, for tasks where the app only has an overview or nothing. */
+export function modelAnswerRules(task: 1 | 2): string {
+  const shape =
+    task === 1
+      ? `170–200 words: an introduction that paraphrases the task, a clear overview of the main trends/features, then 2 body paragraphs that group the data logically with accurate figures and comparisons. No opinions or causes. Take every figure from the data above (where values are not printed on the visual, round them as a candidate reading the chart would, with "about", "just over" and so on); if the data is not given, use the figures from my answer and do not invent new ones.`
+      : `270–320 words: an introduction with a clear position, 2–3 body paragraphs each with one central idea developed with explanation and a specific example, and a conclusion.`;
+  return `Also write "modelAnswer": YOUR OWN complete Band 8 answer to the same task, written from the first word to the last, exactly as a top candidate would hand it in. Not an outline, not notes and not only an overview: the whole response. ${shape} It does not need to use my ideas. British spelling; separate paragraphs with a blank line.`;
+}
+
+function rewriteRules(task: 1 | 2): string {
+  const shape =
+    task === 1
+      ? `- Task 1: 170–200 words. Introduction that paraphrases the task, a clear overview of the main trends/features, then 2 body paragraphs grouping the data logically with accurate figures and comparisons. Keep the figures I reported when they are reasonable estimates (see the figure rules: a value read off an axis within about half a gridline step counts as correct, and keeps my approximation wording); correct only figures that are clearly misread; add key figures I missed. Where values are not printed on the visual, write them as a candidate would read them (rounded, with "about", "just over" and so on), not as exact decimals. No opinions or causes.`
+      : `- Task 2: 270–320 words, 4–5 paragraphs. Keep my position and answer every part of the question; a clear thesis in the introduction, one central idea per body paragraph developed with explanation and a specific example, and a conclusion that restates my position.`;
+  return `Rules for the full rewrite:
+- Rewrite the ENTIRE response, not just a paragraph. Keep my task, my position, my main ideas, examples and data, and my paragraph plan where it works; fix what does not (missing overview, unclear position, thin or off-topic ideas, missing conclusion).
+${shape}
+- Band 8, not Band 9 showing-off: precise, natural vocabulary and collocations; a mix of simple and complex sentences that are almost all error-free; smooth paragraph transitions and referencing without mechanical linkers or memorised phrases.
+- British spelling. Separate paragraphs with a blank line.
+- If my answer is very short or off-topic, write a full Band 8 answer to the task, reusing whatever of mine is relevant, and say so in "changes".`;
+}
+
+export function rewriteSystemPrompt(rubric: string): string {
+  return `You are an experienced IELTS Academic Writing examiner and teacher. You write full model answers that show a candidate how THEIR OWN response would look at Band 8, so they can compare it paragraph by paragraph.
+The band descriptors (May 2023 version, summarised) are below; your rewrite must meet Band 8 on all four criteria.
+
+${rubric}`;
+}
+
+export function rewriteUserPrompt(info: WritingTaskInfo, answer: string): string {
+  const label = info.task === 1 ? "Task 1 (Academic report)" : "Task 2 (essay)";
+  return `Rewrite this IELTS Academic Writing ${label} as a complete Band 8 model answer.
+
+${rewriteRules(info.task)}
+
+In "changes", give 4–6 short points explaining the most useful differences between my version and yours (organisation, transitions, vocabulary, grammar, task coverage).
+${info.task === 1 ? `\n${FIGURE_ACCURACY_RULES}\n` : ""}${info.wantModelAnswer ? `\n${modelAnswerRules(info.task)}\n` : ""}
+=== TASK PROMPT ===
+${info.promptText}
+${info.visualDescription ? `\n=== DATA IN THE VISUAL ===\n${info.visualDescription}\n` : ""}
+=== CANDIDATE ANSWER ===
+${answer}
+=== END ===`;
+}
+
+/** Full-rewrite prompt to paste into claude.ai (no API key, or an attempt marked before this feature existed). */
+export function rewriteCopyPrompt(rubric: string, info: WritingTaskInfo, answer: string): string {
+  return `${rewriteSystemPrompt(rubric)}
+
+${rewriteUserPrompt(info, answer)}
+
 Finish with ONE fenced \`\`\`json block in exactly this shape (I paste it back into my tracker app):
-${WRITING_JSON_SHAPE}`;
+${rewriteJsonShape(!!info.wantModelAnswer)}`;
 }
 
 export function transcriptionPrompt(): string {

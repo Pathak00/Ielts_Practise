@@ -1,5 +1,6 @@
 import { PageHeader } from "@/components/page";
 import { CAM_NEWEST } from "@/lib/cambridge-plan";
+import { defaultWritingMode } from "@/lib/settings";
 import BookWriting from "./BookWriting";
 
 export const dynamic = "force-dynamic";
@@ -19,7 +20,7 @@ export default async function BookWritingPage({ searchParams }: { searchParams: 
         back={{ href: "/writing", label: "Writing" }}
         subtitle="Type the two questions from your book. Then write under exam timing and get marked like any other essay."
       />
-      <BookWriting initialBook={num(sp.book, 1, CAM_NEWEST, CAM_NEWEST)} initialTest={num(sp.test, 1, 4, 1)} />
+      <BookWriting initialBook={num(sp.book, 1, CAM_NEWEST, CAM_NEWEST)} initialTest={num(sp.test, 1, 4, 1)} initialMode={defaultWritingMode()} />
     </div>
   );
 }

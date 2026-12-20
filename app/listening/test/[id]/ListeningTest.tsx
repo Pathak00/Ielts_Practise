@@ -23,14 +23,15 @@ type Item =
   | { k: "line"; part: number; idx: number; s: string; t: string }
   | { k: "pause"; part: number; secs: number; say?: string };
 
-const REVIEW_SECS = 120;
+/** End-of-test time: 2 minutes to check on computer, 10 minutes to transfer answers on paper. */
+const reviewSecs = (format: "computer" | "paper") => (format === "paper" ? 600 : 120);
 
 function findCI(text: string, needle: string) {
   const norm = (s: string) => s.replace(/[‘’]/g, "'").replace(/[“”]/g, '"').toLowerCase();
   return norm(text).indexOf(norm(needle));
 }
 
-export default function ListeningTest({ test, mode, reasons, mockId }: { test: ClientListening; mode: "exam" | "practice"; reasons: string[]; mockId?: number }) {
+export default function ListeningTest({ test, mode, reasons, mockId, format = "computer" }: { test: ClientListening; mode: "exam" | "practice"; reasons: string[]; mockId?: number; format?: "computer" | "paper" }) {
   const exam = mode === "exam";
   const real = test.kind === "real";
   const audioRef = useRef<HTMLAudioElement>(null);
@@ -42,7 +43,7 @@ export default function ListeningTest({ test, mode, reasons, mockId }: { test: C
   const [pos, setPos] = useState(0);
   const [paused, setPaused] = useState(false);
   const [pauseLeft, setPauseLeft] = useState(0);
-  const [reviewLeft, setReviewLeft] = useState(REVIEW_SECS);
+  const [reviewLeft, setReviewLeft] = useState(() => reviewSecs(format));
   const [rate, setRate] = useState(() => (real ? (test.parts[0].audio?.speed ?? 1) : 1));
   const [voices, setVoices] = useState<SpeechSynthesisVoice[]>([]);
   const [result, setResult] = useState<Result | null>(null);
@@ -183,7 +184,7 @@ export default function ListeningTest({ test, mode, reasons, mockId }: { test: C
     [items, choices],
   );
 
-  // exam: 2 minutes to check answers after the recording, then auto-submit
+  // exam: 2 minutes (computer) or 10 minutes (paper) after the recording, then auto-submit
   useEffect(() => {
     if (stage !== "review" || !exam || result) return;
     if (reviewLeft <= 0) {
@@ -295,7 +296,11 @@ export default function ListeningTest({ test, mode, reasons, mockId }: { test: C
             {exam ? (
               <>
                 <li>Like the real test you hear it <b>once</b>. There are pauses to read the questions before each section.</li>
-                <li>When the recording ends you get <b>2 minutes</b> to check your answers, then it is marked automatically.</li>
+                {format === "paper" ? (
+                  <li>When the recording ends you get <b>10 minutes</b> to transfer and check your answers (as on the paper answer sheet), then it is marked automatically.</li>
+                ) : (
+                  <li>Like the computer-delivered test, you type answers straight into the boxes as you listen. When the recording ends you get <b>2 minutes</b> to check them, then it is marked automatically.</li>
+                )}
               </>
             ) : (
               <>

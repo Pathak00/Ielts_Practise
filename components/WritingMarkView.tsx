@@ -91,7 +91,7 @@ export default function WritingMarkView({
       </details>
       {(model || overview) && (
         <details className="text-sm">
-          <summary className="cursor-pointer font-medium">{model ? "Band 8 model answer" : "Model overview"}</summary>
+          <summary className="cursor-pointer font-medium">{model ? "Band 8 model answer" : "Model overview (short)"}</summary>
           <p className="mt-2 whitespace-pre-line font-serif">{model ?? overview}</p>
         </details>
       )}

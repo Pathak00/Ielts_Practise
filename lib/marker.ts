@@ -1,9 +1,9 @@
 import "server-only";
-import { markWriting as claudeWriting, markSpeaking as claudeSpeaking, transcribeHandwriting as claudeTranscribe, loadRubric, NoApiKeyError, type ImageInput } from "./anthropic";
-import { ollamaMarkWriting, ollamaMarkSpeaking, ollamaTranscribe, listOllamaModels, DEFAULT_OLLAMA_URL, type OllamaModel } from "./ollama";
+import { markWriting as claudeWriting, rewriteWriting as claudeRewrite, markSpeaking as claudeSpeaking, transcribeHandwriting as claudeTranscribe, loadRubric, NoApiKeyError, type ImageInput } from "./anthropic";
+import { ollamaMarkWriting, ollamaRewriteWriting, ollamaMarkSpeaking, ollamaTranscribe, listOllamaModels, DEFAULT_OLLAMA_URL, type OllamaModel } from "./ollama";
 import { getSettings, hasApiKey } from "./settings";
 import type { WritingTaskInfo, SpeakingInfo } from "./prompts";
-import type { WritingMark, SpeakingMark, Transcription } from "./marking-schemas";
+import type { WritingMark, SpeakingMark, Transcription, FullRewrite } from "./marking-schemas";
 
 export { NoApiKeyError };
 
@@ -45,6 +45,17 @@ export async function markWriting(info: WritingTaskInfo, answer: string, handwri
   if (e.kind === "ollama") {
     const rubric = loadRubric(info.task === 1 ? "writing-task1" : "writing-task2");
     return { mark: await ollamaMarkWriting(DEFAULT_OLLAMA_URL, e.model!, rubric, info, answer, handwritten), tag: e.tag };
+  }
+  throw new NoApiKeyError();
+}
+
+/** Rewrite the whole answer at Band 8 with whichever engine marks. */
+export async function rewriteWriting(info: WritingTaskInfo, answer: string): Promise<{ rewrite: FullRewrite; tag: string }> {
+  const e = await resolveEngine();
+  if (e.kind === "claude") return { rewrite: await claudeRewrite(info, answer), tag: e.tag };
+  if (e.kind === "ollama") {
+    const rubric = loadRubric(info.task === 1 ? "writing-task1" : "writing-task2");
+    return { rewrite: await ollamaRewriteWriting(DEFAULT_OLLAMA_URL, e.model!, rubric, info, answer), tag: e.tag };
   }
   throw new NoApiKeyError();
 }

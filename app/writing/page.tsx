@@ -3,6 +3,7 @@ import { getTask1, getTask2 } from "@/lib/content";
 import { usedContentIds } from "@/lib/data";
 import { T2_TYPES, T2_TYPE_LABELS, T1_TYPES } from "@/lib/content-schemas";
 import { PageHeader, ActionCard, More } from "@/components/page";
+import { defaultWritingMode } from "@/lib/settings";
 
 export const dynamic = "force-dynamic";
 
@@ -10,7 +11,8 @@ const T1_LABEL: Record<string, string> = { line: "Line graph", bar: "Bar chart",
 
 export default async function WritingPage({ searchParams }: { searchParams: Promise<{ task?: string; type?: string; mode?: string }> }) {
   const sp = await searchParams;
-  const mode = sp.mode === "typed" ? "typed" : "hand";
+  const examMode = defaultWritingMode();
+  const mode = sp.mode === "typed" || sp.mode === "hand" ? sp.mode : examMode;
   const task = sp.task === "1" ? "1" : "2";
   const used = usedContentIds();
   const t1 = getTask1();
@@ -20,7 +22,7 @@ export default async function WritingPage({ searchParams }: { searchParams: Prom
   const q = (o: Record<string, string | undefined>) => {
     const p = new URLSearchParams();
     const merged = { task, type: sp.type, mode, ...o };
-    for (const [k, v] of Object.entries(merged)) if (v && !(k === "mode" && v === "hand") && !(k === "task" && v === "2")) p.set(k, v);
+    for (const [k, v] of Object.entries(merged)) if (v && !(k === "mode" && v === examMode) && !(k === "task" && v === "2")) p.set(k, v);
     const s = p.toString();
     return `/writing${s ? `?${s}` : ""}`;
   };
@@ -29,7 +31,7 @@ export default async function WritingPage({ searchParams }: { searchParams: Prom
     <div className="space-y-6">
       <PageHeader
         title="Writing"
-        subtitle="In your exam you write by hand, so practise on paper. Start the timer, write, then take photos of your pages to get them marked."
+        subtitle={examMode === "typed" ? "Your exam is on a computer, so practise by typing: the question on the left, your answer on the right, with a word count. Submit to get it marked." : "In your exam you write by hand, so practise on paper. Start the timer, write, then take photos of your pages to get them marked."}
         actions={
           <>
             <Link href="/writing/history" className="btn-secondary">📄 My essays & feedback</Link>
@@ -44,7 +46,7 @@ export default async function WritingPage({ searchParams }: { searchParams: Prom
           <Link href={q({ mode: "hand" })} className={`rounded-full px-3 py-1 font-medium ${mode === "hand" ? "bg-white shadow-sm" : "text-slate-600"}`}>✍️ on paper</Link>
           <Link href={q({ mode: "typed" })} className={`rounded-full px-3 py-1 font-medium ${mode === "typed" ? "bg-white shadow-sm" : "text-slate-600"}`}>⌨️ by typing</Link>
         </div>
-        {mode === "hand" && <span className="text-xs text-slate-500">Recommended: it&apos;s how your exam works</span>}
+        {mode === examMode && <span className="text-xs text-slate-500">Recommended: it&apos;s how your exam works</span>}
       </div>
 
       <div className="grid gap-4 md:grid-cols-3">
@@ -59,6 +61,15 @@ export default async function WritingPage({ searchParams }: { searchParams: Prom
         </ActionCard>
       </div>
       <p className="muted -mt-2">Each button picks a question you haven&apos;t done recently.</p>
+
+      <Link href="/writing/coach" className="card flex items-center gap-4 border-2 border-indigo-200 bg-indigo-50/60 hover:border-indigo-300">
+        <span className="text-3xl">🧠</span>
+        <span className="flex-1">
+          <span className="block font-semibold">Think mode: build your answer sentence by sentence</span>
+          <span className="block text-sm text-slate-600">No timer. I ask questions about each sentence until you make it stronger yourself. I never write it for you.</span>
+        </span>
+        <span className="font-semibold text-indigo-700">Open →</span>
+      </Link>
 
       <Link href="/writing/book" className="card flex items-center gap-4 border-2 border-amber-200 bg-amber-50/60 hover:border-amber-300">
         <span className="text-3xl">📕</span>

@@ -1,13 +1,15 @@
 // Local marking through Ollama (http://localhost:11434). No API key, no internet, no cost.
 // Not server-only so scripts (scripts/ollama-check.ts) can use it; callers pass the rubric text in.
 import { z } from "zod";
-import { WritingMark, Transcription, SpeakingMark } from "./marking-schemas";
+import { WritingMark, Transcription, SpeakingMark, FullRewrite, FullRewriteWithModel } from "./marking-schemas";
 import {
   writingSystemPrompt,
   writingUserPrompt,
   transcriptionPrompt,
   speakingSystemPrompt,
   speakingUserPrompt,
+  rewriteSystemPrompt,
+  rewriteUserPrompt,
   type WritingTaskInfo,
   type SpeakingInfo,
 } from "./prompts";
@@ -45,7 +47,7 @@ export async function listOllamaModels(url = DEFAULT_OLLAMA_URL): Promise<Ollama
   }
 }
 
-async function chat<T>(
+export async function chat<T>(
   url: string,
   model: string,
   schema: z.ZodType<T>,
@@ -119,6 +121,27 @@ export async function ollamaMarkWriting(
     m.criteria.ta.reason += ` (Capped at 5: only ${words} words; the minimum is ${min}.)`;
   }
   return m;
+}
+
+export async function ollamaRewriteWriting(url: string, model: string, rubric: string, info: WritingTaskInfo, answer: string): Promise<FullRewrite> {
+  const messages: { role: "system" | "user"; content: string }[] = [
+    { role: "system", content: rewriteSystemPrompt(rubric) },
+    { role: "user", content: rewriteUserPrompt(info, answer) },
+  ];
+  const schema = info.wantModelAnswer ? FullRewriteWithModel : FullRewrite;
+  let r: FullRewrite = await chat(url, model, schema, messages);
+  // Small models often write too little; a Band 8 model under the minimum would teach the wrong thing. One retry.
+  const min = info.task === 1 ? 170 : 270;
+  const words = (s: string) => s.trim().split(/\s+/).filter(Boolean).length;
+  if (words(r.rewrite) < min) {
+    const again = await chat(url, model, schema, [
+      ...messages,
+      { role: "user", content: `Your rewrite had only ${words(r.rewrite)} words. Write the complete answer again with ${info.task === 1 ? "170–200" : "270–320"} words, developing each paragraph more fully. Keep the same JSON shape.` },
+    ]).catch(() => null);
+    if (again && words(again.rewrite) > words(r.rewrite)) r = again;
+  }
+  if (!r.rewrite.trim()) throw new Error("The local model returned an empty rewrite. Try again, or choose a bigger model in Settings.");
+  return r;
 }
 
 export async function ollamaMarkSpeaking(url: string, model: string, rubric: string, info: SpeakingInfo): Promise<SpeakingMark> {

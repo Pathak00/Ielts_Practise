@@ -16,6 +16,8 @@ export interface Settings {
   ollamaModel: string;
   /** Cambridge IELTS books you own, in the order to work through them (newest first). Empty = no book items in the plan. */
   cambridgeBooks: number[];
+  /** How the real exam is taken. computer = typed Writing, answers typed on screen, 2-min Listening check. */
+  testFormat: "computer" | "paper";
 }
 
 export const DEFAULT_SETTINGS: Settings = {
@@ -30,6 +32,7 @@ export const DEFAULT_SETTINGS: Settings = {
   engine: "auto",
   ollamaModel: process.env.OLLAMA_MODEL || "gemma3:4b",
   cambridgeBooks: DEFAULT_CAM_BOOKS,
+  testFormat: "computer",
 };
 
 export function getSettings(): Settings {
@@ -59,4 +62,9 @@ export function saveSettings(patch: Partial<Settings>): Settings {
 
 export function hasApiKey(): boolean {
   return Boolean(process.env.ANTHROPIC_API_KEY && process.env.ANTHROPIC_API_KEY.trim());
+}
+
+/** Writing mode that matches the exam format: typed on computer, handwritten on paper. */
+export function defaultWritingMode(): "hand" | "typed" {
+  return getSettings().testFormat === "paper" ? "hand" : "typed";
 }

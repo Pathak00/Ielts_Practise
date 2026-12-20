@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { saveAttempt, saveQuestionResults } from "@/lib/data";
+import { saveAttempt, saveQuestionResults, findSavedAttempt, replaceAttemptResult } from "@/lib/data";
 import { rawToBand } from "@/lib/scoring";
 import { isCorrect } from "@/lib/answers";
 
@@ -19,6 +19,10 @@ export async function POST(req: Request) {
     notes?: string;
     /** Cambridge book test id (CAM19-T2-L), so the daily plan knows it is done. */
     contentId?: string;
+    /** Overwrite this saved result instead of adding a new one (e.g. after fixing a missing answer key). */
+    replaceId?: number;
+    /** "ask": if this book test was saved before, don't save; reply 409 with the earlier result so the user can choose. */
+    onDuplicate?: "ask" | "new";
   };
   if (b.section !== "listening" && b.section !== "reading") return NextResponse.json({ error: "section must be listening or reading" }, { status: 400 });
   let raw: number;
@@ -34,20 +38,43 @@ export async function POST(req: Request) {
   } else {
     raw = Math.max(0, Math.min(40, Math.round(b.raw ?? 0)));
   }
+  const contentId = /^CAM\d+-T[1-4]-[LR]$/.test(b.contentId ?? "") ? b.contentId : undefined;
+  const title = `${b.source} — ${b.test}`;
+  const keysEntered = b.mode === "answers" ? results.length : 40;
+
+  if (b.replaceId) {
+    try {
+      replaceAttemptResult(b.replaceId, { raw, total: 40, band: rawToBand(raw), title, details: { mode: b.mode, notes: b.notes ?? null, keysEntered }, durationSec: b.durationSec });
+    } catch (e) {
+      return NextResponse.json({ error: String((e as Error).message ?? e) }, { status: 400 });
+    }
+    saveQuestionResults(b.replaceId, b.section, results, title); // clears the old rows and mistakes first
+    return NextResponse.json({ id: b.replaceId, raw, band: rawToBand(raw), results, replaced: true });
+  }
+
+  if (b.onDuplicate === "ask" && contentId && !b.mockId) {
+    const prev = findSavedAttempt(b.section, contentId);
+    if (prev)
+      return NextResponse.json(
+        { duplicate: { id: prev.id, raw: prev.raw, band: prev.band, createdAt: prev.createdAt, title: prev.title } },
+        { status: 409 },
+      );
+  }
+
   const id = saveAttempt({
     section: b.section,
     kind: b.kind ?? "official",
     source: b.source,
-    title: `${b.source} — ${b.test}`,
+    title,
     raw,
     total: 40,
     band: rawToBand(raw),
     approx: false,
-    details: { mode: b.mode, notes: b.notes ?? null },
+    details: { mode: b.mode, notes: b.notes ?? null, keysEntered },
     durationSec: b.durationSec ?? (b.section === "listening" ? 40 * 60 : 60 * 60),
     mockId: b.mockId,
-    contentId: /^CAM\d+-T[1-4]-[LR]$/.test(b.contentId ?? "") ? b.contentId : undefined,
+    contentId,
   });
-  if (results.length) saveQuestionResults(id, b.section, results, `${b.source} — ${b.test}`);
+  if (results.length) saveQuestionResults(id, b.section, results, title);
   return NextResponse.json({ id, raw, band: rawToBand(raw), results });
 }

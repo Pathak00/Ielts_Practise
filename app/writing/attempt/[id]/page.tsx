@@ -4,7 +4,7 @@ import { getWritingAttempt, taskInfo } from "@/lib/writing";
 import { loadRubric } from "@/lib/anthropic";
 import { resolveEngine } from "@/lib/marker";
 import { getTask1, getTask2 } from "@/lib/content";
-import { writingCopyPrompt } from "@/lib/prompts";
+import { writingCopyPrompt, rewriteCopyPrompt } from "@/lib/prompts";
 import { fmtDateTime } from "@/lib/time";
 import { formatBand } from "@/lib/scoring";
 import { Band } from "@/components/ui";
@@ -33,6 +33,12 @@ export default async function AttemptPage({ params, searchParams }: { params: Pr
       // base prompt with a placeholder; the client swaps in the current answer text
       copyPromptTemplate: writingCopyPrompt(rubrics[t.task], info, "{{ANSWER}}", details.mode === "hand"),
       copyPromptPhotos: writingCopyPrompt(rubrics[t.task], info, "", details.mode === "hand"),
+      rewritePromptTemplate: rewriteCopyPrompt(rubrics[t.task], info, "{{ANSWER}}"),
+      needsModel: !!info.wantModelAnswer,
+      // The Task 1 chart, drawn as in the exam (built-in questions). Book charts are only in the book.
+      visual: t.task === 1 && content && "data" in content ? content.data : undefined,
+      visualTitle: content && "title" in content ? content.title : undefined,
+      bookRef: /^CAM(\d+)-T(\d)/.test(t.contentId) ? t.contentId.replace(/^CAM(\d+)-T(\d).*/, "Cambridge IELTS $1, Test $2") : undefined,
       model: content && "modelAnswer" in content ? content.modelAnswer : undefined,
       overview: content && "overview" in content ? content.overview : undefined,
     };

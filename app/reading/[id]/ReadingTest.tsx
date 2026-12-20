@@ -42,12 +42,15 @@ export default function ReadingTest({
   reasons,
   mockId,
   test,
+  computer = true,
 }: {
   passages: ClientPassage[];
   minutes: number;
   reasons: string[];
   mockId?: number;
   test?: { id: string; title: string };
+  /** Computer-delivered wording (no answer sheet). */
+  computer?: boolean;
 }) {
   const [answers, setAnswers] = useState<Answers>({});
   const [flags, setFlags] = useState<Set<number>>(new Set());
@@ -294,7 +297,7 @@ export default function ReadingTest({
               key={s.id}
               set={s}
               paragraphs={passage.paragraphs.map((p) => p.label)}
-              cambridge={{ passageNo: pi + 1, paraLabels: passage.paragraphs.map((p) => p.label) }}
+              cambridge={{ passageNo: pi + 1, paraLabels: passage.paragraphs.map((p) => p.label), computer }}
               answers={answers}
               setAns={setAns}
               flags={flags}

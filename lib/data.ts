@@ -32,6 +32,62 @@ export function getAttempt(id: number) {
   return getDb().select().from(schema.attempts).where(eq(schema.attempts.id, id)).get();
 }
 
+/** Listening/Reading results that can be replaced or removed by the user (mock parts stay with their mock). */
+export const EDITABLE_SECTIONS = ["listening", "reading"] as const;
+
+function editableAttempt(id: number) {
+  const a = getAttempt(id);
+  if (!a) throw new Error("That saved result no longer exists.");
+  if (!(EDITABLE_SECTIONS as readonly string[]).includes(a.section)) throw new Error("Only Listening and Reading results can be changed here.");
+  if (a.mockId) throw new Error("This result is part of a mock test, so it can't be changed on its own.");
+  return a;
+}
+
+/** The latest saved (non-mock) result for the same book test, e.g. CAM19-T2-L. */
+export function findSavedAttempt(section: string, contentId: string) {
+  return getDb()
+    .select()
+    .from(schema.attempts)
+    .where(and(eq(schema.attempts.section, section), eq(schema.attempts.contentId, contentId), sql`${schema.attempts.mockId} IS NULL`))
+    .orderBy(desc(schema.attempts.createdAt))
+    .limit(1)
+    .get();
+}
+
+/** Overwrite a saved result in place: same id and date, new score and question results (old mistakes are replaced). */
+export function replaceAttemptResult(id: number, patch: Pick<AttemptInput, "raw" | "total" | "band" | "title" | "details"> & { durationSec?: number }) {
+  const a = editableAttempt(id);
+  updateAttempt(id, {
+    ...patch,
+    durationSec: patch.durationSec ?? a.durationSec,
+    details: { ...(patch.details ?? {}), replacedAt: new Date().toISOString(), previous: { raw: a.raw, band: a.band } },
+  });
+  return a;
+}
+
+/**
+ * Undo a save: removes the result, its question results and its mistakes, and the "done" mark it gave the
+ * daily plan. Study minutes stay in the activity log (the time was really spent).
+ */
+export function deleteAttempt(id: number) {
+  const a = editableAttempt(id);
+  const db = getDb();
+  db.transaction((tx) => {
+    tx.delete(schema.questionResults).where(eq(schema.questionResults.attemptId, id)).run();
+    tx.delete(schema.mistakes).where(eq(schema.mistakes.attemptId, id)).run();
+    if (a.contentId) {
+      const t = Date.parse(a.createdAt);
+      const lo = new Date(t - 10_000).toISOString();
+      const hi = new Date(t + 10_000).toISOString();
+      tx.delete(schema.contentUsage)
+        .where(and(eq(schema.contentUsage.contentId, a.contentId), sql`${schema.contentUsage.usedAt} BETWEEN ${lo} AND ${hi}`))
+        .run();
+    }
+    tx.delete(schema.attempts).where(eq(schema.attempts.id, id)).run();
+  });
+  return a;
+}
+
 export function logActivity(section: string, minutes: number) {
   if (minutes <= 0) return;
   getDb()

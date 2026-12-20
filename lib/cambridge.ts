@@ -10,6 +10,8 @@ export interface CamCtx {
   passageNo: number;
   /** Paragraph letters of the passage, e.g. A–G. */
   paraLabels: string[];
+  /** Computer-delivered test: no answer sheet, so the "in boxes … on your answer sheet" wording is dropped. */
+  computer?: boolean;
 }
 
 const NUM_WORDS = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve"];
@@ -62,6 +64,29 @@ function wordLimitLines(set: ClientSet, a: number, b: number): InstrLine[] {
  * `a`–`b` are the first and last question numbers of the group.
  */
 export function cambridgeInstructions(set: ClientSet, a: number, b: number, ctx: CamCtx): InstrLine[] {
+  const lines = paperInstructions(set, a, b, ctx);
+  return ctx.computer ? computerWording(lines) : lines;
+}
+
+/** On screen there is no answer sheet: answers go straight into the boxes next to each question. */
+export function computerWording(lines: InstrLine[]): InstrLine[] {
+  const out: InstrLine[] = [];
+  for (const l of lines) {
+    if (!("text" in l)) {
+      out.push(l);
+      continue;
+    }
+    const t = l.text
+      .replace(/^Write your answers in boxes [^.]+ on your answer sheet\.$/, "")
+      .replace(/^In boxes [^,]+ on your answer sheet, write$/, "Write")
+      .replace(/,?\s*in boxes [^.,]+? on your answer sheet/g, "");
+    if (!t || /^Write the correct letters?\.$/.test(t)) continue;
+    out.push({ text: t });
+  }
+  return out;
+}
+
+function paperInstructions(set: ClientSet, a: number, b: number, ctx: CamCtx): InstrLine[] {
   const P = ctx.passageNo;
   const boxes = `in boxes ${qRange(a, b)} on your answer sheet`;
   const nb = /more than once/i.test(set.instructions) ? [{ text: "**NB** You may use any letter more than once." }] : [];

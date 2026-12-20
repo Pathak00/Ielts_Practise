@@ -48,6 +48,19 @@ export default function SettingsForm({ initial, ollamaModels }: { initial: Setti
           <option value="general">General Training</option>
         </select>
       </div>
+      <div className="sm:col-span-2">
+        <label className="label">How I take the exam</label>
+        <select className="input" value={s.testFormat ?? "computer"} onChange={(e) => set("testFormat", e.target.value as Settings["testFormat"])}>
+          <option value="computer">On a computer (computer-delivered IELTS)</option>
+          <option value="paper">On paper (pencil and answer sheet)</option>
+        </select>
+        <p className="mt-1 text-xs text-slate-500">
+          {(s.testFormat ?? "computer") === "computer"
+            ? "Writing is typed, with a word count; Listening gives 2 minutes to check at the end; Reading answers go straight into the boxes on screen. Speaking is face to face either way."
+            : "Writing is handwritten and photographed for marking; Listening gives 10 minutes at the end to transfer answers."}{" "}
+          Your past attempts and scores are kept whichever you choose.
+        </p>
+      </div>
       <div>
         <label className="label">Booking body (changes official links)</label>
         <select className="input" value={s.bookingBody} onChange={(e) => set("bookingBody", e.target.value as Settings["bookingBody"])}>

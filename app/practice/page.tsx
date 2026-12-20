@@ -3,14 +3,16 @@ import { latestBands } from "@/lib/data";
 import { dueCount } from "@/lib/vocab";
 import { formatBand } from "@/lib/scoring";
 import { PageHeader } from "@/components/page";
+import { getSettings } from "@/lib/settings";
 
 export const dynamic = "force-dynamic";
 
 export default function PracticeHub() {
   const { bands } = latestBands();
   const due = dueCount();
+  const computer = getSettings().testFormat !== "paper";
   const skills = [
-    { href: "/writing", icon: "✍️", name: "Writing", desc: "Write an essay or a chart report on paper, then get it marked.", band: bands.writing?.band },
+    { href: "/writing", icon: "✍️", name: "Writing", desc: computer ? "Type an essay or a chart report on the computer-test screen, then get it marked." : "Write an essay or a chart report on paper, then get it marked.", band: bands.writing?.band },
     { href: "/reading", icon: "📖", name: "Reading", desc: "Timed passages in the computer-test layout, by question type.", band: bands.reading?.band },
     { href: "/listening", icon: "🎧", name: "Listening", desc: "Mark an official test, or practise spelling names and numbers.", band: bands.listening?.band },
     { href: "/speaking", icon: "🎤", name: "Speaking", desc: "The app asks the questions, records you and checks your answers.", band: bands.speaking?.band },

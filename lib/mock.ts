@@ -4,6 +4,7 @@ import { getDb, schema } from "./db";
 import { getPassages, getTask1, getTask2, getCueCards, getListeningTests, getReadingTests } from "./content";
 import { pickFresh, latestBands } from "./data";
 import { overallBand, type Section } from "./scoring";
+import { getSettings } from "./settings";
 
 export type MockType = "full" | "mini";
 export interface MockState {
@@ -37,19 +38,22 @@ export function createMock(type: MockType): number {
 }
 
 export function stepsFor(id: number, type: MockType, st: MockState): MockStep[] {
+  const computer = getSettings().testFormat !== "paper";
   if (type === "full")
     return [
       st.listeningTest
-        ? { key: "listening", section: "listening", label: "Listening — full test (4 parts)", minutes: 32, href: `/listening/test/${st.listeningTest}?mock=${id}`, note: "The app plays 4 real recordings once, like the exam. No pausing. 2 minutes at the end to check." }
+        ? { key: "listening", section: "listening", label: "Listening — full test (4 parts)", minutes: computer ? 32 : 40, href: `/listening/test/${st.listeningTest}?mock=${id}`, note: computer ? "The app plays 4 real recordings once, like the exam. No pausing. 2 minutes at the end to check." : "The app plays 4 real recordings once, like the exam. No pausing. 10 minutes at the end to transfer your answers." }
         : { key: "listening", section: "listening", label: "Listening — official test", minutes: 32, href: `/official?section=listening&mock=${id}`, note: "Play an official Listening test, then enter your answers + key here." },
       st.readingTest
         ? { key: "reading", section: "reading", label: "Reading — full test (3 passages)", minutes: 60, href: `/reading/test/${st.readingTest}?mock=${id}`, note: "60 minutes, 40 questions, straight after Listening." }
         : { key: "reading", section: "reading", label: "Reading — official test", minutes: 60, href: `/official?section=reading&mock=${id}`, note: "Do an official Academic Reading test, then enter answers + key." },
-      { key: "writing", section: "writing", label: "Writing — Task 1 + Task 2 on paper", minutes: 60, href: `/writing/exam?mock=${id}&t1=${st.t1}&t2=${st.t2}&mode=hand`, note: "Handwrite both tasks (60 min total, ~20 + 40). Photograph the pages; marking happens at the end." },
+      computer
+        ? { key: "writing", section: "writing", label: "Writing — Task 1 + Task 2, typed", minutes: 60, href: `/writing/exam?mock=${id}&t1=${st.t1}&t2=${st.t2}&mode=typed`, note: "Type both tasks on the computer-test screen (60 min total, ~20 + 40). Marking happens at the end." }
+        : { key: "writing", section: "writing", label: "Writing — Task 1 + Task 2 on paper", minutes: 60, href: `/writing/exam?mock=${id}&t1=${st.t1}&t2=${st.t2}&mode=hand`, note: "Handwrite both tasks (60 min total, ~20 + 40). Photograph the pages; marking happens at the end." },
     ];
   return [
     { key: "reading", section: "reading", label: "Reading — one drill passage", minutes: 20, href: `/reading/${st.passage}?mock=${id}`, note: "One original passage, all question sets, 20 minutes. Drill — not score-predictive." },
-    { key: "writing", section: "writing", label: "Writing — Task 2", minutes: 40, href: `/writing/exam?mock=${id}&t2=${st.t2}&mode=hand`, note: "40 minutes, handwritten (or switch to typed on the exam page)." },
+    { key: "writing", section: "writing", label: "Writing — Task 2", minutes: 40, href: `/writing/exam?mock=${id}&t2=${st.t2}&mode=${computer ? "typed" : "hand"}`, note: computer ? "40 minutes, typed like the computer test." : "40 minutes, handwritten." },
     { key: "speaking", section: "speaking", label: "Speaking — Part 2 cue card", minutes: 4, href: `/speaking/session?p2=${st.cueCard}&mock=${id}`, note: "1 minute to prepare, up to 2 minutes speaking." },
   ];
 }

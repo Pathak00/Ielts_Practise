@@ -26,7 +26,7 @@ function CriteriaChart({ rows, keys, names }: { rows: Record<string, number | st
 }
 
 export default function TrackerPage() {
-  const rows = attemptsList(undefined, 2000).filter((a) => a.band !== null).reverse();
+  const rows = attemptsList(undefined, 2000).filter((a) => a.band !== null && a.kind !== "coached").reverse();
   const dates = [...new Set(rows.map((r) => r.createdAt.slice(0, 10)))];
   const series: LineSeries[] = [];
   const colors: Record<string, string> = { listening: "#2563eb", reading: "#059669", writing: "#d97706", speaking: "#7c3aed" };

@@ -5,7 +5,7 @@ import { getSettings } from "@/lib/settings";
 import { accuracyByType, attemptsList, pickFresh, usedContentIds } from "@/lib/data";
 import { LISTENING_TYPE_LABELS } from "@/lib/official";
 import { fmtDateTime } from "@/lib/time";
-import { Band } from "@/components/ui";
+import { Band, DeleteAttemptButton } from "@/components/ui";
 import { PageHeader, ActionCard, SectionTitle, More, Notice } from "@/components/page";
 import { getDb, schema } from "@/lib/db";
 import { eq, sql } from "drizzle-orm";
@@ -133,6 +133,7 @@ export default async function ListeningPage({ searchParams }: { searchParams: Pr
                   <Band value={a.band} size="sm" />
                   <span className="flex-1 font-medium">{a.title}</span>
                   <span className="text-xs text-slate-500">{a.raw}/{a.total} · {fmtDateTime(a.createdAt)}</span>
+                  {!a.mockId && <DeleteAttemptButton id={a.id} />}
                 </li>
               ))}
             </ul>

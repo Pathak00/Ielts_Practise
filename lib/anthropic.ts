@@ -3,13 +3,15 @@ import Anthropic from "@anthropic-ai/sdk";
 import { zodOutputFormat } from "@anthropic-ai/sdk/helpers/zod";
 import fs from "fs";
 import path from "path";
-import { WritingMark, Transcription, SpeakingMark } from "./marking-schemas";
+import { WritingMark, Transcription, SpeakingMark, FullRewrite, FullRewriteWithModel } from "./marking-schemas";
 import {
   writingSystemPrompt,
   writingUserPrompt,
   transcriptionPrompt,
   speakingSystemPrompt,
   speakingUserPrompt,
+  rewriteSystemPrompt,
+  rewriteUserPrompt,
   type WritingTaskInfo,
   type SpeakingInfo,
 } from "./prompts";
@@ -49,6 +51,22 @@ export async function markWriting(info: WritingTaskInfo, answer: string, handwri
   });
   checkStop(res.stop_reason);
   if (!res.parsed_output) throw new Error("Could not parse the marking response.");
+  return res.parsed_output;
+}
+
+/** The whole answer rewritten at Band 8 (separate call, so marking itself is unchanged). */
+export async function rewriteWriting(info: WritingTaskInfo, answer: string): Promise<FullRewrite> {
+  const rubric = loadRubric(info.task === 1 ? "writing-task1" : "writing-task2");
+  const res = await client().messages.parse({
+    model: getSettings().model,
+    max_tokens: 16000,
+    thinking: { type: "adaptive" },
+    output_config: { effort: "high", format: zodOutputFormat(info.wantModelAnswer ? FullRewriteWithModel : FullRewrite) },
+    system: rewriteSystemPrompt(rubric),
+    messages: [{ role: "user", content: rewriteUserPrompt(info, answer) }],
+  });
+  checkStop(res.stop_reason);
+  if (!res.parsed_output) throw new Error("Could not parse the rewrite.");
   return res.parsed_output;
 }
 

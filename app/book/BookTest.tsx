@@ -7,7 +7,7 @@ import Link from "next/link";
 import { LISTENING_TYPES, LISTENING_TYPE_LABELS, ERROR_REASONS } from "@/lib/official";
 import { parseNumberedList, isCorrect } from "@/lib/answers";
 import { rawToBand, formatBand } from "@/lib/scoring";
-import { postJson, ErrorBox, Band } from "@/components/ui";
+import { ErrorBox, Band } from "@/components/ui";
 import LocalAudio from "@/app/official/LocalAudio";
 import { camId, CAM_NEWEST } from "@/lib/cambridge-plan";
 
@@ -54,6 +54,12 @@ export default function BookTest({ initialSection, initialBook, initialTest, rea
   const [err, setErr] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
   const [clearArm, setClearArm] = useState(false);
+  /** The result saved from this screen: the next save overwrites it, and it can be undone. */
+  const [savedId, setSavedId] = useState<number | null>(null);
+  const [replaced, setReplaced] = useState(false);
+  const [dup, setDup] = useState<{ id: number; raw: number | null; band: number | null; createdAt: string } | null>(null);
+  const [partialArm, setPartialArm] = useState(false);
+  const [undoArm, setUndoArm] = useState(false);
   const [now, setNow] = useState(Date.now());
   const types = section === "listening" ? (LISTENING_TYPES as readonly string[]) : Object.keys(readingLabels);
   const labels = section === "listening" ? LISTENING_TYPE_LABELS : readingLabels;
@@ -63,7 +69,7 @@ export default function BookTest({ initialSection, initialBook, initialTest, rea
     const t = setInterval(() => setNow(Date.now()), 1000);
     return () => clearInterval(t);
   }, []);
-  useEffect(() => { setStage("answer"); setResult(null); }, [section, book, test]);
+  useEffect(() => { setStage("answer"); setResult(null); setSavedId(null); setDup(null); setPartialArm(false); setUndoArm(false); }, [section, book, test]);
 
   const url = (part: number) => template.replace("{book}", String(book)).replace("{test}", String(test)).replace("{part}", String(part));
   const openAudio = (part: number) => {
@@ -78,6 +84,7 @@ export default function BookTest({ initialSection, initialBook, initialTest, rea
   const raw = marked.filter((m) => m === true).length;
   const keyCount = NUMS.filter((n) => data.key[n]?.trim()).length;
   const answered = NUMS.filter((n) => data.my[n]?.trim()).length;
+  useEffect(() => setPartialArm(false), [keyCount]);
 
   const set = (field: "my" | "key" | "type" | "reason", n: number, v: string) => setData({ ...data, [field]: { ...data[field], [n]: v } });
   const paste = (field: "my" | "key", text: string) => {
@@ -90,22 +97,66 @@ export default function BookTest({ initialSection, initialBook, initialTest, rea
     setData({ ...data, type });
   };
 
-  async function save() {
+  /** Save, or overwrite `replaceId`. Without either option, an earlier save of the same book test is detected and the user chooses. */
+  async function save(opts: { replaceId?: number; asNew?: boolean } = {}) {
     setBusy(true);
     setErr(null);
+    setPartialArm(false);
     try {
       const rows = NUMS.map((n) => ({ n, my: data.my[n] ?? "", key: data.key[n] ?? "", type: data.type[n] ?? "unknown", reason: data.reason[n] ?? "" }));
-      const r = await postJson<{ id: number; raw: number; band: number }>("/api/official", {
-        section, source: `Cambridge IELTS ${book} Academic`, test: `Test ${test}`, mode: "answers", rows, kind: "official", contentId: camId(book, test, section),
-        durationSec: data.startedAt ? Math.min(elapsed, 3 * 3600) : undefined,
+      const replaceId = opts.replaceId ?? (opts.asNew ? undefined : savedId ?? undefined);
+      const res = await fetch("/api/official", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          section, source: `Cambridge IELTS ${book} Academic`, test: `Test ${test}`, mode: "answers", rows, kind: "official", contentId: camId(book, test, section),
+          durationSec: data.startedAt ? Math.min(elapsed, 3 * 3600) : undefined,
+          replaceId,
+          onDuplicate: opts.asNew ? "new" : "ask",
+        }),
       });
+      const r = await res.json().catch(() => ({}));
+      if (res.status === 409 && r.duplicate) {
+        setDup(r.duplicate);
+        return;
+      }
+      if (!res.ok) throw new Error(r.error || `Request failed (${res.status})`);
+      setDup(null);
       setResult(r);
+      setSavedId(r.id);
+      setReplaced(!!r.replaced);
     } catch (e) {
       setErr(String((e as Error).message ?? e));
     } finally {
       setBusy(false);
     }
   }
+
+  async function undo() {
+    if (!savedId) return;
+    if (!undoArm) return setUndoArm(true);
+    setBusy(true);
+    setErr(null);
+    try {
+      const res = await fetch(`/api/attempts/${savedId}`, { method: "DELETE" });
+      const r = await res.json().catch(() => ({}));
+      if (!res.ok) throw new Error(r.error || `Request failed (${res.status})`);
+      setResult(null);
+      setSavedId(null);
+      setReplaced(false);
+    } catch (e) {
+      setErr(String((e as Error).message ?? e));
+    } finally {
+      setBusy(false);
+      setUndoArm(false);
+    }
+  }
+
+  const onSaveClick = () => {
+    // A missing key counts as wrong, so a half-filled key gives a falsely low band: confirm first.
+    if (keyCount < 40 && !partialArm) return setPartialArm(true);
+    save();
+  };
 
   return (
     <div className="space-y-4">
@@ -249,13 +300,37 @@ export default function BookTest({ initialSection, initialBook, initialTest, rea
             <span className="text-sm">Score: <b>{raw}/40</b> ({keyCount}/40 keys entered)</span>
             <Band value={rawToBand(raw)} />
             {result ? (
-              <span className="text-sm text-emerald-700">Saved ✓ {result.raw}/40 → band {formatBand(result.band)} · <Link className="underline" href={`/${section}`}>back to {section}</Link></span>
+              <>
+                <span className="text-sm text-emerald-700">{replaced ? "Updated" : "Saved"} ✓ {result.raw}/40 → band {formatBand(result.band)} · <Link className="underline" href={`/${section}`}>back to {section}</Link></span>
+                <button className="btn-secondary" disabled={busy} onClick={() => { setResult(null); setUndoArm(false); }} title="Fill in or correct the key, then save again: this result is overwritten, not duplicated">✎ Fix key &amp; save again</button>
+                <button className={undoArm ? "btn-primary bg-red-600 hover:bg-red-700" : "btn-secondary"} disabled={busy} onClick={undo}>{undoArm ? "Click again to delete this result" : "↶ Undo save"}</button>
+              </>
             ) : (
               <>
-                <button className="btn-primary" disabled={busy || keyCount === 0} onClick={save}>Save result</button>
-                <button className="btn-secondary" onClick={() => setStage("answer")}>← Back to answers</button>
+                <button className="btn-primary" disabled={busy || keyCount === 0} onClick={onSaveClick}>
+                  {partialArm ? `Save anyway with ${keyCount}/40 keys` : savedId ? "Save again (replaces my result)" : "Save result"}
+                </button>
+                <button className="btn-secondary" onClick={() => { setStage("answer"); setPartialArm(false); }}>← Back to answers</button>
               </>
             )}
+          </div>
+        )}
+        {stage === "check" && partialArm && !result && (
+          <p className="rounded-lg bg-amber-50 p-3 text-sm text-amber-900">
+            Only <b>{keyCount} of 40</b> answer keys are filled in. Questions without a key are counted as wrong, so your band would be too low. Fill in the missing keys, or click again to save anyway.
+          </p>
+        )}
+        {dup && !result && (
+          <div className="space-y-2 rounded-lg border border-amber-300 bg-amber-50 p-3 text-sm text-amber-900">
+            <p>
+              You already saved Cambridge {book} Test {test} {section === "listening" ? "Listening" : "Reading"} on <b>{new Date(dup.createdAt).toLocaleString()}</b>: {dup.raw ?? "?"}/40
+              {dup.band !== null ? ` (band ${formatBand(dup.band)})` : ""}. Replace that result with this one ({raw}/40), or keep both?
+            </p>
+            <div className="flex flex-wrap gap-2">
+              <button className="btn-primary" disabled={busy} onClick={() => save({ replaceId: dup.id })}>Replace earlier result</button>
+              <button className="btn-secondary" disabled={busy} onClick={() => save({ asNew: true })}>Keep both (new attempt)</button>
+              <button className="btn-secondary" disabled={busy} onClick={() => setDup(null)}>Cancel</button>
+            </div>
           </div>
         )}
       </section>

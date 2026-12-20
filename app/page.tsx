@@ -26,7 +26,7 @@ export default function Dashboard() {
   const { bands, known, predicted } = latestBands();
   const st = streakInfo();
   const weak = weakestTypes(3);
-  const plan = planFor(today, s.examDate, weak, camPicks(s.cambridgeBooks ?? []));
+  const plan = planFor(today, s.examDate, weak, camPicks(s.cambridgeBooks ?? []), s.testFormat ?? "computer");
   const vocabDue = dueCount();
   const openMock = inProgressMock();
   const missing = SECTIONS.filter((sec) => known[sec] === undefined);

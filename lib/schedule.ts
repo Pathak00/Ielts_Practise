@@ -51,8 +51,11 @@ export interface WeakType {
   pct: number;
 }
 
+export type TestFormat = "computer" | "paper";
 const W_HAND = { title: "Writing Task 2: an essay on paper", minutes: 40, href: "/writing/start?task=2", note: "Timed like the real test. Photograph your sheets afterwards to get marked." };
 const W_T1 = { title: "Writing Task 1: describe a chart on paper", minutes: 20, href: "/writing/start?task=1", note: "At least 150 words, with a clear overview." };
+const W_TYPED = { title: "Writing Task 2: type an essay", minutes: 40, href: "/writing/start?task=2", note: "Timed like the computer test, with a word count. Submit to get marked." };
+const W_T1_TYPED = { title: "Writing Task 1: type a chart report", minutes: 20, href: "/writing/start?task=1", note: "At least 150 words, with a clear overview." };
 const L_2PARTS = {
   title: "Listening: practise 2 parts",
   minutes: 20,
@@ -87,7 +90,7 @@ export type CamPicks = Partial<Record<CamSkill, CamPick>>;
 const CAM_TEXT: Record<CamSkill, { what: string; minutes: number; note: string }> = {
   listening: { what: "Listening (all 4 parts)", minutes: 40, note: "Play the book's audio, answer here, then type the key from the back of the book. Review every mistake with the transcript." },
   reading: { what: "Reading (3 passages, 60 min)", minutes: 70, note: "Read the passages in your book, answer here, then mark with the book's key. Find the evidence for every mistake." },
-  writing: { what: "Writing Tasks 1 and 2", minutes: 65, note: "Type the two questions from your book, write your answers on paper in 60 minutes, then get them marked." },
+  writing: { what: "Writing Tasks 1 and 2", minutes: 65, note: "Type the two questions from your book, write your answers in 60 minutes, then get them marked." },
   speaking: { what: "Speaking (Parts 1–3)", minutes: 20, note: "Type the book's Speaking questions; the app reads them out, records you and marks you." },
 };
 
@@ -99,7 +102,10 @@ export function camItem(cam: CamPicks, skill: CamSkill): PlanItem | null {
   return { title: `📘 ${camLabel(p.book, p.test)}: ${t.what}`, minutes: t.minutes, href: camHref(p), note: p.repeat ? `${t.note} (Repeat: you've done every test in your books.)` : t.note, cambridge: true };
 }
 
-export function planFor(date: string, examDate: string, weak: WeakType[] = [], cam: CamPicks = {}): DayPlan {
+export function planFor(date: string, examDate: string, weak: WeakType[] = [], cam: CamPicks = {}, format: TestFormat = "computer"): DayPlan {
+  const computer = format === "computer";
+  const wT2 = computer ? W_TYPED : W_HAND;
+  const wT1 = computer ? W_T1_TYPED : W_T1;
   const phase = phaseFor(date, examDate);
   const wd = weekday(date);
   const daysLeft = daysBetween(date, examDate);
@@ -119,7 +125,7 @@ export function planFor(date: string, examDate: string, weak: WeakType[] = [], c
       day = [L_FULL];
       night = [R_FULL];
     } else if (wd === 0 || wd === 2 || wd === 4) {
-      day = wd === 0 && camW ? [camW] : [W_HAND, W_T1];
+      day = wd === 0 && camW ? [camW] : [wT2, wT1];
       const listen = (wd === 2 || wd === 4) && camL ? camL : L_2PARTS;
       night = [listen, S_FULL, VOCAB];
     } else {
@@ -138,7 +144,10 @@ export function planFor(date: string, examDate: string, weak: WeakType[] = [], c
         camR ?? { title: "Reading test: 3 passages", minutes: 60, href: "/reading?go=test", note: "60 minutes, 40 questions." },
       ];
       night = [
-        camW ?? { title: "Writing test: both tasks on paper", minutes: 60, href: "/writing/start?task=both", note: "Photograph your sheets afterwards to get marked." },
+        camW ??
+          (computer
+            ? { title: "Writing test: type both tasks", minutes: 60, href: "/writing/start?task=both", note: "One 60-minute clock, like the computer test." }
+            : { title: "Writing test: both tasks on paper", minutes: 60, href: "/writing/start?task=both", note: "Photograph your sheets afterwards to get marked." }),
         camS ?? { title: "Speaking test: Parts 1–3", minutes: 15, href: "/speaking/mock", note: "The app asks the questions and records you." },
       ];
       break;

@@ -3,7 +3,7 @@ import { getAttempt, updateAttempt, addMistakes, addVocabUpgrades } from "./data
 import { getTask1, getTask2 } from "./content";
 import { describeVisual } from "./visual-text";
 import { taskBand, writingBand, roundHalf } from "./scoring";
-import type { WritingMark } from "./marking-schemas";
+import { cleanRewrite, type WritingMark, type FullRewrite } from "./marking-schemas";
 import type { WritingTaskInfo } from "./prompts";
 
 export interface WritingTaskEntry {
@@ -21,6 +21,16 @@ export interface WritingTaskEntry {
   taskBand?: number;
   /** "api" (Claude API), "paste" (claude.ai reply) or "ollama:<model>" (local). */
   markedBy?: string;
+  /** The whole answer rewritten at Band 8. Kept apart from `mark` so scores and feedback are never affected. */
+  fullRewrite?: FullRewriteEntry;
+}
+
+export interface FullRewriteEntry extends FullRewrite {
+  /** The answer text it was written from, to tell when the answer has since been edited. */
+  basedOn: string;
+  /** Same tags as markedBy. */
+  by: string;
+  createdAt: string;
 }
 
 export interface WritingDetails {
@@ -37,6 +47,7 @@ export function taskInfo(t: { task: 1 | 2; contentId: string; promptText?: strin
     return {
       task,
       promptText: t.promptText,
+      wantModelAnswer: true, // book tasks: the app has no model answer
       visualDescription:
         task === 1
           ? vis
@@ -50,17 +61,29 @@ export function taskInfo(t: { task: 1 | 2; contentId: string; promptText?: strin
     if (!t1) throw new Error(`Task 1 ${contentId} not found`);
     return { task, promptText: `${t1.title}
 
-${t1.prompt}`, visualDescription: describeVisual(t1.data) };
+${t1.prompt}`, visualDescription: describeVisual(t1.data), wantModelAnswer: true }; // Task 1 content has only a short overview
   }
   const t2 = getTask2().find((x) => x.id === contentId);
   if (!t2) throw new Error(`Task 2 ${contentId} not found`);
-  return { task, promptText: t2.prompt };
+  return { task, promptText: t2.prompt, wantModelAnswer: !t2.modelAnswer };
 }
 
 export function getWritingAttempt(id: number) {
   const a = getAttempt(id);
   if (!a || a.section !== "writing") throw new Error("Writing attempt not found");
   return { attempt: a, details: a.details as unknown as WritingDetails };
+}
+
+/** Store a full Band 8 rewrite for one task. Touches nothing else in the attempt. */
+export function saveFullRewrite(id: number, idx: number, r: FullRewrite, by: string) {
+  const { details } = getWritingAttempt(id);
+  const t = details.tasks[idx];
+  if (!t) throw new Error("Task index out of range");
+  t.fullRewrite = { rewrite: cleanRewrite(r.rewrite), changes: r.changes.filter((c) => c.trim()).slice(0, 8), basedOn: t.answer, by, createdAt: new Date().toISOString() };
+  const model = r.modelAnswer ? cleanRewrite(r.modelAnswer) : "";
+  if (model) t.fullRewrite.modelAnswer = model;
+  updateAttempt(id, { details: details as unknown as Record<string, unknown> });
+  return t.fullRewrite;
 }
 
 /** Store a mark for one task and recompute the Writing band; side effects: mistakes + vocab deck. */

@@ -94,3 +94,33 @@ export async function postJson<T = unknown>(url: string, body: unknown): Promise
   if (!res.ok) throw new Error((data as { error?: string }).error || `Request failed (${res.status})`);
   return data as T;
 }
+
+/** Remove a saved Listening/Reading result (two clicks), then refresh the page's lists. */
+export function DeleteAttemptButton({ id, label = "Delete" }: { id: number; label?: string }) {
+  const [arm, setArm] = useState(false);
+  const [busy, setBusy] = useState(false);
+  return (
+    <button
+      type="button"
+      className={`rounded px-1.5 py-0.5 text-xs ${arm ? "bg-red-600 text-white" : "text-slate-400 hover:bg-red-50 hover:text-red-700"}`}
+      disabled={busy}
+      title="Remove this saved result (its mistakes and question stats are removed too)"
+      onBlur={() => setArm(false)}
+      onClick={async () => {
+        if (!arm) return setArm(true);
+        setBusy(true);
+        const res = await fetch(`/api/attempts/${id}`, { method: "DELETE" });
+        if (!res.ok) {
+          const r = await res.json().catch(() => ({}));
+          window.console.error(r.error);
+          setBusy(false);
+          setArm(false);
+          return;
+        }
+        window.location.reload();
+      }}
+    >
+      {busy ? "…" : arm ? "Sure? Delete" : label}
+    </button>
+  );
+}
