@@ -185,3 +185,46 @@ The user asked for the app to serve many people at once (ready for about 100), w
 
 - The sentence-by-sentence writing helper (Writing → Think mode, `/writing/coach`, `lib/coach/`) was removed at the user's request: its suggestions were not strong enough to be worth keeping.
 - Data is kept: the `coach_sessions` table stays in the schema, the import and the data download, and past answers written with it keep `kind = "coached"` (shown as "with help" and still left out of band averages).
+
+## Personal progress summary (2026-12-27)
+
+- "My progress" now opens with a summary per student: day N of the plan (to the exam date, or the 30-day plan), predicted overall band against the target, and one card per skill.
+- A skill's level is the average of its last 3 score-predictive tests, rounded to a half band; "since you started" compares that with the first tests (never overlapping). Listening/Reading drills and Think-mode answers don't count, the same rule as `latestBands()`.
+- "Work on next" names an untested skill first, otherwise the skill furthest below target.
+- Pure logic in `lib/progress.ts` (tested in `tests/progress.test.ts`); old accounts without a `planStart` count the plan from their first attempt.
+- Moved to the top of the Today page (right under the greeting) so it is the first thing after sign-in; it replaced the old "Where you stand" box, which showed only the latest single score. Shared loader: `lib/progress-data.ts`; component: `components/ProgressSummary.tsx`.
+
+## Admin vs student accounts (2026-12-27)
+
+- `users.role` is `student` (default) or `admin` (migration `user_roles`). The admin is a separate account that signs in with a username (`admin`), not the owner's study account, and has no study data at all.
+- `currentUserId()` sends an admin to `/admin`, so every practice page and study API bounces them; admin code uses `isAdmin()` and `getPrisma()` directly. Sign-in sends an admin straight to `/admin`; the layout shows a two-item admin sidebar.
+- The admin page lists students (joined, exam date, tests taken, last studied) and can change a student's email, set a new password (ends all their sessions) and reset their scores. No study detail is shown.
+- AI marking (`engine`, `model`, `ollamaModel`) is app-wide, stored on the first admin's settings rows (`getAiSettings()` / `saveAiSettings()`), edited only on the admin page; `saveSettings()` never accepts those keys from a student.
+- Students' Settings show only study settings, Account (sign out), My data downloads and Start again (reset). The claude.ai skill-history block was dropped from the UI.
+- Login field accepts a username (type text) so `admin` can sign in; sign-up still requires an email.
+- Create admins with `NEW_ACCOUNT_PASSWORD='…' npm run create-account -- <username> --admin`.
+
+## Skill comparison chart and score reset (2026-12-27)
+
+- The dashboard has "How your skills compare": one line per skill (fixed colours), each point the mean of that skill's last 3 score-predictive tests up to that date, carried forward, with the target as a dashed line. `levelHistory()` in `lib/progress.ts`.
+- Reset (`lib/reset.ts`, `POST /api/reset`): one skill or everything. Deletes that scope's attempts (question results cascade), mistakes, study time, content-usage history and uploads; "writing"/"all" also clear Think-mode sessions; "all" also deletes mocks and restarts the 30-day plan. Keeps the account, settings and vocabulary.
+- Confirmation: the user must pick the scope and type RESET; the dialog says it cannot be undone and offers the data download first. The API checks the word too.
+- Admin page `/admin` (404 for everyone else): every account with joined date, exam date, test count, last study day, and the same reset per account. The API allows another account's id only for the admin.
+
+## Old band chart removed; diagram images (2026-12-27)
+
+- "Band per section over time" on My progress was removed: it plotted raw single scores with drills mixed in and disagreed with the dashboard. "How your skills compare" replaces it.
+- `docs/diagrams/` holds PNG and SVG renders of the two Mermaid diagrams in `docs/database.md`; `npm run docs:diagrams` re-draws them (loads Mermaid from jsDelivr).
+
+## Admin area layout, admin sign-in, sign-ups switch (2026-12-27)
+
+- Admin has its own sign-in page (`/login/admin`, Username + Password). The student page refuses admin accounts and the admin page refuses students.
+- Admin area split into pages: Students (table, "Manage" per student, "+ Add student"), a student page (email, new password, score reset as separate cards), Sign-ups (counts, share link, open/closed switch, recent joiners), Settings (marking).
+- The admin can create student accounts (`POST /api/admin/users`); they start a 30-day plan and get the exam-date question at first sign-in. Works when public sign-ups are closed.
+- `signupsOpen` is an app-wide admin setting; when closed, `/signup` says to ask the admin and the server action refuses.
+- Every password field has a Show/Hide button (`components/PasswordInput.tsx`).
+
+## Mock clock, weak spots (2026-12-27)
+
+- The mock clock no longer counts from when the mock was created (an unfinished mock showed hours). It is a stopwatch from 0:00 at first open with Pause/Resume and Reset (confirmed), kept per mock in the browser's localStorage.
+- The dashboard has "Your weak spots": Reading/Listening question types under 70% with 4+ answers (worst 3), plus the lowest Writing and Speaking criterion over the last 3 marked answers when below target, each with a Practise link. `weakSpots()` in `lib/progress.ts`; it replaced the single "weakest area" card on Today.

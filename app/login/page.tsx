@@ -1,4 +1,5 @@
 import { redirect } from "next/navigation";
+import Link from "next/link";
 import { currentUser } from "@/lib/auth";
 import AuthForm from "./AuthForm";
 import { signIn } from "./actions";
@@ -6,7 +7,8 @@ import { signIn } from "./actions";
 export const dynamic = "force-dynamic";
 
 export default async function LoginPage({ searchParams }: { searchParams: Promise<{ next?: string }> }) {
-  if (await currentUser()) redirect("/");
+  const u = await currentUser();
+  if (u) redirect(u.role === "admin" ? "/admin" : "/");
   const { next } = await searchParams;
   return (
     <div className="mx-auto mt-10 max-w-sm space-y-6">
@@ -15,6 +17,9 @@ export default async function LoginPage({ searchParams }: { searchParams: Promis
         <p className="muted">Sign in to continue your practice.</p>
       </header>
       <AuthForm mode="login" action={signIn} next={next} />
+      <div className="text-center">
+        <Link href="/login/admin" className="btn-ghost text-sm text-slate-600">🛡️ Admin sign-in</Link>
+      </div>
     </div>
   );
 }

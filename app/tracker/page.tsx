@@ -1,12 +1,13 @@
 import Link from "next/link";
-import { attemptsList, accuracyByType, streakInfo } from "@/lib/data";
+import { accuracyByType, streakInfo } from "@/lib/data";
 import { writingCriteria, speakingCriteria, timeStats } from "@/lib/tracker";
-import { LineChart, BarChart, type LineSeries } from "@/components/charts";
-import { SECTIONS } from "@/lib/scoring";
+import { LineChart, BarChart } from "@/components/charts";
 import { fmtDate } from "@/lib/time";
 import { typeLabel } from "@/lib/official";
 import { READING_TYPE_LABELS } from "@/lib/content-schemas";
 import { PageHeader } from "@/components/page";
+import { loadProgressSummary } from "@/lib/progress-data";
+import { ProgressSummaryView } from "@/components/ProgressSummary";
 
 export const dynamic = "force-dynamic";
 
@@ -26,20 +27,7 @@ function CriteriaChart({ rows, keys, names }: { rows: Record<string, number | st
 }
 
 export default async function TrackerPage() {
-  const rows = (await attemptsList(undefined, 2000)).filter((a) => a.band !== null && a.kind !== "coached").reverse();
-  const dates = [...new Set(rows.map((r) => r.createdAt.slice(0, 10)))];
-  const series: LineSeries[] = [];
-  const colors: Record<string, string> = { listening: "#2563eb", reading: "#059669", writing: "#d97706", speaking: "#7c3aed" };
-  for (const s of SECTIONS) {
-    for (const scored of [true, false]) {
-      const vals = dates.map((d) => {
-        const xs = rows.filter((r) => r.section === s && r.createdAt.startsWith(d) && (s === "writing" || s === "speaking" ? scored : (r.kind !== "drill") === scored));
-        return xs.length ? xs[xs.length - 1].band : null;
-      });
-      if (vals.some((v) => v !== null))
-        series.push({ name: `${s[0].toUpperCase() + s.slice(1)}${s === "writing" || s === "speaking" ? " (est.)" : scored ? " (official)" : " (drill, approx.)"}`, values: vals, dashed: !scored, color: colors[s] });
-    }
-  }
+  const summary = await loadProgressSummary();
   const accR = await accuracyByType("reading");
   const accL = await accuracyByType("listening");
   const w2 = await writingCriteria(2);
@@ -53,7 +41,7 @@ export default async function TrackerPage() {
     <div className="space-y-4">
       <PageHeader
         title="My progress"
-        subtitle="How your scores, accuracy and study time are changing."
+        subtitle="Where you are now, and how your scores, accuracy and study time are changing."
         actions={
           <>
             <Link className="btn-primary" href="/tracker/mistakes">📕 Review my mistakes</Link>
@@ -62,17 +50,13 @@ export default async function TrackerPage() {
         }
       />
 
+      <ProgressSummaryView p={summary} />
+
       <div className="grid grid-cols-3 gap-3 text-center">
         <div className="card py-2"><div className="text-2xl font-bold">{streak.streak}🔥</div><div className="text-xs text-slate-500">day streak</div></div>
         <div className="card py-2"><div className="text-2xl font-bold">{streak.sessionsThisWeek}</div><div className="text-xs text-slate-500">sessions this week</div></div>
         <div className="card py-2"><div className="text-2xl font-bold">{Math.round(time.perSection.reduce((a, s) => a + s.week, 0) / 6) / 10}h</div><div className="text-xs text-slate-500">studied, last 7 days</div></div>
       </div>
-
-      <section className="card">
-        <h2 className="h2 mb-2">Band per section over time</h2>
-        {series.length === 0 ? <p className="muted">No scored attempts yet.</p> : <LineChart xLabels={dates.map(fmtDate)} series={series} yMin={3} yMax={9} />}
-        <p className="mt-1 text-xs text-slate-500">Solid = official/score-predictive (Writing/Speaking: estimates). Dashed = drills (approx., not score-predictive).</p>
-      </section>
 
       <div className="grid gap-4 lg:grid-cols-2">
         <section className="card">

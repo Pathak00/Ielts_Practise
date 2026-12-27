@@ -19,7 +19,8 @@
     "db:migrate": "prisma migrate dev",
     "db:deploy": "prisma migrate deploy",
     "db:studio": "prisma studio",
-    "create-account": "tsx scripts/create-account.ts"
+    "create-account": "tsx scripts/create-account.ts",
+    "docs:diagrams": "node scripts/render-diagrams.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.17.0",

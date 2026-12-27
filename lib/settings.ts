@@ -1,5 +1,5 @@
 import "server-only";
-import { userDb } from "./db";
+import { adminUserId, getPrisma, userDb } from "./db";
 import { DEFAULT_CAM_BOOKS } from "./cambridge-plan";
 import { addDaysISO, todayKTM } from "./time";
 
@@ -20,6 +20,8 @@ export interface Settings {
   /** Who marks Writing/Speaking. auto = Claude API if a key is set, else local Ollama if running, else copy-prompt. */
   engine: "auto" | "claude" | "ollama" | "copy";
   ollamaModel: string;
+  /** App-wide (admin): whether new students can create accounts at /signup. */
+  signupsOpen: boolean;
   /** Cambridge IELTS books you own, in the order to work through them (newest first). Empty = no book items in the plan. */
   cambridgeBooks: number[];
   /** How the real exam is taken. computer = typed Writing, answers typed on screen, 2-min Listening check. */
@@ -39,6 +41,7 @@ export const DEFAULT_SETTINGS: Settings = {
   readingMinutesPerPassage: 20,
   engine: "auto",
   ollamaModel: process.env.OLLAMA_MODEL || "gemma3:4b",
+  signupsOpen: true,
   cambridgeBooks: DEFAULT_CAM_BOOKS,
   testFormat: "computer",
 };
@@ -57,9 +60,44 @@ export async function getSettings(): Promise<Settings> {
   return out as unknown as Settings;
 }
 
+/** App-wide options only an admin can change (stored on the first admin account); everyone's marking follows them. */
+export const ADMIN_KEYS = ["engine", "model", "ollamaModel", "signupsOpen"] as const;
+export type AiSettings = Pick<Settings, (typeof ADMIN_KEYS)[number]>;
+
+export async function getAiSettings(): Promise<AiSettings> {
+  const out: Record<string, unknown> = Object.fromEntries(ADMIN_KEYS.map((k) => [k, DEFAULT_SETTINGS[k]]));
+  const admin = await adminUserId();
+  if (admin !== null) {
+    const rows = await getPrisma().setting.findMany({ where: { userId: admin, key: { in: [...ADMIN_KEYS] } } });
+    for (const r of rows) {
+      try {
+        out[r.key] = JSON.parse(r.value);
+      } catch {
+        /* ignore bad row */
+      }
+    }
+  }
+  return out as AiSettings;
+}
+
+/** Admin only (callers check): save the app-wide AI marking options. */
+export async function saveAiSettings(patch: Partial<AiSettings>): Promise<AiSettings> {
+  const admin = await adminUserId();
+  if (admin === null) throw new Error("No admin account.");
+  const db = getPrisma();
+  const entries = Object.entries(patch).filter(([k]) => (ADMIN_KEYS as readonly string[]).includes(k));
+  await db.$transaction(
+    entries.map(([key, v]) =>
+      db.setting.upsert({ where: { userId_key: { userId: admin, key } }, create: { userId: admin, key, value: JSON.stringify(v) }, update: { value: JSON.stringify(v) } }),
+    ),
+  );
+  return getAiSettings();
+}
+
+/** A student's own settings. The app-wide AI keys are never taken from here. */
 export async function saveSettings(patch: Partial<Settings>): Promise<Settings> {
   const { db, uid } = await userDb();
-  const entries = Object.entries(patch).filter(([k]) => k in DEFAULT_SETTINGS);
+  const entries = Object.entries(patch).filter(([k]) => k in DEFAULT_SETTINGS && !(ADMIN_KEYS as readonly string[]).includes(k));
   await db.$transaction(
     entries.map(([key, v]) =>
       db.setting.upsert({ where: { userId_key: { userId: uid, key } }, create: { userId: uid, key, value: JSON.stringify(v) }, update: { value: JSON.stringify(v) } }),

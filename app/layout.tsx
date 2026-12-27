@@ -3,6 +3,7 @@ import "./globals.css";
 import Nav from "@/components/Nav";
 import { getSettings, planTarget } from "@/lib/settings";
 import { currentUser } from "@/lib/auth";
+import AdminNav from "@/components/AdminNav";
 import { todayKTM, daysBetween, fmtDate } from "@/lib/time";
 
 export const metadata: Metadata = { title: "IELTS Coach", description: "Personal IELTS Academic practice" };
@@ -11,11 +12,14 @@ export const viewport: Viewport = { width: "device-width", initialScale: 1, them
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
   // Login and sign-up pages: no account yet, so no settings and no navigation.
   const user = await currentUser();
-  const s = user ? await getSettings() : null;
+  const admin = user?.role === "admin";
+  // admins have no study settings or plan
+  const s = user && !admin ? await getSettings() : null;
   return (
     <html lang="en-GB">
       <body className="min-h-screen antialiased">
         <div className="md:flex">
+          {admin && <AdminNav username={user!.email} />}
           {s && (
             <Nav
               daysLeft={daysBetween(todayKTM(), planTarget(s))}

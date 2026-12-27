@@ -1,6 +1,7 @@
 "use client";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { signOut } from "@/app/login/actions";
 
 type L = { href: string; label: string; icon: string; match?: string[] };
 
@@ -78,6 +79,11 @@ export default function Nav({ daysLeft, examLabel, email }: { daysLeft: number; 
             <div className="text-xs text-indigo-900/70">{examLabel}</div>
             <div className="mt-1 truncate text-[11px] text-slate-500" title={email}>{email}</div>
           </div>
+          <form action={signOut}>
+            <button type="submit" className="flex w-full items-center gap-2.5 rounded-lg px-2 py-2 text-left text-sm text-slate-700 hover:bg-slate-100">
+              <span className="w-5 text-center">🚪</span>Sign out
+            </button>
+          </form>
           <Link href="/settings" className={`flex items-center gap-2.5 rounded-lg px-2 py-2 text-sm ${path.startsWith("/settings") ? "bg-indigo-50 font-semibold text-indigo-700" : "text-slate-700 hover:bg-slate-100"}`}>
             <span className="w-5 text-center">⚙️</span>Settings
           </Link>

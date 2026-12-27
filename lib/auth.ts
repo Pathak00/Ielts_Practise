@@ -13,7 +13,9 @@ const SESSION_DAYS = 30;
 
 export interface User {
   id: number;
+  /** An email for students; a plain username (e.g. "admin") for admin accounts. */
   email: string;
+  role: "student" | "admin";
   createdAt: string;
 }
 
@@ -60,7 +62,7 @@ export function passwordProblem(password: string): string | null {
 
 export class AuthError extends Error {}
 
-const toUser = (r: { id: number; email: string; createdAt: string }): User => ({ id: r.id, email: r.email, createdAt: r.createdAt });
+const toUser = (r: { id: number; email: string; role: string; createdAt: string }): User => ({ id: r.id, email: r.email, role: r.role === "admin" ? "admin" : "student", createdAt: r.createdAt });
 
 /** Creates an account. The very first account receives the data saved before accounts existed (data/ielts.db). */
 export async function createUser(emailRaw: string, password: string): Promise<User> {
@@ -79,6 +81,37 @@ export async function createUser(emailRaw: string, password: string): Promise<Us
   });
   if (first) await importLegacyData(row.id);
   return toUser(row);
+}
+
+/** Creates an admin account: signs in with a plain username, manages students, never practises. */
+export async function createAdmin(usernameRaw: string, password: string): Promise<User> {
+  const username = normaliseEmail(usernameRaw);
+  if (!/^[a-z0-9][a-z0-9._-]{2,30}$/.test(username) && emailProblem(username)) throw new AuthError("Use a username of 3+ letters or digits, or an email.");
+  const problem = passwordProblem(password);
+  if (problem) throw new AuthError(problem);
+  const db = getPrisma();
+  if (await db.user.findUnique({ where: { email: username }, select: { id: true } })) throw new AuthError(`"${username}" already exists.`);
+  return toUser(await db.user.create({ data: { email: username, passHash: await hashPassword(password), role: "admin", createdAt: new Date().toISOString() } }));
+}
+
+/** Admin: set a student's new password and sign them out everywhere. */
+export async function setPassword(userId: number, password: string): Promise<void> {
+  const problem = passwordProblem(password);
+  if (problem) throw new AuthError(problem);
+  const db = getPrisma();
+  await db.$transaction([db.user.update({ where: { id: userId }, data: { passHash: await hashPassword(password) } }), db.session.deleteMany({ where: { userId } })]);
+}
+
+/** Admin: change a student's sign-in email. */
+export async function setEmail(userId: number, emailRaw: string): Promise<string> {
+  const email = normaliseEmail(emailRaw);
+  const problem = emailProblem(email);
+  if (problem) throw new AuthError(problem);
+  const db = getPrisma();
+  const other = await db.user.findUnique({ where: { email }, select: { id: true } });
+  if (other && other.id !== userId) throw new AuthError("Another account already uses this email.");
+  await db.user.update({ where: { id: userId }, data: { email } });
+  return email;
 }
 
 // Slow down password guessing: after 10 wrong passwords for an email, refuse it for 15 minutes.
@@ -126,7 +159,7 @@ export async function userForToken(token: string | undefined): Promise<User | nu
   if (!token) return null;
   const r = await getPrisma().session.findFirst({
     where: { tokenHash: sha256(token), expiresAt: { gt: new Date().toISOString() } },
-    select: { user: { select: { id: true, email: true, createdAt: true } } },
+    select: { user: { select: { id: true, email: true, role: true, createdAt: true } } },
   });
   return r ? toUser(r.user) : null;
 }

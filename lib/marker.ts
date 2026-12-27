@@ -1,7 +1,7 @@
 import "server-only";
 import { markWriting as claudeWriting, rewriteWriting as claudeRewrite, markSpeaking as claudeSpeaking, transcribeHandwriting as claudeTranscribe, loadRubric, NoApiKeyError, type ImageInput } from "./anthropic";
 import { ollamaMarkWriting, ollamaRewriteWriting, ollamaMarkSpeaking, ollamaTranscribe, listOllamaModels, DEFAULT_OLLAMA_URL, type OllamaModel } from "./ollama";
-import { getSettings, hasApiKey } from "./settings";
+import { getAiSettings, hasApiKey } from "./settings";
 import type { WritingTaskInfo, SpeakingInfo } from "./prompts";
 import type { WritingMark, SpeakingMark, Transcription, FullRewrite } from "./marking-schemas";
 
@@ -26,7 +26,7 @@ export interface EngineInfo {
 
 /** Decide who marks, from Settings + what is actually available right now. */
 export async function resolveEngine(): Promise<EngineInfo> {
-  const s = await getSettings();
+  const s = await getAiSettings();
   const copy = (note?: string): EngineInfo => ({ kind: "copy", label: "claude.ai", vision: false, tag: "paste", wait: "", note });
   const claude: EngineInfo = { kind: "claude", label: "Claude", vision: true, tag: "api", wait: "30–90 s" };
   if (s.engine === "copy") return copy();

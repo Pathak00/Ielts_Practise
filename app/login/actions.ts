@@ -1,4 +1,5 @@
 "use server";
+import { getAiSettings } from "@/lib/settings";
 import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 import { AuthError, createUser, endSession, startSession, verifyLogin } from "@/lib/auth";
@@ -19,10 +20,12 @@ async function isHttps() {
   return (h.get("x-forwarded-proto") ?? "").split(",")[0].trim() === "https";
 }
 
+/** Student sign-in (email). Admin accounts must use the admin sign-in page. */
 export async function signIn(_prev: FormState, form: FormData): Promise<FormState> {
   const email = String(form.get("email") ?? "");
   try {
     const user = await verifyLogin(email, String(form.get("password") ?? ""));
+    if (user.role === "admin") return { error: "This is an admin account. Use Admin sign-in below.", email };
     await startSession(user.id, await isHttps());
   } catch (e) {
     if (e instanceof AuthError) return { error: e.message, email };
@@ -31,10 +34,25 @@ export async function signIn(_prev: FormState, form: FormData): Promise<FormStat
   redirect(safeNext(form.get("next")));
 }
 
+/** Admin sign-in (username). Student accounts are refused here. */
+export async function signInAdmin(_prev: FormState, form: FormData): Promise<FormState> {
+  const username = String(form.get("email") ?? "");
+  try {
+    const user = await verifyLogin(username, String(form.get("password") ?? ""));
+    if (user.role !== "admin") return { error: "This is not an admin account. Students sign in on the normal page.", email: username };
+    await startSession(user.id, await isHttps());
+  } catch (e) {
+    if (e instanceof AuthError) return { error: e.message.replace("email", "username"), email: username };
+    throw e;
+  }
+  redirect("/admin");
+}
+
 export async function signUp(_prev: FormState, form: FormData): Promise<FormState> {
   const email = String(form.get("email") ?? "");
   const password = String(form.get("password") ?? "");
   if (password !== String(form.get("confirm") ?? "")) return { error: "The two passwords are different.", email };
+  if (!(await getAiSettings()).signupsOpen) return { error: "New sign-ups are closed at the moment. Ask the admin for an account.", email };
   try {
     const user = await createUser(email, password);
     await startSession(user.id, await isHttps());

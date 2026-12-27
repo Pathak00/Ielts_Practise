@@ -34,16 +34,32 @@ export function runAsUser<T>(userId: number, fn: () => T): T {
   return asUser.run(userId, fn);
 }
 
-/** The signed-in user's id. Sends the visitor to the login page when nobody is signed in. */
+/**
+ * The signed-in student's id. Sends the visitor to the login page when nobody is signed in,
+ * and an admin to /admin: admins have no study data, so every practice page and API bounces them.
+ */
 export async function currentUserId(): Promise<number> {
   const forced = asUser.getStore();
   if (forced !== undefined) return forced;
   const u = await currentUser();
   if (!u) redirect("/login");
+  if (u.role === "admin") redirect("/admin");
   return u.id;
 }
 
-/** Prisma plus the signed-in user's id. Every read and write of study data must use `uid`. */
+/** The admin account whose settings hold app-wide options such as AI marking (the first admin). */
+export async function adminUserId(): Promise<number | null> {
+  const u = await getPrisma().user.findFirst({ where: { role: "admin" }, orderBy: { id: "asc" }, select: { id: true } });
+  return u?.id ?? null;
+}
+
+/** Whether the signed-in account is an admin (never true for scripts running as a student). */
+export async function isAdmin(): Promise<boolean> {
+  if (asUser.getStore() !== undefined) return false;
+  return (await currentUser())?.role === "admin";
+}
+
+/** Prisma plus the signed-in student's id. Every read and write of study data must use `uid`. */
 export async function userDb(): Promise<{ db: PrismaClient; uid: number }> {
   return { db: getPrisma(), uid: await currentUserId() };
 }

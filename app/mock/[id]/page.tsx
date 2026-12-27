@@ -41,7 +41,7 @@ export default async function MockDetail({ params }: { params: Promise<{ id: str
           <h1 className="h1 capitalize">{mock.type} mock</h1>
           <p className="muted">Started {fmtDateTime(mock.createdAt)}{mock.finishedAt ? ` · finished ${fmtDateTime(mock.finishedAt)}` : ""}</p>
         </div>
-        {!done && <MockClock startedAt={mock.createdAt} plannedMin={planned} running={!done} />}
+        {!done && <MockClock mockId={mock.id} plannedMin={planned} />}
       </div>
 
       <ol className="space-y-2">

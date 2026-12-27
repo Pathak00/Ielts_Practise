@@ -3,6 +3,7 @@
 
    Usage (the password comes from the environment, so it is never saved in a file):
      NEW_ACCOUNT_PASSWORD='…' npm run create-account -- someone@example.com
+     NEW_ACCOUNT_PASSWORD='…' npm run create-account -- admin --admin     (admin: manages accounts, never practises)
 */
 import path from "node:path";
 import fs from "node:fs";
@@ -18,17 +19,24 @@ Module._resolveFilename = function (req: string, ...rest: unknown[]) {
 const envFile = path.join(process.cwd(), ".env.local");
 if (fs.existsSync(envFile)) process.loadEnvFile(envFile);
 
-const email = process.argv[2];
+const args = process.argv.slice(2);
+const asAdmin = args.includes("--admin");
+const email = args.find((a) => !a.startsWith("--"));
 const password = process.env.NEW_ACCOUNT_PASSWORD;
 if (!email || !password) {
-  console.error("Usage: NEW_ACCOUNT_PASSWORD='…' npm run create-account -- <email>");
+  console.error("Usage: NEW_ACCOUNT_PASSWORD='…' npm run create-account -- <email | username --admin>");
   process.exit(1);
 }
 
 async function main() {
-  const { createUser } = await import("../lib/auth");
+  const { createUser, createAdmin } = await import("../lib/auth");
   const { getPrisma } = await import("../lib/db");
   try {
+    if (asAdmin) {
+      const a = await createAdmin(email!, password!);
+      console.log(`✓ Admin account ${a.id} created: sign in as "${a.email}"`);
+      return;
+    }
     const u = await createUser(email!, password!);
     const db = getPrisma();
     const counts = {

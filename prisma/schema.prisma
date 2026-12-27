@@ -18,6 +18,8 @@ model User {
   id        Int    @id @default(autoincrement())
   email     String @unique
   passHash  String @map("pass_hash")
+  /// student = practises; admin = manages accounts and app settings only, never has study data
+  role      String @default("student")
   createdAt String @map("created_at")
 
   sessions        Session[]
