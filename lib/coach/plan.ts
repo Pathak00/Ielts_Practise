@@ -77,6 +77,11 @@ const T1_PLAN_PROCESS: PlanQuestion[] = [
   { q: "Who or what does each action: a person, a machine, or nature?", push: "If you don't know who, which kind of verb lets you leave them out?" },
   { q: "Where is the natural break between the first half and the second half?", push: "What has changed about the material at that point?" },
 ];
+const T1_PLAN_DIAGRAM: PlanQuestion[] = [
+  { q: "What is this device or system for? What goes in and what comes out?", push: "Can you name its purpose in one short phrase without copying the title?" },
+  { q: "What are its main parts, and where are they in relation to each other?", push: "Which part is the heart of it, the one everything else serves?" },
+  { q: "Follow the arrows: what moves through it, and what makes it move?", push: "Does it work differently at different times, for example day and night?" },
+];
 const T1_PLAN_MAP: PlanQuestion[] = [
   { q: "What is the biggest change to the character of this place?", push: "What was it mainly used for before, and what is it used for now?" },
   { q: "What has stayed exactly the same?", push: "Can you use it as a landmark to describe the rest?" },
@@ -84,7 +89,7 @@ const T1_PLAN_MAP: PlanQuestion[] = [
 ];
 
 export function planQuestions(t: Task1 | Task2): PlanQuestion[] {
-  if ("data" in t) return t.type === "process" ? T1_PLAN_PROCESS : t.type === "map" ? T1_PLAN_MAP : T1_PLAN_NUM;
+  if ("data" in t) return t.type === "process" ? T1_PLAN_PROCESS : t.type === "diagram" ? T1_PLAN_DIAGRAM : t.type === "map" ? T1_PLAN_MAP : T1_PLAN_NUM;
   return T2_PLAN[t.type];
 }
 
@@ -142,6 +147,15 @@ function task1Slots(t: Task1): Slot[] {
       S("b1-b", "First half", "What follows", "free", "What happens next, and why is that stage needed?", ["Can two small stages share one sentence?"], [d("after + -ing", "joins two stages"), d("“, which is then…”", "carries the object forward"), d("“before being…”", "looks ahead")], "Have you used “then” more than once so far?"),
       S("b2-a", "Second half", "The turning point", "free", "What has the material become by now, and what happens to it?", ["What name does it have at this stage?"], [d("“Once…,”", "the last stage is finished"), d("“At this point,”", "marks the middle")], "Is it clear what “it” refers to?"),
       S("b2-b", "Second half", "How it ends", "free", "What is the final stage?", ["Does it stop here, or begin again?"], [d("purpose", "“to…”, “so that…”"), d("return", "for a cycle: where does it go back to?")], "Would the reader know that the process is over?"),
+    ];
+  if (t.type === "diagram")
+    return [
+      intro,
+      S("o-main", "Overview", "What it is and does", "overview", "What is it for, and what is the basic idea of how it works?", ["What goes in, and what useful thing comes out?", "How many main parts are there?"], [d("purpose + main parts", "“consists of … and is used to …”"), d("principle", "“works by …-ing”")], "Could someone who has never seen it understand what it is for?"),
+      S("b1-a", "Structure", "The main parts", "free", "What are the main parts, and where are they?", ["Which part is at the top, the bottom, the centre?"], [d("“consists of / is made up of”", "lists the parts"), d("location phrase", "“At the base of…, there is…”")], "Did you name the parts with the words on the diagram?"),
+      S("b1-b", "Structure", "How the parts connect", "free", "How are the parts joined, and what passes between them?", ["Pipes, cables, belts, or air?"], [d("“is connected to”", "a fixed link"), d("“, which…”", "adds what that part does")], "Is it clear which part is which?"),
+      S("b2-a", "Operation", "How it starts working", "free", "What happens first when it is in use?", ["What starts the movement: the sun, gravity, a pump, the wind?"], [d("active", "when a part does the action: “the pump pushes…”"), d("passive", "when something is done to the material: “water is heated…”")], "Did you follow the arrows in order?"),
+      S("b2-b", "Operation", "The result", "free", "What does it produce in the end, and what happens next?", ["Does anything return to the start?"], [d("purpose", "“so that…”, “in order to…”"), d("return", "for a cycle: where does it go back to?")], "Would the reader know what the system finally delivers?"),
     ];
   if (t.type === "map")
     return [

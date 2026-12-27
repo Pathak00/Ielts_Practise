@@ -89,6 +89,7 @@ export const T1_STRUCTURE = {
     { type: "Bar / pie comparison", tip: "Rank and compare; ‘twice as many’, ‘the largest share’, ‘respectively’. Two pies = what changed." },
     { type: "Table", tip: "Pick extremes and notable changes; don't describe every cell." },
     { type: "Process", tip: "Passive voice + sequencers (‘Once…, … is then…’). Overview: number of stages, start and end, natural or man-made, linear or cyclic." },
+    { type: "Diagram (how it works)", tip: "Present simple, active and passive mixed (‘The turbine drives a generator’; ‘water is pumped up’). Overview: what the device or system is for, its main parts, and the basic principle. Body 1: the structure (parts and where they are); Body 2: how it operates, step by step, following the arrows." },
     { type: "Map", tip: "Location language (to the north of, adjacent to) + change verbs (was demolished, was replaced by, was extended). Overview: the general transformation." },
     { type: "Mixed", tip: "One overview sentence per chart + one linking idea if there is one. Give each chart a body paragraph." },
   ],

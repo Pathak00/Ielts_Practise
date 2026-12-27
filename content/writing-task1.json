@@ -3103,5 +3103,1441 @@
       "Country B: gradual decline from 7.7 to 7.2.",
       "Country D: smallest producer, broadly stable at 3.5-4.1."
     ]
+  },
+  {
+    "id": "T1-44",
+    "type": "process",
+    "title": "How cement is made, and how it is used to produce concrete",
+    "prompt": "The diagram below shows the stages in the manufacture of cement and how cement is then used to make concrete. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "data": {
+      "kind": "flow",
+      "nodes": [
+        {
+          "id": "lime",
+          "label": "Limestone",
+          "col": 0,
+          "row": 0,
+          "detail": "quarried",
+          "shape": "input"
+        },
+        {
+          "id": "clay",
+          "label": "Clay",
+          "col": 2,
+          "row": 0,
+          "detail": "dug from pits",
+          "shape": "input"
+        },
+        {
+          "id": "crush",
+          "label": "Crusher",
+          "col": 1,
+          "row": 1,
+          "detail": "rock broken into powder"
+        },
+        {
+          "id": "mix",
+          "label": "Mixer",
+          "col": 1,
+          "row": 2,
+          "detail": "powders blended"
+        },
+        {
+          "id": "heat",
+          "label": "Rotating heater",
+          "col": 1,
+          "row": 3,
+          "detail": "kiln heated to 1,450°C"
+        },
+        {
+          "id": "grind",
+          "label": "Grinder",
+          "col": 1,
+          "row": 4,
+          "detail": "clinker ground finely"
+        },
+        {
+          "id": "bags",
+          "label": "Cement in bags",
+          "col": 2,
+          "row": 4,
+          "detail": "sent to building sites",
+          "shape": "output"
+        },
+        {
+          "id": "gravel",
+          "label": "Gravel",
+          "col": 0,
+          "row": 5,
+          "shape": "input"
+        },
+        {
+          "id": "cmix",
+          "label": "Concrete mixer",
+          "col": 1,
+          "row": 5,
+          "detail": "rotating drum"
+        },
+        {
+          "id": "sand",
+          "label": "Sand",
+          "col": 2,
+          "row": 5,
+          "shape": "input"
+        },
+        {
+          "id": "water",
+          "label": "Water",
+          "col": 0,
+          "row": 6,
+          "shape": "input"
+        },
+        {
+          "id": "conc",
+          "label": "Concrete",
+          "col": 1,
+          "row": 6,
+          "detail": "for buildings and roads",
+          "shape": "output"
+        }
+      ],
+      "links": [
+        {
+          "from": "lime",
+          "to": "crush"
+        },
+        {
+          "from": "clay",
+          "to": "crush"
+        },
+        {
+          "from": "crush",
+          "to": "mix",
+          "label": "powder"
+        },
+        {
+          "from": "mix",
+          "to": "heat"
+        },
+        {
+          "from": "heat",
+          "to": "grind",
+          "label": "clinker"
+        },
+        {
+          "from": "grind",
+          "to": "bags"
+        },
+        {
+          "from": "grind",
+          "to": "cmix",
+          "label": "cement 15%"
+        },
+        {
+          "from": "gravel",
+          "to": "cmix",
+          "label": "50%"
+        },
+        {
+          "from": "sand",
+          "to": "cmix",
+          "label": "25%"
+        },
+        {
+          "from": "water",
+          "to": "cmix",
+          "label": "10%"
+        },
+        {
+          "from": "cmix",
+          "to": "conc"
+        }
+      ]
+    },
+    "overview": "Overall, cement production is a five-stage industrial process that turns two raw materials, limestone and clay, into a fine powder, while concrete is made in a single stage by combining cement with three other ingredients, of which gravel is by far the largest.",
+    "keyFeatures": [
+      "Cement: limestone and clay are crushed together into a powder, which is then mixed.",
+      "The mixture is heated in a rotating heater (1,450°C) and the result is ground and packed in bags.",
+      "Concrete: cement (15%) is combined with gravel (50%), sand (25%) and water (10%) in a revolving mixer.",
+      "Contrast: cement needs heavy machinery and heat; concrete needs only mixing."
+    ]
+  },
+  {
+    "id": "T1-45",
+    "type": "process",
+    "title": "How chocolate is produced",
+    "prompt": "The diagram below shows the stages in the production of chocolate. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "data": {
+      "kind": "process",
+      "cyclic": false,
+      "steps": [
+        {
+          "label": "Growing",
+          "detail": "cacao trees in tropical regions; pods ripen in 5–6 months"
+        },
+        {
+          "label": "Harvesting",
+          "detail": "ripe red pods cut from the tree"
+        },
+        {
+          "label": "Fermenting",
+          "detail": "beans and pulp covered with leaves for 7 days"
+        },
+        {
+          "label": "Drying",
+          "detail": "beans spread in the sun for about 2 weeks"
+        },
+        {
+          "label": "Transporting",
+          "detail": "packed in sacks and shipped to factories"
+        },
+        {
+          "label": "Roasting",
+          "detail": "beans roasted at 120–140°C"
+        },
+        {
+          "label": "Crushing",
+          "detail": "outer shells removed; inner part crushed"
+        },
+        {
+          "label": "Pressing",
+          "detail": "pressed into liquid chocolate; sugar and milk added"
+        },
+        {
+          "label": "Moulding",
+          "detail": "poured into moulds, cooled and wrapped"
+        }
+      ]
+    },
+    "overview": "Overall, chocolate production involves nine stages, beginning with the growing of cacao pods on tropical farms and ending with finished bars in a factory. The early stages are agricultural and rely largely on natural processes, whereas the later ones are industrial.",
+    "keyFeatures": [
+      "Farm stage: pods ripen in 5–6 months, are cut down, and the beans are fermented under leaves for a week.",
+      "Beans are dried in the sun for about two weeks and shipped in sacks.",
+      "Factory: roasting at 120–140°C, then shells removed and the inside crushed.",
+      "Pressing produces liquid chocolate, to which sugar and milk are added before moulding and cooling."
+    ]
+  },
+  {
+    "id": "T1-46",
+    "type": "process",
+    "title": "The recycling of glass bottles",
+    "prompt": "The diagram below shows the process of recycling glass bottles. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "data": {
+      "kind": "flow",
+      "cyclic": true,
+      "nodes": [
+        {
+          "id": "use",
+          "label": "Consumers",
+          "col": 0,
+          "row": 0,
+          "detail": "used bottles"
+        },
+        {
+          "id": "bank",
+          "label": "Collection point",
+          "col": 1,
+          "row": 0,
+          "detail": "bottle banks"
+        },
+        {
+          "id": "clean",
+          "label": "Cleaning",
+          "col": 2,
+          "row": 0,
+          "detail": "high-pressure water"
+        },
+        {
+          "id": "shop",
+          "label": "Shops",
+          "col": 0,
+          "row": 1,
+          "detail": "bottles filled and sold"
+        },
+        {
+          "id": "crush",
+          "label": "Crushing",
+          "col": 1,
+          "row": 1,
+          "detail": "broken into 'cullet'"
+        },
+        {
+          "id": "sort",
+          "label": "Sorting",
+          "col": 2,
+          "row": 1,
+          "detail": "clear, green, brown"
+        },
+        {
+          "id": "mould",
+          "label": "Moulding",
+          "col": 0,
+          "row": 2,
+          "detail": "new bottles formed"
+        },
+        {
+          "id": "melt",
+          "label": "Furnace",
+          "col": 1,
+          "row": 2,
+          "detail": "melted at 1,500°C"
+        },
+        {
+          "id": "raw",
+          "label": "Sand, soda ash, limestone",
+          "col": 2,
+          "row": 2,
+          "detail": "new raw materials",
+          "shape": "input"
+        }
+      ],
+      "links": [
+        {
+          "from": "use",
+          "to": "bank"
+        },
+        {
+          "from": "bank",
+          "to": "clean",
+          "label": "by lorry"
+        },
+        {
+          "from": "clean",
+          "to": "sort"
+        },
+        {
+          "from": "sort",
+          "to": "crush"
+        },
+        {
+          "from": "crush",
+          "to": "melt"
+        },
+        {
+          "from": "raw",
+          "to": "melt"
+        },
+        {
+          "from": "melt",
+          "to": "mould",
+          "label": "molten"
+        },
+        {
+          "from": "mould",
+          "to": "shop"
+        },
+        {
+          "from": "shop",
+          "to": "use"
+        }
+      ]
+    },
+    "overview": "Overall, glass recycling is a continuous cycle of eight main stages in which used bottles are collected, processed and remelted to make new ones. Some new raw materials are added during melting, so recycled glass is not the only ingredient.",
+    "keyFeatures": [
+      "Used bottles go to collection points and are taken by lorry for cleaning with high-pressure water.",
+      "They are sorted by colour (clear, green, brown) and crushed into cullet.",
+      "The cullet is melted at 1,500°C together with sand, soda ash and limestone.",
+      "The liquid glass is moulded into new bottles, which are filled, sold and used again."
+    ]
+  },
+  {
+    "id": "T1-47",
+    "type": "process",
+    "title": "How sugar is produced from sugar cane",
+    "prompt": "The diagram below shows how sugar is produced from sugar cane. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "data": {
+      "kind": "process",
+      "cyclic": false,
+      "steps": [
+        {
+          "label": "Growing",
+          "detail": "sugar cane grows for 12–18 months"
+        },
+        {
+          "label": "Harvesting",
+          "detail": "cut by hand or by machine"
+        },
+        {
+          "label": "Crushing",
+          "detail": "cane crushed to release the juice"
+        },
+        {
+          "label": "Purifying",
+          "detail": "juice passed through a limestone filter"
+        },
+        {
+          "label": "Evaporating",
+          "detail": "juice boiled until it becomes a syrup"
+        },
+        {
+          "label": "Separating",
+          "detail": "centrifuge separates sugar crystals from syrup"
+        },
+        {
+          "label": "Drying & cooling",
+          "detail": "crystals dried and cooled"
+        },
+        {
+          "label": "Packaging",
+          "detail": "sugar packed in bags"
+        }
+      ]
+    },
+    "overview": "Overall, sugar is produced in eight stages, starting with the cultivation of sugar cane and ending with packaged sugar. The process moves from a long growing period on the farm to a series of mechanical and heat-based stages in a mill.",
+    "keyFeatures": [
+      "Cane grows for 12–18 months and is harvested either manually or by machine.",
+      "It is crushed to extract the juice, which is purified through a limestone filter.",
+      "The juice is heated until it thickens into a syrup.",
+      "A centrifuge separates the crystals, which are dried, cooled and packed."
+    ]
+  },
+  {
+    "id": "T1-48",
+    "type": "process",
+    "title": "The production of olive oil",
+    "prompt": "The diagram below shows the process of making olive oil. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "data": {
+      "kind": "process",
+      "cyclic": false,
+      "steps": [
+        {
+          "label": "Harvesting",
+          "detail": "olives shaken from trees onto nets"
+        },
+        {
+          "label": "Washing",
+          "detail": "leaves and dirt removed"
+        },
+        {
+          "label": "Grinding",
+          "detail": "olives and stones crushed to a paste"
+        },
+        {
+          "label": "Mixing",
+          "detail": "paste stirred slowly for 30–40 minutes"
+        },
+        {
+          "label": "Pressing",
+          "detail": "paste spread on mats and pressed"
+        },
+        {
+          "label": "Separating",
+          "detail": "oil separated from water in a centrifuge"
+        },
+        {
+          "label": "Storing",
+          "detail": "oil stored in steel tanks for 1–2 months"
+        },
+        {
+          "label": "Bottling",
+          "detail": "filtered and sealed in dark glass bottles"
+        }
+      ]
+    },
+    "overview": "Overall, olive oil is made in eight stages, from collecting the fruit to sealing the finished oil in bottles. Most of the stages are mechanical, and the oil must be separated from water and left to settle before it is ready.",
+    "keyFeatures": [
+      "Olives are shaken onto nets, then washed to remove leaves and dirt.",
+      "They are ground (with the stones) into a paste and mixed for 30–40 minutes.",
+      "The paste is pressed on mats, and a centrifuge separates the oil from water.",
+      "The oil settles in steel tanks for 1–2 months before being filtered and bottled."
+    ]
+  },
+  {
+    "id": "T1-49",
+    "type": "process",
+    "title": "The life cycle of the silkworm and the production of silk cloth",
+    "prompt": "The diagrams below show the life cycle of the silkworm and the stages in the production of silk cloth. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "data": {
+      "kind": "flow",
+      "nodes": [
+        {
+          "id": "egg",
+          "label": "Eggs",
+          "col": 0,
+          "row": 0,
+          "detail": "laid on mulberry leaves"
+        },
+        {
+          "id": "larva",
+          "label": "Silkworm (larva)",
+          "col": 1,
+          "row": 0,
+          "detail": "eats leaves; 4–6 weeks"
+        },
+        {
+          "id": "moth",
+          "label": "Moth",
+          "col": 0,
+          "row": 1,
+          "detail": "emerges after 3–8 days"
+        },
+        {
+          "id": "cocoon",
+          "label": "Cocoon",
+          "col": 1,
+          "row": 1,
+          "detail": "spun from one thread; 3–8 days"
+        },
+        {
+          "id": "boil",
+          "label": "Boiling",
+          "col": 1,
+          "row": 2,
+          "detail": "cocoons selected and boiled"
+        },
+        {
+          "id": "unwind",
+          "label": "Unwinding",
+          "col": 2,
+          "row": 2,
+          "detail": "thread unwound, up to 900 m"
+        },
+        {
+          "id": "dye",
+          "label": "Dyeing",
+          "col": 2,
+          "row": 3,
+          "detail": "thread twisted and dyed"
+        },
+        {
+          "id": "cloth",
+          "label": "Silk cloth",
+          "col": 1,
+          "row": 3,
+          "detail": "woven on a loom",
+          "shape": "output"
+        }
+      ],
+      "links": [
+        {
+          "from": "egg",
+          "to": "larva",
+          "label": "10 days"
+        },
+        {
+          "from": "larva",
+          "to": "cocoon"
+        },
+        {
+          "from": "cocoon",
+          "to": "moth",
+          "label": "if left"
+        },
+        {
+          "from": "moth",
+          "to": "egg"
+        },
+        {
+          "from": "cocoon",
+          "to": "boil",
+          "label": "for silk"
+        },
+        {
+          "from": "boil",
+          "to": "unwind"
+        },
+        {
+          "from": "unwind",
+          "to": "dye"
+        },
+        {
+          "from": "dye",
+          "to": "cloth"
+        }
+      ]
+    },
+    "overview": "Overall, the silkworm passes through four stages in a natural cycle, and the cocoon stage is the point at which humans intervene: cocoons that are not left to become moths are boiled and turned into silk cloth in four further stages.",
+    "keyFeatures": [
+      "Eggs hatch in about 10 days; the larva feeds on mulberry leaves for 4–6 weeks.",
+      "The larva spins a cocoon from a single thread; if left, a moth emerges and lays eggs.",
+      "Selected cocoons are boiled and the thread, up to 900 metres long, is unwound.",
+      "The thread is twisted, dyed and woven into silk cloth."
+    ]
+  },
+  {
+    "id": "T1-50",
+    "type": "process",
+    "title": "How drinking water is treated",
+    "prompt": "The diagram below shows how water is treated before it is supplied to homes. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "data": {
+      "kind": "flow",
+      "nodes": [
+        {
+          "id": "river",
+          "label": "River / reservoir",
+          "col": 0,
+          "row": 0,
+          "detail": "untreated water",
+          "shape": "input"
+        },
+        {
+          "id": "screen",
+          "label": "Screening",
+          "col": 1,
+          "row": 0,
+          "detail": "metal screens remove leaves, fish"
+        },
+        {
+          "id": "coag",
+          "label": "Coagulation",
+          "col": 2,
+          "row": 0,
+          "detail": "chemicals make dirt stick together"
+        },
+        {
+          "id": "sludge",
+          "label": "Sludge",
+          "col": 1,
+          "row": 1,
+          "detail": "removed and dried",
+          "shape": "output"
+        },
+        {
+          "id": "settle",
+          "label": "Sedimentation tank",
+          "col": 2,
+          "row": 1,
+          "detail": "dirt sinks to the bottom"
+        },
+        {
+          "id": "chlor",
+          "label": "Chlorine added",
+          "col": 1,
+          "row": 2,
+          "detail": "kills bacteria"
+        },
+        {
+          "id": "filter",
+          "label": "Filtration",
+          "col": 2,
+          "row": 2,
+          "detail": "through sand and gravel"
+        },
+        {
+          "id": "tower",
+          "label": "Storage tower",
+          "col": 0,
+          "row": 2,
+          "detail": "on high ground"
+        },
+        {
+          "id": "homes",
+          "label": "Homes",
+          "col": 0,
+          "row": 3,
+          "detail": "by underground pipes",
+          "shape": "output"
+        }
+      ],
+      "links": [
+        {
+          "from": "river",
+          "to": "screen",
+          "label": "pumped"
+        },
+        {
+          "from": "screen",
+          "to": "coag"
+        },
+        {
+          "from": "coag",
+          "to": "settle"
+        },
+        {
+          "from": "settle",
+          "to": "sludge"
+        },
+        {
+          "from": "settle",
+          "to": "filter",
+          "label": "clearer water"
+        },
+        {
+          "from": "filter",
+          "to": "chlor"
+        },
+        {
+          "from": "chlor",
+          "to": "tower"
+        },
+        {
+          "from": "tower",
+          "to": "homes"
+        }
+      ]
+    },
+    "overview": "Overall, water passes through six treatment stages between the river and people's homes, becoming progressively cleaner as solid matter, fine particles and finally bacteria are removed. The only by-product of the process is sludge.",
+    "keyFeatures": [
+      "Water is pumped from a river or reservoir and screened to remove large objects.",
+      "Chemicals are added so that dirt sticks together and sinks in a sedimentation tank; the sludge is removed.",
+      "The clearer water is filtered through sand and gravel, then chlorine is added to kill bacteria.",
+      "It is stored in a tower on high ground and delivered to homes by underground pipes."
+    ]
+  },
+  {
+    "id": "T1-51",
+    "type": "process",
+    "title": "The water cycle",
+    "prompt": "The diagram below shows the water cycle, which is the continuous movement of water on, above and below the surface of the Earth. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "data": {
+      "kind": "flow",
+      "cyclic": true,
+      "nodes": [
+        {
+          "id": "cloud",
+          "label": "Clouds",
+          "col": 0,
+          "row": 0,
+          "detail": "vapour cools and condenses"
+        },
+        {
+          "id": "rain",
+          "label": "Rain and snow",
+          "col": 1,
+          "row": 0,
+          "detail": "precipitation over land"
+        },
+        {
+          "id": "vapour",
+          "label": "Water vapour",
+          "col": 0,
+          "row": 1,
+          "detail": "rises into the air"
+        },
+        {
+          "id": "runoff",
+          "label": "Surface run-off",
+          "col": 1,
+          "row": 1,
+          "detail": "flows over the ground"
+        },
+        {
+          "id": "ground",
+          "label": "Groundwater",
+          "col": 2,
+          "row": 1,
+          "detail": "soaks into rock and soil"
+        },
+        {
+          "id": "sea",
+          "label": "Oceans",
+          "col": 0,
+          "row": 2,
+          "detail": "97% of the Earth's water"
+        },
+        {
+          "id": "river",
+          "label": "Rivers and lakes",
+          "col": 1,
+          "row": 2
+        }
+      ],
+      "links": [
+        {
+          "from": "sea",
+          "to": "vapour",
+          "label": "evaporation"
+        },
+        {
+          "from": "vapour",
+          "to": "cloud",
+          "label": "condensation"
+        },
+        {
+          "from": "cloud",
+          "to": "rain",
+          "label": "falls"
+        },
+        {
+          "from": "rain",
+          "to": "runoff"
+        },
+        {
+          "from": "rain",
+          "to": "ground",
+          "label": "infiltration"
+        },
+        {
+          "from": "runoff",
+          "to": "river"
+        },
+        {
+          "from": "ground",
+          "to": "river",
+          "label": "seepage",
+          "dashed": true
+        },
+        {
+          "from": "river",
+          "to": "sea"
+        }
+      ]
+    },
+    "overview": "Overall, the water cycle is a continuous natural process with no beginning or end, in which water moves from the oceans into the atmosphere, falls on land and eventually returns to the sea, either over the surface or underground.",
+    "keyFeatures": [
+      "Ocean water (97% of the Earth's water) evaporates and rises as vapour.",
+      "The vapour cools and condenses into clouds, which produce rain and snow over land.",
+      "Some water flows over the surface; some soaks into the ground (infiltration).",
+      "Both routes lead to rivers and lakes, which carry the water back to the sea."
+    ]
+  },
+  {
+    "id": "T1-52",
+    "type": "process",
+    "title": "The life cycle of a frog",
+    "prompt": "The diagram below shows the life cycle of a frog. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "data": {
+      "kind": "process",
+      "cyclic": true,
+      "steps": [
+        {
+          "label": "Frogspawn",
+          "detail": "up to 4,000 eggs laid in water in spring"
+        },
+        {
+          "label": "Tadpole",
+          "detail": "hatches after 6–21 days; breathes through gills"
+        },
+        {
+          "label": "Back legs",
+          "detail": "grow at about 6–9 weeks"
+        },
+        {
+          "label": "Front legs",
+          "detail": "appear at about 12 weeks; lungs develop"
+        },
+        {
+          "label": "Froglet",
+          "detail": "tail shrinks; leaves the water"
+        },
+        {
+          "label": "Adult frog",
+          "detail": "lives on land; returns to water to breed after 2–3 years"
+        }
+      ]
+    },
+    "overview": "Overall, the frog goes through six main stages in a cycle that begins and ends with eggs in water. The most notable change is from a water-breathing tadpole into an air-breathing adult that lives mainly on land.",
+    "keyFeatures": [
+      "Up to 4,000 eggs are laid in water in spring and hatch after 6–21 days.",
+      "Tadpoles breathe through gills; back legs grow at around 6–9 weeks.",
+      "Front legs and lungs develop at about 12 weeks; the tail shrinks and the froglet leaves the water.",
+      "Adults live on land and return to the water to breed after 2–3 years, restarting the cycle."
+    ]
+  },
+  {
+    "id": "T1-53",
+    "type": "process",
+    "title": "The rock cycle",
+    "prompt": "The diagram below shows how rocks are formed and changed in the rock cycle. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "data": {
+      "kind": "flow",
+      "cyclic": true,
+      "nodes": [
+        {
+          "id": "magma",
+          "label": "Magma",
+          "col": 0,
+          "row": 0,
+          "detail": "molten rock below the surface"
+        },
+        {
+          "id": "ign",
+          "label": "Igneous rock",
+          "col": 1,
+          "row": 0,
+          "detail": "e.g. granite, basalt"
+        },
+        {
+          "id": "sed",
+          "label": "Sediment",
+          "col": 2,
+          "row": 0,
+          "detail": "sand, mud, small stones"
+        },
+        {
+          "id": "meta",
+          "label": "Metamorphic rock",
+          "col": 0,
+          "row": 1,
+          "detail": "e.g. marble, slate"
+        },
+        {
+          "id": "sedr",
+          "label": "Sedimentary rock",
+          "col": 2,
+          "row": 1,
+          "detail": "e.g. sandstone, limestone"
+        }
+      ],
+      "links": [
+        {
+          "from": "magma",
+          "to": "ign",
+          "label": "cooling"
+        },
+        {
+          "from": "ign",
+          "to": "sed",
+          "label": "weathering"
+        },
+        {
+          "from": "sed",
+          "to": "sedr",
+          "label": "compaction"
+        },
+        {
+          "from": "sedr",
+          "to": "meta",
+          "label": "heat and pressure"
+        },
+        {
+          "from": "meta",
+          "to": "magma",
+          "label": "melting"
+        },
+        {
+          "from": "ign",
+          "to": "meta",
+          "label": "heat and pressure",
+          "dashed": true
+        }
+      ]
+    },
+    "overview": "Overall, the diagram shows a continuous natural cycle in which three types of rock, igneous, sedimentary and metamorphic, are formed from one another through cooling, erosion, compression, heat and melting.",
+    "keyFeatures": [
+      "Magma cools to form igneous rock such as granite.",
+      "Weathering breaks igneous rock into sediment, which is compacted into sedimentary rock.",
+      "Heat and pressure turn sedimentary (and sometimes igneous) rock into metamorphic rock.",
+      "Metamorphic rock melts back into magma, so the cycle begins again."
+    ]
+  },
+  {
+    "id": "T1-54",
+    "type": "diagram",
+    "title": "How a pumped-storage hydroelectric power station works",
+    "prompt": "The diagram below shows how a hydroelectric power station uses water to generate electricity during the day and stores water at night. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "data": {
+      "kind": "flow",
+      "nodes": [
+        {
+          "id": "upper",
+          "label": "Upper reservoir",
+          "col": 1,
+          "row": 0,
+          "detail": "high in the hills"
+        },
+        {
+          "id": "intake",
+          "label": "Intake gates",
+          "col": 0,
+          "row": 1,
+          "detail": "open during the day"
+        },
+        {
+          "id": "pump",
+          "label": "Pumps (night)",
+          "col": 2,
+          "row": 1,
+          "detail": "turbines reversed, using cheap night power",
+          "shape": "part"
+        },
+        {
+          "id": "turb",
+          "label": "Reversible turbines",
+          "col": 0,
+          "row": 2,
+          "detail": "spun by falling water",
+          "shape": "part"
+        },
+        {
+          "id": "lower",
+          "label": "Lower reservoir",
+          "col": 1,
+          "row": 2,
+          "detail": "at the foot of the dam"
+        },
+        {
+          "id": "gen",
+          "label": "Generator",
+          "col": 0,
+          "row": 3,
+          "shape": "part"
+        },
+        {
+          "id": "grid",
+          "label": "National grid",
+          "col": 1,
+          "row": 3,
+          "detail": "electricity to homes",
+          "shape": "output"
+        }
+      ],
+      "links": [
+        {
+          "from": "upper",
+          "to": "intake"
+        },
+        {
+          "from": "intake",
+          "to": "turb",
+          "label": "day: water falls"
+        },
+        {
+          "from": "turb",
+          "to": "gen"
+        },
+        {
+          "from": "gen",
+          "to": "grid",
+          "label": "electricity"
+        },
+        {
+          "from": "turb",
+          "to": "lower"
+        },
+        {
+          "from": "lower",
+          "to": "pump",
+          "label": "night"
+        },
+        {
+          "from": "pump",
+          "to": "upper",
+          "label": "water pumped up"
+        }
+      ]
+    },
+    "overview": "Overall, the station works in two directions: during the day, water flows down from an upper to a lower reservoir to generate electricity, while at night the same water is pumped back up so that it can be reused the following day.",
+    "keyFeatures": [
+      "Day: intake gates open and water falls from the upper reservoir to drive reversible turbines.",
+      "The turbines turn a generator, which sends electricity to the national grid.",
+      "The water collects in a lower reservoir at the foot of the dam.",
+      "Night: the turbines work as pumps, using cheap off-peak power to return the water to the upper reservoir."
+    ]
+  },
+  {
+    "id": "T1-55",
+    "type": "diagram",
+    "title": "How a solar water-heating system works in a house",
+    "prompt": "The diagram below shows how a solar water-heating system provides hot water for a house. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "data": {
+      "kind": "flow",
+      "nodes": [
+        {
+          "id": "sun",
+          "label": "Sunlight",
+          "col": 0,
+          "row": 0,
+          "shape": "input"
+        },
+        {
+          "id": "panel",
+          "label": "Solar collector",
+          "col": 1,
+          "row": 0,
+          "detail": "on the roof; water heated in pipes",
+          "shape": "part"
+        },
+        {
+          "id": "pump",
+          "label": "Pump",
+          "col": 1,
+          "row": 1,
+          "detail": "returns cooler water",
+          "shape": "part"
+        },
+        {
+          "id": "tank",
+          "label": "Hot water tank",
+          "col": 2,
+          "row": 1,
+          "detail": "insulated, 200 litres",
+          "shape": "part"
+        },
+        {
+          "id": "mains",
+          "label": "Cold water supply",
+          "col": 1,
+          "row": 2,
+          "detail": "from the mains",
+          "shape": "input"
+        },
+        {
+          "id": "boost",
+          "label": "Electric back-up heater",
+          "col": 2,
+          "row": 2,
+          "detail": "used on cloudy days",
+          "shape": "part"
+        },
+        {
+          "id": "taps",
+          "label": "Taps and shower",
+          "col": 2,
+          "row": 3,
+          "shape": "output"
+        }
+      ],
+      "links": [
+        {
+          "from": "sun",
+          "to": "panel"
+        },
+        {
+          "from": "panel",
+          "to": "tank",
+          "label": "hot water rises"
+        },
+        {
+          "from": "tank",
+          "to": "pump"
+        },
+        {
+          "from": "pump",
+          "to": "panel"
+        },
+        {
+          "from": "mains",
+          "to": "tank"
+        },
+        {
+          "from": "tank",
+          "to": "boost"
+        },
+        {
+          "from": "boost",
+          "to": "taps"
+        }
+      ]
+    },
+    "overview": "Overall, the system uses energy from the sun to heat water in a closed loop between a roof collector and a storage tank, from which hot water is supplied to the house, with an electric heater as a back-up.",
+    "keyFeatures": [
+      "Sunlight heats water in pipes inside a solar collector on the roof.",
+      "Hot water rises into an insulated 200-litre tank; cooler water from the tank is pumped back to the collector.",
+      "Cold mains water enters the tank to replace the water that is used.",
+      "On cloudy days an electric heater raises the temperature before water reaches the taps and shower."
+    ]
+  },
+  {
+    "id": "T1-56",
+    "type": "diagram",
+    "title": "How a refrigerator works",
+    "prompt": "The diagram below shows how a refrigerator keeps food cold. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "data": {
+      "kind": "flow",
+      "cyclic": true,
+      "nodes": [
+        {
+          "id": "food",
+          "label": "Food inside the fridge",
+          "col": 0,
+          "row": 0,
+          "detail": "gives off heat",
+          "shape": "input"
+        },
+        {
+          "id": "evap",
+          "label": "Evaporator coils",
+          "col": 1,
+          "row": 0,
+          "detail": "inside the fridge",
+          "shape": "part"
+        },
+        {
+          "id": "comp",
+          "label": "Compressor",
+          "col": 2,
+          "row": 0,
+          "detail": "electric motor at the back",
+          "shape": "part"
+        },
+        {
+          "id": "valve",
+          "label": "Expansion valve",
+          "col": 1,
+          "row": 1,
+          "detail": "pressure drops",
+          "shape": "part"
+        },
+        {
+          "id": "cond",
+          "label": "Condenser coils",
+          "col": 2,
+          "row": 1,
+          "detail": "on the back of the fridge",
+          "shape": "part"
+        },
+        {
+          "id": "room",
+          "label": "Heat released into the kitchen",
+          "col": 2,
+          "row": 2,
+          "shape": "output"
+        }
+      ],
+      "links": [
+        {
+          "from": "food",
+          "to": "evap",
+          "label": "heat"
+        },
+        {
+          "from": "evap",
+          "to": "comp",
+          "label": "cool gas"
+        },
+        {
+          "from": "comp",
+          "to": "cond",
+          "label": "hot, high-pressure gas"
+        },
+        {
+          "from": "cond",
+          "to": "room"
+        },
+        {
+          "from": "cond",
+          "to": "valve",
+          "label": "liquid"
+        },
+        {
+          "from": "valve",
+          "to": "evap",
+          "label": "very cold liquid"
+        }
+      ]
+    },
+    "overview": "Overall, a refrigerator works by pumping a special liquid, the refrigerant, around a closed circuit of four main parts, so that heat is taken from the food inside the fridge and released into the room outside.",
+    "keyFeatures": [
+      "Inside the fridge, evaporator coils absorb heat from the food, turning the refrigerant into a gas.",
+      "A compressor at the back squeezes the gas, making it hot and high-pressure.",
+      "In the condenser coils the gas releases its heat into the kitchen and becomes liquid.",
+      "An expansion valve lowers the pressure, so very cold liquid returns to the evaporator and the cycle repeats."
+    ]
+  },
+  {
+    "id": "T1-57",
+    "type": "diagram",
+    "title": "How a geothermal power station works",
+    "prompt": "The diagram below shows how electricity is produced in a geothermal power station. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "data": {
+      "kind": "flow",
+      "cyclic": true,
+      "nodes": [
+        {
+          "id": "cond",
+          "label": "Condenser",
+          "col": 0,
+          "row": 0,
+          "detail": "steam cooled back to water",
+          "shape": "part"
+        },
+        {
+          "id": "turb",
+          "label": "Turbine",
+          "col": 1,
+          "row": 0,
+          "detail": "spun by steam",
+          "shape": "part"
+        },
+        {
+          "id": "gen",
+          "label": "Generator",
+          "col": 2,
+          "row": 0,
+          "shape": "part"
+        },
+        {
+          "id": "pump",
+          "label": "Pump",
+          "col": 0,
+          "row": 1,
+          "shape": "part"
+        },
+        {
+          "id": "prod",
+          "label": "Production well",
+          "col": 1,
+          "row": 1,
+          "detail": "hot water rises as steam"
+        },
+        {
+          "id": "grid",
+          "label": "Electricity to the grid",
+          "col": 2,
+          "row": 1,
+          "shape": "output"
+        },
+        {
+          "id": "inj",
+          "label": "Injection well",
+          "col": 0,
+          "row": 2,
+          "detail": "cold water sent down"
+        },
+        {
+          "id": "rock",
+          "label": "Hot rocks",
+          "col": 1,
+          "row": 2,
+          "detail": "4.5 km below ground, 200°C"
+        }
+      ],
+      "links": [
+        {
+          "from": "cond",
+          "to": "pump",
+          "label": "water"
+        },
+        {
+          "from": "pump",
+          "to": "inj"
+        },
+        {
+          "from": "inj",
+          "to": "rock"
+        },
+        {
+          "from": "rock",
+          "to": "prod",
+          "label": "heated water"
+        },
+        {
+          "from": "prod",
+          "to": "turb",
+          "label": "steam"
+        },
+        {
+          "from": "turb",
+          "to": "gen"
+        },
+        {
+          "from": "gen",
+          "to": "grid"
+        },
+        {
+          "from": "turb",
+          "to": "cond",
+          "label": "steam"
+        }
+      ]
+    },
+    "overview": "Overall, a geothermal power station uses heat from deep underground to turn water into steam, which drives a turbine and generator; the water then circulates continuously, being cooled at the surface and sent back down to be reheated.",
+    "keyFeatures": [
+      "Cold water is pumped down an injection well to hot rocks about 4.5 km below ground (200°C).",
+      "The heated water rises up a production well and turns into steam.",
+      "The steam spins a turbine connected to a generator, which supplies electricity to the grid.",
+      "Used steam is cooled in a condenser and the water is pumped back down, completing the loop."
+    ]
+  },
+  {
+    "id": "T1-58",
+    "type": "diagram",
+    "title": "How a desalination plant produces drinking water from seawater",
+    "prompt": "The diagram below shows how a desalination plant turns seawater into drinking water. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "data": {
+      "kind": "flow",
+      "nodes": [
+        {
+          "id": "sea",
+          "label": "Seawater intake",
+          "col": 0,
+          "row": 0,
+          "detail": "pipe 500 m offshore",
+          "shape": "input"
+        },
+        {
+          "id": "pre",
+          "label": "Pre-treatment",
+          "col": 1,
+          "row": 0,
+          "detail": "filters remove sand and algae",
+          "shape": "part"
+        },
+        {
+          "id": "hp",
+          "label": "High-pressure pump",
+          "col": 2,
+          "row": 0,
+          "shape": "part"
+        },
+        {
+          "id": "brine",
+          "label": "Salty waste (brine)",
+          "col": 0,
+          "row": 1,
+          "detail": "returned to the sea",
+          "shape": "output"
+        },
+        {
+          "id": "mem",
+          "label": "Membranes",
+          "col": 1,
+          "row": 1,
+          "detail": "salt held back; 45% passes through",
+          "shape": "part"
+        },
+        {
+          "id": "min",
+          "label": "Minerals added",
+          "col": 1,
+          "row": 2,
+          "detail": "for taste and health"
+        },
+        {
+          "id": "store",
+          "label": "Storage tank",
+          "col": 2,
+          "row": 2
+        },
+        {
+          "id": "city",
+          "label": "City water supply",
+          "col": 2,
+          "row": 3,
+          "shape": "output"
+        }
+      ],
+      "links": [
+        {
+          "from": "sea",
+          "to": "pre"
+        },
+        {
+          "from": "pre",
+          "to": "hp"
+        },
+        {
+          "from": "hp",
+          "to": "mem",
+          "label": "forced through"
+        },
+        {
+          "from": "mem",
+          "to": "brine",
+          "label": "55%"
+        },
+        {
+          "from": "mem",
+          "to": "min",
+          "label": "fresh water"
+        },
+        {
+          "from": "min",
+          "to": "store"
+        },
+        {
+          "from": "store",
+          "to": "city"
+        }
+      ]
+    },
+    "overview": "Overall, the plant takes in seawater, cleans it and forces it at high pressure through membranes that separate fresh water from salt. Only less than half of the water taken in becomes drinking water, while the rest returns to the sea as salty waste.",
+    "keyFeatures": [
+      "Seawater enters through a pipe 500 m offshore and is filtered to remove sand and algae.",
+      "A high-pressure pump forces the water through membranes, which hold back the salt.",
+      "45% passes through as fresh water; 55% leaves as brine and is returned to the sea.",
+      "Minerals are added to the fresh water, which is stored and then supplied to the city."
+    ]
   }
 ]

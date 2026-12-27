@@ -375,6 +375,86 @@ export function ProcessDiagram({ steps, cyclic }: { steps: { label: string; deta
   );
 }
 
+type FlowNodeT = { id: string; label: string; detail?: string; col: number; row: number; shape?: "step" | "input" | "output" | "part" };
+type FlowLinkT = { from: string; to: string; label?: string; dashed?: boolean };
+const FLOW_STYLE: Record<string, { fill: string; stroke: string; ink: string }> = {
+  step: { fill: "#eff6ff", stroke: "#2563eb", ink: "#1e3a8a" },
+  input: { fill: "#fef3c7", stroke: "#ca8a04", ink: "#713f12" },
+  output: { fill: "#dcfce7", stroke: "#16a34a", ink: "#14532d" },
+  part: { fill: "#f1f5f9", stroke: "#475569", ink: "#0f172a" },
+};
+
+/** "How it works" diagrams and branching processes: boxes on a grid joined by (optionally labelled) arrows. */
+export function FlowDiagram({ nodes, links, note }: { nodes: FlowNodeT[]; links: FlowLinkT[]; note?: string }) {
+  const cols = Math.max(2, ...nodes.map((n) => n.col + 1));
+  const rows = Math.max(...nodes.map((n) => n.row + 1));
+  const W = 600;
+  const cellW = W / cols;
+  const bw = Math.min(140, cellW - 70); // leaves room for a short label between side-by-side boxes
+  const bh = 58;
+  const rowH = 100;
+  const H = rows * rowH - (rowH - bh) + 28;
+  const at = new Map(nodes.map((n) => [n.id, { cx: (n.col + 0.5) * cellW, cy: 14 + n.row * rowH + bh / 2 }]));
+  // where the line from a box centre towards (dx, dy) leaves the box
+  const clip = (dx: number, dy: number) => Math.min(dx ? (bw / 2) / Math.abs(dx) : Infinity, dy ? (bh / 2) / Math.abs(dy) : Infinity);
+  return (
+    <figure className="overflow-x-auto">
+      <svg viewBox={`0 0 ${W} ${H}`} className="w-full min-w-[540px]" role="img">
+        <defs>
+          <marker id="farr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M0,0 L10,5 L0,10 z" fill="#475569" />
+          </marker>
+        </defs>
+        {links.map((l, i) => {
+          const A = at.get(l.from);
+          const B = at.get(l.to);
+          if (!A || !B) return null;
+          const dx = B.cx - A.cx;
+          const dy = B.cy - A.cy;
+          const t = clip(dx, dy);
+          const pad = 3 / Math.hypot(dx, dy);
+          const x1 = A.cx + dx * t;
+          const y1 = A.cy + dy * t;
+          const x2 = B.cx - dx * (t + pad);
+          const y2 = B.cy - dy * (t + pad);
+          const mx = (x1 + x2) / 2;
+          const my = (y1 + y2) / 2;
+          const lw = (l.label?.length ?? 0) * 5.4 + 8;
+          return (
+            <g key={i}>
+              <line x1={x1} y1={y1} x2={x2} y2={y2} stroke="#475569" strokeWidth={2} strokeDasharray={l.dashed ? "5 3" : undefined} markerEnd="url(#farr)" />
+              {l.label && (
+                <g>
+                  <rect x={mx - lw / 2} y={my - 8} width={lw} height={15} rx={3} fill="#ffffff" stroke="#cbd5e1" strokeWidth={0.6} />
+                  <text x={mx} y={my + 3} textAnchor="middle" style={{ fontSize: 10, fontStyle: "italic" }} className="fill-slate-700">
+                    {l.label}
+                  </text>
+                </g>
+              )}
+            </g>
+          );
+        })}
+        {nodes.map((n) => {
+          const c = at.get(n.id)!;
+          const st = FLOW_STYLE[n.shape ?? "step"];
+          return (
+            <g key={n.id}>
+              <rect x={c.cx - bw / 2} y={c.cy - bh / 2} width={bw} height={bh} rx={n.shape === "part" ? 3 : 10} fill={st.fill} stroke={st.stroke} strokeWidth={1.5} />
+              <foreignObject x={c.cx - bw / 2 + 5} y={c.cy - bh / 2 + 4} width={bw - 10} height={bh - 8}>
+                <div style={{ fontSize: 11, lineHeight: 1.25, color: st.ink, textAlign: "center" }}>
+                  <b>{n.label}</b>
+                  {n.detail ? <div style={{ color: "#475569" }}>{n.detail}</div> : null}
+                </div>
+              </foreignObject>
+            </g>
+          );
+        })}
+      </svg>
+      {note && <figcaption className="mt-1 text-center text-xs text-slate-500">{note}</figcaption>}
+    </figure>
+  );
+}
+
 const MAP_STYLE: Record<string, { fill: string; stroke: string }> = {
   building: { fill: "#cbd5e1", stroke: "#475569" },
   road: { fill: "#9ca3af", stroke: "#6b7280" },
@@ -440,6 +520,13 @@ export function Visual({ data, title }: { data: VisualData; title?: string }) {
         <div>
           {title && <div className="mb-2 text-center text-sm font-semibold">{title}</div>}
           <ProcessDiagram steps={data.steps} cyclic={data.cyclic} />
+        </div>
+      );
+    case "flow":
+      return (
+        <div>
+          {title && <div className="mb-2 text-center text-sm font-semibold">{title}</div>}
+          <FlowDiagram nodes={data.nodes} links={data.links} note={data.note} />
         </div>
       );
     case "map":

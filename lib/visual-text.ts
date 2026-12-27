@@ -23,6 +23,15 @@ export function describeVisual(d: VisualData): string {
       return `Table. ${PRINTED}\n${d.columns.join(" | ")}\n${d.rows.map((r) => r.join(" | ")).join("\n")}`;
     case "process":
       return `Process diagram (${d.cyclic ? "cyclical" : "linear"}):\n${d.steps.map((s, i) => `${i + 1}. ${s.label}${s.detail ? ` — ${s.detail}` : ""}`).join("\n")}`;
+    case "flow": {
+      const name = new Map(d.nodes.map((n) => [n.id, n.label]));
+      return (
+        `Diagram (${d.cyclic ? "cyclical" : "with labelled parts and arrows"}). [Every label below is printed on the diagram.]\n` +
+        `Parts / stages:\n${d.nodes.map((n) => `- ${n.label}${n.detail ? ` — ${n.detail}` : ""}${n.shape === "input" ? " (input)" : n.shape === "output" ? " (output)" : ""}`).join("\n")}\n` +
+        `Arrows:\n${d.links.map((l) => `- ${name.get(l.from)} → ${name.get(l.to)}${l.label ? ` (${l.label})` : ""}${l.dashed ? " [dashed]" : ""}`).join("\n")}` +
+        (d.note ? `\nNote on the diagram: ${d.note}` : "")
+      );
+    }
     case "map":
       return (
         `Two maps on a 100×100 grid (x right, y down; north is up). [The candidate sees the maps only, not these coordinates: judge locations and changes by direction and relative position, never by the numbers.]\n${d.before.title}: ${d.before.features.map((f) => `${f.label} (${f.kind}) at x${f.x},y${f.y}`).join("; ")}\n` +

@@ -68,7 +68,20 @@ for (const t of t2) {
   if (wc < 250) errors.push(`writing-task2 ${t.id}: model answer only ${wc} words`);
 }
 const t1 = fs.existsSync(path.join(ROOT, "writing-task1.json")) ? (load(path.join(ROOT, "writing-task1.json")) as { id: string; type: string; data: { kind: string } }[]) : [];
-for (const t of t1) if (t.type !== t.data.kind) errors.push(`writing-task1 ${t.id}: type ${t.type} ≠ data.kind ${t.data.kind}`);
+// A process may be drawn as a simple chain ("process") or, when it branches, as a "flow"; a "how it works" diagram is always a flow.
+const T1_KINDS: Record<string, string[]> = { process: ["process", "flow"], diagram: ["flow"] };
+for (const t of t1) {
+  if (!(T1_KINDS[t.type] ?? [t.type]).includes(t.data.kind)) errors.push(`writing-task1 ${t.id}: type ${t.type} ≠ data.kind ${t.data.kind}`);
+  const f = t.data as { kind: string; nodes?: { id: string; col: number; row: number }[]; links?: { from: string; to: string }[] };
+  if (f.kind === "flow") {
+    const ids = new Set(f.nodes!.map((n) => n.id));
+    if (ids.size !== f.nodes!.length) errors.push(`writing-task1 ${t.id}: duplicate flow node ids`);
+    const cells = f.nodes!.map((n) => `${n.col},${n.row}`);
+    if (new Set(cells).size !== cells.length) errors.push(`writing-task1 ${t.id}: two flow nodes share a grid cell`);
+    for (const l of f.links!) if (!ids.has(l.from) || !ids.has(l.to)) errors.push(`writing-task1 ${t.id}: link ${l.from}→${l.to} names a missing node`);
+    for (const n of f.nodes!) if (!f.links!.some((l) => l.from === n.id || l.to === n.id)) errors.push(`writing-task1 ${t.id}: node ${n.id} is not connected`);
+  }
+}
 
 // Speaking: cue-card ids unique already; P1 ok.
 

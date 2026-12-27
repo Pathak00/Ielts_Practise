@@ -7,7 +7,7 @@ import { defaultWritingMode } from "@/lib/settings";
 
 export const dynamic = "force-dynamic";
 
-const T1_LABEL: Record<string, string> = { line: "Line graph", bar: "Bar chart", pie: "Pie chart", table: "Table", mixed: "Two charts", process: "Process", map: "Maps" };
+const T1_LABEL: Record<string, string> = { line: "Line graph", bar: "Bar chart", pie: "Pie chart", table: "Table", mixed: "Two charts", process: "Process", diagram: "How it works", map: "Maps" };
 
 export default async function WritingPage({ searchParams }: { searchParams: Promise<{ task?: string; type?: string; mode?: string }> }) {
   const sp = await searchParams;

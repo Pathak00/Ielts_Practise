@@ -74,6 +74,7 @@ Plan 3–5 minutes for Task 2: identify the type → take a position → one lin
 - **Bar / pie comparison:** Rank and compare; ‘twice as many’, ‘the largest share’, ‘respectively’. Two pies = what changed.
 - **Table:** Pick extremes and notable changes; don't describe every cell.
 - **Process:** Passive voice + sequencers (‘Once…, … is then…’). Overview: number of stages, start and end, natural or man-made, linear or cyclic.
+- **Diagram (how it works):** Present simple, active and passive mixed (‘The turbine drives a generator’; ‘water is pumped up’). Overview: what the device or system is for, its main parts, and the basic principle. Body 1: the structure (parts and where they are); Body 2: how it operates, step by step, following the arrows.
 - **Map:** Location language (to the north of, adjacent to) + change verbs (was demolished, was replaced by, was extended). Overview: the general transformation.
 - **Mixed:** One overview sentence per chart + one linking idea if there is one. Give each chart a body paragraph.
 

@@ -218,7 +218,10 @@ export const Task2 = z.object({
 });
 export type Task2 = z.infer<typeof Task2>;
 
-export const T1_TYPES = ["line", "bar", "pie", "table", "mixed", "process", "map"] as const;
+// The Academic Task 1 visuals the official test uses: graphs, charts, tables, maps and diagrams.
+// "process" = stages in order (manufacturing, production, natural cycles);
+// "diagram" = how an object, machine or system works (its parts and what flows between them).
+export const T1_TYPES = ["line", "bar", "pie", "table", "mixed", "process", "diagram", "map"] as const;
 
 const Series = z.object({ name: z.string(), values: z.array(z.number()) });
 const LineData = z.object({ kind: z.literal("line"), xLabels: z.array(z.string()).min(2), unit: z.string(), series: z.array(Series).min(1) });
@@ -239,6 +242,23 @@ const ProcessData = z.object({
   cyclic: z.boolean(),
   steps: z.array(z.object({ label: z.string(), detail: z.string().optional() })).min(4),
 });
+// A free-layout diagram: boxes on a grid joined by arrows. Used for "how it works" diagrams
+// and for processes that branch or merge (two raw materials joining, a choice of route).
+const FlowNode = z.object({
+  id: z.string(),
+  label: z.string(),
+  detail: z.string().optional(),
+  col: z.number().int().min(0).max(3),
+  row: z.number().int().min(0).max(7),
+  shape: z.enum(["step", "input", "output", "part"]).optional(),
+});
+const FlowData = z.object({
+  kind: z.literal("flow"),
+  cyclic: z.boolean().optional(),
+  nodes: z.array(FlowNode).min(4),
+  links: z.array(z.object({ from: z.string(), to: z.string(), label: z.string().optional(), dashed: z.boolean().optional() })).min(3),
+  note: z.string().optional(),
+});
 const MapFeature = z.object({
   label: z.string(),
   kind: z.enum(["building", "road", "park", "water", "field", "car_park", "trees", "sports"]),
@@ -252,7 +272,7 @@ const MapData = z.object({
   before: z.object({ title: z.string(), features: z.array(MapFeature).min(2) }),
   after: z.object({ title: z.string(), features: z.array(MapFeature).min(2) }),
 });
-const SimpleVisual = z.discriminatedUnion("kind", [LineData, BarData, PieData, TableData, ProcessData, MapData]);
+const SimpleVisual = z.discriminatedUnion("kind", [LineData, BarData, PieData, TableData, ProcessData, FlowData, MapData]);
 const MixedData = z.object({ kind: z.literal("mixed"), parts: z.array(SimpleVisual).min(2).max(2) });
 export const VisualData = z.union([SimpleVisual, MixedData]);
 export type VisualData = z.infer<typeof VisualData>;

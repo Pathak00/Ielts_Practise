@@ -17,6 +17,7 @@
           "table",
           "mixed",
           "process",
+          "diagram",
           "map"
         ]
       },
@@ -240,6 +241,94 @@
                   "kind",
                   "cyclic",
                   "steps"
+                ]
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "kind": {
+                    "type": "string",
+                    "const": "flow"
+                  },
+                  "cyclic": {
+                    "type": "boolean"
+                  },
+                  "nodes": {
+                    "minItems": 4,
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "id": {
+                          "type": "string"
+                        },
+                        "label": {
+                          "type": "string"
+                        },
+                        "detail": {
+                          "type": "string"
+                        },
+                        "col": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 3
+                        },
+                        "row": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 7
+                        },
+                        "shape": {
+                          "type": "string",
+                          "enum": [
+                            "step",
+                            "input",
+                            "output",
+                            "part"
+                          ]
+                        }
+                      },
+                      "required": [
+                        "id",
+                        "label",
+                        "col",
+                        "row"
+                      ]
+                    }
+                  },
+                  "links": {
+                    "minItems": 3,
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "from": {
+                          "type": "string"
+                        },
+                        "to": {
+                          "type": "string"
+                        },
+                        "label": {
+                          "type": "string"
+                        },
+                        "dashed": {
+                          "type": "boolean"
+                        }
+                      },
+                      "required": [
+                        "from",
+                        "to"
+                      ]
+                    }
+                  },
+                  "note": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "kind",
+                  "nodes",
+                  "links"
                 ]
               },
               {
@@ -594,6 +683,94 @@
                         "kind",
                         "cyclic",
                         "steps"
+                      ]
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "kind": {
+                          "type": "string",
+                          "const": "flow"
+                        },
+                        "cyclic": {
+                          "type": "boolean"
+                        },
+                        "nodes": {
+                          "minItems": 4,
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "id": {
+                                "type": "string"
+                              },
+                              "label": {
+                                "type": "string"
+                              },
+                              "detail": {
+                                "type": "string"
+                              },
+                              "col": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 3
+                              },
+                              "row": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 7
+                              },
+                              "shape": {
+                                "type": "string",
+                                "enum": [
+                                  "step",
+                                  "input",
+                                  "output",
+                                  "part"
+                                ]
+                              }
+                            },
+                            "required": [
+                              "id",
+                              "label",
+                              "col",
+                              "row"
+                            ]
+                          }
+                        },
+                        "links": {
+                          "minItems": 3,
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "from": {
+                                "type": "string"
+                              },
+                              "to": {
+                                "type": "string"
+                              },
+                              "label": {
+                                "type": "string"
+                              },
+                              "dashed": {
+                                "type": "boolean"
+                              }
+                            },
+                            "required": [
+                              "from",
+                              "to"
+                            ]
+                          }
+                        },
+                        "note": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "kind",
+                        "nodes",
+                        "links"
                       ]
                     },
                     {
