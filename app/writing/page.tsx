@@ -1,13 +1,13 @@
 import Link from "next/link";
 import { getTask1, getTask2 } from "@/lib/content";
 import { usedContentIds } from "@/lib/data";
-import { T2_TYPES, T2_TYPE_LABELS, T1_TYPES } from "@/lib/content-schemas";
+import { T2_TYPES, T2_TYPE_LABELS, T1_TYPES, T1_TYPE_LABELS } from "@/lib/content-schemas";
 import { PageHeader, ActionCard, More } from "@/components/page";
 import { defaultWritingMode } from "@/lib/settings";
 
 export const dynamic = "force-dynamic";
 
-const T1_LABEL: Record<string, string> = { line: "Line graph", bar: "Bar chart", pie: "Pie chart", table: "Table", mixed: "Two charts", process: "Process", diagram: "How it works", map: "Maps" };
+const T1_LABEL: Record<string, string> = T1_TYPE_LABELS;
 
 export default async function WritingPage({ searchParams }: { searchParams: Promise<{ task?: string; type?: string; mode?: string }> }) {
   const sp = await searchParams;
@@ -36,6 +36,7 @@ export default async function WritingPage({ searchParams }: { searchParams: Prom
           <>
             <Link href="/writing/history" className="btn-secondary">📄 My essays & feedback</Link>
             <Link href="/writing/structures" className="btn-secondary">🧱 How to structure</Link>
+            <Link href="/writing/samples" className="btn-secondary">🏅 Band 8+ samples</Link>
           </>
         }
       />

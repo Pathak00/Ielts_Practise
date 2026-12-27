@@ -123,3 +123,8 @@ export function Notice({ tone = "info", children }: { tone?: "info" | "warn"; ch
     </p>
   );
 }
+
+/** An estimated IELTS band, e.g. on a model answer. */
+export function BandBadge({ band }: { band: number }) {
+  return <span className="whitespace-nowrap rounded-full bg-emerald-50 px-2 py-0.5 text-xs font-semibold text-emerald-800 ring-1 ring-emerald-200">Band {band}</span>;
+}

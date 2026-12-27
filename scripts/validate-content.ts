@@ -83,6 +83,37 @@ for (const t of t1) {
   }
 }
 
+// High-band samples: each points at a real question of the right task, meets the word count,
+// uses British spelling, and together they cover every official Task 1 and Task 2 type.
+const samplesPath = path.join(ROOT, "writing-samples.json");
+const samples = fs.existsSync(samplesPath) ? (load(samplesPath) as { id: string; task: 1 | 2; ref: string; answer?: string }[]) : [];
+const US_SPELLING = /\b(color|favor|behavior|center|labor|neighbor|organiz\w*|realiz\w*|recogniz\w*|analyz\w*|prioritiz\w*|traveled|traveling|defense|percent)\b/i;
+const sampleTypes: Record<number, Set<string>> = { 1: new Set(), 2: new Set() };
+for (const s of samples) {
+  if (!s.ref.startsWith(`T${s.task}-`)) errors.push(`writing-samples ${s.id}: task ${s.task} but ref ${s.ref}`);
+  const q = s.task === 1 ? t1.find((t) => t.id === s.ref) : t2.find((t) => t.id === s.ref);
+  if (!q) {
+    errors.push(`writing-samples ${s.id}: question ${s.ref} not found`);
+    continue;
+  }
+  sampleTypes[s.task].add(q.type);
+  const text = s.answer ?? (s.task === 2 ? (q as (typeof t2)[number]).modelAnswer : undefined);
+  if (!text) {
+    errors.push(`writing-samples ${s.id}: a Task 1 sample needs its own answer`);
+    continue;
+  }
+  const wc = text.trim().split(/\s+/).length;
+  const min = s.task === 1 ? 150 : 250;
+  if (wc < min) errors.push(`writing-samples ${s.id}: only ${wc} words (Task ${s.task} needs ${min}+)`);
+  const us = text.match(US_SPELLING);
+  if (us) errors.push(`writing-samples ${s.id}: American spelling "${us[0]}"`);
+  if (/this essay will|in this essay i will/i.test(text)) errors.push(`writing-samples ${s.id}: memorised template phrase`);
+}
+if (samples.length) {
+  for (const ty of T1_TYPES) if (!sampleTypes[1].has(ty)) errors.push(`writing-samples: no Task 1 sample of type ${ty}`);
+  for (const ty of T2_TYPES) if (!sampleTypes[2].has(ty)) errors.push(`writing-samples: no Task 2 sample of type ${ty}`);
+}
+
 // Speaking: cue-card ids unique already; P1 ok.
 
 // 3. Reading passages
@@ -216,6 +247,7 @@ const t1ByType = Object.fromEntries(T1_TYPES.map((k) => [k, t1.filter((t) => t.t
 const targets: [string, number, number][] = [
   ["Writing Task 2 prompts", counts["writing-task2.json"] ?? 0, 30],
   ["Writing Task 1 visuals", counts["writing-task1.json"] ?? 0, 21],
+  ["Writing high-band samples", counts["writing-samples.json"] ?? 0, 13],
   ["Reading passages", passages, 25],
   ["Full Reading tests", rtests.length, 8],
   ["Listening tests", listeningTests, 8],

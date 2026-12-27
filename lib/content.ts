@@ -1,7 +1,7 @@
 import "server-only";
 import fs from "fs";
 import path from "path";
-import type { ReadingTestDef, ListeningTestDef, Passage, Task1, Task2, SpeakingP1, CueCard, DictationItem, VocabItem, OfficialSource, ReadingType } from "./content-schemas";
+import type { ReadingTestDef, ListeningTestDef, Passage, Task1, Task2, WritingSample, SpeakingP1, CueCard, DictationItem, VocabItem, OfficialSource, ReadingType } from "./content-schemas";
 
 export const CONTENT_DIR = path.join(process.cwd(), "content");
 
@@ -27,6 +27,7 @@ function readDir<T>(rel: string): T[] {
 // Files are re-read on each call so new content shows without a restart (they are small).
 export const getTask2 = () => readJson<Task2[]>("writing-task2.json", []);
 export const getTask1 = () => readJson<Task1[]>("writing-task1.json", []);
+export const getWritingSamples = () => readJson<WritingSample[]>("writing-samples.json", []);
 export const getPassages = () => readDir<Passage>("reading");
 export const getSpeakingP1 = () => readJson<SpeakingP1[]>("speaking-part1.json", []);
 export const getCueCards = () => readJson<CueCard[]>("speaking-cuecards.json", []);

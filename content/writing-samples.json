@@ -1,0 +1,335 @@
+[
+  {
+    "id": "WS-01",
+    "task": 1,
+    "ref": "T1-01",
+    "band": 8.5,
+    "answer": "The line graph compares how much water, in litres per day, an average resident of four cities used between 1990 and 2020.\n\nOverall, consumption rose markedly in Eastvale and Westmere, whereas in Northport it fell after an initial increase, and in Southbridge it stayed virtually flat. As a result, Northport lost its position as the highest consumer to Eastvale by the end of the period.\n\nIn 1990, people in Northport used 310 litres a day, far more than residents of any other city. This figure climbed to a peak of 340 litres in 2000 but then declined steadily, reaching 245 litres in 2020. Eastvale, by contrast, saw uninterrupted growth from 180 to 290 litres, overtaking Northport at some point between 2010 and 2015 and finishing the period in first place.\n\nWestmere began with the lowest consumption, at just 90 litres, yet recorded the steepest rise of all, as usage more than doubled to 230 litres. In doing so, it drew level with Southbridge in 2005 and moved ahead of it thereafter. Southbridge itself was remarkably stable: daily use fluctuated within a narrow band of 149 to 155 litres for the whole thirty years, ending at 153 litres.",
+    "notes": {
+      "ta": [
+        "The overview names the two big trends (rising vs falling) and the change in ranking, which is the single most important feature.",
+        "Every city is covered, with key figures at the start, the peak and the end — no year-by-year listing."
+      ],
+      "cc": [
+        "Cities are grouped by what they share: the two that swapped places in one paragraph, the lowest and the flattest in the other.",
+        "Linking is varied and natural: \"by contrast\", \"yet\", \"In doing so\", \"itself\"."
+      ],
+      "lr": [
+        "Precise trend language: \"uninterrupted growth\", \"the steepest rise\", \"drew level with\", \"fluctuated within a narrow band\".",
+        "Avoids repeating \"water consumption\" by using \"usage\", \"daily use\" and \"this figure\"."
+      ],
+      "gra": [
+        "Participle clauses (\"reaching 245 litres\", \"overtaking Northport…\") pack two facts into one sentence.",
+        "The crossover is described carefully as \"between 2010 and 2015\" because the graph does not show the exact year."
+      ]
+    },
+    "tip": "Look for crossovers and changes in ranking — they belong in your overview, not just in the details."
+  },
+  {
+    "id": "WS-02",
+    "task": 1,
+    "ref": "T1-02",
+    "band": 8.5,
+    "answer": "The bar chart illustrates the proportion of households with internet access in five regions of a country in 2010 and 2022.\n\nOverall, access expanded considerably in every region over the twelve-year period. The Capital was the best-connected region in both years, while the Mountain region remained the least connected, despite showing the fastest relative growth.\n\nIn 2010, fewer than half of the households in any region were online. The Capital led with 48%, followed by Central (30%) and Eastern (22%), whereas the figures for the Hill and Mountain regions were very low, at 12% and a mere 4% respectively.\n\nBy 2022, the picture had changed dramatically. Access in the Capital had almost doubled to 92%, meaning that more than nine in ten homes there were connected. The Central and Eastern regions also made substantial gains, reaching 81% and 74%. The most striking increases, however, occurred in the two least connected regions: the proportion of homes online in the Hill region rose more than fivefold to 63%, while in the Mountain region it increased tenfold to 41%. Even so, Mountain was the only region in which fewer than half of all households had internet access at the end of the period.",
+    "notes": {
+      "ta": [
+        "The overview gives the general rise plus the regions at the top and bottom, without any numbers.",
+        "It separates absolute change from relative change: Mountain grew fastest yet stayed last — a high-band observation."
+      ],
+      "cc": [
+        "One paragraph per year makes the comparison easy to follow.",
+        "The final sentence links back to the 2010 point about \"fewer than half\", which rounds off the report."
+      ],
+      "lr": [
+        "Varied ways to give proportions: \"fewer than half\", \"more than nine in ten\", \"almost doubled\", \"fivefold\", \"tenfold\".",
+        "\"Households\", \"homes\" and \"the proportion of homes online\" avoid repeating the question's wording."
+      ],
+      "gra": [
+        "Accurate past perfect for the state reached by 2022 (\"had changed\", \"had almost doubled\").",
+        "\"respectively\" and bracketed figures keep long comparisons compact and correct."
+      ]
+    },
+    "tip": "When small numbers grow fast, describe them with multiples (\"tenfold\") and say where they still rank."
+  },
+  {
+    "id": "WS-03",
+    "task": 1,
+    "ref": "T1-03",
+    "band": 8.5,
+    "answer": "The two pie charts show how a country generated its electricity in 2000 and 2020, broken down into five sources.\n\nOverall, there was a pronounced shift away from coal, which lost its dominant position to natural gas, while wind and solar power grew from a negligible source into a major one. Nuclear and hydroelectric power, by contrast, contributed similar shares in both years.\n\nIn 2000, coal accounted for just over half of all the electricity produced (52%), more than twice the share of natural gas, at 21%. Nuclear energy supplied 15% and hydro 10%, whereas wind and solar together generated a mere 2%.\n\nTwenty years later, the share of coal had fallen to 18%, roughly a third of its earlier level. Natural gas had become the leading source, rising to 34%, and the most dramatic change concerned wind and solar power, which climbed to 23%, overtaking both nuclear energy and coal to become the second-largest source. Meanwhile, the contributions of nuclear (14%) and hydro (11%) changed by only a single percentage point each. Taken together, these three low-carbon sources supplied almost half of the country's electricity by 2020, compared with just over a quarter at the start of the period.",
+    "notes": {
+      "ta": [
+        "Picks out the three real stories — coal's fall, gas taking the lead, the rise of wind and solar — and groups the stable sources together.",
+        "The last sentence adds a valid calculation (14 + 11 + 23 = 48%) that shows real understanding of the data."
+      ],
+      "cc": [
+        "Simple, clear structure: overview, then 2000, then 2020.",
+        "\"Twenty years later\", \"Meanwhile\" and \"Taken together\" guide the reader without mechanical linking words."
+      ],
+      "lr": [
+        "Fractions and comparisons instead of bare percentages: \"just over half\", \"more than twice the share\", \"roughly a third of its earlier level\".",
+        "Topic-specific words used accurately: \"generated\", \"low-carbon sources\", \"negligible\"."
+      ],
+      "gra": [
+        "Past perfect for change between the two charts (\"had fallen\", \"had become\").",
+        "A long sentence with a relative clause and a participle (\"which climbed to 23%, overtaking…\") is controlled without errors."
+      ]
+    },
+    "tip": "With two pie charts, compare shares (\"twice the share\", \"a third of its earlier level\") rather than listing each slice twice."
+  },
+  {
+    "id": "WS-04",
+    "task": 1,
+    "ref": "T1-04",
+    "band": 8.5,
+    "answer": "The table gives the number of visitors to five museums in a city in 2015, 2019 and 2023, in thousands.\n\nOverall, the Science Centre was the only museum to grow strongly, and by 2023 it had replaced the National History Museum as the city's most visited attraction. Most of the other museums received fewer visitors in 2023 than in 2019, and the Textile Museum declined throughout.\n\nThe National History Museum was the most popular venue in the first two years, with attendance rising from 820,000 to 910,000. However, the figure then fell by 150,000 to 760,000 in 2023. The Art Gallery followed a similar pattern on a smaller scale, edging up from 390,000 to 410,000 before dropping more sharply to 300,000, its lowest level in the period.\n\nIn contrast, visitor numbers at the Science Centre increased consistently, from 450,000 in 2015 to 620,000 in 2019 and 780,000 in 2023, an overall rise of almost three-quarters. Of the two smaller museums, the Railway Museum saw modest but steady growth, from 120,000 to 140,000, whereas the Textile Museum lost more than half its visitors, falling from 60,000 to only 25,000.",
+    "notes": {
+      "ta": [
+        "A table has no picture to look at, so the writer finds the trends: one riser, two that peaked in 2019, one steady faller.",
+        "The change in the top position is in the overview, and every museum is mentioned with accurate figures."
+      ],
+      "cc": [
+        "Museums with the same pattern are grouped together (\"followed a similar pattern on a smaller scale\").",
+        "\"Of the two smaller museums\" signals a new group without a list-like \"Firstly… Secondly…\"."
+      ],
+      "lr": [
+        "Varied verbs for change: \"edging up\", \"dropping more sharply\", \"increased consistently\", \"lost more than half\".",
+        "Synonyms for the museums: \"venue\", \"attraction\"."
+      ],
+      "gra": [
+        "Numbers are handled correctly: the table's \"thousands\" are written out as 820,000 rather than \"820 visitors\".",
+        "\"by 2023 it had replaced…\" uses the past perfect correctly for something completed by a point in time."
+      ]
+    },
+    "tip": "Before writing about a table, sort the rows into 2–3 groups by trend; those groups become your paragraphs."
+  },
+  {
+    "id": "WS-05",
+    "task": 1,
+    "ref": "T1-05",
+    "band": 8.5,
+    "answer": "The pie chart illustrates how commuters in Rivertown travelled to work in 2023, while the line graph shows how the average length of a one-way commute changed between 2003 and 2023.\n\nOverall, the private car was by far the most common means of getting to work, and the average journey time rose in every five-year interval, almost doubling over the two decades.\n\nIn 2023, nearly half of all commuters (46%) drove, almost twice the proportion who took the bus (24%), which was the second most popular option. Motorbikes accounted for a further 15% of journeys. Walking and cycling were much less widespread: only 9% of people walked to work and just 6% cycled, meaning that a mere 15% of commuters travelled under their own power.\n\nTurning to journey times, the average commute lengthened from 22 minutes in 2003 to 26 minutes five years later and 31 minutes in 2013. The sharpest increase came over the following five years, when the figure jumped by seven minutes to 38. Growth then slowed, with the average one-way trip reaching 41 minutes in 2023, nineteen minutes longer than at the start of the period.",
+    "notes": {
+      "ta": [
+        "The overview covers both charts in one sentence each, which is essential for a two-chart task.",
+        "It does not invent a cause-and-effect link between car use and longer journeys, because the charts do not show one."
+      ],
+      "cc": [
+        "One paragraph per chart, introduced by a clear signpost (\"Turning to journey times\").",
+        "The line graph is described as a story — steady rise, sharpest jump, slowdown — rather than five separate numbers."
+      ],
+      "lr": [
+        "Natural alternatives for \"use transport\": \"drove\", \"took the bus\", \"travelled under their own power\".",
+        "Good collocations: \"by far the most common\", \"the sharpest increase\", \"growth then slowed\"."
+      ],
+      "gra": [
+        "Accurate comparatives and superlatives (\"almost twice the proportion\", \"the second most popular option\").",
+        "The participle phrase \"with the average one-way trip reaching 41 minutes\" adds a final fact smoothly."
+      ]
+    },
+    "tip": "For two different charts, give each one its own body paragraph and its own sentence in the overview."
+  },
+  {
+    "id": "WS-06",
+    "task": 1,
+    "ref": "T1-06",
+    "band": 8.5,
+    "answer": "The diagram outlines the stages involved in manufacturing instant coffee, from the harvesting of the raw crop to the packaging of the finished product.\n\nOverall, there are eight steps in the process, which can be divided into two broad phases: an initial phase in which the coffee beans are harvested and prepared, followed by a second phase in which coffee is brewed and then converted into a dry, soluble form.\n\nTo begin with, ripe coffee cherries are picked, after which the beans are removed from the fruit and left to dry in the sun. The dried beans are then roasted at a temperature of approximately 220°C before being ground into a fine powder, which completes the preparation of the raw material.\n\nIn the second phase, this powder is mixed with hot water in large tanks to produce liquid coffee. The liquid is filtered and concentrated, and the concentrate is subsequently frozen to a temperature of −40°C. Once the concentrate has frozen, the ice is removed from it, leaving the coffee in the form of granules. In the final stage, these granules are sealed in jars, at which point the instant coffee is ready to be sold.",
+    "notes": {
+      "ta": [
+        "The overview states the number of stages, the start and end points, and divides the process into two phases.",
+        "Every one of the eight stages is included, with the details that matter (220°C, −40°C)."
+      ],
+      "cc": [
+        "The two phases from the overview become the two body paragraphs, so the structure is announced and then followed.",
+        "Sequencing is varied: \"To begin with\", \"after which\", \"then\", \"before being\", \"subsequently\", \"Once…\", \"In the final stage\"."
+      ],
+      "lr": [
+        "Process verbs used accurately: \"harvested\", \"roasted\", \"ground\", \"filtered\", \"concentrated\", \"sealed\".",
+        "Turns the diagram's short labels into full phrases (\"converted into a dry, soluble form\")."
+      ],
+      "gra": [
+        "The passive voice is used throughout, which is correct when the actor does not matter.",
+        "Avoids a common error: \"Once the concentrate has frozen, the ice is removed\" — not \"Once frozen, the ice is removed\", which would mean the ice is frozen."
+      ]
+    },
+    "tip": "In a process, split the stages into two or three phases in your overview, and give each phase its own paragraph."
+  },
+  {
+    "id": "WS-07",
+    "task": 1,
+    "ref": "T1-07",
+    "band": 8.5,
+    "answer": "The two maps show the village of Hillside in 2000 and how it looks at present.\n\nOverall, Hillside has developed from a largely rural settlement into a more built-up residential area with better facilities. While the main road, the original houses and the river have remained in place, much of the green space north of the road has been built on.\n\nThe most significant change has taken place in the north-west of the village, where the farmland has been replaced by a large housing estate. To the east of this, part of the forest has been cleared to make way for a sports centre, so the remaining woodland now covers a noticeably smaller area in the north-eastern corner.\n\nSouth of the main road, the houses in the west are unchanged, but the school next to them has been extended. The small shop that stood further east has given way to a much larger supermarket, and a car park has been built beside it, on what was previously empty land. Finally, a narrow riverside park has been created along the northern bank of the river, providing residents with a new space for recreation.",
+    "notes": {
+      "ta": [
+        "The overview sums up the whole transformation (rural to residential) and also says what has not changed.",
+        "Every change on the map is reported, and each one is located precisely."
+      ],
+      "cc": [
+        "Organised by area — north of the road, then south of it — which is the clearest way to describe a map.",
+        "Location phrases do the linking: \"To the east of this\", \"South of the main road\", \"further east\"."
+      ],
+      "lr": [
+        "A range of words for change: \"replaced by\", \"cleared to make way for\", \"has given way to\", \"has been extended\", \"has been created\".",
+        "Accurate direction words: \"north-west\", \"north-eastern corner\", \"the northern bank\"."
+      ],
+      "gra": [
+        "The present perfect passive (\"has been replaced\") is the correct tense for a map comparing the past with today.",
+        "Relative clauses fix each location exactly (\"where the farmland…\", \"that stood further east\")."
+      ]
+    },
+    "tip": "For maps, use the present perfect passive (\"has been built\") and move around the map in one direction."
+  },
+  {
+    "id": "WS-08",
+    "task": 1,
+    "ref": "T1-56",
+    "band": 8.5,
+    "answer": "The diagram explains how a refrigerator keeps food cold by transferring heat from inside the appliance to the surrounding room.\n\nOverall, the system relies on a refrigerant that circulates continuously through a closed loop of four main components – the evaporator coils, the compressor, the condenser coils and the expansion valve – changing between a liquid and a gas as it absorbs heat inside the fridge and releases it outside.\n\nThe cycle can be said to begin inside the fridge, where the stored food gives off heat. This heat is absorbed by the evaporator coils, and the refrigerant flowing through them leaves as a cool gas. The gas then travels to the compressor, an electric motor located at the back of the appliance, which squeezes it into a hot, high-pressure gas.\n\nNext, this gas passes through the condenser coils, which are also mounted on the back of the fridge. Here it releases its heat into the kitchen and, as it cools, it condenses into a liquid. Finally, the liquid flows through an expansion valve, where its pressure drops sharply, making it very cold once again. It then re-enters the evaporator coils, and the whole process repeats.",
+    "notes": {
+      "ta": [
+        "The overview explains the principle (moving heat from inside to outside) and names all four parts, which is what \"how it works\" tasks need.",
+        "The answer follows the arrows exactly, including what flows between each part (cool gas, hot gas, liquid)."
+      ],
+      "cc": [
+        "The cycle is split into two halves — from the food to the compressor, then from the condenser back to the evaporator — with a clear start and a clear return to the start.",
+        "Reference words keep the chain clear: \"This heat\", \"The gas\", \"this gas\", \"It then re-enters\"."
+      ],
+      "lr": [
+        "Accurate technical vocabulary taken from the diagram and used naturally: \"refrigerant\", \"condenses\", \"high-pressure\".",
+        "Verbs of movement vary: \"circulates\", \"travels\", \"passes through\", \"flows through\", \"re-enters\"."
+      ],
+      "gra": [
+        "Mixes active verbs (for the refrigerant) with passives (\"is absorbed\", \"are mounted\") where they fit better.",
+        "Non-defining relative clauses add detail about each part without starting a new sentence."
+      ]
+    },
+    "tip": "For a \"how it works\" diagram, follow the arrows and say what moves between each part, not only what the parts are."
+  },
+  {
+    "id": "WS-09",
+    "task": 2,
+    "ref": "T2-01",
+    "band": 8.5,
+    "notes": {
+      "ta": [
+        "A clear position (\"I largely disagree\") is stated in the introduction and kept to the end.",
+        "The strongest argument for the other side gets a full paragraph and is then answered with specific alternatives (means-tested grants, income-contingent loans)."
+      ],
+      "cc": [
+        "Each body paragraph opens with its main idea, so the reader always knows where the argument is going.",
+        "\"That said\" and \"However\" mark the concede-then-rebut move; \"this problem\" and \"Such a model\" refer back accurately."
+      ],
+      "lr": [
+        "Precise collocations: \"directs public money towards\", \"better-resourced schools\", \"poorly targeted\", \"affluent students\".",
+        "Avoids repeating \"free\": \"abolishing fees\", \"funded entirely by the state\", \"universal free tuition\"."
+      ],
+      "gra": [
+        "A wide range of structures: conditionals (\"If tuition is abolished for all…\"), relative clauses (\"which are repaid only once…\") and an inserted phrase between dashes.",
+        "Long sentences stay accurate, and there are no errors that affect meaning."
+      ]
+    },
+    "tip": "Concede, then rebut: give the other side's best point a full paragraph, then show why your view still holds."
+  },
+  {
+    "id": "WS-10",
+    "task": 2,
+    "ref": "T2-03",
+    "band": 8,
+    "notes": {
+      "ta": [
+        "Both views get a full, developed paragraph, as the question requires.",
+        "The writer's opinion is in the introduction, signalled in the body (\"I find this argument persuasive\") and repeated in the conclusion. It is also qualified (\"for young people at the start of their careers\"), which makes it more precise."
+      ],
+      "cc": [
+        "The body paragraphs mirror each other (\"Those who favour…\" / \"supporters of small companies argue…\").",
+        "The conclusion sums up both sides in one balanced sentence with \"whereas\"."
+      ],
+      "lr": [
+        "Work vocabulary used naturally: \"economic downturn\", \"promotion paths\", \"pension schemes\", \"a narrowly defined role\".",
+        "An idiom used appropriately: \"can open doors later\"."
+      ],
+      "gra": [
+        "Complex sentences with \"Because…\", \"so…\" and a semicolon followed by \"for instance\".",
+        "Modal verbs express degrees of certainty: \"may assume\", \"might also deal\", \"tend to be\"."
+      ]
+    },
+    "tip": "In a \"discuss both views\" essay, give your opinion in the introduction as well as the conclusion."
+  },
+  {
+    "id": "WS-11",
+    "task": 2,
+    "ref": "T2-05",
+    "band": 8.5,
+    "notes": {
+      "ta": [
+        "It answers the actual question — do the advantages outweigh the disadvantages? — with a verdict, instead of just listing both.",
+        "The disadvantages are considered for individuals and for countries, and the brain-drain point is supported with a real example."
+      ],
+      "cc": [
+        "The weaker side comes first and the stronger side second, so the essay builds towards its conclusion.",
+        "\"Nevertheless, the benefits are more significant and longer lasting\" states the comparison directly."
+      ],
+      "lr": [
+        "Strong collocations: \"should not be underestimated\", \"take on considerable debt\", \"internationally recognised qualifications\".",
+        "Topic-specific terms used correctly: \"culture shock\", \"brain drain\", \"remittances\"."
+      ],
+      "gra": [
+        "Relative and time clauses (\"when they must adapt…\", \"which in several developing economies…\") are used accurately.",
+        "Sentence length varies, from short topic sentences to long, controlled explanations."
+      ]
+    },
+    "tip": "For \"outweigh\" questions, say which side wins and include one sentence that compares the two sides directly."
+  },
+  {
+    "id": "WS-12",
+    "task": 2,
+    "ref": "T2-26",
+    "band": 8,
+    "notes": {
+      "ta": [
+        "Both parts of the question (reasons and solutions) get roughly equal space.",
+        "The solutions match the causes: family life → parent–teacher cooperation, large classes → investment, screens → limits on screen time."
+      ],
+      "cc": [
+        "The causes are clearly sequenced (\"One important cause\", \"A second factor\", \"Finally\") without overusing linking words.",
+        "The solutions paragraph follows the same order as the causes, which makes the essay feel joined up."
+      ],
+      "lr": [
+        "Precise vocabulary: \"disruptive behaviour\", \"self-discipline\", \"undermines school rules\", \"constant stimulation\".",
+        "\"classroom-management techniques\" and \"active learning\" show knowledge of the topic."
+      ],
+      "gra": [
+        "\"which undermines school rules\" correctly refers back to a whole clause.",
+        "Purpose and result clauses are accurate: \"so that problems can be dealt with early\", \"; as a result, many pupils…\"."
+      ]
+    },
+    "tip": "Link each solution back to a cause you named, so the examiner sees one argument rather than two lists."
+  },
+  {
+    "id": "WS-13",
+    "task": 2,
+    "ref": "T2-09",
+    "band": 8.5,
+    "notes": {
+      "ta": [
+        "Each question gets its own paragraph: first why it happens (convenience, personalisation), then whether it is positive or negative.",
+        "The verdict is balanced: it accepts some advantages before arguing that the disadvantages are more serious."
+      ],
+      "cc": [
+        "The introduction tells the reader that both questions will be answered, and in which order.",
+        "The conclusion answers each question again in one sentence each."
+      ],
+      "lr": [
+        "Natural, precise phrases: \"as events unfold\", \"tailored to each user's interests\", \"hold governments to account\".",
+        "Current terms used correctly: \"echo chambers\", \"misinformation\", \"participatory\"."
+      ],
+      "gra": [
+        "Varied sentence openings: \"Rather than waiting for the evening bulletin, users can…\", \"Almost everyone now carries…\".",
+        "Passives and conditionals are accurate (\"are rarely checked by professional editors\", \"unless users learn to…\")."
+      ]
+    },
+    "tip": "A two-part question needs two answers. Answer them in the order they are asked, one paragraph each."
+  }
+]

@@ -1,8 +1,11 @@
 import Link from "next/link";
 import { PageHeader } from "@/components/page";
 import { T2_STRUCTURES, T1_STRUCTURE } from "@/lib/structures";
+import { resolvedSamples } from "@/lib/samples";
 
 export default function StructuresPage() {
+  const samples = resolvedSamples();
+  const sampleFor = (type: string) => samples.find((x) => x.task === 2 && x.question.type === type);
   return (
     <div className="mx-auto max-w-3xl space-y-4">
       <PageHeader
@@ -23,7 +26,10 @@ export default function StructuresPage() {
           </ol>
           <p className="text-sm"><b>Useful phrases:</b> {s.phrases.map((p) => <span key={p} className="mr-1 inline-block rounded bg-indigo-50 px-1.5 italic">{p}</span>)}</p>
           <p className="text-sm text-red-800"><b>Traps:</b> {s.traps.join(" · ")}</p>
-          <Link className="text-sm text-indigo-700 hover:underline" href={`/writing?task=2&type=${s.id}`}>Practise this type →</Link>
+          <div className="flex flex-wrap gap-x-4 text-sm">
+            <Link className="text-indigo-700 hover:underline" href={`/writing?task=2&type=${s.id}`}>Practise this type →</Link>
+            {sampleFor(s.id) && <Link className="text-indigo-700 hover:underline" href={`/writing/samples/${sampleFor(s.id)!.sample.id}`}>Read a Band 8+ sample →</Link>}
+          </div>
         </section>
       ))}
       <section id="task1" className="card scroll-mt-16 space-y-2">
@@ -31,7 +37,10 @@ export default function StructuresPage() {
         <ol className="space-y-1 text-sm">{T1_STRUCTURE.paragraphs.map((p) => <li key={p.name}><b>{p.name}:</b> {p.content}</li>)}</ol>
         <ul className="space-y-1 text-sm">{T1_STRUCTURE.byType.map((t) => <li key={t.type}><b>{t.type}:</b> {t.tip}</li>)}</ul>
         <p className="text-sm text-red-800"><b>Traps:</b> {T1_STRUCTURE.traps.join(" · ")}</p>
-        <Link className="text-sm text-indigo-700 hover:underline" href="/vocab?topic=task1_trends">Task 1 language deck →</Link>
+        <div className="flex flex-wrap gap-x-4 text-sm">
+          <Link className="text-indigo-700 hover:underline" href="/vocab?topic=task1_trends">Task 1 language deck →</Link>
+          <Link className="text-indigo-700 hover:underline" href="/writing/samples">Band 8+ Task 1 samples →</Link>
+        </div>
       </section>
     </div>
   );

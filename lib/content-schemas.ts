@@ -222,6 +222,16 @@ export type Task2 = z.infer<typeof Task2>;
 // "process" = stages in order (manufacturing, production, natural cycles);
 // "diagram" = how an object, machine or system works (its parts and what flows between them).
 export const T1_TYPES = ["line", "bar", "pie", "table", "mixed", "process", "diagram", "map"] as const;
+export const T1_TYPE_LABELS: Record<(typeof T1_TYPES)[number], string> = {
+  line: "Line graph",
+  bar: "Bar chart",
+  pie: "Pie chart",
+  table: "Table",
+  mixed: "Two charts",
+  process: "Process",
+  diagram: "How it works",
+  map: "Maps",
+};
 
 const Series = z.object({ name: z.string(), values: z.array(z.number()) });
 const LineData = z.object({ kind: z.literal("line"), xLabels: z.array(z.string()).min(2), unit: z.string(), series: z.array(Series).min(1) });
@@ -287,6 +297,26 @@ export const Task1 = z.object({
   keyFeatures: z.array(z.string()).min(3),
 });
 export type Task1 = z.infer<typeof Task1>;
+
+/** The four official Writing criteria. Task 1 calls the first "Task Achievement", Task 2 "Task Response". */
+export const WRITING_CRITERIA = ["ta", "cc", "lr", "gra"] as const;
+
+/**
+ * A high-band sample answer to one question in the Task 1 or Task 2 bank (`ref`), so it reuses that
+ * question's prompt and visual. A Task 1 sample carries its own `answer`; a Task 2 sample shows the
+ * question's `modelAnswer` unless `answer` overrides it.
+ */
+const SampleNotes = z.array(z.string().min(20)).min(1).max(4);
+export const WritingSample = z.object({
+  id: z.string().regex(/^WS-\d{2}$/),
+  task: z.union([z.literal(1), z.literal(2)]),
+  ref: z.string().regex(/^T[12]-\d{2}$/),
+  band: z.number().min(8).max(9).multipleOf(0.5),
+  answer: z.string().min(800).optional(),
+  notes: z.object({ ta: SampleNotes, cc: SampleNotes, lr: SampleNotes, gra: SampleNotes }),
+  tip: z.string().min(20),
+});
+export type WritingSample = z.infer<typeof WritingSample>;
 
 /* ---------- Speaking ---------- */
 
@@ -363,6 +393,7 @@ export type OfficialSource = z.infer<typeof OfficialSource>;
 export const CONTENT_FILES = {
   "writing-task2.json": z.array(Task2),
   "writing-task1.json": z.array(Task1),
+  "writing-samples.json": z.array(WritingSample),
   "speaking-part1.json": z.array(SpeakingP1),
   "speaking-cuecards.json": z.array(CueCard),
   "dictation.json": z.array(DictationItem),

@@ -228,3 +228,11 @@ The user asked for the app to serve many people at once (ready for about 100), w
 
 - The mock clock no longer counts from when the mock was created (an unfinished mock showed hours). It is a stopwatch from 0:00 at first open with Pause/Resume and Reset (confirmed), kept per mock in the browser's localStorage.
 - The dashboard has "Your weak spots": Reading/Listening question types under 70% with 4+ answers (worst 3), plus the lowest Writing and Speaking criterion over the last 3 marked answers when below target, each with a Practise link. `weakSpots()` in `lib/progress.ts`; it replaced the single "weakest area" card on Today.
+
+## High-band writing samples (2026-12-27)
+
+- `/writing/samples` (linked from Writing and from "How to structure") lists 13 Band 8–8.5 model answers: one per official Academic Task 1 type (line, bar, pie, table, two charts, process, map, how it works) and one per Task 2 type (opinion, discussion, advantages/disadvantages, problem/solution, two-part). `/writing/samples/[id]` shows the question with its visual, the answer, word count, band, notes for each of the four criteria, one technique to copy, and a link to write the same question in the exam screen. Students only (`currentUserId()` sends admins to `/admin`).
+- `content/writing-samples.json` (`WritingSample` schema) points each sample at a question already in the bank (`ref`), so prompts and visuals are not duplicated. Task 1 had no model answers, so the eight Task 1 texts are new; Task 2 reuses the bank's existing `modelAnswer` (an `answer` field can override it).
+- Task 2 picks avoid stock phrases; T2-09 (the only true two-question essay) had "This essay will explain…" in its introduction, reworded in `writing-task2.json` itself so practice and samples agree.
+- `validate-content` checks each sample: the ref exists and matches the task, 150+/250+ words, no common American spellings, no "This essay will", and every Task 1 and Task 2 type has a sample.
+- Bands are labelled as estimates, with a note to learn the techniques rather than memorise sentences. `T1_TYPE_LABELS` moved to `lib/content-schemas.ts` (shared by Writing and the samples pages).
