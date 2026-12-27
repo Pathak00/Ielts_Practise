@@ -4,7 +4,7 @@ import { saveAttempt, addMistakes } from "@/lib/data";
 export async function POST(req: Request) {
   const b = (await req.json()) as { items: { id: string; category: string; given: string; answer: string; correct: boolean }[]; durationSec: number };
   const correct = b.items.filter((i) => i.correct).length;
-  const id = saveAttempt({
+  const id = await saveAttempt({
     section: "listening",
     kind: "drill",
     source: "dictation",
@@ -16,7 +16,7 @@ export async function POST(req: Request) {
     details: { items: b.items },
     durationSec: Math.round(b.durationSec),
   });
-  addMistakes(
+  await addMistakes(
     "listening",
     b.items.filter((i) => !i.correct).map((i) => ({ qType: `dictation: ${i.category}`, myAnswer: i.given, correctAnswer: i.answer, reason: "spelling" })),
     "Dictation drill",

@@ -32,6 +32,7 @@ export default function SettingsForm({ initial, ollamaModels }: { initial: Setti
       <div>
         <label className="label">Exam date</label>
         <input type="date" className="input" value={s.examDate} onChange={(e) => set("examDate", e.target.value)} />
+        <p className="mt-1 text-xs text-slate-500">Leave empty if you haven&apos;t booked yet: your plan then runs 30 days from when you joined.</p>
       </div>
       <div>
         <label className="label">Target overall band</label>

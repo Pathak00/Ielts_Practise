@@ -9,7 +9,7 @@ export async function POST(req: Request) {
   const dur = b.parts.reduce((a, p) => a + p.durationSec, 0);
   const st = speakingStats(all, dur);
   const details: SpeakingDetails = { parts: b.parts, stats: st };
-  const id = saveAttempt({
+  const id = await saveAttempt({
     section: "speaking",
     kind: b.mockId ? "mock" : "drill",
     title: b.title,
@@ -19,6 +19,6 @@ export async function POST(req: Request) {
     estimate: true,
     mockId: b.mockId,
   });
-  if (b.contentIds.length > 1) for (const c of b.contentIds) markUsed(c, "speaking");
+  if (b.contentIds.length > 1) for (const c of b.contentIds) await markUsed(c, "speaking");
   return NextResponse.json({ id });
 }

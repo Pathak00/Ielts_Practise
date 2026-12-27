@@ -13,7 +13,7 @@ export async function POST(req: Request) {
     const full = b.parts.length === 4;
     const band = full ? rawToBand(correct) : scaledBand(correct, total).band;
     const title = `${test.title}${full ? "" : ` · Part ${b.parts.join(", ")}`}`;
-    const id = saveAttempt({
+    const id = await saveAttempt({
       section: "listening",
       kind: b.mockId ? "mock" : full ? "test" : "drill",
       source: "practice-test",
@@ -27,7 +27,7 @@ export async function POST(req: Request) {
       durationSec: Math.round(b.durationSec),
       mockId: b.mockId,
     });
-    saveQuestionResults(id, "listening", resultRows(results), title);
+    await saveQuestionResults(id, "listening", resultRows(results), title);
     return NextResponse.json({ attemptId: id, correct, total, pct: (correct / total) * 100, band, results });
   } catch (e) {
     return NextResponse.json({ error: String((e as Error).message ?? e) }, { status: 400 });

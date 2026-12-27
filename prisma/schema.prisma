@@ -1,0 +1,212 @@
+// Multi-user IELTS app: PostgreSQL database "IeltsSystem".
+// Every study table has user_id; lib/ code always filters on it (checked by tests/user-scope.test.ts).
+// Dates are ISO-8601 text, as in the original SQLite app, so string comparison keeps working.
+// Diagram: docs/database.md. Apply changes with: npm run db:migrate
+
+generator client {
+  provider = "prisma-client"
+  output   = "../lib/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// ---------- accounts ----------
+
+model User {
+  id        Int    @id @default(autoincrement())
+  email     String @unique
+  passHash  String @map("pass_hash")
+  createdAt String @map("created_at")
+
+  sessions        Session[]
+  settings        Setting[]
+  attempts        Attempt[]
+  questionResults QuestionResult[]
+  mistakes        Mistake[]
+  vocab           VocabCard[]
+  activity        Activity[]
+  mocks           Mock[]
+  contentUsage    ContentUsage[]
+  coachSessions   CoachSession[]
+
+  @@map("users")
+}
+
+/// One row per signed-in browser. Only a SHA-256 of the cookie token is stored.
+model Session {
+  tokenHash String @id @map("token_hash")
+  userId    Int    @map("user_id")
+  expiresAt String @map("expires_at")
+  createdAt String @map("created_at")
+  user      User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@map("sessions")
+}
+
+// ---------- per-user study data ----------
+
+model Setting {
+  userId Int    @map("user_id")
+  key    String
+  value  String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@id([userId, key])
+  @@map("settings")
+}
+
+/// One row per scored practice attempt in any section.
+model Attempt {
+  id          Int      @id @default(autoincrement())
+  userId      Int      @map("user_id")
+  section     String // listening | reading | writing | speaking
+  kind        String // official | drill | mock | test | coached
+  source      String?
+  title       String?
+  contentId   String?  @map("content_id")
+  raw         Int?
+  total       Int?
+  band        Float?   @db.Real
+  approx      Boolean  @default(false)
+  estimate    Boolean  @default(false)
+  details     Json?
+  durationSec Int?     @map("duration_sec")
+  mockId      Int?     @map("mock_id")
+  createdAt   String   @map("created_at")
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  mock        Mock?    @relation(fields: [mockId], references: [id], onDelete: SetNull)
+
+  questionResults QuestionResult[]
+  mistakes        Mistake[]
+
+  @@index([userId, section, createdAt])
+  @@map("attempts")
+}
+
+/// Per-question outcome for Listening / Reading (drives accuracy per question type).
+model QuestionResult {
+  id            Int     @id @default(autoincrement())
+  userId        Int     @map("user_id")
+  attemptId     Int     @map("attempt_id")
+  section       String
+  qType         String  @map("q_type")
+  qNum          Int     @map("q_num")
+  correct       Boolean
+  myAnswer      String? @map("my_answer")
+  correctAnswer String? @map("correct_answer")
+  reason        String?
+  createdAt     String  @map("created_at")
+  user          User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+  attempt       Attempt @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+
+  @@index([userId, section, qType])
+  @@map("question_results")
+}
+
+/// Every error from every section.
+model Mistake {
+  id            Int      @id @default(autoincrement())
+  userId        Int      @map("user_id")
+  section       String
+  qType         String?  @map("q_type")
+  myAnswer      String?  @map("my_answer")
+  correctAnswer String?  @map("correct_answer")
+  reason        String?
+  note          String?
+  source        String?
+  attemptId     Int?     @map("attempt_id")
+  reviewed      Int      @default(0)
+  createdAt     String   @map("created_at")
+  user          User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  attempt       Attempt? @relation(fields: [attemptId], references: [id], onDelete: SetNull)
+
+  @@index([userId, section])
+  @@map("mistakes")
+}
+
+/// Vocabulary cards with spaced-repetition state. Bank cards are copied in for each user.
+model VocabCard {
+  userId       Int     @map("user_id")
+  id           String
+  word         String
+  meaning      String
+  collocations Json?
+  example      String?
+  topic        String?
+  origin       String  @default("bank") // bank | upgrade
+  ef           Float   @default(2.5) @db.Real
+  interval     Int     @default(0)
+  reps         Int     @default(0)
+  due          String? // null = new, not yet introduced
+  lastReviewed String? @map("last_reviewed")
+  createdAt    String  @map("created_at")
+  user         User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@id([userId, id])
+  @@index([userId, due])
+  @@map("vocab")
+}
+
+/// Minutes practised, for time stats and the streak.
+model Activity {
+  id        Int     @id @default(autoincrement())
+  userId    Int     @map("user_id")
+  date      String // YYYY-MM-DD in Asia/Kathmandu
+  section   String
+  minutes   Float   @db.Real
+  slot      String? // day | night
+  createdAt String  @map("created_at")
+  user      User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, date])
+  @@map("activity")
+}
+
+model Mock {
+  id         Int       @id @default(autoincrement())
+  userId     Int       @map("user_id")
+  type       String // full | mini
+  status     String // in_progress | done
+  state      Json?
+  createdAt  String    @map("created_at")
+  finishedAt String?   @map("finished_at")
+  user       User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  attempts   Attempt[]
+
+  @@index([userId, status])
+  @@map("mocks")
+}
+
+/// Which content items were used, so practice avoids repeats.
+model ContentUsage {
+  id        Int    @id @default(autoincrement())
+  userId    Int    @map("user_id")
+  contentId String @map("content_id")
+  kind      String
+  usedAt    String @map("used_at")
+  user      User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, contentId])
+  @@map("content_usage")
+}
+
+/// Think mode (guided sentence building) sessions.
+model CoachSession {
+  id        Int     @id @default(autoincrement())
+  userId    Int     @map("user_id")
+  contentId String  @map("content_id")
+  task      Int
+  status    String  @default("open") // open | done
+  attemptId Int?    @map("attempt_id")
+  state     Json
+  loggedSec Int     @default(0) @map("logged_sec")
+  createdAt String  @map("created_at")
+  updatedAt String  @map("updated_at")
+  user      User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, updatedAt])
+  @@map("coach_sessions")
+}

@@ -68,27 +68,27 @@ ${t1.prompt}`, visualDescription: describeVisual(t1.data), wantModelAnswer: true
   return { task, promptText: t2.prompt, wantModelAnswer: !t2.modelAnswer };
 }
 
-export function getWritingAttempt(id: number) {
-  const a = getAttempt(id);
+export async function getWritingAttempt(id: number) {
+  const a = await getAttempt(id);
   if (!a || a.section !== "writing") throw new Error("Writing attempt not found");
   return { attempt: a, details: a.details as unknown as WritingDetails };
 }
 
 /** Store a full Band 8 rewrite for one task. Touches nothing else in the attempt. */
-export function saveFullRewrite(id: number, idx: number, r: FullRewrite, by: string) {
-  const { details } = getWritingAttempt(id);
+export async function saveFullRewrite(id: number, idx: number, r: FullRewrite, by: string) {
+  const { details } = await getWritingAttempt(id);
   const t = details.tasks[idx];
   if (!t) throw new Error("Task index out of range");
   t.fullRewrite = { rewrite: cleanRewrite(r.rewrite), changes: r.changes.filter((c) => c.trim()).slice(0, 8), basedOn: t.answer, by, createdAt: new Date().toISOString() };
   const model = r.modelAnswer ? cleanRewrite(r.modelAnswer) : "";
   if (model) t.fullRewrite.modelAnswer = model;
-  updateAttempt(id, { details: details as unknown as Record<string, unknown> });
+  await updateAttempt(id, { details: details as unknown as Record<string, unknown> });
   return t.fullRewrite;
 }
 
 /** Store a mark for one task and recompute the Writing band; side effects: mistakes + vocab deck. */
-export function applyWritingMark(id: number, idx: number, mark: WritingMark, by: string) {
-  const { attempt, details } = getWritingAttempt(id);
+export async function applyWritingMark(id: number, idx: number, mark: WritingMark, by: string) {
+  const { attempt, details } = await getWritingAttempt(id);
   const t = details.tasks[idx];
   if (!t) throw new Error("Task index out of range");
   const clamp = (b: number) => Math.max(0, Math.min(9, b));
@@ -107,10 +107,10 @@ export function applyWritingMark(id: number, idx: number, mark: WritingMark, by:
     approx = true; // single-task estimate
   }
   details.writingBand = band ?? undefined;
-  updateAttempt(id, { details: details as unknown as Record<string, unknown>, band, approx, estimate: true });
+  await updateAttempt(id, { details: details as unknown as Record<string, unknown>, band, approx, estimate: true });
 
   if (!firstMark) return details; // re-mark: don't duplicate mistakes / vocab
-  addMistakes(
+  await addMistakes(
     "writing",
     mark.errors.slice(0, 5).map((e) => ({
       qType: `T${t.task} ${e.type}`,
@@ -122,6 +122,6 @@ export function applyWritingMark(id: number, idx: number, mark: WritingMark, by:
     `${attempt.title ?? "Writing"} (T${t.task})`,
     id,
   );
-  addVocabUpgrades(mark.vocabUpgrades.slice(0, 3), "upgrade");
+  await addVocabUpgrades(mark.vocabUpgrades.slice(0, 3), "upgrade");
   return details;
 }

@@ -168,3 +168,20 @@ The user asked for Writing practice that covers every task the real (Academic) t
 - **New `diagram` type and `flow` visual.** A `flow` visual is boxes on a grid (up to 3 columns, 8 rows) joined by arrows that may carry labels or be dashed. Inputs are amber, outputs green and machine parts grey. Every "how it works" diagram uses it. Processes that branch or merge (cement → concrete, silk) use it too, so a `process` may be `process` or `flow` (enforced in `validate-content.ts`, which also checks that links name real nodes, that no node is left unconnected and that no two nodes share a cell). Phones scroll it sideways rather than shrinking the text.
 - **15 new questions (T1-44…T1-58, `scripts/writing-src/t1_batch3.py`).** Production and manufacturing: cement and concrete, chocolate, sugar, olive oil, water treatment, glass recycling. Natural processes: water cycle, rock cycle, frog, silkworm and silk. How it works: pumped-storage hydroelectric power, solar water heating, refrigerator, geothermal power, desalination. Topics follow the kinds of diagram set in the exam; the drawings and figures are original.
 - Think mode has its own plan questions and sentence slots for diagrams (purpose → parts → operation). The marker gets a text version listing every part and arrow.
+
+## Multi-user accounts on PostgreSQL + Prisma (Dec 2026)
+
+The user asked for the app to serve many people at once (ready for about 100), with their own login.
+- **Accounts.** Open sign-up with email + password, no approval (the user's choice). Passwords: scrypt with a random salt. Sessions: a random 32-byte token in an httpOnly, SameSite=Lax cookie (Secure behind HTTPS); only its SHA-256 is stored, 30 days. 10 wrong passwords lock that email for 15 minutes (in memory).
+- **Database.** PostgreSQL (the user's local server, database `ielts_system`) through **Prisma 7** (the user knows Prisma; Prisma 8 was skipped because it is a different, platform-oriented product). Drizzle and the SQLite runtime were removed; `better-sqlite3` stays only to read the old `data/ielts.db` once.
+- **Isolation.** One shared database; every study table has `user_id` with `ON DELETE CASCADE`, and every query in `lib/` and `app/` filters on it. `tests/user-scope.test.ts` scans the source and fails on any Prisma call on a study table that does not mention `userId`. `proxy.ts` only checks that a session cookie exists (the Next.js "optimistic check"); the real check is `currentUserId()` in `lib/db`, which every data access goes through. Uploads live in `data/users/<id>/uploads/` and are served only from the signed-in user's folder.
+- **Async data layer.** Reading the session cookie is async in Next.js 16, so every data function became async (done with a type-checker-driven codemod, then by hand).
+- **First account.** It imports the old single-user SQLite data (ids renumbered, attempt links and upload folders remapped). The old files are left untouched. The import also saves the 29 Dec exam date that the single-user app used by default, so the owner's plan does not change.
+- **Exam date.** After sign-up, a welcome screen asks for it; "I haven't booked an exam yet" skips. Without a date, the plan counts down from a 30-day window starting on the sign-up day (`planTarget()`); with one, it counts down to the exam as before.
+- **Not done:** password reset by email (no mail service yet), an admin page, and rate limiting that survives a restart.
+- Design and ER diagram: `docs/database.md`.
+
+## Think mode removed (2026-12-27)
+
+- The sentence-by-sentence writing helper (Writing → Think mode, `/writing/coach`, `lib/coach/`) was removed at the user's request: its suggestions were not strong enough to be worth keeping.
+- Data is kept: the `coach_sessions` table stays in the schema, the import and the data download, and past answers written with it keep `kind = "coached"` (shown as "with help" and still left out of band averages).

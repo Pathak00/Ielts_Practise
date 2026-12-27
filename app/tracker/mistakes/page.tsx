@@ -1,6 +1,5 @@
 import Link from "next/link";
-import { and, asc, desc, eq, type SQL } from "drizzle-orm";
-import { getDb, schema } from "@/lib/db";
+import { userDb, Prisma } from "@/lib/db";
 import { READING_TYPE_LABELS } from "@/lib/content-schemas";
 import { typeLabel } from "@/lib/official";
 import { fmtDate } from "@/lib/time";
@@ -10,14 +9,10 @@ export const dynamic = "force-dynamic";
 
 export default async function MistakesPage({ searchParams }: { searchParams: Promise<{ section?: string; reason?: string; type?: string; review?: string }> }) {
   const sp = await searchParams;
-  const db = getDb();
-  const conds: SQL[] = [];
-  if (sp.section) conds.push(eq(schema.mistakes.section, sp.section));
-  if (sp.reason) conds.push(eq(schema.mistakes.reason, sp.reason));
-  if (sp.type) conds.push(eq(schema.mistakes.qType, sp.type));
-  const where = conds.length ? and(...conds) : undefined;
-  const rows = db.select().from(schema.mistakes).where(where).orderBy(desc(schema.mistakes.createdAt)).limit(500).all();
-  const all = db.select({ section: schema.mistakes.section, reason: schema.mistakes.reason, qType: schema.mistakes.qType }).from(schema.mistakes).all();
+  const { db, uid } = await userDb();
+  const where: Prisma.MistakeWhereInput = { userId: uid, ...(sp.section && { section: sp.section }), ...(sp.reason && { reason: sp.reason }), ...(sp.type && { qType: sp.type }) };
+  const rows = await db.mistake.findMany({ where: { ...where, userId: uid }, orderBy: { createdAt: "desc" }, take: 500 });
+  const all = await db.mistake.findMany({ where: { userId: uid }, select: { section: true, reason: true, qType: true } });
   const reasons = [...new Set(all.map((r) => r.reason).filter(Boolean))] as string[];
   const types = [...new Set(all.filter((r) => !sp.section || r.section === sp.section).map((r) => r.qType).filter(Boolean))] as string[];
   const label = (section: string, t: string | null) => (t ? typeLabel(section, t, READING_TYPE_LABELS) : "—");
@@ -27,7 +22,7 @@ export default async function MistakesPage({ searchParams }: { searchParams: Pro
   };
 
   if (sp.review) {
-    const queue = db.select().from(schema.mistakes).where(where).orderBy(asc(schema.mistakes.reviewed), desc(schema.mistakes.createdAt)).limit(30).all();
+    const queue = await db.mistake.findMany({ where: { ...where, userId: uid }, orderBy: [{ reviewed: "asc" }, { createdAt: "desc" }], take: 30 });
     return (
       <div className="mx-auto max-w-xl space-y-4">
         <div className="flex items-center justify-between"><h1 className="h1">Review mistakes</h1><Link className="btn-secondary" href={q({ review: undefined })}>Back to log</Link></div>
@@ -73,7 +68,7 @@ export default async function MistakesPage({ searchParams }: { searchParams: Pro
             <tr><th className="p-2">Date</th><th className="p-2">Section</th><th className="p-2">Type</th><th className="p-2">My answer</th><th className="p-2">Correct</th><th className="p-2">Reason</th><th className="p-2">Source</th></tr>
           </thead>
           <tbody>
-            {rows.length === 0 && <tr><td colSpan={7} className="p-4 text-center text-slate-500">No mistakes logged{conds.length ? " for this filter" : " yet"}.</td></tr>}
+            {rows.length === 0 && <tr><td colSpan={7} className="p-4 text-center text-slate-500">No mistakes logged{sp.section || sp.reason || sp.type ? " for this filter" : " yet"}.</td></tr>}
             {rows.map((m) => (
               <tr key={m.id} className="border-t border-slate-100 align-top">
                 <td className="whitespace-nowrap p-2 text-xs">{fmtDate(m.createdAt.slice(0, 10))}</td>

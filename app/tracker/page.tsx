@@ -25,8 +25,8 @@ function CriteriaChart({ rows, keys, names }: { rows: Record<string, number | st
   );
 }
 
-export default function TrackerPage() {
-  const rows = attemptsList(undefined, 2000).filter((a) => a.band !== null && a.kind !== "coached").reverse();
+export default async function TrackerPage() {
+  const rows = (await attemptsList(undefined, 2000)).filter((a) => a.band !== null && a.kind !== "coached").reverse();
   const dates = [...new Set(rows.map((r) => r.createdAt.slice(0, 10)))];
   const series: LineSeries[] = [];
   const colors: Record<string, string> = { listening: "#2563eb", reading: "#059669", writing: "#d97706", speaking: "#7c3aed" };
@@ -40,13 +40,13 @@ export default function TrackerPage() {
         series.push({ name: `${s[0].toUpperCase() + s.slice(1)}${s === "writing" || s === "speaking" ? " (est.)" : scored ? " (official)" : " (drill, approx.)"}`, values: vals, dashed: !scored, color: colors[s] });
     }
   }
-  const accR = accuracyByType("reading");
-  const accL = accuracyByType("listening");
-  const w2 = writingCriteria(2);
-  const w1 = writingCriteria(1);
-  const sp = speakingCriteria();
-  const time = timeStats(14);
-  const streak = streakInfo();
+  const accR = await accuracyByType("reading");
+  const accL = await accuracyByType("listening");
+  const w2 = await writingCriteria(2);
+  const w1 = await writingCriteria(1);
+  const sp = await speakingCriteria();
+  const time = await timeStats(14);
+  const streak = await streakInfo();
   const totalSlot = time.slot.day + time.slot.night || 1;
 
   return (

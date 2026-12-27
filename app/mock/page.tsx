@@ -7,9 +7,9 @@ import { getSettings } from "@/lib/settings";
 
 export const dynamic = "force-dynamic";
 
-export default function MockPage() {
-  const mocks = listMocks();
-  const computer = getSettings().testFormat !== "paper";
+export default async function MockPage() {
+  const mocks = await listMocks();
+  const computer = (await getSettings()).testFormat !== "paper";
   return (
     <div className="space-y-6">
       <PageHeader title="Mock tests" subtitle="A mock is a practice exam under real timing. Your results are compared with your last mock, so you can see what improved." />

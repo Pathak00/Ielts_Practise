@@ -1,5 +1,6 @@
+import { redirect } from "next/navigation";
 import Link from "next/link";
-import { getSettings } from "@/lib/settings";
+import { getSettings, planTarget } from "@/lib/settings";
 import { latestBands, streakInfo, weakestTypes, slotNow, camPicks } from "@/lib/data";
 import { planFor, PHASE_LABEL } from "@/lib/schedule";
 import { todayKTM, nowKTM, fmtDate } from "@/lib/time";
@@ -20,15 +21,16 @@ function greeting() {
   return h < 12 ? "Good morning" : h < 17 ? "Good afternoon" : "Good evening";
 }
 
-export default function Dashboard() {
-  const s = getSettings();
+export default async function Dashboard() {
+  const s = await getSettings();
+  if (!s.examAsked) redirect("/welcome");
   const today = todayKTM();
-  const { bands, known, predicted } = latestBands();
-  const st = streakInfo();
-  const weak = weakestTypes(3);
-  const plan = planFor(today, s.examDate, weak, camPicks(s.cambridgeBooks ?? []), s.testFormat ?? "computer");
-  const vocabDue = dueCount();
-  const openMock = inProgressMock();
+  const { bands, known, predicted } = await latestBands();
+  const st = await streakInfo();
+  const weak = await weakestTypes(3);
+  const plan = planFor(today, planTarget(s), weak, await camPicks(s.cambridgeBooks ?? []), s.testFormat ?? "computer");
+  const vocabDue = await dueCount();
+  const openMock = await inProgressMock();
   const missing = SECTIONS.filter((sec) => known[sec] === undefined);
   const overall = missing.length === 0 ? overallBand(known as Record<(typeof SECTIONS)[number], number>) : null;
   const needed = neededForTarget(known, s.targetBand);

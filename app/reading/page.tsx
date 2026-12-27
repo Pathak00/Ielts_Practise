@@ -10,17 +10,17 @@ export const dynamic = "force-dynamic";
 export default async function ReadingPage({ searchParams }: { searchParams: Promise<{ type?: string; go?: string }> }) {
   const sp = await searchParams;
   const tests = getReadingTests();
-  const freshTest = pickFresh(tests);
+  const freshTest = await pickFresh(tests);
   if (sp.go === "test" && freshTest) redirect(`/reading/test/${freshTest.id}`);
   if (sp.type && (READING_TYPES as readonly string[]).includes(sp.type)) {
-    const p = pickFresh(passagesForType(sp.type as ReadingType));
+    const p = await pickFresh(passagesForType(sp.type as ReadingType));
     if (p) redirect(`/reading/${p.id}?type=${sp.type}`);
   }
   const passages = getPassages();
-  const fresh = pickFresh(passages);
+  const fresh = await pickFresh(passages);
   if (sp.go === "1" && fresh) redirect(`/reading/${fresh.id}`);
-  const acc = Object.fromEntries(accuracyByType("reading").map((r) => [r.qType, r]));
-  const used = usedContentIds();
+  const acc = Object.fromEntries((await accuracyByType("reading")).map((r) => [r.qType, r]));
+  const used = await usedContentIds();
   const doneCount = passages.filter((p) => used.has(p.id)).length;
 
   return (

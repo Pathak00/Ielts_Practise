@@ -11,10 +11,10 @@ const T1_LABEL: Record<string, string> = { line: "Line graph", bar: "Bar chart",
 
 export default async function WritingPage({ searchParams }: { searchParams: Promise<{ task?: string; type?: string; mode?: string }> }) {
   const sp = await searchParams;
-  const examMode = defaultWritingMode();
+  const examMode = await defaultWritingMode();
   const mode = sp.mode === "typed" || sp.mode === "hand" ? sp.mode : examMode;
   const task = sp.task === "1" ? "1" : "2";
-  const used = usedContentIds();
+  const used = await usedContentIds();
   const t1 = getTask1();
   const t2 = getTask2();
   const t1f = sp.type && task === "1" ? t1.filter((t) => t.type === sp.type) : t1;
@@ -61,15 +61,6 @@ export default async function WritingPage({ searchParams }: { searchParams: Prom
         </ActionCard>
       </div>
       <p className="muted -mt-2">Each button picks a question you haven&apos;t done recently.</p>
-
-      <Link href="/writing/coach" className="card flex items-center gap-4 border-2 border-indigo-200 bg-indigo-50/60 hover:border-indigo-300">
-        <span className="text-3xl">🧠</span>
-        <span className="flex-1">
-          <span className="block font-semibold">Think mode: build your answer sentence by sentence</span>
-          <span className="block text-sm text-slate-600">No timer. I ask questions about each sentence until you make it stronger yourself. I never write it for you.</span>
-        </span>
-        <span className="font-semibold text-indigo-700">Open →</span>
-      </Link>
 
       <Link href="/writing/book" className="card flex items-center gap-4 border-2 border-amber-200 bg-amber-50/60 hover:border-amber-300">
         <span className="text-3xl">📕</span>

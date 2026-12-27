@@ -1,6 +1,5 @@
 import "server-only";
-import { and, desc, eq, inArray } from "drizzle-orm";
-import { getDb, schema } from "./db";
+import { userDb } from "./db";
 import { getPassages, getTask1, getTask2, getCueCards, getListeningTests, getReadingTests } from "./content";
 import { pickFresh, latestBands } from "./data";
 import { overallBand, type Section } from "./scoring";
@@ -24,21 +23,18 @@ export interface MockStep {
   note: string;
 }
 
-export function createMock(type: MockType): number {
+export async function createMock(type: MockType): Promise<number> {
   const state: MockState =
     type === "full"
-      ? { t1: pickFresh(getTask1())?.id, t2: pickFresh(getTask2())?.id, listeningTest: pickFresh(getListeningTests().filter((t) => t.kind === "real"))?.id ?? pickFresh(getListeningTests())?.id, readingTest: pickFresh(getReadingTests())?.id }
-      : { passage: pickFresh(getPassages())?.id, t2: pickFresh(getTask2())?.id, cueCard: pickFresh(getCueCards())?.id };
-  const r = getDb()
-    .insert(schema.mocks)
-    .values({ type, status: "in_progress", state: state as Record<string, unknown>, createdAt: new Date().toISOString() })
-    .returning({ id: schema.mocks.id })
-    .get();
+      ? { t1: (await pickFresh(getTask1()))?.id, t2: (await pickFresh(getTask2()))?.id, listeningTest: (await pickFresh(getListeningTests().filter((t) => t.kind === "real")))?.id ?? (await pickFresh(getListeningTests()))?.id, readingTest: (await pickFresh(getReadingTests()))?.id }
+      : { passage: (await pickFresh(getPassages()))?.id, t2: (await pickFresh(getTask2()))?.id, cueCard: (await pickFresh(getCueCards()))?.id };
+  const { db, uid } = await userDb();
+  const r = await db.mock.create({ data: { userId: uid, type, status: "in_progress", state: state as object, createdAt: new Date().toISOString() }, select: { id: true } });
   return r.id;
 }
 
-export function stepsFor(id: number, type: MockType, st: MockState): MockStep[] {
-  const computer = getSettings().testFormat !== "paper";
+export async function stepsFor(id: number, type: MockType, st: MockState): Promise<MockStep[]> {
+  const computer = (await getSettings()).testFormat !== "paper";
   if (type === "full")
     return [
       st.listeningTest
@@ -58,20 +54,20 @@ export function stepsFor(id: number, type: MockType, st: MockState): MockStep[] 
   ];
 }
 
-export function getMock(id: number) {
-  const db = getDb();
-  const mock = db.select().from(schema.mocks).where(eq(schema.mocks.id, id)).get();
+export async function getMock(id: number) {
+  const { db, uid } = await userDb();
+  const mock = await db.mock.findFirst({ where: { id, userId: uid } });
   if (!mock) throw new Error("Mock not found");
-  const attempts = db.select().from(schema.attempts).where(eq(schema.attempts.mockId, id)).orderBy(desc(schema.attempts.createdAt)).all();
+  const attempts = await db.attempt.findMany({ where: { userId: uid, mockId: id }, orderBy: { createdAt: "desc" } });
   const st = (mock.state ?? {}) as MockState;
-  const steps = stepsFor(id, mock.type as MockType, st).map((s) => {
+  const steps = (await stepsFor(id, mock.type as MockType, st)).map((s) => {
     const a = attempts.find((x) => x.section === s.section);
     return { ...s, attempt: a ?? null, done: !!a, marked: !!a && a.band !== null };
   });
   const allMarked = steps.every((s) => s.marked);
   if (allMarked && mock.status !== "done") {
     const finishedAt = attempts.reduce((m, a) => (a.createdAt > m ? a.createdAt : m), mock.createdAt);
-    db.update(schema.mocks).set({ status: "done", finishedAt }).where(eq(schema.mocks.id, id)).run();
+    await db.mock.updateMany({ where: { id, userId: uid }, data: { status: "done", finishedAt } });
     mock.status = "done";
     mock.finishedAt = finishedAt;
   }
@@ -79,36 +75,32 @@ export function getMock(id: number) {
   // Overall only for a full mock: L, R, W from the mock + your latest Speaking estimate.
   let overall: { band: number; speakingFrom: "latest" } | null = null;
   if (mock.type === "full" && allMarked) {
-    const sp = latestBands().bands.speaking?.band;
+    const sp = (await latestBands()).bands.speaking?.band;
     if (sp !== undefined) overall = { band: overallBand({ ...(bands as Record<Section, number>), speaking: sp }), speakingFrom: "latest" };
   }
   const mistakes = attempts.length
-    ? db.select().from(schema.mistakes).where(inArray(schema.mistakes.attemptId, attempts.map((a) => a.id))).all()
+    ? await db.mistake.findMany({ where: { userId: uid, attemptId: { in: attempts.map((a) => a.id) } } })
     : [];
   return { mock, steps, bands, overall, mistakes, state: st };
 }
 
 /** The previous completed mock of the same type (for comparison). */
-export function previousMock(id: number, type: string) {
-  const db = getDb();
-  const prev = db
-    .select()
-    .from(schema.mocks)
-    .where(and(eq(schema.mocks.type, type), eq(schema.mocks.status, "done")))
-    .orderBy(desc(schema.mocks.createdAt))
-    .all()
-    .find((m) => m.id < id);
-  return prev ? getMock(prev.id) : null;
+export async function previousMock(id: number, type: string) {
+  const { db, uid } = await userDb();
+  const prev = await db.mock.findFirst({ where: { userId: uid, type, status: "done", id: { lt: id } }, orderBy: { createdAt: "desc" } });
+  return prev ? await getMock(prev.id) : null;
 }
 
-export function listMocks() {
-  const db = getDb();
-  return db.select().from(schema.mocks).orderBy(desc(schema.mocks.createdAt)).all().map((m) => {
-    const g = getMock(m.id);
+export async function listMocks() {
+  const { db, uid } = await userDb();
+  const rows = await db.mock.findMany({ where: { userId: uid }, orderBy: { createdAt: "desc" } });
+  return Promise.all(rows.map(async (m) => {
+    const g = await getMock(m.id);
     return { ...m, bands: g.bands, overall: g.overall, progress: `${g.steps.filter((s) => s.done).length}/${g.steps.length}` };
-  });
+  }));
 }
 
-export function inProgressMock() {
-  return getDb().select().from(schema.mocks).where(eq(schema.mocks.status, "in_progress")).orderBy(desc(schema.mocks.createdAt)).get() ?? null;
+export async function inProgressMock() {
+  const { db, uid } = await userDb();
+  return db.mock.findFirst({ where: { userId: uid, status: "in_progress" }, orderBy: { createdAt: "desc" } });
 }

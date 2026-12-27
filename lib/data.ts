@@ -1,42 +1,51 @@
 import "server-only";
-import { and, desc, eq, inArray, sql } from "drizzle-orm";
-import { getDb, schema } from "./db";
+import { userDb, Prisma } from "./db";
+import type { Attempt } from "./generated/prisma/client";
 import { todayKTM, nowKTM, addDaysISO } from "./time";
 import type { Section } from "./scoring";
 import { overallBand, SECTIONS } from "./scoring";
 import { CAM_SKILLS, camIdFromTitle, nextCamTest, type CamPick, type CamSkill } from "./cambridge-plan";
 
-export type AttemptInput = typeof schema.attempts.$inferInsert;
+// Every query here is scoped to the signed-in user (uid from userDb()).
+
+/** An attempt as the rest of the app sees it: details is a plain object. */
+export type AttemptRow = Omit<Attempt, "details"> & { details: Record<string, unknown> | null };
+export type AttemptInput = Omit<Prisma.AttemptUncheckedCreateInput, "userId" | "details" | "createdAt"> & { details?: Record<string, unknown> | null; createdAt?: string };
+
+const row = (a: Attempt): AttemptRow => ({ ...a, details: (a.details as Record<string, unknown> | null) ?? null });
+const jsonIn = (d: Record<string, unknown> | null | undefined) => (d === undefined ? undefined : d === null ? Prisma.JsonNull : (d as Prisma.InputJsonValue));
 
 export function slotNow(): "day" | "night" {
   return nowKTM().hour < 17 ? "day" : "night";
 }
 
-export function saveAttempt(a: Omit<AttemptInput, "createdAt"> & { createdAt?: string }): number {
-  const db = getDb();
-  const row = db
-    .insert(schema.attempts)
-    .values({ ...a, createdAt: a.createdAt ?? new Date().toISOString() })
-    .returning({ id: schema.attempts.id })
-    .get();
-  if (a.durationSec && a.durationSec > 0) logActivity(a.section, a.durationSec / 60);
-  if (a.contentId) markUsed(a.contentId, a.section);
-  return row.id;
+export async function saveAttempt(a: AttemptInput): Promise<number> {
+  const { db, uid } = await userDb();
+  const created = await db.attempt.create({
+    data: { ...a, userId: uid, details: jsonIn(a.details), createdAt: a.createdAt ?? new Date().toISOString() },
+    select: { id: true },
+  });
+  if (a.durationSec && a.durationSec > 0) await logActivity(a.section, a.durationSec / 60);
+  if (a.contentId) await markUsed(a.contentId, a.section);
+  return created.id;
 }
 
-export function updateAttempt(id: number, patch: Partial<AttemptInput>) {
-  getDb().update(schema.attempts).set(patch).where(eq(schema.attempts.id, id)).run();
+export async function updateAttempt(id: number, patch: Partial<AttemptInput>) {
+  const { db, uid } = await userDb();
+  await db.attempt.updateMany({ where: { id, userId: uid }, data: { ...patch, details: jsonIn(patch.details) } });
 }
 
-export function getAttempt(id: number) {
-  return getDb().select().from(schema.attempts).where(eq(schema.attempts.id, id)).get();
+export async function getAttempt(id: number): Promise<AttemptRow | undefined> {
+  const { db, uid } = await userDb();
+  const a = await db.attempt.findFirst({ where: { id, userId: uid } });
+  return a ? row(a) : undefined;
 }
 
 /** Listening/Reading results that can be replaced or removed by the user (mock parts stay with their mock). */
 export const EDITABLE_SECTIONS = ["listening", "reading"] as const;
 
-function editableAttempt(id: number) {
-  const a = getAttempt(id);
+async function editableAttempt(id: number) {
+  const a = await getAttempt(id);
   if (!a) throw new Error("That saved result no longer exists.");
   if (!(EDITABLE_SECTIONS as readonly string[]).includes(a.section)) throw new Error("Only Listening and Reading results can be changed here.");
   if (a.mockId) throw new Error("This result is part of a mock test, so it can't be changed on its own.");
@@ -44,20 +53,16 @@ function editableAttempt(id: number) {
 }
 
 /** The latest saved (non-mock) result for the same book test, e.g. CAM19-T2-L. */
-export function findSavedAttempt(section: string, contentId: string) {
-  return getDb()
-    .select()
-    .from(schema.attempts)
-    .where(and(eq(schema.attempts.section, section), eq(schema.attempts.contentId, contentId), sql`${schema.attempts.mockId} IS NULL`))
-    .orderBy(desc(schema.attempts.createdAt))
-    .limit(1)
-    .get();
+export async function findSavedAttempt(section: string, contentId: string): Promise<AttemptRow | undefined> {
+  const { db, uid } = await userDb();
+  const a = await db.attempt.findFirst({ where: { userId: uid, section, contentId, mockId: null }, orderBy: { createdAt: "desc" } });
+  return a ? row(a) : undefined;
 }
 
 /** Overwrite a saved result in place: same id and date, new score and question results (old mistakes are replaced). */
-export function replaceAttemptResult(id: number, patch: Pick<AttemptInput, "raw" | "total" | "band" | "title" | "details"> & { durationSec?: number }) {
-  const a = editableAttempt(id);
-  updateAttempt(id, {
+export async function replaceAttemptResult(id: number, patch: Pick<AttemptInput, "raw" | "total" | "band" | "title" | "details"> & { durationSec?: number }) {
+  const a = await editableAttempt(id);
+  await updateAttempt(id, {
     ...patch,
     durationSec: patch.durationSec ?? a.durationSec,
     details: { ...(patch.details ?? {}), replacedAt: new Date().toISOString(), previous: { raw: a.raw, band: a.band } },
@@ -69,50 +74,43 @@ export function replaceAttemptResult(id: number, patch: Pick<AttemptInput, "raw"
  * Undo a save: removes the result, its question results and its mistakes, and the "done" mark it gave the
  * daily plan. Study minutes stay in the activity log (the time was really spent).
  */
-export function deleteAttempt(id: number) {
-  const a = editableAttempt(id);
-  const db = getDb();
-  db.transaction((tx) => {
-    tx.delete(schema.questionResults).where(eq(schema.questionResults.attemptId, id)).run();
-    tx.delete(schema.mistakes).where(eq(schema.mistakes.attemptId, id)).run();
-    if (a.contentId) {
-      const t = Date.parse(a.createdAt);
-      const lo = new Date(t - 10_000).toISOString();
-      const hi = new Date(t + 10_000).toISOString();
-      tx.delete(schema.contentUsage)
-        .where(and(eq(schema.contentUsage.contentId, a.contentId), sql`${schema.contentUsage.usedAt} BETWEEN ${lo} AND ${hi}`))
-        .run();
-    }
-    tx.delete(schema.attempts).where(eq(schema.attempts.id, id)).run();
-  });
+export async function deleteAttempt(id: number) {
+  const a = await editableAttempt(id);
+  const { db, uid } = await userDb();
+  const t = Date.parse(a.createdAt);
+  await db.$transaction([
+    db.questionResult.deleteMany({ where: { userId: uid, attemptId: id } }),
+    db.mistake.deleteMany({ where: { userId: uid, attemptId: id } }),
+    ...(a.contentId
+      ? [db.contentUsage.deleteMany({ where: { userId: uid, contentId: a.contentId, usedAt: { gte: new Date(t - 10_000).toISOString(), lte: new Date(t + 10_000).toISOString() } } })]
+      : []),
+    db.attempt.deleteMany({ where: { userId: uid, id } }),
+  ]);
   return a;
 }
 
-export function logActivity(section: string, minutes: number) {
+export async function logActivity(section: string, minutes: number) {
   if (minutes <= 0) return;
-  getDb()
-    .insert(schema.activity)
-    .values({ date: todayKTM(), section, minutes: Math.round(minutes * 10) / 10, slot: slotNow(), createdAt: new Date().toISOString() })
-    .run();
+  const { db, uid } = await userDb();
+  await db.activity.create({ data: { userId: uid, date: todayKTM(), section, minutes: Math.round(minutes * 10) / 10, slot: slotNow(), createdAt: new Date().toISOString() } });
 }
 
-export function markUsed(contentId: string, kind: string) {
-  getDb().insert(schema.contentUsage).values({ contentId, kind, usedAt: new Date().toISOString() }).run();
+export async function markUsed(contentId: string, kind: string) {
+  const { db, uid } = await userDb();
+  await db.contentUsage.create({ data: { userId: uid, contentId, kind, usedAt: new Date().toISOString() } });
 }
 
-export function usedContentIds(): Map<string, string> {
-  const rows = getDb().select().from(schema.contentUsage).orderBy(schema.contentUsage.usedAt).all();
-  const m = new Map<string, string>();
-  for (const r of rows) m.set(r.contentId, r.usedAt);
-  return m;
+export async function usedContentIds(): Promise<Map<string, string>> {
+  const { db, uid } = await userDb();
+  const rows = await db.contentUsage.findMany({ where: { userId: uid }, orderBy: { usedAt: "asc" }, select: { contentId: true, usedAt: true } });
+  return new Map(rows.map((r) => [r.contentId, r.usedAt]));
 }
 
 /** Pick the least-recently-used item (never-used first). */
-export function pickFresh<T extends { id: string }>(items: T[]): T | undefined {
+export async function pickFresh<T extends { id: string }>(items: T[]): Promise<T | undefined> {
   if (!items.length) return undefined;
-  const used = usedContentIds();
-  const sorted = [...items].sort((a, b) => (used.get(a.id) ?? "").localeCompare(used.get(b.id) ?? ""));
-  return sorted[0];
+  const used = await usedContentIds();
+  return [...items].sort((a, b) => (used.get(a.id) ?? "").localeCompare(used.get(b.id) ?? ""))[0];
 }
 
 export interface QResultInput {
@@ -124,91 +122,71 @@ export interface QResultInput {
   reason?: string;
 }
 
-export function saveQuestionResults(attemptId: number, section: Section, results: QResultInput[], source: string) {
-  const db = getDb();
+export async function saveQuestionResults(attemptId: number, section: Section, results: QResultInput[], source: string) {
+  const { db, uid } = await userDb();
   const now = new Date().toISOString();
-  db.delete(schema.questionResults).where(eq(schema.questionResults.attemptId, attemptId)).run();
-  db.delete(schema.mistakes).where(and(eq(schema.mistakes.attemptId, attemptId), eq(schema.mistakes.section, section))).run();
-  for (const r of results) {
-    db.insert(schema.questionResults).values({ attemptId, section, ...r, createdAt: now }).run();
-    if (!r.correct)
-      db.insert(schema.mistakes)
-        .values({
-          section,
-          qType: r.qType,
-          myAnswer: r.myAnswer ?? "",
-          correctAnswer: r.correctAnswer ?? "",
-          reason: r.reason ?? null,
-          source,
-          attemptId,
-          createdAt: now,
-        })
-        .run();
-  }
+  await db.$transaction([
+    db.questionResult.deleteMany({ where: { userId: uid, attemptId } }),
+    db.mistake.deleteMany({ where: { userId: uid, attemptId, section } }),
+    db.questionResult.createMany({ data: results.map((r) => ({ userId: uid, attemptId, section, ...r, createdAt: now })) }),
+    db.mistake.createMany({
+      data: results
+        .filter((r) => !r.correct)
+        .map((r) => ({ userId: uid, section, qType: r.qType, myAnswer: r.myAnswer ?? "", correctAnswer: r.correctAnswer ?? "", reason: r.reason ?? null, source, attemptId, createdAt: now })),
+    }),
+  ]);
 }
 
-export function addMistakes(
+export async function addMistakes(
   section: Section,
   items: { qType?: string; myAnswer?: string; correctAnswer?: string; reason?: string; note?: string }[],
   source: string,
   attemptId?: number,
 ) {
-  const db = getDb();
+  if (!items.length) return;
+  const { db, uid } = await userDb();
   const now = new Date().toISOString();
-  for (const m of items) db.insert(schema.mistakes).values({ section, ...m, source, attemptId, createdAt: now }).run();
+  await db.mistake.createMany({ data: items.map((m) => ({ userId: uid, section, ...m, source, attemptId, createdAt: now })) });
 }
 
-export function addVocabUpgrades(items: { word: string; meaning: string; collocations: string[]; example: string }[], topic = "upgrade") {
-  const db = getDb();
+export async function addVocabUpgrades(items: { word: string; meaning: string; collocations: string[]; example: string }[], topic = "upgrade") {
+  if (!items.length) return;
+  const { db, uid } = await userDb();
   const now = new Date().toISOString();
-  for (const v of items) {
-    const id = "U-" + v.word.toLowerCase().replace(/[^a-z0-9]+/g, "-").slice(0, 40);
-    db.insert(schema.vocab)
-      .values({
-        id,
-        word: v.word,
-        meaning: v.meaning,
-        collocations: v.collocations,
-        example: v.example,
-        topic,
-        origin: "upgrade",
-        due: todayKTM(),
-        createdAt: now,
-      })
-      .onConflictDoNothing()
-      .run();
-  }
+  await db.vocabCard.createMany({
+    data: items.map((v) => ({
+      userId: uid,
+      id: "U-" + v.word.toLowerCase().replace(/[^a-z0-9]+/g, "-").slice(0, 40),
+      word: v.word,
+      meaning: v.meaning,
+      collocations: v.collocations,
+      example: v.example,
+      topic,
+      origin: "upgrade",
+      due: todayKTM(),
+      createdAt: now,
+    })),
+    skipDuplicates: true,
+  });
 }
 
 /** Latest band per section. L/R prefer score-predictive (official/mock) attempts. */
-export function latestBands() {
-  const db = getDb();
+export async function latestBands() {
+  const { db, uid } = await userDb();
   const out: Partial<Record<Section, { band: number; kind: string; date: string; approx: boolean }>> = {};
   for (const s of SECTIONS) {
     const kinds = s === "listening" || s === "reading" ? ["official", "mock", "test"] : ["official", "mock", "drill"];
-    const row = db
-      .select()
-      .from(schema.attempts)
-      .where(and(eq(schema.attempts.section, s), inArray(schema.attempts.kind, kinds), sql`${schema.attempts.band} IS NOT NULL`))
-      .orderBy(desc(schema.attempts.createdAt))
-      .limit(1)
-      .get();
-    if (row && row.band !== null) out[s] = { band: row.band, kind: row.kind, date: row.createdAt, approx: row.approx };
+    const r = await db.attempt.findFirst({ where: { userId: uid, section: s, kind: { in: kinds }, band: { not: null } }, orderBy: { createdAt: "desc" } });
+    if (r && r.band !== null) out[s] = { band: r.band, kind: r.kind, date: r.createdAt, approx: r.approx };
   }
   const known = Object.fromEntries(Object.entries(out).map(([k, v]) => [k, v!.band])) as Partial<Record<Section, number>>;
   const predicted = SECTIONS.every((s) => known[s] !== undefined) ? overallBand(known as Record<Section, number>) : null;
   return { bands: out, known, predicted };
 }
 
-export function streakInfo() {
-  const db = getDb();
-  const days = new Set(
-    db
-      .select({ date: schema.activity.date })
-      .from(schema.activity)
-      .all()
-      .map((r) => r.date),
-  );
+export async function streakInfo() {
+  const { db, uid } = await userDb();
+  const days = new Set((await db.activity.findMany({ where: { userId: uid }, distinct: ["date"], select: { date: true } })).map((r) => r.date));
   const today = todayKTM();
   let d = days.has(today) ? today : addDaysISO(today, -1);
   let streak = 0;
@@ -219,56 +197,42 @@ export function streakInfo() {
   // sessions this week (Sun–Sat), counting distinct (date, slot)
   const wd = new Date(today + "T00:00:00Z").getUTCDay();
   const weekStart = addDaysISO(today, -wd);
-  const sessions = db
-    .selectDistinct({ date: schema.activity.date, slot: schema.activity.slot })
-    .from(schema.activity)
-    .where(sql`${schema.activity.date} >= ${weekStart}`)
-    .all().length;
+  const sessions = (await db.activity.findMany({ where: { userId: uid, date: { gte: weekStart } }, distinct: ["date", "slot"], select: { date: true } })).length;
   return { streak, sessionsThisWeek: sessions, practisedToday: days.has(today) };
 }
 
-export function accuracyByType(section?: Section) {
-  const db = getDb();
-  const rows = db
-    .select({
-      section: schema.questionResults.section,
-      qType: schema.questionResults.qType,
-      total: sql<number>`count(*)`,
-      correct: sql<number>`sum(${schema.questionResults.correct})`,
+export async function accuracyByType(section?: Section) {
+  const { db, uid } = await userDb();
+  const where = { userId: uid, ...(section ? { section } : {}) };
+  const [totals, rights] = await Promise.all([
+    db.questionResult.groupBy({ by: ["section", "qType"], where: { ...where, userId: uid }, _count: { _all: true } }),
+    db.questionResult.groupBy({ by: ["section", "qType"], where: { ...where, userId: uid, correct: true }, _count: { _all: true } }),
+  ]);
+  const right = new Map(rights.map((r) => [`${r.section}|${r.qType}`, r._count._all]));
+  return totals
+    .map((r) => {
+      const total = r._count._all;
+      const correct = right.get(`${r.section}|${r.qType}`) ?? 0;
+      return { section: r.section, qType: r.qType, total, correct, pct: total ? (correct / total) * 100 : 0 };
     })
-    .from(schema.questionResults)
-    .where(section ? eq(schema.questionResults.section, section) : undefined)
-    .groupBy(schema.questionResults.section, schema.questionResults.qType)
-    .all();
-  return rows
-    .map((r) => ({ ...r, pct: r.total ? (Number(r.correct) / r.total) * 100 : 0 }))
     .sort((a, b) => a.pct - b.pct);
 }
 
 /** Weakest question types with at least `min` questions answered. */
-export function weakestTypes(n = 3, min = 4) {
-  return accuracyByType().filter((r) => r.total >= min).slice(0, n);
+export async function weakestTypes(n = 3, min = 4) {
+  return (await accuracyByType()).filter((r) => r.total >= min).slice(0, n);
 }
 
-export function attemptsList(section?: Section, limit = 500) {
-  const db = getDb();
-  return db
-    .select()
-    .from(schema.attempts)
-    .where(section ? eq(schema.attempts.section, section) : undefined)
-    .orderBy(desc(schema.attempts.createdAt))
-    .limit(limit)
-    .all();
+export async function attemptsList(section?: Section, limit = 500): Promise<AttemptRow[]> {
+  const { db, uid } = await userDb();
+  return (await db.attempt.findMany({ where: { userId: uid, ...(section ? { section } : {}) }, orderBy: { createdAt: "desc" }, take: limit })).map(row);
 }
 
 /** Next Cambridge book test per skill. Book tests saved before ids existed are matched by their title. */
-export function camPicks(books: number[]): Partial<Record<CamSkill, CamPick>> {
-  const used = usedContentIds();
-  const rows = getDb()
-    .select({ section: schema.attempts.section, title: schema.attempts.title, createdAt: schema.attempts.createdAt })
-    .from(schema.attempts)
-    .where(inArray(schema.attempts.section, ["listening", "reading"]))
-    .all();
+export async function camPicks(books: number[]): Promise<Partial<Record<CamSkill, CamPick>>> {
+  const used = await usedContentIds();
+  const { db, uid } = await userDb();
+  const rows = await db.attempt.findMany({ where: { userId: uid, section: { in: ["listening", "reading"] } }, select: { section: true, title: true, createdAt: true } });
   for (const r of rows) {
     const id = camIdFromTitle(r.section, r.title);
     if (id && (used.get(id) ?? "") < r.createdAt) used.set(id, r.createdAt);

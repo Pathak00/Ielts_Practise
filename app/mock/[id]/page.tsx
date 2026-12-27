@@ -17,7 +17,7 @@ export default async function MockDetail({ params }: { params: Promise<{ id: str
   const id = Number((await params).id);
   let m;
   try {
-    m = getMock(id);
+    m = await getMock(id);
   } catch {
     notFound();
   }
@@ -25,7 +25,7 @@ export default async function MockDetail({ params }: { params: Promise<{ id: str
   const done = mock.status === "done";
   const next = steps.find((s) => !s.done);
   const planned = steps.reduce((a, s) => a + s.minutes, 0);
-  const prev = done ? previousMock(id, mock.type) : null;
+  const prev = done ? await previousMock(id, mock.type) : null;
   const byType = new Map<string, number>();
   for (const x of mistakes) {
     const k = `${x.section}|${x.qType ?? "other"}`;

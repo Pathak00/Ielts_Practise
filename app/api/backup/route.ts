@@ -1,12 +1,9 @@
-import fs from "node:fs";
-import path from "node:path";
-import { backupDb } from "@/lib/export";
+import { exportAll } from "@/lib/export";
+import { todayKTM } from "@/lib/time";
 
-/** Writes a backup into data/backups/ and also downloads it. */
+/** Your own data as one JSON file (the database is shared by all users, so there is no per-user database file to download). */
 export async function GET() {
-  const file = await backupDb();
-  const buf = fs.readFileSync(file);
-  return new Response(buf, {
-    headers: { "content-type": "application/vnd.sqlite3", "content-disposition": `attachment; filename="${path.basename(file)}"` },
+  return new Response(JSON.stringify(await exportAll(), null, 1), {
+    headers: { "content-type": "application/json; charset=utf-8", "content-disposition": `attachment; filename="ielts-backup-${todayKTM()}.json"` },
   });
 }

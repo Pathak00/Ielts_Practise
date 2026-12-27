@@ -42,7 +42,7 @@ function checkStop(stop: string | null) {
 export async function markWriting(info: WritingTaskInfo, answer: string, handwritten: boolean): Promise<WritingMark> {
   const rubric = loadRubric(info.task === 1 ? "writing-task1" : "writing-task2");
   const res = await client().messages.parse({
-    model: getSettings().model,
+    model: (await getSettings()).model,
     max_tokens: 16000,
     thinking: { type: "adaptive" },
     output_config: { effort: "high", format: zodOutputFormat(WritingMark) },
@@ -58,7 +58,7 @@ export async function markWriting(info: WritingTaskInfo, answer: string, handwri
 export async function rewriteWriting(info: WritingTaskInfo, answer: string): Promise<FullRewrite> {
   const rubric = loadRubric(info.task === 1 ? "writing-task1" : "writing-task2");
   const res = await client().messages.parse({
-    model: getSettings().model,
+    model: (await getSettings()).model,
     max_tokens: 16000,
     thinking: { type: "adaptive" },
     output_config: { effort: "high", format: zodOutputFormat(info.wantModelAnswer ? FullRewriteWithModel : FullRewrite) },
@@ -74,7 +74,7 @@ export type ImageInput = { mediaType: "image/jpeg" | "image/png" | "image/webp" 
 
 export async function transcribeHandwriting(images: ImageInput[]): Promise<Transcription> {
   const res = await client().messages.parse({
-    model: getSettings().model,
+    model: (await getSettings()).model,
     max_tokens: 16000,
     thinking: { type: "adaptive" },
     output_config: { effort: "medium", format: zodOutputFormat(Transcription) },
@@ -98,7 +98,7 @@ export async function transcribeHandwriting(images: ImageInput[]): Promise<Trans
 
 export async function markSpeaking(info: SpeakingInfo): Promise<SpeakingMark> {
   const res = await client().messages.parse({
-    model: getSettings().model,
+    model: (await getSettings()).model,
     max_tokens: 16000,
     thinking: { type: "adaptive" },
     output_config: { effort: "high", format: zodOutputFormat(SpeakingMark) },

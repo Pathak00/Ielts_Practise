@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import fs from "fs";
 import path from "path";
-import { DATA_DIR } from "@/lib/db";
+import { currentUserDir } from "@/lib/db";
 import { getSpeakingAttempt } from "@/lib/speaking";
 import { updateAttempt } from "@/lib/data";
 
@@ -12,13 +12,13 @@ export async function POST(req: Request) {
   const idx = Number(form.get("idx"));
   const file = form.get("audio");
   if (!(file instanceof File)) return NextResponse.json({ error: "no audio" }, { status: 400 });
-  const { details } = getSpeakingAttempt(id);
+  const { details } = await getSpeakingAttempt(id);
   const ext = file.type.includes("mp4") ? "m4a" : file.type.includes("ogg") ? "ogg" : "webm";
-  const dir = path.join(DATA_DIR, "uploads", String(id));
+  const dir = path.join(await currentUserDir(), "uploads", String(id));
   fs.mkdirSync(dir, { recursive: true });
   const name = `part${details.parts[idx]?.part ?? idx}-${idx}.${ext}`;
   fs.writeFileSync(path.join(dir, name), Buffer.from(await file.arrayBuffer()));
   if (details.parts[idx]) details.parts[idx].audio = `${id}/${name}`;
-  updateAttempt(id, { details: details as unknown as Record<string, unknown> });
+  await updateAttempt(id, { details: details as unknown as Record<string, unknown> });
   return NextResponse.json({ ok: true });
 }

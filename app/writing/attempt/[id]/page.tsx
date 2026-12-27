@@ -18,7 +18,7 @@ export default async function AttemptPage({ params, searchParams }: { params: Pr
   const { mock } = await searchParams;
   let data;
   try {
-    data = getWritingAttempt(Number(id));
+    data = await getWritingAttempt(Number(id));
   } catch {
     notFound();
   }

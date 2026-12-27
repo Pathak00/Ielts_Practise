@@ -13,5 +13,5 @@ export default async function ListeningTestPage({ params, searchParams }: { para
   const t = clientListening(id, parts);
   if (!t) notFound();
   const mode = sp.mock || (!parts && sp.mode !== "practice") ? "exam" : sp.mode === "exam" ? "exam" : "practice";
-  return <ListeningTest key={`${id}-${sp.part ?? "all"}-${mode}`} test={t} mode={mode} reasons={[...ERROR_REASONS]} mockId={sp.mock ? Number(sp.mock) : undefined} format={getSettings().testFormat ?? "computer"} />;
+  return <ListeningTest key={`${id}-${sp.part ?? "all"}-${mode}`} test={t} mode={mode} reasons={[...ERROR_REASONS]} mockId={sp.mock ? Number(sp.mock) : undefined} format={(await getSettings()).testFormat ?? "computer"} />;
 }

@@ -1,14 +1,23 @@
 import "server-only";
-import path from "node:path";
-import fs from "node:fs";
-import { getDb, DATA_DIR } from "./db";
+import { userDb } from "./db";
 
-export const EXPORT_TABLES = ["attempts", "question_results", "mistakes", "vocab", "activity", "mocks", "content_usage", "settings"] as const;
+// Exports contain only the signed-in user's rows.
 
-export function exportAll() {
-  const client = getDb().$client;
+export const EXPORT_TABLES = ["attempts", "question_results", "mistakes", "vocab", "activity", "mocks", "content_usage", "settings", "coach_sessions"] as const;
+
+/** Table names come from the fixed list above, never from the request, so they are safe to put in SQL. */
+async function rowsOf(table: (typeof EXPORT_TABLES)[number]) {
+  const { db, uid } = await userDb();
+  const rows = (await db.$queryRawUnsafe(`SELECT * FROM ${table} WHERE user_id = $1 ORDER BY 1`, uid)) as Record<string, unknown>[];
+  const cols = rows.length
+    ? Object.keys(rows[0])
+    : ((await db.$queryRawUnsafe(`SELECT column_name FROM information_schema.columns WHERE table_name = $1 ORDER BY ordinal_position`, table)) as { column_name: string }[]).map((c) => c.column_name);
+  return { rows, cols };
+}
+
+export async function exportAll() {
   const out: Record<string, unknown[]> = {};
-  for (const t of EXPORT_TABLES) out[t] = client.prepare(`SELECT * FROM ${t}`).all();
+  for (const t of EXPORT_TABLES) out[t] = (await rowsOf(t)).rows;
   return { exportedAt: new Date().toISOString(), tables: out };
 }
 
@@ -18,17 +27,7 @@ const cell = (v: unknown) => {
   return /[",\n\r]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
 };
 
-export function tableCsv(table: (typeof EXPORT_TABLES)[number]): string {
-  const rows = getDb().$client.prepare(`SELECT * FROM ${table}`).all() as Record<string, unknown>[];
-  const cols = rows.length ? Object.keys(rows[0]) : (getDb().$client.prepare(`PRAGMA table_info(${table})`).all() as { name: string }[]).map((c) => c.name);
+export async function tableCsv(table: (typeof EXPORT_TABLES)[number]): Promise<string> {
+  const { rows, cols } = await rowsOf(table);
   return [cols.join(","), ...rows.map((r) => cols.map((c) => cell(r[c])).join(","))].join("\r\n") + "\r\n";
-}
-
-/** Consistent online backup of the SQLite file (safe while the app is running). */
-export async function backupDb(dir = path.join(DATA_DIR, "backups")): Promise<string> {
-  fs.mkdirSync(dir, { recursive: true });
-  const stamp = new Date().toISOString().replace(/[:T]/g, "-").slice(0, 19);
-  const file = path.join(dir, `ielts-${stamp}.db`);
-  await getDb().$client.backup(file);
-  return file;
 }

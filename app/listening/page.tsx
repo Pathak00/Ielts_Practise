@@ -7,8 +7,7 @@ import { LISTENING_TYPE_LABELS } from "@/lib/official";
 import { fmtDateTime } from "@/lib/time";
 import { Band, DeleteAttemptButton } from "@/components/ui";
 import { PageHeader, ActionCard, SectionTitle, More, Notice } from "@/components/page";
-import { getDb, schema } from "@/lib/db";
-import { eq, sql } from "drizzle-orm";
+import { userDb } from "@/lib/db";
 
 export const dynamic = "force-dynamic";
 
@@ -18,25 +17,22 @@ export default async function ListeningPage({ searchParams }: { searchParams: Pr
   const realTests = all.filter((t) => t.kind === "real");
   const ttsTests = all.filter((t) => t.kind !== "real");
   const tests = realTests.length ? realTests : ttsTests;
-  const used = usedContentIds();
-  const fresh = pickFresh(tests);
+  const used = await usedContentIds();
+  const fresh = await pickFresh(tests);
   if (sp.go === "test" && fresh) redirect(`/listening/test/${fresh.id}`);
   if (sp.go === "part") {
     // least-recently practised single part
     const parts = tests.flatMap((t) => t.parts.map((p) => ({ id: `${t.id}-P${p.n}`, t: t.id, n: p.n })));
-    const pick = pickFresh(parts);
+    const pick = await pickFresh(parts);
     if (pick) redirect(`/listening/test/${pick.t}?part=${pick.n}&mode=practice`);
   }
-  const s = getSettings();
+  const s = await getSettings();
   const sources = getOfficialSources().filter((x) => x.sections.includes("listening") && (x.body === "any" || x.body === s.bookingBody) && x.id !== "other");
-  const acc = accuracyByType("listening");
-  const recent = attemptsList("listening", 10);
-  const reasons = getDb()
-    .select({ reason: schema.mistakes.reason, n: sql<number>`count(*)` })
-    .from(schema.mistakes)
-    .where(eq(schema.mistakes.section, "listening"))
-    .groupBy(schema.mistakes.reason)
-    .all()
+  const acc = await accuracyByType("listening");
+  const recent = await attemptsList("listening", 10);
+  const { db, uid } = await userDb();
+  const reasons = (await db.mistake.groupBy({ by: ["reason"], where: { userId: uid, section: "listening" }, _count: { _all: true } }))
+    .map((r) => ({ reason: r.reason, n: r._count._all }))
     .filter((r) => r.reason)
     .sort((a, b) => b.n - a.n);
   const doneTests = tests.filter((t) => used.has(t.id)).length;

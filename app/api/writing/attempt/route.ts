@@ -13,7 +13,7 @@ export async function POST(req: Request) {
     mockId?: number;
   };
   const details: WritingDetails = { mode: body.mode, tasks: body.tasks.map((t) => ({ ...t, answer: t.answer ?? "" })) };
-  const id = saveAttempt({
+  const id = await saveAttempt({
     section: "writing",
     kind: body.kind ?? "drill",
     title: body.title?.slice(0, 120) || body.tasks.map((t) => t.contentId).join(" + "),
@@ -24,6 +24,6 @@ export async function POST(req: Request) {
     estimate: true,
     mockId: body.mockId,
   });
-  if (body.tasks.length > 1) for (const t of body.tasks) markUsed(t.contentId, "writing");
+  if (body.tasks.length > 1) for (const t of body.tasks) await markUsed(t.contentId, "writing");
   return NextResponse.json({ id });
 }

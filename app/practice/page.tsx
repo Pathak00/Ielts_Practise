@@ -7,10 +7,10 @@ import { getSettings } from "@/lib/settings";
 
 export const dynamic = "force-dynamic";
 
-export default function PracticeHub() {
-  const { bands } = latestBands();
-  const due = dueCount();
-  const computer = getSettings().testFormat !== "paper";
+export default async function PracticeHub() {
+  const { bands } = await latestBands();
+  const due = await dueCount();
+  const computer = (await getSettings()).testFormat !== "paper";
   const skills = [
     { href: "/writing", icon: "✍️", name: "Writing", desc: computer ? "Type an essay or a chart report on the computer-test screen, then get it marked." : "Write an essay or a chart report on paper, then get it marked.", band: bands.writing?.band },
     { href: "/reading", icon: "📖", name: "Reading", desc: "Timed passages in the computer-test layout, by question type.", band: bands.reading?.band },

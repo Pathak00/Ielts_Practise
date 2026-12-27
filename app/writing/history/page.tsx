@@ -7,8 +7,8 @@ import { PageHeader } from "@/components/page";
 
 export const dynamic = "force-dynamic";
 
-export default function WritingHistory() {
-  const rows = attemptsList("writing");
+export default async function WritingHistory() {
+  const rows = await attemptsList("writing");
   return (
     <div className="space-y-4">
       <PageHeader title="My essays & feedback" back={{ href: "/writing", label: "Writing" }} subtitle="Every essay you have written, with its marks." />

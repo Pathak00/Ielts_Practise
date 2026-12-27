@@ -1,13 +1,13 @@
 import "server-only";
-import { asc, eq, sql } from "drizzle-orm";
-import { getDb, schema } from "./db";
+import { userDb } from "./db";
 import { todayKTM, addDaysISO } from "./time";
 import type { WritingDetails } from "./writing";
 import type { SpeakingDetails } from "./speaking";
 
 /** Writing criterion bands per marked task, oldest first. */
-export function writingCriteria(task: 1 | 2) {
-  const rows = getDb().select().from(schema.attempts).where(eq(schema.attempts.section, "writing")).orderBy(asc(schema.attempts.createdAt)).all();
+export async function writingCriteria(task: 1 | 2) {
+  const { db, uid } = await userDb();
+  const rows = await db.attempt.findMany({ where: { userId: uid, section: "writing" }, orderBy: { createdAt: "asc" } });
   const out: { date: string; ta: number; cc: number; lr: number; gra: number }[] = [];
   for (const r of rows) {
     if (r.kind === "coached") continue; // written with help in Think mode
@@ -21,8 +21,9 @@ export function writingCriteria(task: 1 | 2) {
   return out;
 }
 
-export function speakingCriteria() {
-  const rows = getDb().select().from(schema.attempts).where(eq(schema.attempts.section, "speaking")).orderBy(asc(schema.attempts.createdAt)).all();
+export async function speakingCriteria() {
+  const { db, uid } = await userDb();
+  const rows = await db.attempt.findMany({ where: { userId: uid, section: "speaking" }, orderBy: { createdAt: "asc" } });
   const out: { date: string; fc: number; lr: number; gra: number; pron: number; wpm: number }[] = [];
   for (const r of rows) {
     const d = r.details as unknown as SpeakingDetails | null;
@@ -35,16 +36,13 @@ export function speakingCriteria() {
 }
 
 /** Minutes studied: per day for the last `days` days, per section for 7/30 days, and day vs night. */
-export function timeStats(days = 14) {
-  const db = getDb();
+export async function timeStats(days = 14) {
+  const { db, uid } = await userDb();
   const today = todayKTM();
   const since30 = addDaysISO(today, -29);
-  const rows = db
-    .select({ date: schema.activity.date, section: schema.activity.section, slot: schema.activity.slot, minutes: sql<number>`sum(${schema.activity.minutes})` })
-    .from(schema.activity)
-    .where(sql`${schema.activity.date} >= ${since30}`)
-    .groupBy(schema.activity.date, schema.activity.section, schema.activity.slot)
-    .all();
+  const rows = (
+    await db.activity.groupBy({ by: ["date", "section", "slot"], where: { userId: uid, date: { gte: since30 } }, _sum: { minutes: true } })
+  ).map((r) => ({ date: r.date, section: r.section, slot: r.slot, minutes: r._sum.minutes ?? 0 }));
   const dayList = Array.from({ length: days }, (_, i) => addDaysISO(today, i - days + 1));
   const perDay = dayList.map((d) => rows.filter((r) => r.date === d).reduce((a, r) => a + Number(r.minutes), 0));
   const since7 = addDaysISO(today, -6);

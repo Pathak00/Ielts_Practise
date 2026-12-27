@@ -13,15 +13,15 @@ export default async function SpeakingPage({ searchParams }: { searchParams: Pro
   const p1 = getSpeakingP1();
   const cards = getCueCards();
   if (sp.part === "2") {
-    const c = pickFresh(cards);
+    const c = await pickFresh(cards);
     if (c) redirect(`/speaking/session?p2=${c.id}`);
   }
   if (sp.part === "1") {
-    const t = pickFresh(p1);
+    const t = await pickFresh(p1);
     if (t) redirect(`/speaking/session?p1=${t.id}`);
   }
-  const used = usedContentIds();
-  const recent = attemptsList("speaking", 5);
+  const used = await usedContentIds();
+  const recent = await attemptsList("speaking", 5);
   return (
     <div className="space-y-6">
       <PageHeader title="Speaking" subtitle="The app plays the examiner: it reads each question aloud, records your answer and writes down what you said, so it can be marked." />

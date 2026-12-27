@@ -11,8 +11,8 @@ const TOPIC_LABEL: Record<string, string> = {
 
 export default async function VocabPage({ searchParams }: { searchParams: Promise<{ topic?: string }> }) {
   const { topic } = await searchParams;
-  const queue = getQueue(topic);
-  const stats = vocabStats();
+  const queue = await getQueue(topic);
+  const stats = await vocabStats();
   return (
     <div className="space-y-4">
       <PageHeader title="Vocabulary" subtitle="Look at the word, try to recall what it means, then flip the card and rate how well you knew it. Cards you find hard come back sooner." />

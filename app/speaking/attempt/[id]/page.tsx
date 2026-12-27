@@ -17,7 +17,7 @@ export default async function SpeakingAttemptPage({ params, searchParams }: { pa
   const { mock } = await searchParams;
   let data;
   try {
-    data = getSpeakingAttempt(Number(id));
+    data = await getSpeakingAttempt(Number(id));
   } catch {
     notFound();
   }

@@ -5,7 +5,7 @@ import { transcribeHandwriting, NoApiKeyError } from "@/lib/marker";
 import type { ImageInput } from "@/lib/anthropic";
 import { getWritingAttempt } from "@/lib/writing";
 import { updateAttempt } from "@/lib/data";
-import { DATA_DIR } from "@/lib/db";
+import { currentUserDir } from "@/lib/db";
 
 export const maxDuration = 300;
 
@@ -16,11 +16,11 @@ export async function POST(req: Request) {
   const idx = Number(form.get("idx"));
   const files = form.getAll("photos").filter((f): f is File => f instanceof File).slice(0, 3);
   if (!files.length) return NextResponse.json({ error: "No photos uploaded" }, { status: 400 });
-  const { details } = getWritingAttempt(attemptId);
+  const { details } = await getWritingAttempt(attemptId);
   const task = details.tasks[idx];
   if (!task) return NextResponse.json({ error: "bad task index" }, { status: 400 });
 
-  const dir = path.join(DATA_DIR, "uploads", String(attemptId));
+  const dir = path.join(await currentUserDir(), "uploads", String(attemptId));
   fs.mkdirSync(dir, { recursive: true });
   const images: ImageInput[] = [];
   const saved: string[] = [];
@@ -33,14 +33,14 @@ export async function POST(req: Request) {
     images.push({ mediaType, data: buf.toString("base64") });
   }
   task.photos = saved;
-  updateAttempt(attemptId, { details: details as unknown as Record<string, unknown> });
+  await updateAttempt(attemptId, { details: details as unknown as Record<string, unknown> });
 
   try {
     const t = await transcribeHandwriting(images);
     task.answer = t.transcription;
     task.transcribed = true;
     task.legibilityNotes = t.legibilityNotes;
-    updateAttempt(attemptId, { details: details as unknown as Record<string, unknown> });
+    await updateAttempt(attemptId, { details: details as unknown as Record<string, unknown> });
     return NextResponse.json({ ...t, photos: saved });
   } catch (e) {
     if (e instanceof NoApiKeyError) return NextResponse.json({ noApiKey: true, photos: saved });

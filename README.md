@@ -1,9 +1,9 @@
 # IELTS Practice System
 
-A personal IELTS Academic practice app for a computer-delivered test with **Writing on paper**, aiming for **Band 7.5**.
+An IELTS Academic practice app for several users. Anyone can create an account with an email and a password; each person's scores, essays and recordings are private to them.
 
 - It runs on your PC, and you can open it on your phone over Wi-Fi.
-- All data stays in a local SQLite file.
+- Data is stored in PostgreSQL (database `IeltsSystem`) through Prisma. See [docs/database.md](docs/database.md) for the design and ER diagram.
 - Claude marks your Writing and Speaking through the API if you have a key. Without a key, every marking screen offers **Copy marking prompt**: paste it into claude.ai, then paste the reply back.
 - Folder: [`skills/ielts-daily`](skills/ielts-daily). A matching Claude skill (`dist/ielts-daily.skill`) gives you the same coach in ordinary claude.ai chats.
 
@@ -17,16 +17,19 @@ A personal IELTS Academic practice app for a computer-delivered test with **Writ
 
 ## 1. Setup (Windows, macOS or Linux)
 
-You need **Node.js 20+** (22 LTS recommended). Check with `node -v`.
+You need **Node.js 20+** (22 LTS recommended) and **PostgreSQL** with an empty database (e.g. `IeltsSystem`).
 
 ```bash
-npm install
+npm install                          # also generates the Prisma client
 npm run fetch-audio                  # downloads the Listening recordings (≈ 80 MB, once)
-cp .env.local.example .env.local     # optional, see below
-npm run dev                          # → http://localhost:3000
+cp .env.local.example .env.local     # then fill in PG_USER, PG_PASSWORD, PG_PORT, PG_DATABASE
+npm run db:deploy                    # creates the tables (prisma migrate deploy)
+npm run dev                          # → http://localhost:3500
 ```
 
-On first start, the app creates `data/ielts.db`. Open **Settings** and check your exam date (default 29 Dec 2026), target band and session times (13:30 day, 21:00 night).
+Open the app and **create an account**. The first account created takes over the data saved by the old single-user app (`data/ielts.db` and `data/uploads/`, which are left in place as they were). After signing up, the app asks for the exam date: with a date, the plan counts down to it; without one ("I haven't booked an exam yet"), you get a 30-day plan starting that day. Everything else is in **Settings**.
+
+**Accounts:** sign-up is open (no approval). Passwords are stored salted and hashed (scrypt); a sign-in lasts 30 days on that browser; 10 wrong passwords lock that email for 15 minutes.
 
 ### Optional: in-app marking with Claude
 Add your Anthropic API key to `.env.local`, then restart:
@@ -131,7 +134,6 @@ Live transcription uses the browser's speech recognition, so it needs **Chrome o
 | Where | What |
 |---|---|
 | **Today** (home) | Countdown, today's plan for the day/night session (phase-aware weekly rotation plus automatic extra drills for question types under 70 %; one **Cambridge book test** each weekday, covering Listening, Reading, Writing and Speaking. Set your books in Settings), latest bands, predicted overall, target gap, streak, weakest 3 types |
-| **Think mode** (Writing → Think mode) | Build a Task 1 or Task 2 answer one sentence at a time. With **Suggestions: On** (the default) it underlines problems as you type (red grammar or spelling, blue word choice, purple the whole sentence) and, where the fix is certain, offers a replacement; your text changes only after you confirm it, and Ctrl+Z undoes it. With **Questions only** (always at level 4) it asks questions about each sentence and **never shows a corrected version**. Help comes in steps (where → question → clue → directions) and fades over 4 levels. It looks first for the mistakes already in your log. Works offline with no AI; Claude, Ollama or claude.ai can add deeper questions. Finished answers can be marked, but the score is kept out of your bands because you had help |
 | **Writing** | **76 Task 2 questions** and **43 Task 1 visuals** (line, bar, pie, table, mixed, process, map), including topics reported by test takers in 2026, all with plans/key features and model answers. Handwritten mode (default): timer → write on paper → photograph pages → transcription → correct it → mark. Typed mode is also available. Includes all Task 1 visuals as SVG charts and a structures page |
 | **Reading** | **10 full tests** in the Cambridge book format (Reading Passage 1–3, exactly 13 + 13 + 14 = 40 questions, 60 min, the book's instruction wording, answer key at the end) and 31 single passages. Tests 9–10 follow the question mix of the newest Cambridge books (20–21): mostly summary/note completion, matching information and features, T/F/NG, Y/N/NG and multiple choice. Split screen, highlighter, flags, navigator and a timer. Results show the **evidence sentence** for every answer. Tag a reason for each mistake |
 | **Listening** | **10 full tests with real recordings** (4 sections × 10 questions, heard once in exam mode, 2 minutes to check, then marked). Every section can also be practised alone with pause and speed control (recordings are slowed for learners, so 1.15× ≈ IELTS speed). After marking you get the transcript with each answer highlighted and a player to re-listen. **3 extra tests** with everyday conversations (forms, a map, bookings) read by the browser's voices. **Your Cambridge book** (Listening → "Have a Cambridge IELTS book?", or `/book`): choose the book and test, open each part's audio from the book's own links (`www.cambridge.org/ELT_IELTS17_t3_audio1` style, the pattern can be changed) in a small window, type your answers on the app's answer sheet, then enter the key from the back of the book to be marked. Answers and keys are saved on the device. Also works for Reading tests from the book. **Dictation drill:** 200 items |
@@ -152,13 +154,13 @@ The details are in [`lib/scoring.ts`](lib/scoring.ts) and [`DECISIONS.md`](DECIS
 
 ## 4. Backups
 
-- **Settings → Download DB backup**: saves a copy to `data/backups/` and downloads it.
-- **`npm run backup`**: the same from the command line (keeps the 30 newest). To back up straight to cloud storage, pass a folder:
+- **Settings → Download my data**: each user can download their own data as JSON.
+- **`npm run backup`**: the whole database (every user) with `pg_dump`, into `data/backups/` (keeps the 30 newest). Set `PG_DUMP` in `.env.local` if `pg_dump` is not on your PATH. To back up straight to cloud storage, pass a folder:
   ```bash
   npm run backup -- "D:/OneDrive/IELTS-backups"
   ```
-- **Restore:** stop the app and copy a backup over `data/ielts.db`.
-- **Use a different database:** set `IELTS_DB_PATH=/path/to/file.db`.
+- **Restore:** `pg_restore --clean -d "IeltsSystem" data/backups/ielts-<date>.dump`.
+- **Uploaded photos and recordings** are files in `data/users/<id>/uploads/`: back up that folder too.
 
 ---
 

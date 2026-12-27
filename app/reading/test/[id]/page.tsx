@@ -18,7 +18,7 @@ export default async function FullReadingTestPage({ params, searchParams }: { pa
       reasons={[...ERROR_REASONS]}
       mockId={sp.mock ? Number(sp.mock) : undefined}
       test={{ id: ft.test.id, title: ft.test.title }}
-      computer={getSettings().testFormat !== "paper"}
+      computer={(await getSettings()).testFormat !== "paper"}
     />
   );
 }

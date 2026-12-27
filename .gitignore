@@ -7,6 +7,7 @@ next-env.d.ts
 data/*.db
 data/*.db-*
 data/uploads
+data/users
 data/backups
 screenshots/*.tmp
 dist/*
@@ -18,3 +19,6 @@ public/listening-audio/
 
 __pycache__/
 *.pyc
+
+# Prisma client (made by "prisma generate", runs on npm install)
+/lib/generated/

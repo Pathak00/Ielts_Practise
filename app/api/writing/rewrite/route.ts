@@ -9,16 +9,16 @@ export const maxDuration = 600;
 export async function POST(req: Request) {
   const { attemptId, idx, reply } = (await req.json()) as { attemptId: number; idx: number; reply?: string };
   try {
-    const { details } = getWritingAttempt(attemptId);
+    const { details } = await getWritingAttempt(attemptId);
     const t = details.tasks[idx];
     if (!t) return NextResponse.json({ error: "bad task index" }, { status: 400 });
     if (reply !== undefined) {
-      const fullRewrite = saveFullRewrite(attemptId, idx, parseRewriteReply(reply), "paste");
+      const fullRewrite = await saveFullRewrite(attemptId, idx, parseRewriteReply(reply), "paste");
       return NextResponse.json({ ok: true, fullRewrite });
     }
     if (!t.answer.trim()) return NextResponse.json({ error: `Task ${t.task} has no answer text yet.` }, { status: 400 });
     const { rewrite, tag } = await rewriteWriting(taskInfo(t), t.answer);
-    const fullRewrite = saveFullRewrite(attemptId, idx, rewrite, tag);
+    const fullRewrite = await saveFullRewrite(attemptId, idx, rewrite, tag);
     return NextResponse.json({ ok: true, fullRewrite });
   } catch (e) {
     if (e instanceof NoApiKeyError) return NextResponse.json({ noApiKey: true, error: e.message }, { status: 400 });

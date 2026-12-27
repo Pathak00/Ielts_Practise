@@ -13,7 +13,7 @@ export async function POST(req: Request) {
     const total = results.reduce((a, r) => a + r.maxMarks, 0);
     const pct = (correct / total) * 100;
     const band = rawToBand((correct / total) * 40);
-    const id = saveAttempt({
+    const id = await saveAttempt({
       section: "reading",
       kind: b.mockId ? "mock" : "test",
       source: "practice-test",
@@ -27,7 +27,7 @@ export async function POST(req: Request) {
       durationSec: Math.round(b.durationSec),
       mockId: b.mockId,
     });
-    saveQuestionResults(id, "reading", resultRows(results), title);
+    await saveQuestionResults(id, "reading", resultRows(results), title);
     return NextResponse.json({ attemptId: id, correct, total, pct, band, results });
   } catch (e) {
     return NextResponse.json({ error: String((e as Error).message ?? e) }, { status: 400 });

@@ -44,16 +44,16 @@ export async function POST(req: Request) {
 
   if (b.replaceId) {
     try {
-      replaceAttemptResult(b.replaceId, { raw, total: 40, band: rawToBand(raw), title, details: { mode: b.mode, notes: b.notes ?? null, keysEntered }, durationSec: b.durationSec });
+      await replaceAttemptResult(b.replaceId, { raw, total: 40, band: rawToBand(raw), title, details: { mode: b.mode, notes: b.notes ?? null, keysEntered }, durationSec: b.durationSec });
     } catch (e) {
       return NextResponse.json({ error: String((e as Error).message ?? e) }, { status: 400 });
     }
-    saveQuestionResults(b.replaceId, b.section, results, title); // clears the old rows and mistakes first
+    await saveQuestionResults(b.replaceId, b.section, results, title); // clears the old rows and mistakes first
     return NextResponse.json({ id: b.replaceId, raw, band: rawToBand(raw), results, replaced: true });
   }
 
   if (b.onDuplicate === "ask" && contentId && !b.mockId) {
-    const prev = findSavedAttempt(b.section, contentId);
+    const prev = await findSavedAttempt(b.section, contentId);
     if (prev)
       return NextResponse.json(
         { duplicate: { id: prev.id, raw: prev.raw, band: prev.band, createdAt: prev.createdAt, title: prev.title } },
@@ -61,7 +61,7 @@ export async function POST(req: Request) {
       );
   }
 
-  const id = saveAttempt({
+  const id = await saveAttempt({
     section: b.section,
     kind: b.kind ?? "official",
     source: b.source,
@@ -75,6 +75,6 @@ export async function POST(req: Request) {
     mockId: b.mockId,
     contentId,
   });
-  if (results.length) saveQuestionResults(id, b.section, results, title);
+  if (results.length) await saveQuestionResults(id, b.section, results, title);
   return NextResponse.json({ id, raw, band: rawToBand(raw), results });
 }

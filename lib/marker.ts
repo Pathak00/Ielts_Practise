@@ -26,7 +26,7 @@ export interface EngineInfo {
 
 /** Decide who marks, from Settings + what is actually available right now. */
 export async function resolveEngine(): Promise<EngineInfo> {
-  const s = getSettings();
+  const s = await getSettings();
   const copy = (note?: string): EngineInfo => ({ kind: "copy", label: "claude.ai", vision: false, tag: "paste", wait: "", note });
   const claude: EngineInfo = { kind: "claude", label: "Claude", vision: true, tag: "api", wait: "30–90 s" };
   if (s.engine === "copy") return copy();

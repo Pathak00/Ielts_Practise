@@ -6,7 +6,7 @@ export const maxDuration = 600;
 
 export async function POST(req: Request) {
   const { attemptId, idx } = (await req.json()) as { attemptId: number; idx?: number };
-  const { details } = getWritingAttempt(attemptId);
+  const { details } = await getWritingAttempt(attemptId);
   const indexes = idx === undefined ? details.tasks.map((_, i) => i) : [idx];
   try {
     const marks = await Promise.all(
@@ -16,7 +16,7 @@ export async function POST(req: Request) {
         return { i, ...(await markWriting(taskInfo(t), t.answer, details.mode === "hand")) };
       }),
     );
-    for (const { i, mark, tag } of marks) applyWritingMark(attemptId, i, mark, tag);
+    for (const { i, mark, tag } of marks) await applyWritingMark(attemptId, i, mark, tag);
     return NextResponse.json({ ok: true });
   } catch (e) {
     if (e instanceof NoApiKeyError) return NextResponse.json({ noApiKey: true, error: e.message }, { status: 400 });

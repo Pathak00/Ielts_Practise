@@ -11,7 +11,7 @@ export async function POST(req: Request) {
     const total = results.reduce((a, r) => a + r.maxMarks, 0);
     const sb = scaledBand(correct, total);
     const types = [...new Set(results.map((r) => r.type))];
-    const id = saveAttempt({
+    const id = await saveAttempt({
       section: "reading",
       kind: "drill", // drills are never score-predictive, even inside a mini mock
       source: "drill",
@@ -35,7 +35,7 @@ export async function POST(req: Request) {
         correctAnswer: r.correct,
       })),
     );
-    saveQuestionResults(id, "reading", rows, `${passage.id} ${passage.title}`);
+    await saveQuestionResults(id, "reading", rows, `${passage.id} ${passage.title}`);
     return NextResponse.json({ attemptId: id, correct, total, pct: sb.pct, band: sb.band, results });
   } catch (e) {
     return NextResponse.json({ error: String((e as Error).message ?? e) }, { status: 400 });

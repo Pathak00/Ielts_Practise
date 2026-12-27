@@ -12,10 +12,10 @@ export const dynamic = "force-dynamic";
 
 export default async function OfficialPage({ searchParams }: { searchParams: Promise<{ section?: string; mock?: string }> }) {
   const sp = await searchParams;
-  const s = getSettings();
+  const s = await getSettings();
   const sources = getOfficialSources().filter((x) => x.body === "any" || x.body === s.bookingBody);
   const section = sp.section === "reading" ? "reading" : "listening";
-  const recent = [...attemptsList("listening", 10), ...attemptsList("reading", 10)].filter((a) => a.kind !== "drill").sort((a, b) => b.createdAt.localeCompare(a.createdAt)).slice(0, 8);
+  const recent = [...await attemptsList("listening", 10), ...await attemptsList("reading", 10)].filter((a) => a.kind !== "drill").sort((a, b) => b.createdAt.localeCompare(a.createdAt)).slice(0, 8);
   return (
     <div className="space-y-4">
       <PageHeader title="Mark an official test" back={{ href: "/practice", label: "Practise" }} subtitle="Enter the answers you wrote and the official answer key. You get your raw score, your band and the question types you lose marks on." />
